@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.603843,climate-simulation-craches,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-20 04:00:02.839515,climate-simulation-craches,SVC,hier_kdn_sampling,0,0,1,0.0
+2026-11-20 04:00:04.818658,climate-simulation-craches,SVC,hier_kdn_sampling,0,0,2,0.0
+2026-11-20 04:00:06.509792,climate-simulation-craches,SVC,hier_kdn_sampling,0,1,0,0.0
+2026-11-20 04:00:09.675440,climate-simulation-craches,SVC,hier_kdn_sampling,0,1,1,0.0
+2026-11-20 04:00:11.841713,climate-simulation-craches,SVC,hier_kdn_sampling,0,1,2,0.0
+2026-11-20 04:00:13.311738,climate-simulation-craches,SVC,hier_kdn_sampling,0,2,0,0.0
+2026-11-20 04:00:15.738069,climate-simulation-craches,SVC,hier_kdn_sampling,0,2,1,0.0
+2026-11-20 04:00:17.087067,climate-simulation-craches,SVC,hier_kdn_sampling,0,2,2,0.0
+2026-11-20 04:00:17.923951,climate-simulation-craches,SVC,hier_kdn_sampling,0,3,0,0.0
+2026-11-20 04:00:20.524749,climate-simulation-craches,SVC,hier_kdn_sampling,0,3,1,0.0
+2026-11-20 04:00:21.525748,climate-simulation-craches,SVC,hier_kdn_sampling,0,3,2,0.0
+2026-11-20 04:00:21.965625,climate-simulation-craches,SVC,hier_kdn_sampling,0,4,0,0.0
+2026-11-20 04:00:24.241603,climate-simulation-craches,SVC,hier_kdn_sampling,0,4,1,0.0
+2026-11-20 04:00:26.096954,climate-simulation-craches,SVC,hier_kdn_sampling,0,4,2,0.0

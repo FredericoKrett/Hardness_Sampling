@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:08:38.522305,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.45789814215731584
+2026-11-18 04:08:39.394489,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.5525902668759811
+2026-11-18 04:08:40.447980,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.5296504657382644
+2026-11-18 04:08:40.555753,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.2979041217383187
+2026-11-18 04:08:41.444839,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.44714459295261233
+2026-11-18 04:08:42.024108,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.4944613227389577
+2026-11-18 04:08:42.085357,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.614263089249115
+2026-11-18 04:08:42.985450,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.5511183597390494
+2026-11-18 04:08:43.456854,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.5499439357129509
+2026-11-18 04:08:43.639968,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.5490590768654621
+2026-11-18 04:08:44.785320,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.5572397660818713
+2026-11-18 04:08:46.010274,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.565532392259512
+2026-11-18 04:08:46.144381,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.5353464746726315
+2026-11-18 04:08:47.399282,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.5977692738473026
+2026-11-18 04:08:48.393273,statlog-vehicle-silhouettes,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.6053246146660439

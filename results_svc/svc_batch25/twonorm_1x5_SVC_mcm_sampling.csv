@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 01:18:22.199245,twonorm,SVC,mcm_sampling,0,0,0,0.6581081081081082
+2026-10-22 01:18:23.799684,twonorm,SVC,mcm_sampling,0,0,1,0.0
+2026-10-22 01:18:24.938783,twonorm,SVC,mcm_sampling,0,0,2,0.8364864864864865
+2026-10-22 01:18:26.467899,twonorm,SVC,mcm_sampling,0,0,3,0.9378378378378378
+2026-10-22 01:18:28.975070,twonorm,SVC,mcm_sampling,0,0,4,0.9418918918918919
+2026-10-22 01:18:29.138777,twonorm,SVC,mcm_sampling,0,1,0,0.0
+2026-10-22 01:18:30.250680,twonorm,SVC,mcm_sampling,0,1,1,0.0
+2026-10-22 01:18:31.713883,twonorm,SVC,mcm_sampling,0,1,2,0.0
+2026-10-22 01:18:32.625211,twonorm,SVC,mcm_sampling,0,1,3,0.0
+2026-10-22 01:18:33.933609,twonorm,SVC,mcm_sampling,0,1,4,0.0
+2026-10-22 01:18:34.267847,twonorm,SVC,mcm_sampling,0,2,0,0.09483846196039714
+2026-10-22 01:18:35.579397,twonorm,SVC,mcm_sampling,0,2,1,0.0
+2026-10-22 01:18:37.723769,twonorm,SVC,mcm_sampling,0,2,2,0.0
+2026-10-22 01:18:39.289607,twonorm,SVC,mcm_sampling,0,2,3,0.9081015631135161
+2026-10-22 01:18:41.227201,twonorm,SVC,mcm_sampling,0,2,4,0.9067615242463862
+2026-10-22 01:18:41.487969,twonorm,SVC,mcm_sampling,0,3,0,0.38056865887960645
+2026-10-22 01:18:42.534417,twonorm,SVC,mcm_sampling,0,3,1,0.49831150225133025
+2026-10-22 01:18:44.019654,twonorm,SVC,mcm_sampling,0,3,2,0.8946078744643207
+2026-10-22 01:18:45.642662,twonorm,SVC,mcm_sampling,0,3,3,0.9297283181364125
+2026-10-22 01:18:46.891905,twonorm,SVC,mcm_sampling,0,3,4,0.9567557301396856
+2026-10-22 01:18:46.983803,twonorm,SVC,mcm_sampling,0,4,0,0.0
+2026-10-22 01:18:47.774839,twonorm,SVC,mcm_sampling,0,4,1,0.0
+2026-10-22 01:18:48.147697,twonorm,SVC,mcm_sampling,0,4,2,0.0
+2026-10-22 01:18:49.118145,twonorm,SVC,mcm_sampling,0,4,3,0.0
+2026-10-22 01:18:49.628747,twonorm,SVC,mcm_sampling,0,4,4,0.0

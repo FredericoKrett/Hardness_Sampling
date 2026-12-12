@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 06:45:06.054780,mushroom,SVC,tree_depth_unpruned_sampling,0,0,0,0.24451843940441043
+2026-09-27 06:45:07.701623,mushroom,SVC,tree_depth_unpruned_sampling,0,0,1,0.6735104219854191
+2026-09-27 06:45:09.217518,mushroom,SVC,tree_depth_unpruned_sampling,0,0,2,0.8168777078114411
+2026-09-27 06:45:10.741333,mushroom,SVC,tree_depth_unpruned_sampling,0,0,3,0.8554163818087381
+2026-09-27 06:45:12.320829,mushroom,SVC,tree_depth_unpruned_sampling,0,0,4,0.8776918252143007
+2026-09-27 06:45:12.335981,mushroom,SVC,tree_depth_unpruned_sampling,0,1,0,0.04471177181578534
+2026-09-27 06:45:13.871402,mushroom,SVC,tree_depth_unpruned_sampling,0,1,1,0.5095534321418014
+2026-09-27 06:45:15.407850,mushroom,SVC,tree_depth_unpruned_sampling,0,1,2,0.750565359854587
+2026-09-27 06:45:16.967295,mushroom,SVC,tree_depth_unpruned_sampling,0,1,3,0.80146670291172
+2026-09-27 06:45:18.721677,mushroom,SVC,tree_depth_unpruned_sampling,0,1,4,0.8302123937135304
+2026-09-27 06:45:18.743920,mushroom,SVC,tree_depth_unpruned_sampling,0,2,0,0.14499829514056262
+2026-09-27 06:45:20.695099,mushroom,SVC,tree_depth_unpruned_sampling,0,2,1,0.6844224551629549
+2026-09-27 06:45:22.489139,mushroom,SVC,tree_depth_unpruned_sampling,0,2,2,0.8564771810138726
+2026-09-27 06:45:24.273446,mushroom,SVC,tree_depth_unpruned_sampling,0,2,3,0.8087563200943921
+2026-09-27 06:45:26.056689,mushroom,SVC,tree_depth_unpruned_sampling,0,2,4,0.9359785433413896
+2026-09-27 06:45:26.074123,mushroom,SVC,tree_depth_unpruned_sampling,0,3,0,0.08755373753402984
+2026-09-27 06:45:27.843427,mushroom,SVC,tree_depth_unpruned_sampling,0,3,1,0.6896764351961567
+2026-09-27 06:45:29.665772,mushroom,SVC,tree_depth_unpruned_sampling,0,3,2,0.6110227898868184
+2026-09-27 06:45:31.485458,mushroom,SVC,tree_depth_unpruned_sampling,0,3,3,0.7757645235593202
+2026-09-27 06:45:33.535188,mushroom,SVC,tree_depth_unpruned_sampling,0,3,4,0.8865791669827783
+2026-09-27 06:45:33.550875,mushroom,SVC,tree_depth_unpruned_sampling,0,4,0,0.014913957934990396
+2026-09-27 06:45:35.347001,mushroom,SVC,tree_depth_unpruned_sampling,0,4,1,0.7788721771152225
+2026-09-27 06:45:37.124780,mushroom,SVC,tree_depth_unpruned_sampling,0,4,2,0.40736270368135186
+2026-09-27 06:45:38.895717,mushroom,SVC,tree_depth_unpruned_sampling,0,4,3,0.7622028630214945
+2026-09-27 06:45:40.680095,mushroom,SVC,tree_depth_unpruned_sampling,0,4,4,0.882446526427435

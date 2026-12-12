@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:00:59.815399,banana,SVC,disjunct_size_sampling,0,0,0,0.0
+2026-09-27 02:00:59.840284,banana,SVC,disjunct_size_sampling,0,0,1,0.5476225364495568
+2026-09-27 02:00:59.867507,banana,SVC,disjunct_size_sampling,0,0,2,0.598918918918919
+2026-09-27 02:00:59.900967,banana,SVC,disjunct_size_sampling,0,0,3,0.66480690595184
+2026-09-27 02:00:59.941444,banana,SVC,disjunct_size_sampling,0,0,4,0.6342291681881254
+2026-09-27 02:00:59.953331,banana,SVC,disjunct_size_sampling,0,1,0,0.0
+2026-09-27 02:00:59.967125,banana,SVC,disjunct_size_sampling,0,1,1,0.47335662808473467
+2026-09-27 02:00:59.994872,banana,SVC,disjunct_size_sampling,0,1,2,0.41294953877630214
+2026-09-27 02:01:00.037460,banana,SVC,disjunct_size_sampling,0,1,3,0.43594015640938455
+2026-09-27 02:01:00.083194,banana,SVC,disjunct_size_sampling,0,1,4,0.6364536374082914
+2026-09-27 02:01:00.090567,banana,SVC,disjunct_size_sampling,0,2,0,0.0
+2026-09-27 02:01:00.104969,banana,SVC,disjunct_size_sampling,0,2,1,0.49169032615469843
+2026-09-27 02:01:00.134440,banana,SVC,disjunct_size_sampling,0,2,2,0.33652359031277856
+2026-09-27 02:01:00.169450,banana,SVC,disjunct_size_sampling,0,2,3,0.23380087772136648
+2026-09-27 02:01:00.213250,banana,SVC,disjunct_size_sampling,0,2,4,0.4797932166684131
+2026-09-27 02:01:00.219644,banana,SVC,disjunct_size_sampling,0,3,0,0.0
+2026-09-27 02:01:00.234136,banana,SVC,disjunct_size_sampling,0,3,1,0.3870237020939612
+2026-09-27 02:01:00.260968,banana,SVC,disjunct_size_sampling,0,3,2,0.5584754549680002
+2026-09-27 02:01:00.304356,banana,SVC,disjunct_size_sampling,0,3,3,0.5948085989406047
+2026-09-27 02:01:00.350502,banana,SVC,disjunct_size_sampling,0,3,4,0.6548184126283254
+2026-09-27 02:01:00.357556,banana,SVC,disjunct_size_sampling,0,4,0,0.06549118387909325
+2026-09-27 02:01:00.377075,banana,SVC,disjunct_size_sampling,0,4,1,0.20535922117398986
+2026-09-27 02:01:00.402613,banana,SVC,disjunct_size_sampling,0,4,2,0.36741923654403685
+2026-09-27 02:01:00.436086,banana,SVC,disjunct_size_sampling,0,4,3,0.3929566969337345
+2026-09-27 02:01:00.476127,banana,SVC,disjunct_size_sampling,0,4,4,0.45296591489570137

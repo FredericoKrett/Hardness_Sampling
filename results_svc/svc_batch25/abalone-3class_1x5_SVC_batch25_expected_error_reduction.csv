@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:45:20.171215,abalone-3class,SVC,expected_error_reduction,0,0,0,0.24012266499035861
+2026-09-27 01:46:27.065135,abalone-3class,SVC,expected_error_reduction,0,0,1,0.009589619430826368
+2026-09-27 01:48:34.615162,abalone-3class,SVC,expected_error_reduction,0,0,2,0.25135299996106475
+2026-09-27 01:51:31.382148,abalone-3class,SVC,expected_error_reduction,0,0,3,0.3506520632351212
+2026-09-27 01:55:17.309867,abalone-3class,SVC,expected_error_reduction,0,0,4,0.3440543542283844
+2026-09-27 01:55:17.319587,abalone-3class,SVC,expected_error_reduction,0,1,0,0.0
+2026-09-27 01:56:17.944023,abalone-3class,SVC,expected_error_reduction,0,1,1,0.021873131535592893
+2026-09-27 01:58:20.476749,abalone-3class,SVC,expected_error_reduction,0,1,2,0.26860564585115476
+2026-09-27 02:01:17.346968,abalone-3class,SVC,expected_error_reduction,0,1,3,0.3606256683914316
+2026-09-27 02:04:52.492061,abalone-3class,SVC,expected_error_reduction,0,1,4,0.4251986944928483
+2026-09-27 02:04:52.502365,abalone-3class,SVC,expected_error_reduction,0,2,0,0.22059572545568074
+2026-09-27 02:05:54.972654,abalone-3class,SVC,expected_error_reduction,0,2,1,0.22935748744207907
+2026-09-27 02:07:52.693138,abalone-3class,SVC,expected_error_reduction,0,2,2,0.28679940423199257
+2026-09-27 02:10:45.112525,abalone-3class,SVC,expected_error_reduction,0,2,3,0.3631551765841583
+2026-09-27 02:14:25.706397,abalone-3class,SVC,expected_error_reduction,0,2,4,0.3857402950807577
+2026-09-27 02:14:25.718888,abalone-3class,SVC,expected_error_reduction,0,3,0,0.2178404391438964
+2026-09-27 02:15:26.619254,abalone-3class,SVC,expected_error_reduction,0,3,1,0.30268890119618164
+2026-09-27 02:16:35.029562,abalone-3class,SVC,expected_error_reduction,0,3,2,0.30543972334173153
+2026-09-27 02:18:32.433342,abalone-3class,SVC,expected_error_reduction,0,3,3,0.30398588377933666
+2026-09-27 02:21:21.301272,abalone-3class,SVC,expected_error_reduction,0,3,4,0.30899196492208647
+2026-09-27 02:21:21.308778,abalone-3class,SVC,expected_error_reduction,0,4,0,0.12068316263754553
+2026-09-27 02:22:20.446655,abalone-3class,SVC,expected_error_reduction,0,4,1,0.08974892191843786
+2026-09-27 02:23:54.280493,abalone-3class,SVC,expected_error_reduction,0,4,2,0.0903073470751895
+2026-09-27 02:26:15.091162,abalone-3class,SVC,expected_error_reduction,0,4,3,0.2698080950736095
+2026-09-27 02:29:00.516190,abalone-3class,SVC,expected_error_reduction,0,4,4,0.39816758799516905

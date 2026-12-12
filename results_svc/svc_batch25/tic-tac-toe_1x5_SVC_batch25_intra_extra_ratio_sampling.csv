@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:20:33.851869,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,0,0,0.0
+2026-09-27 14:20:33.873521,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,0,1,0.055404178019981876
+2026-09-27 14:20:34.678913,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,0,2,0.25784447476125516
+2026-09-27 14:20:35.368127,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,0,3,0.2701080432172869
+2026-09-27 14:20:36.002535,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,0,4,0.24970691676436108
+2026-09-27 14:20:36.014851,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,1,0,0.0
+2026-09-27 14:20:36.025315,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,1,1,0.27809856317980397
+2026-09-27 14:20:36.691446,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,1,2,0.33143399810066476
+2026-09-27 14:20:37.357272,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,1,3,0.2391997680487098
+2026-09-27 14:20:37.989402,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,1,4,0.22384130863965412
+2026-09-27 14:20:37.999981,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,2,0,0.005596859076100524
+2026-09-27 14:20:38.761327,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,2,1,0.02533692722371972
+2026-09-27 14:20:39.480494,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,2,2,0.08809033067479177
+2026-09-27 14:20:40.186025,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,2,3,0.07708894878706196
+2026-09-27 14:20:40.841946,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,2,4,0.07708894878706196
+2026-09-27 14:20:40.854882,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,3,0,0.0345529988683515
+2026-09-27 14:20:41.646517,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,3,1,0.02361456684008134
+2026-09-27 14:20:42.353951,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,3,2,-0.06849501978441808
+2026-09-27 14:20:42.993631,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,3,3,0.010187358816494796
+2026-09-27 14:20:43.641268,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,3,4,0.02628109343412144
+2026-09-27 14:20:43.653849,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,4,0,0.0
+2026-09-27 14:20:43.665624,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,4,1,0.3008319467554077
+2026-09-27 14:20:44.364592,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,4,2,0.2054734537493158
+2026-09-27 14:20:45.081200,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,4,3,0.1252211928801914
+2026-09-27 14:20:45.775729,tic-tac-toe,SVC,intra_extra_ratio_sampling,0,4,4,0.1020032706459526

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 01:17:38.079306,artificial-characters,SVC,mcm_sampling,0,0,0,0.09257016875044066
+2026-10-22 01:17:40.441512,artificial-characters,SVC,mcm_sampling,0,0,1,0.016503301241964974
+2026-10-22 01:17:43.092375,artificial-characters,SVC,mcm_sampling,0,0,2,0.01856204355091251
+2026-10-22 01:17:45.539513,artificial-characters,SVC,mcm_sampling,0,0,3,0.1312444345714453
+2026-10-22 01:17:48.448190,artificial-characters,SVC,mcm_sampling,0,0,4,0.14982350534489364
+2026-10-22 01:17:48.668287,artificial-characters,SVC,mcm_sampling,0,1,0,0.147976297402156
+2026-10-22 01:17:50.545052,artificial-characters,SVC,mcm_sampling,0,1,1,0.13467760927063066
+2026-10-22 01:17:52.367769,artificial-characters,SVC,mcm_sampling,0,1,2,0.20939757585160645
+2026-10-22 01:17:55.278143,artificial-characters,SVC,mcm_sampling,0,1,3,0.2059507170760061
+2026-10-22 01:17:57.311751,artificial-characters,SVC,mcm_sampling,0,1,4,0.2469591569146825
+2026-10-22 01:17:57.410320,artificial-characters,SVC,mcm_sampling,0,2,0,0.14996104355164364
+2026-10-22 01:17:58.816301,artificial-characters,SVC,mcm_sampling,0,2,1,0.07199284366229253
+2026-10-22 01:18:01.383236,artificial-characters,SVC,mcm_sampling,0,2,2,0.12025436817818613
+2026-10-22 01:18:03.864709,artificial-characters,SVC,mcm_sampling,0,2,3,0.18638627217876902
+2026-10-22 01:18:07.366988,artificial-characters,SVC,mcm_sampling,0,2,4,0.22084395120212508
+2026-10-22 01:18:07.626922,artificial-characters,SVC,mcm_sampling,0,3,0,0.09675183125230424
+2026-10-22 01:18:10.044999,artificial-characters,SVC,mcm_sampling,0,3,1,0.11370692574344266
+2026-10-22 01:18:12.423921,artificial-characters,SVC,mcm_sampling,0,3,2,0.16843583485045255
+2026-10-22 01:18:14.999573,artificial-characters,SVC,mcm_sampling,0,3,3,0.20728341311466913
+2026-10-22 01:18:18.051079,artificial-characters,SVC,mcm_sampling,0,3,4,0.2633117434930433
+2026-10-22 01:18:18.451890,artificial-characters,SVC,mcm_sampling,0,4,0,0.1523614400437897
+2026-10-22 01:18:20.315564,artificial-characters,SVC,mcm_sampling,0,4,1,0.11203369467126223
+2026-10-22 01:18:22.748687,artificial-characters,SVC,mcm_sampling,0,4,2,0.1863234960229363
+2026-10-22 01:18:25.180468,artificial-characters,SVC,mcm_sampling,0,4,3,0.24248211214015158
+2026-10-22 01:18:29.158576,artificial-characters,SVC,mcm_sampling,0,4,4,0.3089241877876596

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:19:29.233410,tic-tac-toe,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 14:19:29.265625,tic-tac-toe,SVC,class_likelihood_sampling,0,0,1,0.0
+2026-09-27 14:19:29.288777,tic-tac-toe,SVC,class_likelihood_sampling,0,0,2,0.0
+2026-09-27 14:19:29.304623,tic-tac-toe,SVC,class_likelihood_sampling,0,0,3,0.2785145888594165
+2026-09-27 14:19:29.390893,tic-tac-toe,SVC,class_likelihood_sampling,0,0,4,0.39546599496221657
+2026-09-27 14:19:29.405974,tic-tac-toe,SVC,class_likelihood_sampling,0,1,0,0.0
+2026-09-27 14:19:29.468901,tic-tac-toe,SVC,class_likelihood_sampling,0,1,1,0.0
+2026-09-27 14:19:29.488861,tic-tac-toe,SVC,class_likelihood_sampling,0,1,2,0.20166320166320162
+2026-09-27 14:19:29.571485,tic-tac-toe,SVC,class_likelihood_sampling,0,1,3,0.31083123425692694
+2026-09-27 14:19:29.619957,tic-tac-toe,SVC,class_likelihood_sampling,0,1,4,0.3852721451440768
+2026-09-27 14:19:29.627899,tic-tac-toe,SVC,class_likelihood_sampling,0,2,0,0.005596859076100524
+2026-09-27 14:19:29.663234,tic-tac-toe,SVC,class_likelihood_sampling,0,2,1,0.1363383416805788
+2026-09-27 14:19:29.711422,tic-tac-toe,SVC,class_likelihood_sampling,0,2,2,0.12994103516051536
+2026-09-27 14:19:29.745150,tic-tac-toe,SVC,class_likelihood_sampling,0,2,3,0.21180390290337936
+2026-09-27 14:19:29.818063,tic-tac-toe,SVC,class_likelihood_sampling,0,2,4,0.2585025538806528
+2026-09-27 14:19:29.866642,tic-tac-toe,SVC,class_likelihood_sampling,0,3,0,0.0345529988683515
+2026-09-27 14:19:29.980792,tic-tac-toe,SVC,class_likelihood_sampling,0,3,1,0.01705200092172976
+2026-09-27 14:19:30.077748,tic-tac-toe,SVC,class_likelihood_sampling,0,3,2,0.14101262150007254
+2026-09-27 14:19:30.191132,tic-tac-toe,SVC,class_likelihood_sampling,0,3,3,0.3825431034482758
+2026-09-27 14:19:30.337854,tic-tac-toe,SVC,class_likelihood_sampling,0,3,4,0.49428330725719105
+2026-09-27 14:19:30.355887,tic-tac-toe,SVC,class_likelihood_sampling,0,4,0,0.0
+2026-09-27 14:19:30.432970,tic-tac-toe,SVC,class_likelihood_sampling,0,4,1,0.3034086127086548
+2026-09-27 14:19:30.536497,tic-tac-toe,SVC,class_likelihood_sampling,0,4,2,0.39220365950676217
+2026-09-27 14:19:30.623993,tic-tac-toe,SVC,class_likelihood_sampling,0,4,3,0.40353021045485404
+2026-09-27 14:19:30.711556,tic-tac-toe,SVC,class_likelihood_sampling,0,4,4,0.5262402088772846

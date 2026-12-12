@@ -1,0 +1,2 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-21 03:37:03.740075,magic,SVC,hier_kdn_sampling,0,0,0,0.579575868945666

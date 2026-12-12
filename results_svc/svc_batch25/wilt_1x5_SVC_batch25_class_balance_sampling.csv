@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:15:45.517144,wilt,SVC,class_balance_sampling,0,0,0,0.11824718227749709
+2026-09-27 22:15:45.548762,wilt,SVC,class_balance_sampling,0,0,1,0.0
+2026-09-27 22:15:45.579051,wilt,SVC,class_balance_sampling,0,0,2,0.15333130514146642
+2026-09-27 22:15:45.612032,wilt,SVC,class_balance_sampling,0,0,3,0.11892293867939141
+2026-09-27 22:15:45.649727,wilt,SVC,class_balance_sampling,0,0,4,0.21458454828976403
+2026-09-27 22:15:45.657197,wilt,SVC,class_balance_sampling,0,1,0,0.0
+2026-09-27 22:15:45.681088,wilt,SVC,class_balance_sampling,0,1,1,0.0
+2026-09-27 22:15:45.710593,wilt,SVC,class_balance_sampling,0,1,2,0.0
+2026-09-27 22:15:45.745125,wilt,SVC,class_balance_sampling,0,1,3,0.0
+2026-09-27 22:15:45.787800,wilt,SVC,class_balance_sampling,0,1,4,0.0
+2026-09-27 22:15:45.795357,wilt,SVC,class_balance_sampling,0,2,0,-0.00773349196906592
+2026-09-27 22:15:45.817353,wilt,SVC,class_balance_sampling,0,2,1,0.0
+2026-09-27 22:15:45.844810,wilt,SVC,class_balance_sampling,0,2,2,0.0
+2026-09-27 22:15:45.877129,wilt,SVC,class_balance_sampling,0,2,3,0.0
+2026-09-27 22:15:45.915098,wilt,SVC,class_balance_sampling,0,2,4,0.0
+2026-09-27 22:15:45.922665,wilt,SVC,class_balance_sampling,0,3,0,0.0
+2026-09-27 22:15:45.945660,wilt,SVC,class_balance_sampling,0,3,1,0.0
+2026-09-27 22:15:46.002981,wilt,SVC,class_balance_sampling,0,3,2,0.0
+2026-09-27 22:15:46.042490,wilt,SVC,class_balance_sampling,0,3,3,0.0
+2026-09-27 22:15:46.083268,wilt,SVC,class_balance_sampling,0,3,4,0.0
+2026-09-27 22:15:46.090792,wilt,SVC,class_balance_sampling,0,4,0,0.13083217575028894
+2026-09-27 22:15:46.114962,wilt,SVC,class_balance_sampling,0,4,1,0.14970744768767974
+2026-09-27 22:15:46.144438,wilt,SVC,class_balance_sampling,0,4,2,0.4100367355945844
+2026-09-27 22:15:46.179300,wilt,SVC,class_balance_sampling,0,4,3,0.42598127531945473
+2026-09-27 22:15:46.217565,wilt,SVC,class_balance_sampling,0,4,4,0.47154344601452103

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 21:23:17.705387,waveform-v2,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 21:23:17.753179,waveform-v2,SVC,class_likelihood_sampling,0,0,1,0.6227499730535695
+2026-09-27 21:23:17.958222,waveform-v2,SVC,class_likelihood_sampling,0,0,2,0.5569784131745041
+2026-09-27 21:23:18.230078,waveform-v2,SVC,class_likelihood_sampling,0,0,3,0.4582508986749595
+2026-09-27 21:23:18.540405,waveform-v2,SVC,class_likelihood_sampling,0,0,4,0.7105765525018632
+2026-09-27 21:23:18.555045,waveform-v2,SVC,class_likelihood_sampling,0,1,0,0.0
+2026-09-27 21:23:18.585132,waveform-v2,SVC,class_likelihood_sampling,0,1,1,0.4207033113200591
+2026-09-27 21:23:18.743527,waveform-v2,SVC,class_likelihood_sampling,0,1,2,0.6463582391037879
+2026-09-27 21:23:19.012137,waveform-v2,SVC,class_likelihood_sampling,0,1,3,0.5837033332185273
+2026-09-27 21:23:19.337500,waveform-v2,SVC,class_likelihood_sampling,0,1,4,0.6895285633721697
+2026-09-27 21:23:19.357849,waveform-v2,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 21:23:19.410255,waveform-v2,SVC,class_likelihood_sampling,0,2,1,0.5018094937456895
+2026-09-27 21:23:19.631277,waveform-v2,SVC,class_likelihood_sampling,0,2,2,0.5690852445478773
+2026-09-27 21:23:19.935630,waveform-v2,SVC,class_likelihood_sampling,0,2,3,0.5238517241223927
+2026-09-27 21:23:20.238038,waveform-v2,SVC,class_likelihood_sampling,0,2,4,0.6022549890732691
+2026-09-27 21:23:20.260562,waveform-v2,SVC,class_likelihood_sampling,0,3,0,0.32137518684603883
+2026-09-27 21:23:20.371676,waveform-v2,SVC,class_likelihood_sampling,0,3,1,0.28355918205840347
+2026-09-27 21:23:20.524833,waveform-v2,SVC,class_likelihood_sampling,0,3,2,0.333014862952581
+2026-09-27 21:23:20.667575,waveform-v2,SVC,class_likelihood_sampling,0,3,3,0.1157499741906719
+2026-09-27 21:23:20.859496,waveform-v2,SVC,class_likelihood_sampling,0,3,4,0.3198096067508521
+2026-09-27 21:23:20.874407,waveform-v2,SVC,class_likelihood_sampling,0,4,0,0.0
+2026-09-27 21:23:20.950905,waveform-v2,SVC,class_likelihood_sampling,0,4,1,0.4378391378195975
+2026-09-27 21:23:21.212150,waveform-v2,SVC,class_likelihood_sampling,0,4,2,0.6458338960972696
+2026-09-27 21:23:21.495493,waveform-v2,SVC,class_likelihood_sampling,0,4,3,0.6020501176580124
+2026-09-27 21:23:21.934384,waveform-v2,SVC,class_likelihood_sampling,0,4,4,0.7253942767965667

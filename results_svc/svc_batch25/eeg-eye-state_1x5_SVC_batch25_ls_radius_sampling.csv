@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:35:49.507925,eeg-eye-state,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 02:36:30.287306,eeg-eye-state,SVC,ls_radius_sampling,0,0,1,0.016119204564338352
+2026-09-27 02:37:09.023644,eeg-eye-state,SVC,ls_radius_sampling,0,0,2,0.02554371324059257
+2026-09-27 02:37:45.841073,eeg-eye-state,SVC,ls_radius_sampling,0,0,3,0.033024329749988035
+2026-09-27 02:38:24.294890,eeg-eye-state,SVC,ls_radius_sampling,0,0,4,0.03209417596034703
+2026-09-27 02:38:24.305600,eeg-eye-state,SVC,ls_radius_sampling,0,1,0,0.03627982365890525
+2026-09-27 02:39:01.604158,eeg-eye-state,SVC,ls_radius_sampling,0,1,1,0.099978372311883
+2026-09-27 02:39:37.866793,eeg-eye-state,SVC,ls_radius_sampling,0,1,2,0.11419177056335317
+2026-09-27 02:40:14.111090,eeg-eye-state,SVC,ls_radius_sampling,0,1,3,0.10564613759884611
+2026-09-27 02:40:48.757895,eeg-eye-state,SVC,ls_radius_sampling,0,1,4,0.10269195650906926
+2026-09-27 02:40:48.767674,eeg-eye-state,SVC,ls_radius_sampling,0,2,0,0.020543470031191946
+2026-09-27 02:41:23.885615,eeg-eye-state,SVC,ls_radius_sampling,0,2,1,0.0954507673087629
+2026-09-27 02:41:59.191127,eeg-eye-state,SVC,ls_radius_sampling,0,2,2,0.03388998035363455
+2026-09-27 02:42:35.808510,eeg-eye-state,SVC,ls_radius_sampling,0,2,3,0.023518946966463727
+2026-09-27 02:43:10.275364,eeg-eye-state,SVC,ls_radius_sampling,0,2,4,0.07869841006508138
+2026-09-27 02:43:10.284351,eeg-eye-state,SVC,ls_radius_sampling,0,3,0,-0.006960659218551157
+2026-09-27 02:43:45.446500,eeg-eye-state,SVC,ls_radius_sampling,0,3,1,-0.10604749759690213
+2026-09-27 02:44:19.883397,eeg-eye-state,SVC,ls_radius_sampling,0,3,2,-0.049496123684422244
+2026-09-27 02:44:57.334728,eeg-eye-state,SVC,ls_radius_sampling,0,3,3,0.01469115176277358
+2026-09-27 02:45:35.621214,eeg-eye-state,SVC,ls_radius_sampling,0,3,4,0.0423154194459231
+2026-09-27 02:45:35.631217,eeg-eye-state,SVC,ls_radius_sampling,0,4,0,0.0031441402437609733
+2026-09-27 02:46:13.729252,eeg-eye-state,SVC,ls_radius_sampling,0,4,1,0.024397758188767882
+2026-09-27 02:46:46.880155,eeg-eye-state,SVC,ls_radius_sampling,0,4,2,0.04262802626279283
+2026-09-27 02:47:26.011806,eeg-eye-state,SVC,ls_radius_sampling,0,4,3,0.03652641767527576
+2026-09-27 02:48:01.271166,eeg-eye-state,SVC,ls_radius_sampling,0,4,4,0.051117456218677026

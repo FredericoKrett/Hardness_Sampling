@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:23.126169,car-evaluation,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 02:05:23.678143,car-evaluation,SVC,borderline_points_sampling,0,0,1,0.0
+2026-09-27 02:05:24.174549,car-evaluation,SVC,borderline_points_sampling,0,0,2,0.08855303070618914
+2026-09-27 02:05:24.685013,car-evaluation,SVC,borderline_points_sampling,0,0,3,0.46278779954646676
+2026-09-27 02:05:25.231454,car-evaluation,SVC,borderline_points_sampling,0,0,4,0.4995590362295834
+2026-09-27 02:05:25.238587,car-evaluation,SVC,borderline_points_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:05:25.841018,car-evaluation,SVC,borderline_points_sampling,0,1,1,0.2684409440494754
+2026-09-27 02:05:26.461276,car-evaluation,SVC,borderline_points_sampling,0,1,2,0.49895918182640964
+2026-09-27 02:05:27.080833,car-evaluation,SVC,borderline_points_sampling,0,1,3,0.524391519371274
+2026-09-27 02:05:27.712106,car-evaluation,SVC,borderline_points_sampling,0,1,4,0.5729529582701893
+2026-09-27 02:05:27.726259,car-evaluation,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 02:05:28.347197,car-evaluation,SVC,borderline_points_sampling,0,2,1,0.12450296927446436
+2026-09-27 02:05:28.846171,car-evaluation,SVC,borderline_points_sampling,0,2,2,0.2954345006485085
+2026-09-27 02:05:29.336560,car-evaluation,SVC,borderline_points_sampling,0,2,3,0.5152811059907834
+2026-09-27 02:05:29.807438,car-evaluation,SVC,borderline_points_sampling,0,2,4,0.5195103552324785
+2026-09-27 02:05:29.831264,car-evaluation,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 02:05:30.344385,car-evaluation,SVC,borderline_points_sampling,0,3,1,0.08804013594432758
+2026-09-27 02:05:30.863818,car-evaluation,SVC,borderline_points_sampling,0,3,2,0.30184189323389987
+2026-09-27 02:05:31.335259,car-evaluation,SVC,borderline_points_sampling,0,3,3,0.5147277842131391
+2026-09-27 02:05:31.814420,car-evaluation,SVC,borderline_points_sampling,0,3,4,0.6080867605033813
+2026-09-27 02:05:31.821020,car-evaluation,SVC,borderline_points_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:05:32.337892,car-evaluation,SVC,borderline_points_sampling,0,4,1,0.13472842699271093
+2026-09-27 02:05:32.839468,car-evaluation,SVC,borderline_points_sampling,0,4,2,0.3661417322834646
+2026-09-27 02:05:33.307453,car-evaluation,SVC,borderline_points_sampling,0,4,3,0.5671335142171547
+2026-09-27 02:05:33.801543,car-evaluation,SVC,borderline_points_sampling,0,4,4,0.5535460657134741

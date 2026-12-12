@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:13.963711,connectionist-vowel,SVC,mcm_sampling,0,0,0,0.8611111111111112
+2026-11-19 13:35:16.049552,connectionist-vowel,SVC,mcm_sampling,0,0,1,0.8888888888888888
+2026-11-19 13:35:18.121912,connectionist-vowel,SVC,mcm_sampling,0,0,2,0.9111111111111111
+2026-11-19 13:35:19.179678,connectionist-vowel,SVC,mcm_sampling,0,1,0,0.8722222222222222
+2026-11-19 13:35:21.551382,connectionist-vowel,SVC,mcm_sampling,0,1,1,0.9
+2026-11-19 13:35:23.214635,connectionist-vowel,SVC,mcm_sampling,0,1,2,0.9388888888888889
+2026-11-19 13:35:23.917405,connectionist-vowel,SVC,mcm_sampling,0,2,0,0.8666666666666667
+2026-11-19 13:35:26.015062,connectionist-vowel,SVC,mcm_sampling,0,2,1,0.9
+2026-11-19 13:35:28.159564,connectionist-vowel,SVC,mcm_sampling,0,2,2,0.9
+2026-11-19 13:35:29.016789,connectionist-vowel,SVC,mcm_sampling,0,3,0,0.861111111111111
+2026-11-19 13:35:31.116463,connectionist-vowel,SVC,mcm_sampling,0,3,1,0.8722222222222222
+2026-11-19 13:35:33.049946,connectionist-vowel,SVC,mcm_sampling,0,3,2,0.8777777777777778
+2026-11-19 13:35:33.820299,connectionist-vowel,SVC,mcm_sampling,0,4,0,0.8277777777777777
+2026-11-19 13:35:36.007967,connectionist-vowel,SVC,mcm_sampling,0,4,1,0.85
+2026-11-19 13:35:38.254599,connectionist-vowel,SVC,mcm_sampling,0,4,2,0.8888888888888888

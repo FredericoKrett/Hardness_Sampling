@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:23:08.178438,lymphography,SVC,local_set_cardinality_sampling,0,0,0,0.15662650602409645
+2026-09-27 03:23:08.286285,lymphography,SVC,local_set_cardinality_sampling,0,0,1,0.4927536231884059
+2026-09-27 03:23:08.378305,lymphography,SVC,local_set_cardinality_sampling,0,0,2,0.801762114537445
+2026-09-27 03:23:08.464927,lymphography,SVC,local_set_cardinality_sampling,0,0,3,0.7982062780269058
+2026-09-27 03:23:08.545523,lymphography,SVC,local_set_cardinality_sampling,0,0,4,0.9327354260089686
+2026-09-27 03:23:08.560081,lymphography,SVC,local_set_cardinality_sampling,0,1,0,0.0
+2026-09-27 03:23:08.662608,lymphography,SVC,local_set_cardinality_sampling,0,1,1,0.6449704142011834
+2026-09-27 03:23:08.758848,lymphography,SVC,local_set_cardinality_sampling,0,1,2,0.7452229299363058
+2026-09-27 03:23:08.850390,lymphography,SVC,local_set_cardinality_sampling,0,1,3,0.6788008565310493
+2026-09-27 03:23:08.945849,lymphography,SVC,local_set_cardinality_sampling,0,1,4,0.7452229299363058
+2026-09-27 03:23:08.960800,lymphography,SVC,local_set_cardinality_sampling,0,2,0,0.0
+2026-09-27 03:23:09.100929,lymphography,SVC,local_set_cardinality_sampling,0,2,1,0.4327731092436975
+2026-09-27 03:23:09.204389,lymphography,SVC,local_set_cardinality_sampling,0,2,2,0.6900826446280992
+2026-09-27 03:23:09.313690,lymphography,SVC,local_set_cardinality_sampling,0,2,3,0.6848739495798319
+2026-09-27 03:23:09.448399,lymphography,SVC,local_set_cardinality_sampling,0,2,4,0.5512820512820513
+2026-09-27 03:23:09.456271,lymphography,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-09-27 03:23:09.566181,lymphography,SVC,local_set_cardinality_sampling,0,3,1,0.26327944572748263
+2026-09-27 03:23:09.738972,lymphography,SVC,local_set_cardinality_sampling,0,3,2,0.5703703703703704
+2026-09-27 03:23:09.851501,lymphography,SVC,local_set_cardinality_sampling,0,3,3,0.6547619047619048
+2026-09-27 03:23:09.951366,lymphography,SVC,local_set_cardinality_sampling,0,3,4,0.6547619047619048
+2026-09-27 03:23:09.958857,lymphography,SVC,local_set_cardinality_sampling,0,4,0,0.0
+2026-09-27 03:23:10.078294,lymphography,SVC,local_set_cardinality_sampling,0,4,1,0.4592074592074592
+2026-09-27 03:23:10.193367,lymphography,SVC,local_set_cardinality_sampling,0,4,2,0.513189448441247
+2026-09-27 03:23:10.308655,lymphography,SVC,local_set_cardinality_sampling,0,4,3,0.6045454545454545
+2026-09-27 03:23:10.440344,lymphography,SVC,local_set_cardinality_sampling,0,4,4,0.6734234234234234

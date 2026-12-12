@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:35:07.464505,statlog-german-credit,SVC,usefulness_sampling,0,0,0,0.0
+2026-09-27 12:35:07.952130,statlog-german-credit,SVC,usefulness_sampling,0,0,1,0.058441558441558406
+2026-09-27 12:35:08.409092,statlog-german-credit,SVC,usefulness_sampling,0,0,2,0.22619047619047628
+2026-09-27 12:35:08.848394,statlog-german-credit,SVC,usefulness_sampling,0,0,3,0.28378378378378377
+2026-09-27 12:35:09.240769,statlog-german-credit,SVC,usefulness_sampling,0,0,4,0.32320441988950277
+2026-09-27 12:35:09.250108,statlog-german-credit,SVC,usefulness_sampling,0,1,0,0.0
+2026-09-27 12:35:09.690404,statlog-german-credit,SVC,usefulness_sampling,0,1,1,0.0
+2026-09-27 12:35:10.164556,statlog-german-credit,SVC,usefulness_sampling,0,1,2,0.02597402597402587
+2026-09-27 12:35:10.622109,statlog-german-credit,SVC,usefulness_sampling,0,1,3,0.0705128205128206
+2026-09-27 12:35:11.026089,statlog-german-credit,SVC,usefulness_sampling,0,1,4,0.17630057803468213
+2026-09-27 12:35:11.032492,statlog-german-credit,SVC,usefulness_sampling,0,2,0,0.0
+2026-09-27 12:35:11.570909,statlog-german-credit,SVC,usefulness_sampling,0,2,1,0.26165803108808294
+2026-09-27 12:35:12.013210,statlog-german-credit,SVC,usefulness_sampling,0,2,2,0.34444444444444444
+2026-09-27 12:35:12.473612,statlog-german-credit,SVC,usefulness_sampling,0,2,3,0.14772727272727282
+2026-09-27 12:35:12.879119,statlog-german-credit,SVC,usefulness_sampling,0,2,4,0.2801047120418849
+2026-09-27 12:35:12.886654,statlog-german-credit,SVC,usefulness_sampling,0,3,0,0.0
+2026-09-27 12:35:13.436545,statlog-german-credit,SVC,usefulness_sampling,0,3,1,0.08227848101265822
+2026-09-27 12:35:13.946861,statlog-german-credit,SVC,usefulness_sampling,0,3,2,0.16666666666666663
+2026-09-27 12:35:14.474272,statlog-german-credit,SVC,usefulness_sampling,0,3,3,0.10606060606060608
+2026-09-27 12:35:14.938210,statlog-german-credit,SVC,usefulness_sampling,0,3,4,0.23913043478260865
+2026-09-27 12:35:14.988023,statlog-german-credit,SVC,usefulness_sampling,0,4,0,0.0
+2026-09-27 12:35:15.645765,statlog-german-credit,SVC,usefulness_sampling,0,4,1,0.08064516129032262
+2026-09-27 12:35:16.125593,statlog-german-credit,SVC,usefulness_sampling,0,4,2,0.35929648241206025
+2026-09-27 12:35:16.598069,statlog-german-credit,SVC,usefulness_sampling,0,4,3,0.34079601990049757
+2026-09-27 12:35:17.001138,statlog-german-credit,SVC,usefulness_sampling,0,4,4,0.2857142857142858

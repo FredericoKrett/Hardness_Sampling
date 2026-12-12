@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:20:36.715861,mammographic-mass,SVC,density_weighted_sampling,0,0,0,0.0
+2026-09-27 04:20:36.750122,mammographic-mass,SVC,density_weighted_sampling,0,0,1,0.4229874875429077
+2026-09-27 04:20:36.778527,mammographic-mass,SVC,density_weighted_sampling,0,0,2,0.4229874875429077
+2026-09-27 04:20:36.808685,mammographic-mass,SVC,density_weighted_sampling,0,0,3,0.43414283343475135
+2026-09-27 04:20:36.838426,mammographic-mass,SVC,density_weighted_sampling,0,0,4,0.4220275066548359
+2026-09-27 04:20:36.844515,mammographic-mass,SVC,density_weighted_sampling,0,1,0,0.0
+2026-09-27 04:20:36.871945,mammographic-mass,SVC,density_weighted_sampling,0,1,1,0.0
+2026-09-27 04:20:36.899807,mammographic-mass,SVC,density_weighted_sampling,0,1,2,0.0
+2026-09-27 04:20:36.917964,mammographic-mass,SVC,density_weighted_sampling,0,1,3,0.578531445505433
+2026-09-27 04:20:36.967415,mammographic-mass,SVC,density_weighted_sampling,0,1,4,0.5342375124048958
+2026-09-27 04:20:36.982812,mammographic-mass,SVC,density_weighted_sampling,0,2,0,0.0
+2026-09-27 04:20:37.019398,mammographic-mass,SVC,density_weighted_sampling,0,2,1,0.2006301339034544
+2026-09-27 04:20:37.067104,mammographic-mass,SVC,density_weighted_sampling,0,2,2,0.28134078212290503
+2026-09-27 04:20:37.119363,mammographic-mass,SVC,density_weighted_sampling,0,2,3,0.2937242224947052
+2026-09-27 04:20:37.154110,mammographic-mass,SVC,density_weighted_sampling,0,2,4,0.28134078212290503
+2026-09-27 04:20:37.168114,mammographic-mass,SVC,density_weighted_sampling,0,3,0,0.4979722518676628
+2026-09-27 04:20:37.211009,mammographic-mass,SVC,density_weighted_sampling,0,3,1,0.4979722518676628
+2026-09-27 04:20:37.253202,mammographic-mass,SVC,density_weighted_sampling,0,3,2,0.4994679719089168
+2026-09-27 04:20:37.300191,mammographic-mass,SVC,density_weighted_sampling,0,3,3,0.4700074317868139
+2026-09-27 04:20:37.326404,mammographic-mass,SVC,density_weighted_sampling,0,3,4,0.4504399448743771
+2026-09-27 04:20:37.351077,mammographic-mass,SVC,density_weighted_sampling,0,4,0,0.0
+2026-09-27 04:20:37.383416,mammographic-mass,SVC,density_weighted_sampling,0,4,1,0.2733845458653412
+2026-09-27 04:20:37.422009,mammographic-mass,SVC,density_weighted_sampling,0,4,2,0.3270774448841153
+2026-09-27 04:20:37.467736,mammographic-mass,SVC,density_weighted_sampling,0,4,3,0.40073570393490143
+2026-09-27 04:20:37.514399,mammographic-mass,SVC,density_weighted_sampling,0,4,4,0.38955823293172687

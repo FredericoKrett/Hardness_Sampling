@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:37:58.423894,parkinsons,SVC,harmfulness_sampling,0,0,0,0.0
+2026-09-27 09:37:58.472503,parkinsons,SVC,harmfulness_sampling,0,0,1,0.4276729559748428
+2026-09-27 09:37:58.508446,parkinsons,SVC,harmfulness_sampling,0,0,2,0.48684210526315785
+2026-09-27 09:37:58.542175,parkinsons,SVC,harmfulness_sampling,0,0,3,0.5517241379310345
+2026-09-27 09:37:58.579283,parkinsons,SVC,harmfulness_sampling,0,0,4,0.5517241379310345
+2026-09-27 09:37:58.586055,parkinsons,SVC,harmfulness_sampling,0,1,0,0.30534351145038163
+2026-09-27 09:37:58.632640,parkinsons,SVC,harmfulness_sampling,0,1,1,0.6578947368421053
+2026-09-27 09:37:58.687514,parkinsons,SVC,harmfulness_sampling,0,1,2,0.6578947368421053
+2026-09-27 09:37:58.736311,parkinsons,SVC,harmfulness_sampling,0,1,3,0.7547169811320754
+2026-09-27 09:37:58.776383,parkinsons,SVC,harmfulness_sampling,0,1,4,0.7547169811320754
+2026-09-27 09:37:58.787276,parkinsons,SVC,harmfulness_sampling,0,2,0,0.030592734225621254
+2026-09-27 09:37:58.830423,parkinsons,SVC,harmfulness_sampling,0,2,1,0.0
+2026-09-27 09:37:58.874281,parkinsons,SVC,harmfulness_sampling,0,2,2,0.49785407725321884
+2026-09-27 09:37:58.910947,parkinsons,SVC,harmfulness_sampling,0,2,3,0.6904761904761905
+2026-09-27 09:37:58.947758,parkinsons,SVC,harmfulness_sampling,0,2,4,0.6904761904761905
+2026-09-27 09:37:58.955394,parkinsons,SVC,harmfulness_sampling,0,3,0,0.0
+2026-09-27 09:37:59.010393,parkinsons,SVC,harmfulness_sampling,0,3,1,0.0
+2026-09-27 09:37:59.045228,parkinsons,SVC,harmfulness_sampling,0,3,2,0.2710280373831776
+2026-09-27 09:37:59.080429,parkinsons,SVC,harmfulness_sampling,0,3,3,0.2710280373831776
+2026-09-27 09:37:59.115645,parkinsons,SVC,harmfulness_sampling,0,3,4,0.2710280373831776
+2026-09-27 09:37:59.122999,parkinsons,SVC,harmfulness_sampling,0,4,0,0.33047210300429186
+2026-09-27 09:37:59.157071,parkinsons,SVC,harmfulness_sampling,0,4,1,0.43711340206185556
+2026-09-27 09:37:59.193169,parkinsons,SVC,harmfulness_sampling,0,4,2,0.49785407725321884
+2026-09-27 09:37:59.237675,parkinsons,SVC,harmfulness_sampling,0,4,3,0.43711340206185556
+2026-09-27 09:37:59.271919,parkinsons,SVC,harmfulness_sampling,0,4,4,0.43711340206185556

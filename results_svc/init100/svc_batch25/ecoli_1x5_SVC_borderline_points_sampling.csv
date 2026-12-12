@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:21.430430,ecoli,SVC,borderline_points_sampling,0,0,0,0.6700030330603579
+2026-11-18 03:42:21.957734,ecoli,SVC,borderline_points_sampling,0,0,1,0.6686967113276492
+2026-11-18 03:42:22.330777,ecoli,SVC,borderline_points_sampling,0,0,2,0.6686967113276492
+2026-11-18 03:42:22.507544,ecoli,SVC,borderline_points_sampling,0,1,0,0.8103177099716892
+2026-11-18 03:42:22.850510,ecoli,SVC,borderline_points_sampling,0,1,1,0.771260086902545
+2026-11-18 03:42:23.125486,ecoli,SVC,borderline_points_sampling,0,1,2,0.8343122102009274
+2026-11-18 03:42:23.512273,ecoli,SVC,borderline_points_sampling,0,2,0,0.8119151590767312
+2026-11-18 03:42:23.865124,ecoli,SVC,borderline_points_sampling,0,2,1,0.875077688004972
+2026-11-18 03:42:24.134537,ecoli,SVC,borderline_points_sampling,0,2,2,0.8748443337484433
+2026-11-18 03:42:24.271349,ecoli,SVC,borderline_points_sampling,0,3,0,0.7723200494284832
+2026-11-18 03:42:24.560690,ecoli,SVC,borderline_points_sampling,0,3,1,0.8344145814025332
+2026-11-18 03:42:24.938061,ecoli,SVC,borderline_points_sampling,0,3,2,0.8137164040778498
+2026-11-18 03:42:25.204000,ecoli,SVC,borderline_points_sampling,0,4,0,0.7916666666666666
+2026-11-18 03:42:25.843716,ecoli,SVC,borderline_points_sampling,0,4,1,0.8338499690018599
+2026-11-18 03:42:26.200854,ecoli,SVC,borderline_points_sampling,0,4,2,0.8125582841156356

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:21:46.284446,turkiye-student,SVC,random_sampling,0,0,0,0.04283790567405843
+2026-09-27 14:21:46.310205,turkiye-student,SVC,random_sampling,0,0,1,0.06138908799179332
+2026-09-27 14:21:46.334398,turkiye-student,SVC,random_sampling,0,0,2,0.04441660039654283
+2026-09-27 14:21:46.383139,turkiye-student,SVC,random_sampling,0,0,3,0.06655817574018597
+2026-09-27 14:21:46.419339,turkiye-student,SVC,random_sampling,0,0,4,0.11489062796704308
+2026-09-27 14:21:46.442508,turkiye-student,SVC,random_sampling,0,1,0,0.06799343799020496
+2026-09-27 14:21:46.462349,turkiye-student,SVC,random_sampling,0,1,1,0.003382864811216524
+2026-09-27 14:21:46.487888,turkiye-student,SVC,random_sampling,0,1,2,0.06549194250436363
+2026-09-27 14:21:46.520864,turkiye-student,SVC,random_sampling,0,1,3,0.04785441084466602
+2026-09-27 14:21:46.560524,turkiye-student,SVC,random_sampling,0,1,4,0.07244883286200454
+2026-09-27 14:21:46.577629,turkiye-student,SVC,random_sampling,0,2,0,-0.0018097795033507058
+2026-09-27 14:21:46.598575,turkiye-student,SVC,random_sampling,0,2,1,0.021595821826258077
+2026-09-27 14:21:46.621815,turkiye-student,SVC,random_sampling,0,2,2,0.019467446150735812
+2026-09-27 14:21:46.655553,turkiye-student,SVC,random_sampling,0,2,3,0.04238286611638453
+2026-09-27 14:21:46.700800,turkiye-student,SVC,random_sampling,0,2,4,0.08028348858932721
+2026-09-27 14:21:46.726016,turkiye-student,SVC,random_sampling,0,3,0,0.02640115572774726
+2026-09-27 14:21:46.746525,turkiye-student,SVC,random_sampling,0,3,1,0.044679436087744606
+2026-09-27 14:21:46.774008,turkiye-student,SVC,random_sampling,0,3,2,0.05558129273277168
+2026-09-27 14:21:46.806018,turkiye-student,SVC,random_sampling,0,3,3,0.05233465949338478
+2026-09-27 14:21:46.841597,turkiye-student,SVC,random_sampling,0,3,4,0.09413555739767199
+2026-09-27 14:21:46.857214,turkiye-student,SVC,random_sampling,0,4,0,0.0486340995068153
+2026-09-27 14:21:46.876800,turkiye-student,SVC,random_sampling,0,4,1,0.019328452824015407
+2026-09-27 14:21:46.901757,turkiye-student,SVC,random_sampling,0,4,2,0.022041402104185814
+2026-09-27 14:21:46.931595,turkiye-student,SVC,random_sampling,0,4,3,0.07209044291840339
+2026-09-27 14:21:46.966950,turkiye-student,SVC,random_sampling,0,4,4,0.1128454942681143

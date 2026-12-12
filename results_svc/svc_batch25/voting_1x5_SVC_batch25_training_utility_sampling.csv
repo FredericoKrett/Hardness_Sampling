@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 20:46:16.316285,voting,SVC,training_utility_sampling,0,0,0,0.7706905640484977
+2026-09-27 20:46:16.359525,voting,SVC,training_utility_sampling,0,0,1,0.7904736419587904
+2026-09-27 20:46:16.389530,voting,SVC,training_utility_sampling,0,0,2,0.7904736419587904
+2026-09-27 20:46:16.416963,voting,SVC,training_utility_sampling,0,0,3,0.7904736419587904
+2026-09-27 20:46:16.449582,voting,SVC,training_utility_sampling,0,0,4,0.7904736419587904
+2026-09-27 20:46:16.460678,voting,SVC,training_utility_sampling,0,1,0,0.10547263681592056
+2026-09-27 20:46:16.514574,voting,SVC,training_utility_sampling,0,1,1,0.877361150267832
+2026-09-27 20:46:16.544261,voting,SVC,training_utility_sampling,0,1,2,0.8520408163265306
+2026-09-27 20:46:16.570861,voting,SVC,training_utility_sampling,0,1,3,0.7744165946413137
+2026-09-27 20:46:16.610561,voting,SVC,training_utility_sampling,0,1,4,0.7744165946413137
+2026-09-27 20:46:16.624639,voting,SVC,training_utility_sampling,0,2,0,0.10547263681592056
+2026-09-27 20:46:16.670356,voting,SVC,training_utility_sampling,0,2,1,0.7412814274128143
+2026-09-27 20:46:16.698533,voting,SVC,training_utility_sampling,0,2,2,0.7412814274128143
+2026-09-27 20:46:16.729498,voting,SVC,training_utility_sampling,0,2,3,0.716304347826087
+2026-09-27 20:46:16.767269,voting,SVC,training_utility_sampling,0,2,4,0.716304347826087
+2026-09-27 20:46:16.777585,voting,SVC,training_utility_sampling,0,3,0,0.8742411101474414
+2026-09-27 20:46:16.808372,voting,SVC,training_utility_sampling,0,3,1,0.8481675392670157
+2026-09-27 20:46:16.826411,voting,SVC,training_utility_sampling,0,3,2,0.8742411101474414
+2026-09-27 20:46:16.850439,voting,SVC,training_utility_sampling,0,3,3,0.8742411101474414
+2026-09-27 20:46:16.879556,voting,SVC,training_utility_sampling,0,3,4,0.8217734855136084
+2026-09-27 20:46:16.889581,voting,SVC,training_utility_sampling,0,4,0,0.5055596738324686
+2026-09-27 20:46:16.919584,voting,SVC,training_utility_sampling,0,4,1,0.6808176100628931
+2026-09-27 20:46:16.946048,voting,SVC,training_utility_sampling,0,4,2,0.5984615384615385
+2026-09-27 20:46:16.988191,voting,SVC,training_utility_sampling,0,4,3,0.5984615384615385
+2026-09-27 20:46:17.045390,voting,SVC,training_utility_sampling,0,4,4,0.5585996955859969

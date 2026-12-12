@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:01:46.131913,qsar-biodegradation,SVC,borderline_points_sampling,0,0,0,0.5950516105607138
+2026-11-18 04:01:49.243812,qsar-biodegradation,SVC,borderline_points_sampling,0,0,1,0.7028467960969721
+2026-11-18 04:01:51.837738,qsar-biodegradation,SVC,borderline_points_sampling,0,0,2,0.59398420093174
+2026-11-18 04:01:51.870971,qsar-biodegradation,SVC,borderline_points_sampling,0,1,0,0.5821782178217823
+2026-11-18 04:01:54.720649,qsar-biodegradation,SVC,borderline_points_sampling,0,1,1,0.6234516061305899
+2026-11-18 04:01:58.453462,qsar-biodegradation,SVC,borderline_points_sampling,0,1,2,0.5851614238410596
+2026-11-18 04:01:58.573829,qsar-biodegradation,SVC,borderline_points_sampling,0,2,0,0.5040179303558738
+2026-11-18 04:02:02.421697,qsar-biodegradation,SVC,borderline_points_sampling,0,2,1,0.5024143739472207
+2026-11-18 04:02:05.810296,qsar-biodegradation,SVC,borderline_points_sampling,0,2,2,0.67529848766251
+2026-11-18 04:02:05.896332,qsar-biodegradation,SVC,borderline_points_sampling,0,3,0,0.46789044630813437
+2026-11-18 04:02:08.412460,qsar-biodegradation,SVC,borderline_points_sampling,0,3,1,0.5699807215643073
+2026-11-18 04:02:10.084058,qsar-biodegradation,SVC,borderline_points_sampling,0,3,2,0.631459981506216
+2026-11-18 04:02:10.178121,qsar-biodegradation,SVC,borderline_points_sampling,0,4,0,0.5994604855629933
+2026-11-18 04:02:13.672750,qsar-biodegradation,SVC,borderline_points_sampling,0,4,1,0.617907444668008
+2026-11-18 04:02:16.719130,qsar-biodegradation,SVC,borderline_points_sampling,0,4,2,0.6097811568889345

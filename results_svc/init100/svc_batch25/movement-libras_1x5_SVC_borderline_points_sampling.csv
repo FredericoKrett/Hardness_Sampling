@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:45:56.773668,movement-libras,SVC,borderline_points_sampling,0,0,0,0.5682382133995038
+2026-11-18 03:45:58.189609,movement-libras,SVC,borderline_points_sampling,0,0,1,0.6872155564749689
+2026-11-18 03:45:59.417625,movement-libras,SVC,borderline_points_sampling,0,0,2,0.6722532588454376
+2026-11-18 03:45:59.608158,movement-libras,SVC,borderline_points_sampling,0,1,0,0.43389199255121036
+2026-11-18 03:46:00.853759,movement-libras,SVC,borderline_points_sampling,0,1,1,0.5381750465549349
+2026-11-18 03:46:02.211955,movement-libras,SVC,borderline_points_sampling,0,1,2,0.6278685135414513
+2026-11-18 03:46:02.450218,movement-libras,SVC,borderline_points_sampling,0,2,0,0.61282316442606
+2026-11-18 03:46:02.893980,movement-libras,SVC,borderline_points_sampling,0,2,1,0.6278685135414512
+2026-11-18 03:46:03.919520,movement-libras,SVC,borderline_points_sampling,0,2,2,0.628099173553719
+2026-11-18 03:46:04.216128,movement-libras,SVC,borderline_points_sampling,0,3,0,0.5239669421487604
+2026-11-18 03:46:05.691156,movement-libras,SVC,borderline_points_sampling,0,3,1,0.6723210591642532
+2026-11-18 03:46:07.478059,movement-libras,SVC,borderline_points_sampling,0,3,2,0.7467935457178321
+2026-11-18 03:46:07.687372,movement-libras,SVC,borderline_points_sampling,0,4,0,0.5826086956521739
+2026-11-18 03:46:09.431111,movement-libras,SVC,borderline_points_sampling,0,4,1,0.6277145811789038
+2026-11-18 03:46:10.772725,movement-libras,SVC,borderline_points_sampling,0,4,2,0.7316770186335404

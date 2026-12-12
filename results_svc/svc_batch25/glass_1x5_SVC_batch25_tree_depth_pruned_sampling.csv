@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:02:43.067549,glass,SVC,tree_depth_pruned_sampling,0,0,0,0.13072776280323462
+2026-09-27 03:02:44.571758,glass,SVC,tree_depth_pruned_sampling,0,0,1,0.04368546465448775
+2026-09-27 03:02:45.694197,glass,SVC,tree_depth_pruned_sampling,0,0,2,0.42395587076438146
+2026-09-27 03:02:47.145389,glass,SVC,tree_depth_pruned_sampling,0,0,3,0.4633385335413417
+2026-09-27 03:02:48.514122,glass,SVC,tree_depth_pruned_sampling,0,0,4,0.5993788819875776
+2026-09-27 03:02:48.523219,glass,SVC,tree_depth_pruned_sampling,0,1,0,0.3435114503816795
+2026-09-27 03:02:50.190522,glass,SVC,tree_depth_pruned_sampling,0,1,1,0.3556782334384858
+2026-09-27 03:02:51.695271,glass,SVC,tree_depth_pruned_sampling,0,1,2,0.29508196721311475
+2026-09-27 03:02:52.943478,glass,SVC,tree_depth_pruned_sampling,0,1,3,0.3653136531365314
+2026-09-27 03:02:54.136523,glass,SVC,tree_depth_pruned_sampling,0,1,4,0.33897002305918533
+2026-09-27 03:02:54.141812,glass,SVC,tree_depth_pruned_sampling,0,2,0,0.2548138639281129
+2026-09-27 03:02:55.479466,glass,SVC,tree_depth_pruned_sampling,0,2,1,0.0
+2026-09-27 03:02:56.641299,glass,SVC,tree_depth_pruned_sampling,0,2,2,0.2838758516275549
+2026-09-27 03:02:57.773253,glass,SVC,tree_depth_pruned_sampling,0,2,3,0.295631825273011
+2026-09-27 03:02:58.872012,glass,SVC,tree_depth_pruned_sampling,0,2,4,0.5639625585023401
+2026-09-27 03:02:58.878364,glass,SVC,tree_depth_pruned_sampling,0,3,0,0.3959866220735786
+2026-09-27 03:03:00.278359,glass,SVC,tree_depth_pruned_sampling,0,3,1,0.24039938556067586
+2026-09-27 03:03:01.540778,glass,SVC,tree_depth_pruned_sampling,0,3,2,0.36484490398818314
+2026-09-27 03:03:02.974725,glass,SVC,tree_depth_pruned_sampling,0,3,3,0.30216383307573424
+2026-09-27 03:03:04.246985,glass,SVC,tree_depth_pruned_sampling,0,3,4,0.4695451040863532
+2026-09-27 03:03:04.253038,glass,SVC,tree_depth_pruned_sampling,0,4,0,0.24096385542168675
+2026-09-27 03:03:05.678464,glass,SVC,tree_depth_pruned_sampling,0,4,1,0.05390185036202744
+2026-09-27 03:03:07.186954,glass,SVC,tree_depth_pruned_sampling,0,4,2,0.28756058158319875
+2026-09-27 03:03:09.384107,glass,SVC,tree_depth_pruned_sampling,0,4,3,0.4251207729468599
+2026-09-27 03:03:10.573243,glass,SVC,tree_depth_pruned_sampling,0,4,4,0.6219312602291325

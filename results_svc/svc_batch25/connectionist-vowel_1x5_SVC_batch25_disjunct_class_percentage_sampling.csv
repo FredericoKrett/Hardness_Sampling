@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:11:15.009404,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,0,0,0.15555555555555556
+2026-09-27 02:11:21.035842,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,0,1,0.26111111111111107
+2026-09-27 02:11:26.536528,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,0,2,0.36111111111111116
+2026-09-27 02:11:32.371834,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,0,3,0.4277777777777776
+2026-09-27 02:11:37.792191,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,0,4,0.4666666666666667
+2026-09-27 02:11:37.803560,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,1,0,0.17222222222222228
+2026-09-27 02:11:43.771947,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,1,1,0.1611111111111111
+2026-09-27 02:11:49.847455,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,1,2,0.2777777777777778
+2026-09-27 02:11:55.253646,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,1,3,0.3833333333333333
+2026-09-27 02:12:01.134108,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,1,4,0.43333333333333335
+2026-09-27 02:12:01.142253,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,2,0,0.15000000000000002
+2026-09-27 02:12:06.582453,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,2,1,0.25
+2026-09-27 02:12:12.428100,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,2,2,0.3722222222222221
+2026-09-27 02:12:17.952616,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,2,3,0.44999999999999996
+2026-09-27 02:12:23.542481,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,2,4,0.5444444444444445
+2026-09-27 02:12:23.551063,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,3,0,0.1333333333333333
+2026-09-27 02:12:29.364886,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,3,1,0.12777777777777788
+2026-09-27 02:12:35.129722,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,3,2,0.2555555555555554
+2026-09-27 02:12:40.867012,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,3,3,0.36111111111111116
+2026-09-27 02:12:46.292274,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,3,4,0.43333333333333324
+2026-09-27 02:12:46.300294,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,4,0,0.09999999999999998
+2026-09-27 02:12:51.948164,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,4,1,0.2777777777777778
+2026-09-27 02:12:57.231988,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,4,2,0.28888888888888886
+2026-09-27 02:13:02.841498,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,4,3,0.3388888888888889
+2026-09-27 02:13:08.480849,connectionist-vowel,SVC,disjunct_class_percentage_sampling,0,4,4,0.36111111111111105

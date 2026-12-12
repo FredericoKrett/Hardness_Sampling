@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:09:21.901747,systhetic-control,SVC,hierarchical_sampling,0,0,0,0.97
+2026-11-18 04:09:22.269214,systhetic-control,SVC,hierarchical_sampling,0,0,1,0.98
+2026-11-18 04:09:22.467856,systhetic-control,SVC,hierarchical_sampling,0,0,2,0.95
+2026-11-18 04:09:22.592237,systhetic-control,SVC,hierarchical_sampling,0,1,0,0.99
+2026-11-18 04:09:22.858782,systhetic-control,SVC,hierarchical_sampling,0,1,1,1.0
+2026-11-18 04:09:23.139089,systhetic-control,SVC,hierarchical_sampling,0,1,2,1.0
+2026-11-18 04:09:23.259648,systhetic-control,SVC,hierarchical_sampling,0,2,0,0.9299999999999999
+2026-11-18 04:09:23.461248,systhetic-control,SVC,hierarchical_sampling,0,2,1,0.97
+2026-11-18 04:09:23.684386,systhetic-control,SVC,hierarchical_sampling,0,2,2,0.98
+2026-11-18 04:09:23.818299,systhetic-control,SVC,hierarchical_sampling,0,3,0,0.98
+2026-11-18 04:09:24.165367,systhetic-control,SVC,hierarchical_sampling,0,3,1,0.99
+2026-11-18 04:09:24.354826,systhetic-control,SVC,hierarchical_sampling,0,3,2,0.99
+2026-11-18 04:09:24.475093,systhetic-control,SVC,hierarchical_sampling,0,4,0,0.89
+2026-11-18 04:09:24.779926,systhetic-control,SVC,hierarchical_sampling,0,4,1,0.9299999999999999
+2026-11-18 04:09:25.056842,systhetic-control,SVC,hierarchical_sampling,0,4,2,0.97

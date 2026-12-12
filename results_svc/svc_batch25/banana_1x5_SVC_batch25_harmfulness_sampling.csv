@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:01:02.221577,banana,SVC,harmfulness_sampling,0,0,0,0.0
+2026-09-27 02:01:03.378491,banana,SVC,harmfulness_sampling,0,0,1,0.5476225364495568
+2026-09-27 02:01:04.555072,banana,SVC,harmfulness_sampling,0,0,2,0.5966395823375858
+2026-09-27 02:01:05.676546,banana,SVC,harmfulness_sampling,0,0,3,0.6366402698342866
+2026-09-27 02:01:06.798444,banana,SVC,harmfulness_sampling,0,0,4,0.6812673034964523
+2026-09-27 02:01:06.805920,banana,SVC,harmfulness_sampling,0,1,0,0.0
+2026-09-27 02:01:07.979820,banana,SVC,harmfulness_sampling,0,1,1,0.47335662808473467
+2026-09-27 02:01:09.140226,banana,SVC,harmfulness_sampling,0,1,2,0.4550550206327373
+2026-09-27 02:01:10.362425,banana,SVC,harmfulness_sampling,0,1,3,0.5114428037084966
+2026-09-27 02:01:11.557048,banana,SVC,harmfulness_sampling,0,1,4,0.5697114539767335
+2026-09-27 02:01:11.564169,banana,SVC,harmfulness_sampling,0,2,0,0.0
+2026-09-27 02:01:12.731787,banana,SVC,harmfulness_sampling,0,2,1,0.49169032615469843
+2026-09-27 02:01:13.872860,banana,SVC,harmfulness_sampling,0,2,2,0.4275736683887459
+2026-09-27 02:01:15.019651,banana,SVC,harmfulness_sampling,0,2,3,0.5939956590730844
+2026-09-27 02:01:16.143954,banana,SVC,harmfulness_sampling,0,2,4,0.6560010209848858
+2026-09-27 02:01:16.151613,banana,SVC,harmfulness_sampling,0,3,0,0.0
+2026-09-27 02:01:17.295363,banana,SVC,harmfulness_sampling,0,3,1,0.3870237020939612
+2026-09-27 02:01:18.456594,banana,SVC,harmfulness_sampling,0,3,2,0.49164780687574083
+2026-09-27 02:01:19.587411,banana,SVC,harmfulness_sampling,0,3,3,0.6536392840752638
+2026-09-27 02:01:20.707774,banana,SVC,harmfulness_sampling,0,3,4,0.727581459385039
+2026-09-27 02:01:20.714999,banana,SVC,harmfulness_sampling,0,4,0,0.06549118387909325
+2026-09-27 02:01:21.870181,banana,SVC,harmfulness_sampling,0,4,1,0.20772651358428573
+2026-09-27 02:01:23.214473,banana,SVC,harmfulness_sampling,0,4,2,0.3515228601844299
+2026-09-27 02:01:24.567906,banana,SVC,harmfulness_sampling,0,4,3,0.4193891674955311
+2026-09-27 02:01:25.848937,banana,SVC,harmfulness_sampling,0,4,4,0.46870946035005445

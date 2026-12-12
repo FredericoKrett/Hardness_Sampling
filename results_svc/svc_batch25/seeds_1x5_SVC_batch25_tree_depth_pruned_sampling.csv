@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:55:49.346759,seeds,SVC,tree_depth_pruned_sampling,0,0,0,0.6785714285714286
+2026-09-27 11:55:51.299922,seeds,SVC,tree_depth_pruned_sampling,0,0,1,0.8928571428571429
+2026-09-27 11:55:52.910451,seeds,SVC,tree_depth_pruned_sampling,0,0,2,0.7142857142857143
+2026-09-27 11:55:54.490125,seeds,SVC,tree_depth_pruned_sampling,0,0,3,0.7142857142857143
+2026-09-27 11:55:55.960534,seeds,SVC,tree_depth_pruned_sampling,0,0,4,0.9285714285714286
+2026-09-27 11:55:55.972601,seeds,SVC,tree_depth_pruned_sampling,0,1,0,0.6071428571428572
+2026-09-27 11:55:57.658719,seeds,SVC,tree_depth_pruned_sampling,0,1,1,0.17857142857142871
+2026-09-27 11:55:59.257812,seeds,SVC,tree_depth_pruned_sampling,0,1,2,0.3214285714285714
+2026-09-27 11:56:00.783143,seeds,SVC,tree_depth_pruned_sampling,0,1,3,0.3214285714285714
+2026-09-27 11:56:02.405163,seeds,SVC,tree_depth_pruned_sampling,0,1,4,0.3928571428571428
+2026-09-27 11:56:02.411689,seeds,SVC,tree_depth_pruned_sampling,0,2,0,0.5357142857142857
+2026-09-27 11:56:04.600837,seeds,SVC,tree_depth_pruned_sampling,0,2,1,0.8571428571428572
+2026-09-27 11:56:06.272792,seeds,SVC,tree_depth_pruned_sampling,0,2,2,0.9285714285714286
+2026-09-27 11:56:07.889900,seeds,SVC,tree_depth_pruned_sampling,0,2,3,0.5
+2026-09-27 11:56:09.387645,seeds,SVC,tree_depth_pruned_sampling,0,2,4,0.9285714285714286
+2026-09-27 11:56:09.395579,seeds,SVC,tree_depth_pruned_sampling,0,3,0,0.6071428571428572
+2026-09-27 11:56:11.108454,seeds,SVC,tree_depth_pruned_sampling,0,3,1,0.3571428571428571
+2026-09-27 11:56:12.749353,seeds,SVC,tree_depth_pruned_sampling,0,3,2,0.3571428571428571
+2026-09-27 11:56:14.320984,seeds,SVC,tree_depth_pruned_sampling,0,3,3,0.3571428571428571
+2026-09-27 11:56:15.887579,seeds,SVC,tree_depth_pruned_sampling,0,3,4,0.7857142857142857
+2026-09-27 11:56:15.893760,seeds,SVC,tree_depth_pruned_sampling,0,4,0,0.4642857142857143
+2026-09-27 11:56:17.796282,seeds,SVC,tree_depth_pruned_sampling,0,4,1,0.8571428571428572
+2026-09-27 11:56:19.409595,seeds,SVC,tree_depth_pruned_sampling,0,4,2,0.8214285714285714
+2026-09-27 11:56:21.019157,seeds,SVC,tree_depth_pruned_sampling,0,4,3,0.5
+2026-09-27 11:56:22.574181,seeds,SVC,tree_depth_pruned_sampling,0,4,4,0.8571428571428572

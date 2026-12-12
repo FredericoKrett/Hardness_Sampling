@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:56.149630,volcanoes-a3,SVC,hierarchical_sampling,0,0,0,0.06500871764412841
+2026-10-22 02:03:57.061976,volcanoes-a3,SVC,hierarchical_sampling,0,0,1,0.0
+2026-10-22 02:03:57.606902,volcanoes-a3,SVC,hierarchical_sampling,0,0,2,0.3744777819977212
+2026-10-22 02:03:58.171021,volcanoes-a3,SVC,hierarchical_sampling,0,0,3,0.19933013487824747
+2026-10-22 02:03:58.592130,volcanoes-a3,SVC,hierarchical_sampling,0,0,4,0.2097763191985491
+2026-10-22 02:03:58.811204,volcanoes-a3,SVC,hierarchical_sampling,0,1,0,0.05085820245019568
+2026-10-22 02:03:59.691363,volcanoes-a3,SVC,hierarchical_sampling,0,1,1,0.36363636363636365
+2026-10-22 02:04:00.181152,volcanoes-a3,SVC,hierarchical_sampling,0,1,2,0.31139240506329113
+2026-10-22 02:04:00.591916,volcanoes-a3,SVC,hierarchical_sampling,0,1,3,0.42189040709959147
+2026-10-22 02:04:00.917297,volcanoes-a3,SVC,hierarchical_sampling,0,1,4,0.4953658873979804
+2026-10-22 02:04:01.097536,volcanoes-a3,SVC,hierarchical_sampling,0,2,0,0.01962284777261547
+2026-10-22 02:04:01.491949,volcanoes-a3,SVC,hierarchical_sampling,0,2,1,0.07426326129666005
+2026-10-22 02:04:01.884799,volcanoes-a3,SVC,hierarchical_sampling,0,2,2,0.2514222637343976
+2026-10-22 02:04:02.430405,volcanoes-a3,SVC,hierarchical_sampling,0,2,3,0.3983286908077994
+2026-10-22 02:04:03.141216,volcanoes-a3,SVC,hierarchical_sampling,0,2,4,0.39742319127849346
+2026-10-22 02:04:03.648333,volcanoes-a3,SVC,hierarchical_sampling,0,3,0,0.37431003835718957
+2026-10-22 02:04:04.444052,volcanoes-a3,SVC,hierarchical_sampling,0,3,1,0.0
+2026-10-22 02:04:05.069403,volcanoes-a3,SVC,hierarchical_sampling,0,3,2,0.28424129252252983
+2026-10-22 02:04:05.541001,volcanoes-a3,SVC,hierarchical_sampling,0,3,3,0.31334216060440845
+2026-10-22 02:04:05.980268,volcanoes-a3,SVC,hierarchical_sampling,0,3,4,0.3467568643056108
+2026-10-22 02:04:06.261572,volcanoes-a3,SVC,hierarchical_sampling,0,4,0,0.020968101717599663
+2026-10-22 02:04:06.566606,volcanoes-a3,SVC,hierarchical_sampling,0,4,1,0.08018154311649017
+2026-10-22 02:04:06.766250,volcanoes-a3,SVC,hierarchical_sampling,0,4,2,0.16932325348392385
+2026-10-22 02:04:06.893799,volcanoes-a3,SVC,hierarchical_sampling,0,4,3,0.20027155465037338
+2026-10-22 02:04:07.179806,volcanoes-a3,SVC,hierarchical_sampling,0,4,4,0.12007469654528491

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:43.306487,banknote-authentication,SVC,class_likeliood_diff_sampling,0,0,0,0.9633206178141756
+2026-11-18 03:41:43.504827,banknote-authentication,SVC,class_likeliood_diff_sampling,0,0,1,0.970632208457924
+2026-11-18 03:41:43.796580,banknote-authentication,SVC,class_likeliood_diff_sampling,0,0,2,0.9779559118236473
+2026-11-18 03:41:43.893624,banknote-authentication,SVC,class_likeliood_diff_sampling,0,1,0,0.9926397773198083
+2026-11-18 03:41:44.212814,banknote-authentication,SVC,class_likeliood_diff_sampling,0,1,1,0.9926397773198083
+2026-11-18 03:41:44.998047,banknote-authentication,SVC,class_likeliood_diff_sampling,0,1,2,1.0
+2026-11-18 03:41:45.265273,banknote-authentication,SVC,class_likeliood_diff_sampling,0,2,0,0.9558870881184931
+2026-11-18 03:41:45.633402,banknote-authentication,SVC,class_likeliood_diff_sampling,0,2,1,0.9705439690389164
+2026-11-18 03:41:46.151117,banknote-authentication,SVC,class_likeliood_diff_sampling,0,2,2,0.9778901500887621
+2026-11-18 03:41:46.899231,banknote-authentication,SVC,class_likeliood_diff_sampling,0,3,0,0.9558870881184931
+2026-11-18 03:41:47.300134,banknote-authentication,SVC,class_likeliood_diff_sampling,0,3,1,0.9558870881184931
+2026-11-18 03:41:47.566507,banknote-authentication,SVC,class_likeliood_diff_sampling,0,3,2,0.9852481964035749
+2026-11-18 03:41:47.750417,banknote-authentication,SVC,class_likeliood_diff_sampling,0,4,0,0.9926181367530578
+2026-11-18 03:41:48.094295,banknote-authentication,SVC,class_likeliood_diff_sampling,0,4,1,1.0
+2026-11-18 03:41:48.411609,banknote-authentication,SVC,class_likeliood_diff_sampling,0,4,2,1.0

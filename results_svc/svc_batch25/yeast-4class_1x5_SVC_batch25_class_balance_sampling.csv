@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:51:16.628592,yeast-4class,SVC,class_balance_sampling,0,0,0,0.025508533168370873
+2026-09-27 22:51:16.645066,yeast-4class,SVC,class_balance_sampling,0,0,1,0.2870608397600686
+2026-09-27 22:51:16.658847,yeast-4class,SVC,class_balance_sampling,0,0,2,0.32006162828413875
+2026-09-27 22:51:16.673793,yeast-4class,SVC,class_balance_sampling,0,0,3,0.3633890400310922
+2026-09-27 22:51:16.691652,yeast-4class,SVC,class_balance_sampling,0,0,4,0.4616756524056498
+2026-09-27 22:51:16.696626,yeast-4class,SVC,class_balance_sampling,0,1,0,0.010056110179989752
+2026-09-27 22:51:16.709519,yeast-4class,SVC,class_balance_sampling,0,1,1,0.2589807026224641
+2026-09-27 22:51:16.724626,yeast-4class,SVC,class_balance_sampling,0,1,2,0.30626329093608307
+2026-09-27 22:51:16.741727,yeast-4class,SVC,class_balance_sampling,0,1,3,0.3439379869998789
+2026-09-27 22:51:16.761159,yeast-4class,SVC,class_balance_sampling,0,1,4,0.3295729250604351
+2026-09-27 22:51:16.768977,yeast-4class,SVC,class_balance_sampling,0,2,0,0.03049043905322757
+2026-09-27 22:51:16.780843,yeast-4class,SVC,class_balance_sampling,0,2,1,0.21405937291527688
+2026-09-27 22:51:16.794546,yeast-4class,SVC,class_balance_sampling,0,2,2,0.25109651515482145
+2026-09-27 22:51:16.810970,yeast-4class,SVC,class_balance_sampling,0,2,3,0.23138086403392522
+2026-09-27 22:51:16.828898,yeast-4class,SVC,class_balance_sampling,0,2,4,0.3593937637169241
+2026-09-27 22:51:16.835006,yeast-4class,SVC,class_balance_sampling,0,3,0,0.07407407407407407
+2026-09-27 22:51:16.846615,yeast-4class,SVC,class_balance_sampling,0,3,1,0.24171212757028948
+2026-09-27 22:51:16.861469,yeast-4class,SVC,class_balance_sampling,0,3,2,0.3017057569296375
+2026-09-27 22:51:16.878807,yeast-4class,SVC,class_balance_sampling,0,3,3,0.35236004390779363
+2026-09-27 22:51:16.898926,yeast-4class,SVC,class_balance_sampling,0,3,4,0.3793450037691598
+2026-09-27 22:51:16.905111,yeast-4class,SVC,class_balance_sampling,0,4,0,0.0
+2026-09-27 22:51:16.917632,yeast-4class,SVC,class_balance_sampling,0,4,1,0.20659035870262665
+2026-09-27 22:51:16.933717,yeast-4class,SVC,class_balance_sampling,0,4,2,0.29718646073490707
+2026-09-27 22:51:16.967105,yeast-4class,SVC,class_balance_sampling,0,4,3,0.3297751900371988
+2026-09-27 22:51:16.986896,yeast-4class,SVC,class_balance_sampling,0,4,4,0.3577381194357495

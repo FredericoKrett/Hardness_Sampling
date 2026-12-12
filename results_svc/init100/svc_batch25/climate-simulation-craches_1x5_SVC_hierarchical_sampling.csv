@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:58.649970,climate-simulation-craches,SVC,hierarchical_sampling,0,0,0,0.0
+2026-11-18 03:41:58.919199,climate-simulation-craches,SVC,hierarchical_sampling,0,0,1,0.0
+2026-11-18 03:41:59.095288,climate-simulation-craches,SVC,hierarchical_sampling,0,0,2,0.0
+2026-11-18 03:41:59.231207,climate-simulation-craches,SVC,hierarchical_sampling,0,1,0,0.0
+2026-11-18 03:41:59.502997,climate-simulation-craches,SVC,hierarchical_sampling,0,1,1,0.0
+2026-11-18 03:41:59.737557,climate-simulation-craches,SVC,hierarchical_sampling,0,1,2,0.0
+2026-11-18 03:42:00.033609,climate-simulation-craches,SVC,hierarchical_sampling,0,2,0,0.0
+2026-11-18 03:42:00.289763,climate-simulation-craches,SVC,hierarchical_sampling,0,2,1,0.0
+2026-11-18 03:42:00.461108,climate-simulation-craches,SVC,hierarchical_sampling,0,2,2,0.0
+2026-11-18 03:42:00.607361,climate-simulation-craches,SVC,hierarchical_sampling,0,3,0,0.0
+2026-11-18 03:42:00.768520,climate-simulation-craches,SVC,hierarchical_sampling,0,3,1,0.0
+2026-11-18 03:42:00.866248,climate-simulation-craches,SVC,hierarchical_sampling,0,3,2,0.0
+2026-11-18 03:42:00.928708,climate-simulation-craches,SVC,hierarchical_sampling,0,4,0,0.0
+2026-11-18 03:42:01.065963,climate-simulation-craches,SVC,hierarchical_sampling,0,4,1,0.0
+2026-11-18 03:42:01.109006,climate-simulation-craches,SVC,hierarchical_sampling,0,4,2,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:25:16.037478,spect-heart,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-09-27 12:25:16.150353,spect-heart,SVC,class_likeliood_diff_sampling,0,0,1,0.08760951188986243
+2026-09-27 12:25:16.241920,spect-heart,SVC,class_likeliood_diff_sampling,0,0,2,0.31390134529147984
+2026-09-27 12:25:16.325644,spect-heart,SVC,class_likeliood_diff_sampling,0,0,3,0.3338171262699565
+2026-09-27 12:25:16.416673,spect-heart,SVC,class_likeliood_diff_sampling,0,0,4,0.41219158200290273
+2026-09-27 12:25:16.435562,spect-heart,SVC,class_likeliood_diff_sampling,0,1,0,0.15967523680649542
+2026-09-27 12:25:16.545207,spect-heart,SVC,class_likeliood_diff_sampling,0,1,1,0.1346153846153847
+2026-09-27 12:25:16.651846,spect-heart,SVC,class_likeliood_diff_sampling,0,1,2,0.15246636771300448
+2026-09-27 12:25:16.746993,spect-heart,SVC,class_likeliood_diff_sampling,0,1,3,0.08541973490427102
+2026-09-27 12:25:16.824466,spect-heart,SVC,class_likeliood_diff_sampling,0,1,4,0.1649484536082474
+2026-09-27 12:25:16.869493,spect-heart,SVC,class_likeliood_diff_sampling,0,2,0,0.0
+2026-09-27 12:25:16.929969,spect-heart,SVC,class_likeliood_diff_sampling,0,2,1,0.3436532507739938
+2026-09-27 12:25:16.998856,spect-heart,SVC,class_likeliood_diff_sampling,0,2,2,0.4006462035541196
+2026-09-27 12:25:17.078564,spect-heart,SVC,class_likeliood_diff_sampling,0,2,3,0.4092356687898089
+2026-09-27 12:25:17.181951,spect-heart,SVC,class_likeliood_diff_sampling,0,2,4,0.45533596837944657
+2026-09-27 12:25:17.204385,spect-heart,SVC,class_likeliood_diff_sampling,0,3,0,-0.12620734063103667
+2026-09-27 12:25:17.328118,spect-heart,SVC,class_likeliood_diff_sampling,0,3,1,0.02692778457772338
+2026-09-27 12:25:17.352316,spect-heart,SVC,class_likeliood_diff_sampling,0,3,2,0.4357700496806246
+2026-09-27 12:25:17.433853,spect-heart,SVC,class_likeliood_diff_sampling,0,3,3,0.3782991202346041
+2026-09-27 12:25:17.516120,spect-heart,SVC,class_likeliood_diff_sampling,0,3,4,0.3522645578720345
+2026-09-27 12:25:17.545583,spect-heart,SVC,class_likeliood_diff_sampling,0,4,0,0.0
+2026-09-27 12:25:17.556247,spect-heart,SVC,class_likeliood_diff_sampling,0,4,1,0.2259800153727901
+2026-09-27 12:25:17.644943,spect-heart,SVC,class_likeliood_diff_sampling,0,4,2,0.24682124158563945
+2026-09-27 12:25:17.733215,spect-heart,SVC,class_likeliood_diff_sampling,0,4,3,0.25682656826568273
+2026-09-27 12:25:17.843208,spect-heart,SVC,class_likeliood_diff_sampling,0,4,4,0.28162650602409645

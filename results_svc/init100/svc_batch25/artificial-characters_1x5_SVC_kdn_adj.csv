@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:18.750911,artificial-characters,SVC,kdn_adj,0,0,0,0.20247515441421748
+2026-11-18 03:41:19.148919,artificial-characters,SVC,kdn_adj,0,0,1,0.19157270300883167
+2026-11-18 03:41:20.481279,artificial-characters,SVC,kdn_adj,0,0,2,0.2065699120977954
+2026-11-18 03:41:20.921669,artificial-characters,SVC,kdn_adj,0,1,0,0.22936204478431754
+2026-11-18 03:41:21.118089,artificial-characters,SVC,kdn_adj,0,1,1,0.2004729285915361
+2026-11-18 03:41:21.645372,artificial-characters,SVC,kdn_adj,0,1,2,0.20997712317704476
+2026-11-18 03:41:22.001676,artificial-characters,SVC,kdn_adj,0,2,0,0.26127766987356305
+2026-11-18 03:41:22.559810,artificial-characters,SVC,kdn_adj,0,2,1,0.2070588030460322
+2026-11-18 03:41:23.007245,artificial-characters,SVC,kdn_adj,0,2,2,0.21458258933659557
+2026-11-18 03:41:23.417105,artificial-characters,SVC,kdn_adj,0,3,0,0.2334805039587271
+2026-11-18 03:41:24.062444,artificial-characters,SVC,kdn_adj,0,3,1,0.19616179776008613
+2026-11-18 03:41:24.577627,artificial-characters,SVC,kdn_adj,0,3,2,0.21150346564089872
+2026-11-18 03:41:25.117895,artificial-characters,SVC,kdn_adj,0,4,0,0.27178442811802017
+2026-11-18 03:41:25.707232,artificial-characters,SVC,kdn_adj,0,4,1,0.2677391602367767
+2026-11-18 03:41:26.414473,artificial-characters,SVC,kdn_adj,0,4,2,0.27721649085745537

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:26:56.477744,statlog-australian-credit,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 12:26:59.589328,statlog-australian-credit,SVC,expected_error_reduction,0,0,1,0.0400848856401792
+2026-09-27 12:27:04.771396,statlog-australian-credit,SVC,expected_error_reduction,0,0,2,0.24054116028433847
+2026-09-27 12:27:10.456123,statlog-australian-credit,SVC,expected_error_reduction,0,0,3,0.7051911984618671
+2026-09-27 12:27:17.628072,statlog-australian-credit,SVC,expected_error_reduction,0,0,4,0.7681159420289855
+2026-09-27 12:27:17.648074,statlog-australian-credit,SVC,expected_error_reduction,0,1,0,0.0
+2026-09-27 12:27:20.512260,statlog-australian-credit,SVC,expected_error_reduction,0,1,1,0.6437943643794365
+2026-09-27 12:27:24.893595,statlog-australian-credit,SVC,expected_error_reduction,0,1,2,0.6257322629637665
+2026-09-27 12:27:30.588589,statlog-australian-credit,SVC,expected_error_reduction,0,1,3,0.6127778976904814
+2026-09-27 12:27:36.427674,statlog-australian-credit,SVC,expected_error_reduction,0,1,4,0.6270270270270271
+2026-09-27 12:27:36.436691,statlog-australian-credit,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 12:27:39.420059,statlog-australian-credit,SVC,expected_error_reduction,0,2,1,0.4682357842116226
+2026-09-27 12:27:44.447069,statlog-australian-credit,SVC,expected_error_reduction,0,2,2,0.5499684409846413
+2026-09-27 12:27:50.540888,statlog-australian-credit,SVC,expected_error_reduction,0,2,3,0.6257041518881703
+2026-09-27 12:27:57.903400,statlog-australian-credit,SVC,expected_error_reduction,0,2,4,0.6811594202898551
+2026-09-27 12:27:57.919169,statlog-australian-credit,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 12:28:00.957587,statlog-australian-credit,SVC,expected_error_reduction,0,3,1,0.4660623479991156
+2026-09-27 12:28:05.714622,statlog-australian-credit,SVC,expected_error_reduction,0,3,2,0.5214564369310792
+2026-09-27 12:28:12.159952,statlog-australian-credit,SVC,expected_error_reduction,0,3,3,0.5734384992538905
+2026-09-27 12:28:18.654950,statlog-australian-credit,SVC,expected_error_reduction,0,3,4,0.5899830220713073
+2026-09-27 12:28:18.665722,statlog-australian-credit,SVC,expected_error_reduction,0,4,0,0.2983050847457628
+2026-09-27 12:28:21.524370,statlog-australian-credit,SVC,expected_error_reduction,0,4,1,0.24555808656036437
+2026-09-27 12:28:26.326309,statlog-australian-credit,SVC,expected_error_reduction,0,4,2,0.5012048192771085
+2026-09-27 12:28:31.628677,statlog-australian-credit,SVC,expected_error_reduction,0,4,3,0.6135286514433433
+2026-09-27 12:28:38.573979,statlog-australian-credit,SVC,expected_error_reduction,0,4,4,0.6883200688320069

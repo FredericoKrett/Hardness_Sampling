@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:28:42.759543,movement-libras,SVC,random_sampling,0,0,0,0.22500517491202654
+2026-09-27 05:28:42.778509,movement-libras,SVC,random_sampling,0,0,1,0.3305785123966941
+2026-09-27 05:28:42.796565,movement-libras,SVC,random_sampling,0,0,2,0.4484472049689441
+2026-09-27 05:28:42.818941,movement-libras,SVC,random_sampling,0,0,3,0.4635761589403974
+2026-09-27 05:28:42.845321,movement-libras,SVC,random_sampling,0,0,4,0.4633540372670808
+2026-09-27 05:28:42.854853,movement-libras,SVC,random_sampling,0,1,0,0.19636213311285666
+2026-09-27 05:28:42.867079,movement-libras,SVC,random_sampling,0,1,1,0.3438276719138358
+2026-09-27 05:28:42.884334,movement-libras,SVC,random_sampling,0,1,2,0.46379809681423245
+2026-09-27 05:28:42.908048,movement-libras,SVC,random_sampling,0,1,3,0.46457343524065275
+2026-09-27 05:28:42.937537,movement-libras,SVC,random_sampling,0,1,4,0.5533498759305211
+2026-09-27 05:28:42.947696,movement-libras,SVC,random_sampling,0,2,0,0.3152780649162704
+2026-09-27 05:28:42.962258,movement-libras,SVC,random_sampling,0,2,1,0.2858028518288903
+2026-09-27 05:28:42.980441,movement-libras,SVC,random_sampling,0,2,2,0.4794463953728567
+2026-09-27 05:28:43.001639,movement-libras,SVC,random_sampling,0,2,3,0.5686841561660814
+2026-09-27 05:28:43.031338,movement-libras,SVC,random_sampling,0,2,4,0.6281759966948978
+2026-09-27 05:28:43.045546,movement-libras,SVC,random_sampling,0,3,0,0.41995455484404054
+2026-09-27 05:28:43.058556,movement-libras,SVC,random_sampling,0,3,1,0.4495867768595042
+2026-09-27 05:28:43.076545,movement-libras,SVC,random_sampling,0,3,2,0.41971481711097347
+2026-09-27 05:28:43.098464,movement-libras,SVC,random_sampling,0,3,3,0.5241635687732342
+2026-09-27 05:28:43.126629,movement-libras,SVC,random_sampling,0,3,4,0.6726596404215748
+2026-09-27 05:28:43.136199,movement-libras,SVC,random_sampling,0,4,0,0.27001862197392923
+2026-09-27 05:28:43.149310,movement-libras,SVC,random_sampling,0,4,1,0.3305785123966942
+2026-09-27 05:28:43.166208,movement-libras,SVC,random_sampling,0,4,2,0.34531928084314933
+2026-09-27 05:28:43.190529,movement-libras,SVC,random_sampling,0,4,3,0.5242618211852157
+2026-09-27 05:28:43.217793,movement-libras,SVC,random_sampling,0,4,4,0.5835571162982855

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:06:32.254501,car-evaluation,SVC,usefulness_sampling,0,0,0,0.0
+2026-09-27 02:06:32.669223,car-evaluation,SVC,usefulness_sampling,0,0,1,0.0
+2026-09-27 02:06:33.025606,car-evaluation,SVC,usefulness_sampling,0,0,2,0.08855303070618914
+2026-09-27 02:06:33.438248,car-evaluation,SVC,usefulness_sampling,0,0,3,0.3748802786242924
+2026-09-27 02:06:33.811817,car-evaluation,SVC,usefulness_sampling,0,0,4,0.5045854931670715
+2026-09-27 02:06:33.822662,car-evaluation,SVC,usefulness_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:06:34.291405,car-evaluation,SVC,usefulness_sampling,0,1,1,0.20823798627002288
+2026-09-27 02:06:34.663537,car-evaluation,SVC,usefulness_sampling,0,1,2,0.3223560133468737
+2026-09-27 02:06:35.015827,car-evaluation,SVC,usefulness_sampling,0,1,3,0.5835940884802387
+2026-09-27 02:06:35.346642,car-evaluation,SVC,usefulness_sampling,0,1,4,0.6272091340355391
+2026-09-27 02:06:35.359682,car-evaluation,SVC,usefulness_sampling,0,2,0,0.0
+2026-09-27 02:06:35.723441,car-evaluation,SVC,usefulness_sampling,0,2,1,0.12450296927446436
+2026-09-27 02:06:36.098901,car-evaluation,SVC,usefulness_sampling,0,2,2,0.3618852459016393
+2026-09-27 02:06:36.432654,car-evaluation,SVC,usefulness_sampling,0,2,3,0.5918120077798681
+2026-09-27 02:06:36.752362,car-evaluation,SVC,usefulness_sampling,0,2,4,0.5814691466633153
+2026-09-27 02:06:36.758419,car-evaluation,SVC,usefulness_sampling,0,3,0,0.0
+2026-09-27 02:06:37.090447,car-evaluation,SVC,usefulness_sampling,0,3,1,0.08804013594432758
+2026-09-27 02:06:37.441696,car-evaluation,SVC,usefulness_sampling,0,3,2,0.33316239990532914
+2026-09-27 02:06:37.752999,car-evaluation,SVC,usefulness_sampling,0,3,3,0.5252209813158313
+2026-09-27 02:06:38.071382,car-evaluation,SVC,usefulness_sampling,0,3,4,0.6622558697319259
+2026-09-27 02:06:38.077621,car-evaluation,SVC,usefulness_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:06:38.394804,car-evaluation,SVC,usefulness_sampling,0,4,1,0.21906556243815822
+2026-09-27 02:06:38.730441,car-evaluation,SVC,usefulness_sampling,0,4,2,0.37300564231525113
+2026-09-27 02:06:39.033495,car-evaluation,SVC,usefulness_sampling,0,4,3,0.49361019237920034
+2026-09-27 02:06:39.378788,car-evaluation,SVC,usefulness_sampling,0,4,4,0.5972434050725866

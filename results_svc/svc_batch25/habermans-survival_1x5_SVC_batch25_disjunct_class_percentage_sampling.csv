@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:03:09.063767,habermans-survival,SVC,disjunct_class_percentage_sampling,0,0,0,-0.010291595197255754
+2026-09-27 03:03:10.344185,habermans-survival,SVC,disjunct_class_percentage_sampling,0,0,1,0.0
+2026-09-27 03:03:11.562182,habermans-survival,SVC,disjunct_class_percentage_sampling,0,0,2,0.0
+2026-09-27 03:03:12.751365,habermans-survival,SVC,disjunct_class_percentage_sampling,0,0,3,0.0
+2026-09-27 03:03:13.912494,habermans-survival,SVC,disjunct_class_percentage_sampling,0,0,4,0.16216216216216228
+2026-09-27 03:03:13.920487,habermans-survival,SVC,disjunct_class_percentage_sampling,0,1,0,0.1392285983066791
+2026-09-27 03:03:15.220032,habermans-survival,SVC,disjunct_class_percentage_sampling,0,1,1,0.0
+2026-09-27 03:03:16.551085,habermans-survival,SVC,disjunct_class_percentage_sampling,0,1,2,0.1392285983066791
+2026-09-27 03:03:17.828353,habermans-survival,SVC,disjunct_class_percentage_sampling,0,1,3,0.0560928433268858
+2026-09-27 03:03:19.029480,habermans-survival,SVC,disjunct_class_percentage_sampling,0,1,4,0.024459078080902974
+2026-09-27 03:03:19.037812,habermans-survival,SVC,disjunct_class_percentage_sampling,0,2,0,0.17069486404833834
+2026-09-27 03:03:20.303211,habermans-survival,SVC,disjunct_class_percentage_sampling,0,2,1,0.0
+2026-09-27 03:03:21.477612,habermans-survival,SVC,disjunct_class_percentage_sampling,0,2,2,0.0
+2026-09-27 03:03:22.641581,habermans-survival,SVC,disjunct_class_percentage_sampling,0,2,3,0.0
+2026-09-27 03:03:23.861323,habermans-survival,SVC,disjunct_class_percentage_sampling,0,2,4,0.25399811853245524
+2026-09-27 03:03:23.867410,habermans-survival,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 03:03:25.061261,habermans-survival,SVC,disjunct_class_percentage_sampling,0,3,1,0.0
+2026-09-27 03:03:26.262401,habermans-survival,SVC,disjunct_class_percentage_sampling,0,3,2,0.0
+2026-09-27 03:03:27.461102,habermans-survival,SVC,disjunct_class_percentage_sampling,0,3,3,0.0
+2026-09-27 03:03:28.850324,habermans-survival,SVC,disjunct_class_percentage_sampling,0,3,4,0.0
+2026-09-27 03:03:28.855632,habermans-survival,SVC,disjunct_class_percentage_sampling,0,4,0,0.1062271062271063
+2026-09-27 03:03:30.170541,habermans-survival,SVC,disjunct_class_percentage_sampling,0,4,1,0.11482649842271286
+2026-09-27 03:03:31.534193,habermans-survival,SVC,disjunct_class_percentage_sampling,0,4,2,0.045217391304347876
+2026-09-27 03:03:32.741751,habermans-survival,SVC,disjunct_class_percentage_sampling,0,4,3,0.045217391304347876
+2026-09-27 03:03:33.947354,habermans-survival,SVC,disjunct_class_percentage_sampling,0,4,4,0.045217391304347876

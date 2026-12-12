@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:44:29.135834,mammographic-mass,SVC,random_sampling,0,0,0,0.5454346278139892
+2026-11-18 03:44:29.189051,mammographic-mass,SVC,random_sampling,0,0,1,0.5344808683258415
+2026-11-18 03:44:29.246007,mammographic-mass,SVC,random_sampling,0,0,2,0.555640828856485
+2026-11-18 03:44:29.321279,mammographic-mass,SVC,random_sampling,0,1,0,0.5541153596889177
+2026-11-18 03:44:29.408163,mammographic-mass,SVC,random_sampling,0,1,1,0.5581245985870263
+2026-11-18 03:44:29.555343,mammographic-mass,SVC,random_sampling,0,1,2,0.628107177445389
+2026-11-18 03:44:29.665270,mammographic-mass,SVC,random_sampling,0,2,0,0.5197389885807504
+2026-11-18 03:44:29.844904,mammographic-mass,SVC,random_sampling,0,2,1,0.5298215063125816
+2026-11-18 03:44:30.028057,mammographic-mass,SVC,random_sampling,0,2,2,0.5855369670804101
+2026-11-18 03:44:30.143242,mammographic-mass,SVC,random_sampling,0,3,0,0.6387096774193548
+2026-11-18 03:44:31.472784,mammographic-mass,SVC,random_sampling,0,3,1,0.6387096774193548
+2026-11-18 03:44:31.530907,mammographic-mass,SVC,random_sampling,0,3,2,0.6588412664225716
+2026-11-18 03:44:31.567150,mammographic-mass,SVC,random_sampling,0,4,0,0.5349554112077507
+2026-11-18 03:44:31.663685,mammographic-mass,SVC,random_sampling,0,4,1,0.5458745874587458
+2026-11-18 03:44:31.886087,mammographic-mass,SVC,random_sampling,0,4,2,0.5254833040421792

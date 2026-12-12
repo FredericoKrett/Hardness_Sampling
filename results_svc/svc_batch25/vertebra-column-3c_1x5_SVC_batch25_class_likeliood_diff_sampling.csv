@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:12:58.189541,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,0,0,0.05320197044334973
+2026-09-27 16:12:58.264005,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,0,1,0.15940838126540668
+2026-09-27 16:12:58.303398,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,0,2,0.4851398601398602
+2026-09-27 16:12:58.465578,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,0,3,0.6229365768896611
+2026-09-27 16:12:58.615483,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,0,4,0.7408026755852843
+2026-09-27 16:12:58.634026,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,1,0,0.3975708502024292
+2026-09-27 16:12:58.672540,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,1,1,0.6055979643765903
+2026-09-27 16:12:58.853511,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,1,2,0.6374269005847952
+2026-09-27 16:12:59.052296,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,1,3,0.6534823731728289
+2026-09-27 16:12:59.255403,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,1,4,0.6621961441743504
+2026-09-27 16:12:59.271865,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,2,0,0.25
+2026-09-27 16:12:59.463208,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,2,1,0.4180887372013652
+2026-09-27 16:12:59.551784,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,2,2,0.4882710686359687
+2026-09-27 16:12:59.710392,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,2,3,0.6209606986899563
+2026-09-27 16:12:59.891476,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,2,4,0.7605150214592274
+2026-09-27 16:12:59.911237,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,3,0,0.04851485148514845
+2026-09-27 16:13:00.000898,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,3,1,0.524701873935264
+2026-09-27 16:13:00.122758,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,3,2,0.022522522522522515
+2026-09-27 16:13:00.271512,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,3,3,0.23160340821068937
+2026-09-27 16:13:00.425567,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,3,4,0.5680327868852459
+2026-09-27 16:13:00.469087,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,4,0,0.38332058148431514
+2026-09-27 16:13:00.538539,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,4,1,0.6863406408094435
+2026-09-27 16:13:00.735833,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,4,2,0.659915611814346
+2026-09-27 16:13:01.019536,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,4,3,0.6935749588138386
+2026-09-27 16:13:01.362457,vertebra-column-3c,SVC,class_likeliood_diff_sampling,0,4,4,0.6935749588138386

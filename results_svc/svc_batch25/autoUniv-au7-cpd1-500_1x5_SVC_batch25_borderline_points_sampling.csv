@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:58:23.096449,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,0,0,0.16302311055590257
+2026-09-27 01:58:23.222810,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,0,1,0.046242774566474076
+2026-09-27 01:58:23.305809,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,0,2,0.030823006037495992
+2026-09-27 01:58:23.378619,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,0,3,0.018345671065336244
+2026-09-27 01:58:23.448429,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,0,4,-0.010430247718383301
+2026-09-27 01:58:23.455054,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,1,0,0.0018039687312086938
+2026-09-27 01:58:23.534618,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,1,1,0.06709265175718848
+2026-09-27 01:58:23.608613,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,1,2,-0.003073936256269283
+2026-09-27 01:58:23.682574,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,1,3,0.006352826193191108
+2026-09-27 01:58:23.754657,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,1,4,-0.025476686428457018
+2026-09-27 01:58:23.767460,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,2,0,0.11138923654568211
+2026-09-27 01:58:23.857047,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,2,1,-0.028481012658228
+2026-09-27 01:58:23.931561,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,2,2,0.028976572133168843
+2026-09-27 01:58:24.002491,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,2,3,0.021181001283697043
+2026-09-27 01:58:24.091940,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,2,4,-0.008064516129032251
+2026-09-27 01:58:24.097665,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,3,0,0.03194578896418199
+2026-09-27 01:58:24.175844,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,3,1,-0.02070155261644624
+2026-09-27 01:58:24.251021,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,3,2,-0.001767825574543469
+2026-09-27 01:58:24.323889,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,3,3,-0.004171172562953851
+2026-09-27 01:58:24.394377,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,3,4,0.020807833537331955
+2026-09-27 01:58:24.400299,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,4,0,-0.0017980991523247614
+2026-09-27 01:58:24.481002,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,4,1,0.08451638582990584
+2026-09-27 01:58:24.555301,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,4,2,0.010654490106544956
+2026-09-27 01:58:24.628801,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,4,3,0.012693935119887145
+2026-09-27 01:58:24.699063,autoUniv-au7-cpd1-500,SVC,borderline_points_sampling,0,4,4,0.01258162127727358

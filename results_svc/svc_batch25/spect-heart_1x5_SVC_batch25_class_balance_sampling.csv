@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:25:13.784629,spect-heart,SVC,class_balance_sampling,0,0,0,0.0
+2026-09-27 12:25:13.819695,spect-heart,SVC,class_balance_sampling,0,0,1,0.08760951188986243
+2026-09-27 12:25:13.834308,spect-heart,SVC,class_balance_sampling,0,0,2,0.23318385650224216
+2026-09-27 12:25:13.850159,spect-heart,SVC,class_balance_sampling,0,0,3,0.32400589101620036
+2026-09-27 12:25:13.871956,spect-heart,SVC,class_balance_sampling,0,0,4,0.4553314121037464
+2026-09-27 12:25:13.880518,spect-heart,SVC,class_balance_sampling,0,1,0,0.15967523680649542
+2026-09-27 12:25:13.892504,spect-heart,SVC,class_balance_sampling,0,1,1,0.17706821480406387
+2026-09-27 12:25:13.907438,spect-heart,SVC,class_balance_sampling,0,1,2,0.09174311926605505
+2026-09-27 12:25:13.922539,spect-heart,SVC,class_balance_sampling,0,1,3,0.3338171262699565
+2026-09-27 12:25:13.938677,spect-heart,SVC,class_balance_sampling,0,1,4,0.14409221902017288
+2026-09-27 12:25:13.952248,spect-heart,SVC,class_balance_sampling,0,2,0,0.0
+2026-09-27 12:25:13.968183,spect-heart,SVC,class_balance_sampling,0,2,1,0.3436532507739938
+2026-09-27 12:25:13.985674,spect-heart,SVC,class_balance_sampling,0,2,2,0.2294022617124395
+2026-09-27 12:25:14.003835,spect-heart,SVC,class_balance_sampling,0,2,3,0.2877470355731224
+2026-09-27 12:25:14.021795,spect-heart,SVC,class_balance_sampling,0,2,4,0.3150242326332795
+2026-09-27 12:25:14.029948,spect-heart,SVC,class_balance_sampling,0,3,0,-0.12620734063103667
+2026-09-27 12:25:14.044087,spect-heart,SVC,class_balance_sampling,0,3,1,0.016089108910890992
+2026-09-27 12:25:14.058070,spect-heart,SVC,class_balance_sampling,0,3,2,0.3863965267727931
+2026-09-27 12:25:14.073690,spect-heart,SVC,class_balance_sampling,0,3,3,0.3522645578720345
+2026-09-27 12:25:14.091246,spect-heart,SVC,class_balance_sampling,0,3,4,0.4209759650400583
+2026-09-27 12:25:14.117692,spect-heart,SVC,class_balance_sampling,0,4,0,0.0
+2026-09-27 12:25:14.131676,spect-heart,SVC,class_balance_sampling,0,4,1,0.3686054660126139
+2026-09-27 12:25:14.146560,spect-heart,SVC,class_balance_sampling,0,4,2,0.5274888558692422
+2026-09-27 12:25:14.163091,spect-heart,SVC,class_balance_sampling,0,4,3,0.4630969609261939
+2026-09-27 12:25:14.183825,spect-heart,SVC,class_balance_sampling,0,4,4,0.44873699851411586

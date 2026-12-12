@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:53:10.331463,pendigits,SVC,class_likelihood_sampling,0,0,0,0.4466050477218556
+2026-09-27 09:53:10.996727,pendigits,SVC,class_likelihood_sampling,0,0,1,0.25236395456097094
+2026-09-27 09:53:11.387539,pendigits,SVC,class_likelihood_sampling,0,0,2,0.4223582452811463
+2026-09-27 09:53:11.917800,pendigits,SVC,class_likelihood_sampling,0,0,3,0.4468381623884543
+2026-09-27 09:53:12.467370,pendigits,SVC,class_likelihood_sampling,0,0,4,0.5689577290993574
+2026-09-27 09:53:12.495474,pendigits,SVC,class_likelihood_sampling,0,1,0,0.664871883811716
+2026-09-27 09:53:13.165912,pendigits,SVC,class_likelihood_sampling,0,1,1,0.0900625754828499
+2026-09-27 09:53:13.239919,pendigits,SVC,class_likelihood_sampling,0,1,2,0.674724539720464
+2026-09-27 09:53:13.944025,pendigits,SVC,class_likelihood_sampling,0,1,3,0.7473766924842555
+2026-09-27 09:53:14.533618,pendigits,SVC,class_likelihood_sampling,0,1,4,0.8134733570639612
+2026-09-27 09:53:14.565614,pendigits,SVC,class_likelihood_sampling,0,2,0,0.6894812346920345
+2026-09-27 09:53:15.411618,pendigits,SVC,class_likelihood_sampling,0,2,1,0.1937822439467165
+2026-09-27 09:53:15.810998,pendigits,SVC,class_likelihood_sampling,0,2,2,0.3973078689028402
+2026-09-27 09:53:16.284509,pendigits,SVC,class_likelihood_sampling,0,2,3,0.5029692623946469
+2026-09-27 09:53:16.839394,pendigits,SVC,class_likelihood_sampling,0,2,4,0.6494374295751308
+2026-09-27 09:53:16.860951,pendigits,SVC,class_likelihood_sampling,0,3,0,0.5564209390277437
+2026-09-27 09:53:17.301814,pendigits,SVC,class_likelihood_sampling,0,3,1,0.2242505938422038
+2026-09-27 09:53:17.532082,pendigits,SVC,class_likelihood_sampling,0,3,2,0.40574211546428185
+2026-09-27 09:53:17.915548,pendigits,SVC,class_likelihood_sampling,0,3,3,0.6469994648937932
+2026-09-27 09:53:18.421513,pendigits,SVC,class_likelihood_sampling,0,3,4,0.7296732529783689
+2026-09-27 09:53:18.452502,pendigits,SVC,class_likelihood_sampling,0,4,0,0.6123954120155017
+2026-09-27 09:53:19.177020,pendigits,SVC,class_likelihood_sampling,0,4,1,0.3824486532446336
+2026-09-27 09:53:19.738445,pendigits,SVC,class_likelihood_sampling,0,4,2,0.46589131627989344
+2026-09-27 09:53:20.326371,pendigits,SVC,class_likelihood_sampling,0,4,3,0.5304240330813697
+2026-09-27 09:53:21.170462,pendigits,SVC,class_likelihood_sampling,0,4,4,0.5827825996014306

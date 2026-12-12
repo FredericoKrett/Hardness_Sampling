@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:27:17.027840,monks1,SVC,local_set_cardinality_sampling,0,0,0,-0.017857142857142794
+2026-09-27 05:27:17.423847,monks1,SVC,local_set_cardinality_sampling,0,0,1,0.1964285714285714
+2026-09-27 05:27:17.619283,monks1,SVC,local_set_cardinality_sampling,0,0,2,0.2678571428571429
+2026-09-27 05:27:17.810143,monks1,SVC,local_set_cardinality_sampling,0,0,3,0.5178571428571428
+2026-09-27 05:27:18.050812,monks1,SVC,local_set_cardinality_sampling,0,0,4,0.5714285714285714
+2026-09-27 05:27:18.061506,monks1,SVC,local_set_cardinality_sampling,0,1,0,0.05531914893617018
+2026-09-27 05:27:18.236041,monks1,SVC,local_set_cardinality_sampling,0,1,1,0.1662312214239059
+2026-09-27 05:27:18.409428,monks1,SVC,local_set_cardinality_sampling,0,1,2,0.3342519046847138
+2026-09-27 05:27:18.574091,monks1,SVC,local_set_cardinality_sampling,0,1,3,0.46064139941690974
+2026-09-27 05:27:18.758032,monks1,SVC,local_set_cardinality_sampling,0,1,4,0.3007591665320626
+2026-09-27 05:27:18.765594,monks1,SVC,local_set_cardinality_sampling,0,2,0,0.017699115044247815
+2026-09-27 05:27:18.940288,monks1,SVC,local_set_cardinality_sampling,0,2,1,0.31548198636806235
+2026-09-27 05:27:19.104786,monks1,SVC,local_set_cardinality_sampling,0,2,2,0.5141838223374939
+2026-09-27 05:27:19.261204,monks1,SVC,local_set_cardinality_sampling,0,2,3,0.6761750405186386
+2026-09-27 05:27:19.411329,monks1,SVC,local_set_cardinality_sampling,0,2,4,0.694115739990274
+2026-09-27 05:27:19.419166,monks1,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-09-27 05:27:19.628023,monks1,SVC,local_set_cardinality_sampling,0,3,1,0.1328125
+2026-09-27 05:27:19.804132,monks1,SVC,local_set_cardinality_sampling,0,3,2,0.15623483745754496
+2026-09-27 05:27:19.961019,monks1,SVC,local_set_cardinality_sampling,0,3,3,0.3348987854251012
+2026-09-27 05:27:20.109835,monks1,SVC,local_set_cardinality_sampling,0,3,4,0.3708502024291498
+2026-09-27 05:27:20.118977,monks1,SVC,local_set_cardinality_sampling,0,4,0,-0.016683022571148287
+2026-09-27 05:27:20.299507,monks1,SVC,local_set_cardinality_sampling,0,4,1,0.12118274357731462
+2026-09-27 05:27:20.479758,monks1,SVC,local_set_cardinality_sampling,0,4,2,0.23003710275850942
+2026-09-27 05:27:20.664256,monks1,SVC,local_set_cardinality_sampling,0,4,3,0.336188782931954
+2026-09-27 05:27:20.821772,monks1,SVC,local_set_cardinality_sampling,0,4,4,0.4618616677440207

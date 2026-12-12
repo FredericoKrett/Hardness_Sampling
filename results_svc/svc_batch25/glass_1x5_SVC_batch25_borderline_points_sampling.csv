@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:01:59.293493,glass,SVC,borderline_points_sampling,0,0,0,0.13072776280323462
+2026-09-27 03:01:59.326672,glass,SVC,borderline_points_sampling,0,0,1,0.0795107033639143
+2026-09-27 03:01:59.353556,glass,SVC,borderline_points_sampling,0,0,2,0.2917647058823529
+2026-09-27 03:01:59.378545,glass,SVC,borderline_points_sampling,0,0,3,0.3302180685358256
+2026-09-27 03:01:59.403589,glass,SVC,borderline_points_sampling,0,0,4,0.6030769230769231
+2026-09-27 03:01:59.409561,glass,SVC,borderline_points_sampling,0,1,0,0.3435114503816795
+2026-09-27 03:01:59.434918,glass,SVC,borderline_points_sampling,0,1,1,0.06311044327573267
+2026-09-27 03:01:59.460158,glass,SVC,borderline_points_sampling,0,1,2,0.34099616858237536
+2026-09-27 03:01:59.484693,glass,SVC,borderline_points_sampling,0,1,3,0.38012139605462825
+2026-09-27 03:01:59.511958,glass,SVC,borderline_points_sampling,0,1,4,0.3772865853658537
+2026-09-27 03:01:59.523422,glass,SVC,borderline_points_sampling,0,2,0,0.2548138639281129
+2026-09-27 03:01:59.548343,glass,SVC,borderline_points_sampling,0,2,1,0.0895765472312704
+2026-09-27 03:01:59.573310,glass,SVC,borderline_points_sampling,0,2,2,0.29727626459143963
+2026-09-27 03:01:59.598503,glass,SVC,borderline_points_sampling,0,2,3,0.5007739938080495
+2026-09-27 03:01:59.624396,glass,SVC,borderline_points_sampling,0,2,4,0.6715049656226126
+2026-09-27 03:01:59.630010,glass,SVC,borderline_points_sampling,0,3,0,0.3959866220735786
+2026-09-27 03:01:59.655586,glass,SVC,borderline_points_sampling,0,3,1,0.265527950310559
+2026-09-27 03:01:59.680758,glass,SVC,borderline_points_sampling,0,3,2,0.3043143297380586
+2026-09-27 03:01:59.706348,glass,SVC,borderline_points_sampling,0,3,3,0.5011600928074247
+2026-09-27 03:01:59.732275,glass,SVC,borderline_points_sampling,0,3,4,0.40369799691833597
+2026-09-27 03:01:59.738746,glass,SVC,borderline_points_sampling,0,4,0,0.24096385542168675
+2026-09-27 03:01:59.764126,glass,SVC,borderline_points_sampling,0,4,1,0.26006711409395966
+2026-09-27 03:01:59.791802,glass,SVC,borderline_points_sampling,0,4,2,0.3029045643153526
+2026-09-27 03:01:59.818912,glass,SVC,borderline_points_sampling,0,4,3,0.3808353808353808
+2026-09-27 03:01:59.844718,glass,SVC,borderline_points_sampling,0,4,4,0.6590909090909091

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:16.431510,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.7964172813487882
+2026-11-18 04:07:17.308641,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.7943368107302533
+2026-11-18 04:07:17.927811,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.7382507903055848
+2026-11-18 04:07:18.019741,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.6723505288150227
+2026-11-18 04:07:18.680201,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.7071928707829408
+2026-11-18 04:07:19.284224,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.6498202579826602
+2026-11-18 04:07:19.386083,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.7011046133853152
+2026-11-18 04:07:20.070017,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.7391304347826086
+2026-11-18 04:07:20.834353,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.7071928707829408
+2026-11-18 04:07:20.935685,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.5759694850603942
+2026-11-18 04:07:21.690154,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.5850515463917526
+2026-11-18 04:07:22.476122,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.6135286514433433
+2026-11-18 04:07:22.545637,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.7097181320992849
+2026-11-18 04:07:23.196024,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.7213602550478215
+2026-11-18 04:07:23.975208,statlog-australian-credit,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.7221869040050859

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:46:03.258540,abalone-3class,SVC,minority_value_sampling,0,0,0,0.24012266499035861
+2026-09-27 01:46:03.290645,abalone-3class,SVC,minority_value_sampling,0,0,1,0.11642390673984482
+2026-09-27 01:46:03.328622,abalone-3class,SVC,minority_value_sampling,0,0,2,0.22103700955384475
+2026-09-27 01:46:03.360403,abalone-3class,SVC,minority_value_sampling,0,0,3,0.260423792512267
+2026-09-27 01:46:03.393584,abalone-3class,SVC,minority_value_sampling,0,0,4,0.1646782527007985
+2026-09-27 01:46:03.402039,abalone-3class,SVC,minority_value_sampling,0,1,0,0.0
+2026-09-27 01:46:03.426207,abalone-3class,SVC,minority_value_sampling,0,1,1,0.3674712638694375
+2026-09-27 01:46:03.458470,abalone-3class,SVC,minority_value_sampling,0,1,2,0.29864259248875313
+2026-09-27 01:46:03.495910,abalone-3class,SVC,minority_value_sampling,0,1,3,0.34104994925173293
+2026-09-27 01:46:03.538665,abalone-3class,SVC,minority_value_sampling,0,1,4,0.36169540870069283
+2026-09-27 01:46:03.545915,abalone-3class,SVC,minority_value_sampling,0,2,0,0.22059572545568074
+2026-09-27 01:46:03.570018,abalone-3class,SVC,minority_value_sampling,0,2,1,0.0924780029081802
+2026-09-27 01:46:03.599374,abalone-3class,SVC,minority_value_sampling,0,2,2,0.31302456695323855
+2026-09-27 01:46:03.637590,abalone-3class,SVC,minority_value_sampling,0,2,3,0.3886466144549253
+2026-09-27 01:46:03.678006,abalone-3class,SVC,minority_value_sampling,0,2,4,0.3903856776442277
+2026-09-27 01:46:03.685574,abalone-3class,SVC,minority_value_sampling,0,3,0,0.2178404391438964
+2026-09-27 01:46:03.708540,abalone-3class,SVC,minority_value_sampling,0,3,1,0.08693769284902297
+2026-09-27 01:46:03.741272,abalone-3class,SVC,minority_value_sampling,0,3,2,0.2156244571266801
+2026-09-27 01:46:03.781098,abalone-3class,SVC,minority_value_sampling,0,3,3,0.28774677163997453
+2026-09-27 01:46:03.826970,abalone-3class,SVC,minority_value_sampling,0,3,4,0.3263086555218486
+2026-09-27 01:46:03.834476,abalone-3class,SVC,minority_value_sampling,0,4,0,0.12068316263754553
+2026-09-27 01:46:03.857975,abalone-3class,SVC,minority_value_sampling,0,4,1,0.3089770856351781
+2026-09-27 01:46:03.892899,abalone-3class,SVC,minority_value_sampling,0,4,2,0.40864788768887306
+2026-09-27 01:46:03.931220,abalone-3class,SVC,minority_value_sampling,0,4,3,0.31069458487450885
+2026-09-27 01:46:03.974323,abalone-3class,SVC,minority_value_sampling,0,4,4,0.3863539665553565

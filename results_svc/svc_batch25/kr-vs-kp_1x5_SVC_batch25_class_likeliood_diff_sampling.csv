@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:15:59.180508,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-09-27 03:15:59.257749,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,0,1,0.44449832224528185
+2026-09-27 03:15:59.353453,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,0,2,0.47962973654330965
+2026-09-27 03:15:59.487889,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,0,3,0.669743350079838
+2026-09-27 03:15:59.590892,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,0,4,0.699259897403767
+2026-09-27 03:15:59.609918,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,1,0,0.013701791181010226
+2026-09-27 03:15:59.683600,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,1,1,0.33504201032914516
+2026-09-27 03:15:59.799467,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,1,2,0.43905991261496713
+2026-09-27 03:15:59.909117,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,1,3,0.5570015152865674
+2026-09-27 03:16:00.045781,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,1,4,0.5700290922044766
+2026-09-27 03:16:00.067734,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,2,0,0.0362286608279524
+2026-09-27 03:16:00.191061,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,2,1,0.3084863929463747
+2026-09-27 03:16:00.299624,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,2,2,0.5978602894902454
+2026-09-27 03:16:00.407729,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,2,3,0.48575156080517046
+2026-09-27 03:16:00.524194,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,2,4,0.6699786035759081
+2026-09-27 03:16:00.543793,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,3,0,0.0
+2026-09-27 03:16:00.565490,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,3,1,0.030806124331304363
+2026-09-27 03:16:00.644888,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,3,2,0.2976436046073929
+2026-09-27 03:16:00.749986,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,3,3,0.5156572787396894
+2026-09-27 03:16:00.876726,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,3,4,0.6539177359159437
+2026-09-27 03:16:00.899446,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,4,0,0.0
+2026-09-27 03:16:00.921278,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,4,1,0.31922207146087744
+2026-09-27 03:16:01.037349,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,4,2,0.5240363411837347
+2026-09-27 03:16:01.167058,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,4,3,0.6340845562543675
+2026-09-27 03:16:01.326145,kr-vs-kp,SVC,class_likeliood_diff_sampling,0,4,4,0.7245149911816579

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:48.876437,flare,SVC,disjunct_size_sampling,0,0,0,0.5527025894578061
+2026-11-18 03:42:49.224493,flare,SVC,disjunct_size_sampling,0,0,1,0.5862334230814255
+2026-11-18 03:42:49.591867,flare,SVC,disjunct_size_sampling,0,0,2,0.6123840881601936
+2026-11-18 03:42:49.944485,flare,SVC,disjunct_size_sampling,0,1,0,0.6138565810392436
+2026-11-18 03:42:50.474339,flare,SVC,disjunct_size_sampling,0,1,1,0.6562050870684182
+2026-11-18 03:42:50.931005,flare,SVC,disjunct_size_sampling,0,1,2,0.6337713447171825
+2026-11-18 03:42:51.079655,flare,SVC,disjunct_size_sampling,0,2,0,0.5909372126076415
+2026-11-18 03:42:51.346643,flare,SVC,disjunct_size_sampling,0,2,1,0.6180550901414115
+2026-11-18 03:42:51.811324,flare,SVC,disjunct_size_sampling,0,2,2,0.6375125376128385
+2026-11-18 03:42:51.952671,flare,SVC,disjunct_size_sampling,0,3,0,0.5616451998406586
+2026-11-18 03:42:52.040599,flare,SVC,disjunct_size_sampling,0,3,1,0.5788930503537244
+2026-11-18 03:42:52.382308,flare,SVC,disjunct_size_sampling,0,3,2,0.6097137031404075
+2026-11-18 03:42:52.631865,flare,SVC,disjunct_size_sampling,0,4,0,0.6308037521932786
+2026-11-18 03:42:52.930905,flare,SVC,disjunct_size_sampling,0,4,1,0.6745552198724405
+2026-11-18 03:42:53.288042,flare,SVC,disjunct_size_sampling,0,4,2,0.6562699131368012

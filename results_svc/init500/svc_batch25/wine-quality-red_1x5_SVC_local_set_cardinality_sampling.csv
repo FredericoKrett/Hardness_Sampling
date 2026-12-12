@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:22:42.243841,wine-quality-red,SVC,local_set_cardinality_sampling,0,0,0,0.35669456066945615
+2026-11-19 14:22:46.344598,wine-quality-red,SVC,local_set_cardinality_sampling,0,0,1,0.3561684169202082
+2026-11-19 14:22:52.778575,wine-quality-red,SVC,local_set_cardinality_sampling,0,0,2,0.38924324236146224
+2026-11-19 14:22:53.820110,wine-quality-red,SVC,local_set_cardinality_sampling,0,1,0,0.32308487275545794
+2026-11-19 14:22:58.552504,wine-quality-red,SVC,local_set_cardinality_sampling,0,1,1,0.3222092872849567
+2026-11-19 14:23:03.237817,wine-quality-red,SVC,local_set_cardinality_sampling,0,1,2,0.317797161827887
+2026-11-19 14:23:04.244731,wine-quality-red,SVC,local_set_cardinality_sampling,0,2,0,0.4183329005453128
+2026-11-19 14:23:09.901584,wine-quality-red,SVC,local_set_cardinality_sampling,0,2,1,0.39149655441425046
+2026-11-19 14:23:12.296459,wine-quality-red,SVC,local_set_cardinality_sampling,0,2,2,0.3788656402158179
+2026-11-19 14:23:12.775071,wine-quality-red,SVC,local_set_cardinality_sampling,0,3,0,0.3033956165377575
+2026-11-19 14:23:16.427521,wine-quality-red,SVC,local_set_cardinality_sampling,0,3,1,0.3148654435258077
+2026-11-19 14:23:22.684502,wine-quality-red,SVC,local_set_cardinality_sampling,0,3,2,0.34166131766487273
+2026-11-19 14:23:23.380883,wine-quality-red,SVC,local_set_cardinality_sampling,0,4,0,0.28279569892473133
+2026-11-19 14:23:27.942911,wine-quality-red,SVC,local_set_cardinality_sampling,0,4,1,0.26251844564682747
+2026-11-19 14:23:32.484241,wine-quality-red,SVC,local_set_cardinality_sampling,0,4,2,0.28075112734933005

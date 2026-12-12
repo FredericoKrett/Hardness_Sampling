@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.552877,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,0,0,0.6651480637813212
+2026-11-20 04:00:02.201986,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,0,1,0.6636155606407323
+2026-11-20 04:00:03.584588,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,0,2,0.8090909090909091
+2026-11-20 04:00:05.306179,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,1,0,0.6620689655172414
+2026-11-20 04:00:07.244904,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,1,1,0.6146788990825689
+2026-11-20 04:00:08.972969,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,1,2,0.6164383561643836
+2026-11-20 04:00:10.730068,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,2,0,0.5655172413793104
+2026-11-20 04:00:12.225797,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,2,1,0.6651480637813212
+2026-11-20 04:00:13.763137,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,2,2,0.7629796839729119
+2026-11-20 04:00:14.256106,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,3,0,0.7014563106796117
+2026-11-20 04:00:15.195592,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,3,1,0.8009708737864077
+2026-11-20 04:00:16.661660,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,3,2,0.8512696493349456
+2026-11-20 04:00:17.432650,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,4,0,0.513064133016627
+2026-11-20 04:00:19.757096,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,4,1,0.5601907032181168
+2026-11-20 04:00:20.329286,connectionist-mines-vs-rocks,SVC,hier_kdn_sampling,0,4,2,0.5601907032181168

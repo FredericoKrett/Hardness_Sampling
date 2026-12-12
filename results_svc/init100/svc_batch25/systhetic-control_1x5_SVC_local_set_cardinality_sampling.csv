@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:09:53.471174,systhetic-control,SVC,local_set_cardinality_sampling,0,0,0,0.97
+2026-11-18 04:09:56.302973,systhetic-control,SVC,local_set_cardinality_sampling,0,0,1,0.96
+2026-11-18 04:09:58.939089,systhetic-control,SVC,local_set_cardinality_sampling,0,0,2,1.0
+2026-11-18 04:09:59.178327,systhetic-control,SVC,local_set_cardinality_sampling,0,1,0,0.99
+2026-11-18 04:10:01.810557,systhetic-control,SVC,local_set_cardinality_sampling,0,1,1,0.98
+2026-11-18 04:10:03.825325,systhetic-control,SVC,local_set_cardinality_sampling,0,1,2,0.99
+2026-11-18 04:10:04.026257,systhetic-control,SVC,local_set_cardinality_sampling,0,2,0,0.9299999999999999
+2026-11-18 04:10:07.021181,systhetic-control,SVC,local_set_cardinality_sampling,0,2,1,0.96
+2026-11-18 04:10:09.512664,systhetic-control,SVC,local_set_cardinality_sampling,0,2,2,0.96
+2026-11-18 04:10:09.752442,systhetic-control,SVC,local_set_cardinality_sampling,0,3,0,0.98
+2026-11-18 04:10:12.123766,systhetic-control,SVC,local_set_cardinality_sampling,0,3,1,1.0
+2026-11-18 04:10:14.620739,systhetic-control,SVC,local_set_cardinality_sampling,0,3,2,0.99
+2026-11-18 04:10:14.715643,systhetic-control,SVC,local_set_cardinality_sampling,0,4,0,0.89
+2026-11-18 04:10:17.503240,systhetic-control,SVC,local_set_cardinality_sampling,0,4,1,0.94
+2026-11-18 04:10:19.696907,systhetic-control,SVC,local_set_cardinality_sampling,0,4,2,0.95

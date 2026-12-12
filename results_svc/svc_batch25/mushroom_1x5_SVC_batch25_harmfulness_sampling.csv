@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 06:08:14.495896,mushroom,SVC,harmfulness_sampling,0,0,0,0.24451843940441043
+2026-09-27 06:09:05.070028,mushroom,SVC,harmfulness_sampling,0,0,1,0.7702295449838005
+2026-09-27 06:09:56.736900,mushroom,SVC,harmfulness_sampling,0,0,2,0.772852091670365
+2026-09-27 06:10:46.697939,mushroom,SVC,harmfulness_sampling,0,0,3,0.7989970084341085
+2026-09-27 06:11:40.043330,mushroom,SVC,harmfulness_sampling,0,0,4,0.8887094712235033
+2026-09-27 06:11:40.059864,mushroom,SVC,harmfulness_sampling,0,1,0,0.04471177181578534
+2026-09-27 06:12:33.104120,mushroom,SVC,harmfulness_sampling,0,1,1,0.5948304521276595
+2026-09-27 06:13:26.000029,mushroom,SVC,harmfulness_sampling,0,1,2,0.6824118669258378
+2026-09-27 06:14:14.301375,mushroom,SVC,harmfulness_sampling,0,1,3,0.8241660938888288
+2026-09-27 06:15:08.557908,mushroom,SVC,harmfulness_sampling,0,1,4,0.8764731996253907
+2026-09-27 06:15:08.587626,mushroom,SVC,harmfulness_sampling,0,2,0,0.14499829514056262
+2026-09-27 06:16:00.020017,mushroom,SVC,harmfulness_sampling,0,2,1,0.6835162669774668
+2026-09-27 06:16:53.002179,mushroom,SVC,harmfulness_sampling,0,2,2,0.8715321276104063
+2026-09-27 06:17:42.185625,mushroom,SVC,harmfulness_sampling,0,2,3,0.7119902189324938
+2026-09-27 06:18:36.645843,mushroom,SVC,harmfulness_sampling,0,2,4,0.9519086663049541
+2026-09-27 06:18:36.662569,mushroom,SVC,harmfulness_sampling,0,3,0,0.08755373753402984
+2026-09-27 06:19:29.256908,mushroom,SVC,harmfulness_sampling,0,3,1,0.7550593022375012
+2026-09-27 06:20:25.945312,mushroom,SVC,harmfulness_sampling,0,3,2,0.7577428630187361
+2026-09-27 06:21:15.839812,mushroom,SVC,harmfulness_sampling,0,3,3,0.7751153955254749
+2026-09-27 06:22:08.269994,mushroom,SVC,harmfulness_sampling,0,3,4,0.8376775633982064
+2026-09-27 06:22:08.285788,mushroom,SVC,harmfulness_sampling,0,4,0,0.014913957934990396
+2026-09-27 06:23:02.563948,mushroom,SVC,harmfulness_sampling,0,4,1,0.7046728971962617
+2026-09-27 06:23:57.597503,mushroom,SVC,harmfulness_sampling,0,4,2,0.4226804123711341
+2026-09-27 06:24:54.051027,mushroom,SVC,harmfulness_sampling,0,4,3,0.8269483650390111
+2026-09-27 06:25:45.709266,mushroom,SVC,harmfulness_sampling,0,4,4,0.8475521405049397

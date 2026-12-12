@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:43:42.023883,qsar-biodegradation,SVC,f2_sampling,0,0,0,0.0
+2026-09-27 10:43:42.079188,qsar-biodegradation,SVC,f2_sampling,0,0,1,0.14832218808361952
+2026-09-27 10:43:42.124028,qsar-biodegradation,SVC,f2_sampling,0,0,2,0.24642857142857144
+2026-09-27 10:43:42.170522,qsar-biodegradation,SVC,f2_sampling,0,0,3,0.45691584601611457
+2026-09-27 10:43:42.221036,qsar-biodegradation,SVC,f2_sampling,0,0,4,0.5053159587808734
+2026-09-27 10:43:42.228374,qsar-biodegradation,SVC,f2_sampling,0,1,0,0.350176799361241
+2026-09-27 10:43:42.282430,qsar-biodegradation,SVC,f2_sampling,0,1,1,0.1431601915267593
+2026-09-27 10:43:42.327580,qsar-biodegradation,SVC,f2_sampling,0,1,2,0.3261092734116573
+2026-09-27 10:43:42.375541,qsar-biodegradation,SVC,f2_sampling,0,1,3,0.4698775859304004
+2026-09-27 10:43:42.424697,qsar-biodegradation,SVC,f2_sampling,0,1,4,0.4605879846612697
+2026-09-27 10:43:42.434807,qsar-biodegradation,SVC,f2_sampling,0,2,0,0.0
+2026-09-27 10:43:42.477589,qsar-biodegradation,SVC,f2_sampling,0,2,1,0.24218843529270917
+2026-09-27 10:43:42.522601,qsar-biodegradation,SVC,f2_sampling,0,2,2,0.3838534211279703
+2026-09-27 10:43:42.572155,qsar-biodegradation,SVC,f2_sampling,0,2,3,0.4866747760698883
+2026-09-27 10:43:42.623311,qsar-biodegradation,SVC,f2_sampling,0,2,4,0.5341159997845872
+2026-09-27 10:43:42.632654,qsar-biodegradation,SVC,f2_sampling,0,3,0,0.0
+2026-09-27 10:43:42.667300,qsar-biodegradation,SVC,f2_sampling,0,3,1,0.0
+2026-09-27 10:43:42.676866,qsar-biodegradation,SVC,f2_sampling,0,3,2,0.0
+2026-09-27 10:43:42.686021,qsar-biodegradation,SVC,f2_sampling,0,3,3,0.0
+2026-09-27 10:43:42.695526,qsar-biodegradation,SVC,f2_sampling,0,3,4,0.0
+2026-09-27 10:43:42.701635,qsar-biodegradation,SVC,f2_sampling,0,4,0,0.13213769592766889
+2026-09-27 10:43:42.741671,qsar-biodegradation,SVC,f2_sampling,0,4,1,0.2140365399396914
+2026-09-27 10:43:42.788956,qsar-biodegradation,SVC,f2_sampling,0,4,2,0.35525124490719784
+2026-09-27 10:43:42.835856,qsar-biodegradation,SVC,f2_sampling,0,4,3,0.42048575582960845
+2026-09-27 10:43:42.885590,qsar-biodegradation,SVC,f2_sampling,0,4,4,0.53485198404367

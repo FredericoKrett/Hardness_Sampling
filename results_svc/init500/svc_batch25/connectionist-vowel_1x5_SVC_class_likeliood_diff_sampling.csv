@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:16.748001,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,0,0,0.8611111111111112
+2026-11-19 13:35:20.200587,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,0,1,0.8777777777777778
+2026-11-19 13:35:20.834324,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,0,2,0.8944444444444445
+2026-11-19 13:35:21.453953,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,1,0,0.8722222222222222
+2026-11-19 13:35:22.652512,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,1,1,0.8833333333333333
+2026-11-19 13:35:23.867389,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,1,2,0.9166666666666666
+2026-11-19 13:35:24.745569,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,2,0,0.8666666666666667
+2026-11-19 13:35:25.714181,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,2,1,0.9
+2026-11-19 13:35:26.793146,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,2,2,0.9444444444444444
+2026-11-19 13:35:27.801158,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,3,0,0.861111111111111
+2026-11-19 13:35:28.842254,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,3,1,0.85
+2026-11-19 13:35:30.132787,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,3,2,0.8666666666666667
+2026-11-19 13:35:31.030245,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,4,0,0.8277777777777777
+2026-11-19 13:35:32.548361,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,4,1,0.8277777777777777
+2026-11-19 13:35:34.256037,connectionist-vowel,SVC,class_likeliood_diff_sampling,0,4,2,0.8388888888888889

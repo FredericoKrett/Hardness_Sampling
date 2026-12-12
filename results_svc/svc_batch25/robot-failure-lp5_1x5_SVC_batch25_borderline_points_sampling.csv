@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:35:14.802693,robot-failure-lp5,SVC,borderline_points_sampling,0,0,0,0.18012422360248437
+2026-09-27 11:35:14.971381,robot-failure-lp5,SVC,borderline_points_sampling,0,0,1,0.1992337164750958
+2026-09-27 11:35:15.135590,robot-failure-lp5,SVC,borderline_points_sampling,0,0,2,0.18618988902589395
+2026-09-27 11:35:15.285901,robot-failure-lp5,SVC,borderline_points_sampling,0,0,3,0.18518518518518523
+2026-09-27 11:35:15.426478,robot-failure-lp5,SVC,borderline_points_sampling,0,0,4,0.2702702702702702
+2026-09-27 11:35:15.436662,robot-failure-lp5,SVC,borderline_points_sampling,0,1,0,0.2240099009900991
+2026-09-27 11:35:15.602104,robot-failure-lp5,SVC,borderline_points_sampling,0,1,1,0.22626025791324744
+2026-09-27 11:35:15.746900,robot-failure-lp5,SVC,borderline_points_sampling,0,1,2,0.2053231939163498
+2026-09-27 11:35:15.877315,robot-failure-lp5,SVC,borderline_points_sampling,0,1,3,0.2053231939163498
+2026-09-27 11:35:16.011669,robot-failure-lp5,SVC,borderline_points_sampling,0,1,4,0.2278325123152709
+2026-09-27 11:35:16.018455,robot-failure-lp5,SVC,borderline_points_sampling,0,2,0,0.12740384615384615
+2026-09-27 11:35:16.144457,robot-failure-lp5,SVC,borderline_points_sampling,0,2,1,0.1428571428571429
+2026-09-27 11:35:16.278634,robot-failure-lp5,SVC,borderline_points_sampling,0,2,2,0.1189320388349514
+2026-09-27 11:35:16.443181,robot-failure-lp5,SVC,borderline_points_sampling,0,2,3,0.19117647058823528
+2026-09-27 11:35:16.606195,robot-failure-lp5,SVC,borderline_points_sampling,0,2,4,0.3158536585365853
+2026-09-27 11:35:16.615458,robot-failure-lp5,SVC,borderline_points_sampling,0,3,0,0.1901840490797545
+2026-09-27 11:35:16.772923,robot-failure-lp5,SVC,borderline_points_sampling,0,3,1,0.141263940520446
+2026-09-27 11:35:16.903851,robot-failure-lp5,SVC,borderline_points_sampling,0,3,2,0.1135531135531136
+2026-09-27 11:35:17.058268,robot-failure-lp5,SVC,borderline_points_sampling,0,3,3,0.15073529411764708
+2026-09-27 11:35:17.197135,robot-failure-lp5,SVC,borderline_points_sampling,0,3,4,0.23629719853836784
+2026-09-27 11:35:17.207820,robot-failure-lp5,SVC,borderline_points_sampling,0,4,0,0.22349936143039595
+2026-09-27 11:35:17.363766,robot-failure-lp5,SVC,borderline_points_sampling,0,4,1,0.03143189755529685
+2026-09-27 11:35:17.516556,robot-failure-lp5,SVC,borderline_points_sampling,0,4,2,0.1310507674144038
+2026-09-27 11:35:17.672722,robot-failure-lp5,SVC,borderline_points_sampling,0,4,3,0.09278350515463918
+2026-09-27 11:35:17.826359,robot-failure-lp5,SVC,borderline_points_sampling,0,4,4,0.13624678663239076

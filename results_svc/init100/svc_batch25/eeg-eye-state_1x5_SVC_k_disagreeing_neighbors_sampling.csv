@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:02.440879,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.17450404114621598
+2026-11-20 04:05:15.264708,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-11-20 04:08:07.999656,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.0010863292256508839
+2026-11-20 04:08:08.167933,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.1585602676425536
+2026-11-20 04:11:05.622279,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.19073213805812572
+2026-11-20 04:13:27.458892,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.2203607255560972
+2026-11-20 04:13:27.626257,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.1388043652552844
+2026-11-20 04:15:28.619177,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.10687837328982064
+2026-11-20 04:17:26.855943,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.1496590040160105
+2026-11-20 04:17:26.971637,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.013944106136857481
+2026-11-20 04:19:25.956760,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.097062485207556
+2026-11-20 04:21:31.529547,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.09435644138920418
+2026-11-20 04:21:31.610626,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.11271449332486838
+2026-11-20 04:23:25.849509,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.10250322986824756
+2026-11-20 04:25:11.119825,eeg-eye-state,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.0

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:02:30.956440,texture,SVC,harmfulness_sampling,0,0,0,0.954
+2026-11-19 14:03:22.187600,texture,SVC,harmfulness_sampling,0,0,1,0.958
+2026-11-19 14:04:40.574921,texture,SVC,harmfulness_sampling,0,0,2,0.961
+2026-11-19 14:04:41.883789,texture,SVC,harmfulness_sampling,0,1,0,0.946
+2026-11-19 14:05:46.007783,texture,SVC,harmfulness_sampling,0,1,1,0.951
+2026-11-19 14:06:59.472810,texture,SVC,harmfulness_sampling,0,1,2,0.952
+2026-11-19 14:07:00.086537,texture,SVC,harmfulness_sampling,0,2,0,0.9410000000000001
+2026-11-19 14:08:08.615305,texture,SVC,harmfulness_sampling,0,2,1,0.938
+2026-11-19 14:09:19.038237,texture,SVC,harmfulness_sampling,0,2,2,0.9410000000000001
+2026-11-19 14:09:19.764742,texture,SVC,harmfulness_sampling,0,3,0,0.959
+2026-11-19 14:10:26.109787,texture,SVC,harmfulness_sampling,0,3,1,0.956
+2026-11-19 14:11:34.422877,texture,SVC,harmfulness_sampling,0,3,2,0.96
+2026-11-19 14:11:35.152385,texture,SVC,harmfulness_sampling,0,4,0,0.956
+2026-11-19 14:12:44.653803,texture,SVC,harmfulness_sampling,0,4,1,0.954
+2026-11-19 14:14:05.016926,texture,SVC,harmfulness_sampling,0,4,2,0.954

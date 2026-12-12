@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:49:14.179265,wine,SVC,minority_value_sampling,0,0,0,0.5285714285714287
+2026-09-27 22:49:14.198019,wine,SVC,minority_value_sampling,0,0,1,0.5973154362416108
+2026-09-27 22:49:14.209472,wine,SVC,minority_value_sampling,0,0,2,0.8752886836027713
+2026-09-27 22:49:14.220693,wine,SVC,minority_value_sampling,0,0,3,0.916083916083916
+2026-09-27 22:49:14.231543,wine,SVC,minority_value_sampling,0,0,4,0.916083916083916
+2026-09-27 22:49:14.237580,wine,SVC,minority_value_sampling,0,1,0,0.704225352112676
+2026-09-27 22:49:14.246901,wine,SVC,minority_value_sampling,0,1,1,0.8348623853211009
+2026-09-27 22:49:14.256360,wine,SVC,minority_value_sampling,0,1,2,0.9154929577464789
+2026-09-27 22:49:14.266079,wine,SVC,minority_value_sampling,0,1,3,1.0
+2026-09-27 22:49:14.277626,wine,SVC,minority_value_sampling,0,1,4,1.0
+2026-09-27 22:49:14.284037,wine,SVC,minority_value_sampling,0,2,0,0.6651162790697673
+2026-09-27 22:49:14.292887,wine,SVC,minority_value_sampling,0,2,1,0.6133651551312649
+2026-09-27 22:49:14.302362,wine,SVC,minority_value_sampling,0,2,2,0.9578454332552693
+2026-09-27 22:49:14.312444,wine,SVC,minority_value_sampling,0,2,3,1.0
+2026-09-27 22:49:14.322950,wine,SVC,minority_value_sampling,0,2,4,1.0
+2026-09-27 22:49:14.328445,wine,SVC,minority_value_sampling,0,3,0,0.15999999999999992
+2026-09-27 22:49:14.337044,wine,SVC,minority_value_sampling,0,3,1,0.8271604938271605
+2026-09-27 22:49:14.346355,wine,SVC,minority_value_sampling,0,3,2,0.9136868064118372
+2026-09-27 22:49:14.356965,wine,SVC,minority_value_sampling,0,3,3,0.956575682382134
+2026-09-27 22:49:14.367172,wine,SVC,minority_value_sampling,0,3,4,1.0
+2026-09-27 22:49:14.373355,wine,SVC,minority_value_sampling,0,4,0,0.5777479892761395
+2026-09-27 22:49:14.400381,wine,SVC,minority_value_sampling,0,4,1,0.39236111111111116
+2026-09-27 22:49:14.412802,wine,SVC,minority_value_sampling,0,4,2,0.9564676616915423
+2026-09-27 22:49:14.426868,wine,SVC,minority_value_sampling,0,4,3,1.0
+2026-09-27 22:49:14.437142,wine,SVC,minority_value_sampling,0,4,4,1.0

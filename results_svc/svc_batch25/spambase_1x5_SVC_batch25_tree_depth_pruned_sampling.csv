@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:20:51.195067,spambase,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-09-27 12:20:53.386892,spambase,SVC,tree_depth_pruned_sampling,0,0,1,0.48174456251376185
+2026-09-27 12:21:29.038864,spambase,SVC,tree_depth_pruned_sampling,0,0,2,0.5629925979202254
+2026-09-27 12:22:42.645899,spambase,SVC,tree_depth_pruned_sampling,0,0,3,0.5275635990574356
+2026-09-27 12:23:14.989062,spambase,SVC,tree_depth_pruned_sampling,0,0,4,0.6969490591593269
+2026-09-27 12:23:15.000518,spambase,SVC,tree_depth_pruned_sampling,0,1,0,0.0033337922035948653
+2026-09-27 12:23:20.025075,spambase,SVC,tree_depth_pruned_sampling,0,1,1,0.5936117961958951
+2026-09-27 12:23:54.249211,spambase,SVC,tree_depth_pruned_sampling,0,1,2,0.24974247453359266
+2026-09-27 12:24:20.278812,spambase,SVC,tree_depth_pruned_sampling,0,1,3,0.5478714833553544
+2026-09-27 12:25:00.435078,spambase,SVC,tree_depth_pruned_sampling,0,1,4,0.5043562018056061
+2026-09-27 12:25:00.450586,spambase,SVC,tree_depth_pruned_sampling,0,2,0,0.03428014083166819
+2026-09-27 12:25:20.154268,spambase,SVC,tree_depth_pruned_sampling,0,2,1,0.2859828343699312
+2026-09-27 12:26:59.097733,spambase,SVC,tree_depth_pruned_sampling,0,2,2,0.5546122293236668
+2026-09-27 12:28:02.293173,spambase,SVC,tree_depth_pruned_sampling,0,2,3,0.6152077565037031
+2026-09-27 12:29:07.680533,spambase,SVC,tree_depth_pruned_sampling,0,2,4,0.644826299643479
+2026-09-27 12:29:07.694500,spambase,SVC,tree_depth_pruned_sampling,0,3,0,0.0
+2026-09-27 12:29:09.529422,spambase,SVC,tree_depth_pruned_sampling,0,3,1,0.006694018570503224
+2026-09-27 12:29:18.700297,spambase,SVC,tree_depth_pruned_sampling,0,3,2,0.33877495800403623
+2026-09-27 12:29:41.288270,spambase,SVC,tree_depth_pruned_sampling,0,3,3,0.6763149050579734
+2026-09-27 12:30:17.672682,spambase,SVC,tree_depth_pruned_sampling,0,3,4,0.7538401948892536
+2026-09-27 12:30:17.682653,spambase,SVC,tree_depth_pruned_sampling,0,4,0,0.02699181376511861
+2026-09-27 12:30:30.406341,spambase,SVC,tree_depth_pruned_sampling,0,4,1,0.5350717606630281
+2026-09-27 12:31:44.101597,spambase,SVC,tree_depth_pruned_sampling,0,4,2,0.20406044526473643
+2026-09-27 12:32:07.498611,spambase,SVC,tree_depth_pruned_sampling,0,4,3,0.5551815340226016
+2026-09-27 12:32:41.907696,spambase,SVC,tree_depth_pruned_sampling,0,4,4,0.6369711380780584

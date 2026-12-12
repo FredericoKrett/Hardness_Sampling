@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:07:26.350188,hill-valley-without-noise,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 03:07:31.408513,hill-valley-without-noise,SVC,expected_error_reduction,0,0,1,0.01128320853420861
+2026-09-27 03:07:44.225889,hill-valley-without-noise,SVC,expected_error_reduction,0,0,2,0.01148600143575007
+2026-09-27 03:08:01.115037,hill-valley-without-noise,SVC,expected_error_reduction,0,0,3,0.002872384078785317
+2026-09-27 03:08:24.860060,hill-valley-without-noise,SVC,expected_error_reduction,0,0,4,0.061327043380166035
+2026-09-27 03:08:24.867492,hill-valley-without-noise,SVC,expected_error_reduction,0,1,0,0.0012330456226881115
+2026-09-27 03:08:30.035178,hill-valley-without-noise,SVC,expected_error_reduction,0,1,1,0.06248079483765234
+2026-09-27 03:08:40.764620,hill-valley-without-noise,SVC,expected_error_reduction,0,1,2,0.04549646480172165
+2026-09-27 03:08:55.312026,hill-valley-without-noise,SVC,expected_error_reduction,0,1,3,0.04549646480172165
+2026-09-27 03:09:15.479783,hill-valley-without-noise,SVC,expected_error_reduction,0,1,4,0.08652860364978465
+2026-09-27 03:09:15.488071,hill-valley-without-noise,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 03:09:20.391216,hill-valley-without-noise,SVC,expected_error_reduction,0,2,1,0.0
+2026-09-27 03:09:30.300775,hill-valley-without-noise,SVC,expected_error_reduction,0,2,2,-0.025215210465667992
+2026-09-27 03:09:46.193123,hill-valley-without-noise,SVC,expected_error_reduction,0,2,3,-0.0671641791044777
+2026-09-27 03:10:08.826777,hill-valley-without-noise,SVC,expected_error_reduction,0,2,4,-0.06672996066729953
+2026-09-27 03:10:08.834736,hill-valley-without-noise,SVC,expected_error_reduction,0,3,0,0.017613870923352093
+2026-09-27 03:10:13.956743,hill-valley-without-noise,SVC,expected_error_reduction,0,3,1,0.0008257638315440907
+2026-09-27 03:10:24.591747,hill-valley-without-noise,SVC,expected_error_reduction,0,3,2,-0.007570022710068125
+2026-09-27 03:10:40.869829,hill-valley-without-noise,SVC,expected_error_reduction,0,3,3,0.0008257638315440907
+2026-09-27 03:11:03.191656,hill-valley-without-noise,SVC,expected_error_reduction,0,3,4,0.0008257638315440907
+2026-09-27 03:11:03.199670,hill-valley-without-noise,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 03:11:08.568423,hill-valley-without-noise,SVC,expected_error_reduction,0,4,1,0.025872153031032852
+2026-09-27 03:11:18.611108,hill-valley-without-noise,SVC,expected_error_reduction,0,4,2,0.025335628227194484
+2026-09-27 03:11:34.723907,hill-valley-without-noise,SVC,expected_error_reduction,0,4,3,0.025872153031032852
+2026-09-27 03:11:57.029400,hill-valley-without-noise,SVC,expected_error_reduction,0,4,4,0.0005506607929516294

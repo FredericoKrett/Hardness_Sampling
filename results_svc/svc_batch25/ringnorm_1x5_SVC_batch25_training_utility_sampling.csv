@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:44:39.676686,ringnorm,SVC,training_utility_sampling,0,0,0,0.0
+2026-09-27 10:44:40.299089,ringnorm,SVC,training_utility_sampling,0,0,1,0.9134415922653044
+2026-09-27 10:44:40.820430,ringnorm,SVC,training_utility_sampling,0,0,2,0.8755659210004442
+2026-09-27 10:44:41.409914,ringnorm,SVC,training_utility_sampling,0,0,3,0.8200171899859189
+2026-09-27 10:44:41.968539,ringnorm,SVC,training_utility_sampling,0,0,4,0.87692948757781
+2026-09-27 10:44:41.979672,ringnorm,SVC,training_utility_sampling,0,1,0,0.015146627538954238
+2026-09-27 10:44:42.528536,ringnorm,SVC,training_utility_sampling,0,1,1,0.784040521585916
+2026-09-27 10:44:43.044602,ringnorm,SVC,training_utility_sampling,0,1,2,0.8931968240396666
+2026-09-27 10:44:43.626680,ringnorm,SVC,training_utility_sampling,0,1,3,0.8565899338712125
+2026-09-27 10:44:44.187852,ringnorm,SVC,training_utility_sampling,0,1,4,0.8823421908695493
+2026-09-27 10:44:44.209272,ringnorm,SVC,training_utility_sampling,0,2,0,0.10087496921672867
+2026-09-27 10:44:44.756381,ringnorm,SVC,training_utility_sampling,0,2,1,0.006885363762892727
+2026-09-27 10:44:45.316059,ringnorm,SVC,training_utility_sampling,0,2,2,0.8203713032114881
+2026-09-27 10:44:45.884917,ringnorm,SVC,training_utility_sampling,0,2,3,0.8040690816263178
+2026-09-27 10:44:46.436169,ringnorm,SVC,training_utility_sampling,0,2,4,0.8310724434412278
+2026-09-27 10:44:46.449111,ringnorm,SVC,training_utility_sampling,0,3,0,0.18730393462765937
+2026-09-27 10:44:46.982063,ringnorm,SVC,training_utility_sampling,0,3,1,0.0013771438368666011
+2026-09-27 10:44:47.530323,ringnorm,SVC,training_utility_sampling,0,3,2,0.7715281634561983
+2026-09-27 10:44:48.096048,ringnorm,SVC,training_utility_sampling,0,3,3,0.7295672527870105
+2026-09-27 10:44:48.675101,ringnorm,SVC,training_utility_sampling,0,3,4,0.7972687905348268
+2026-09-27 10:44:48.703585,ringnorm,SVC,training_utility_sampling,0,4,0,0.6658898922225459
+2026-09-27 10:44:49.250262,ringnorm,SVC,training_utility_sampling,0,4,1,0.38505662597440804
+2026-09-27 10:44:49.804123,ringnorm,SVC,training_utility_sampling,0,4,2,0.890465330467962
+2026-09-27 10:44:50.434889,ringnorm,SVC,training_utility_sampling,0,4,3,0.8579275338999166
+2026-09-27 10:44:51.092250,ringnorm,SVC,training_utility_sampling,0,4,4,0.8877542069328499

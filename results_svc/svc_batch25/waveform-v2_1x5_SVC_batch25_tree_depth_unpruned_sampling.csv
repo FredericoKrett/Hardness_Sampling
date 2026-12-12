@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:08:34.401154,waveform-v2,SVC,tree_depth_unpruned_sampling,0,0,0,0.0
+2026-09-27 22:08:34.419602,waveform-v2,SVC,tree_depth_unpruned_sampling,0,0,1,0.46164118684191247
+2026-09-27 22:08:35.533732,waveform-v2,SVC,tree_depth_unpruned_sampling,0,0,2,0.37245808169400463
+2026-09-27 22:08:36.826661,waveform-v2,SVC,tree_depth_unpruned_sampling,0,0,3,0.48444672915072684
+2026-09-27 22:08:38.058964,waveform-v2,SVC,tree_depth_unpruned_sampling,0,0,4,0.6122220425567593
+2026-09-27 22:08:38.068811,waveform-v2,SVC,tree_depth_unpruned_sampling,0,1,0,0.0
+2026-09-27 22:08:38.085103,waveform-v2,SVC,tree_depth_unpruned_sampling,0,1,1,0.43193485386936303
+2026-09-27 22:08:39.298159,waveform-v2,SVC,tree_depth_unpruned_sampling,0,1,2,0.55397234029815
+2026-09-27 22:08:40.496741,waveform-v2,SVC,tree_depth_unpruned_sampling,0,1,3,0.46125527520876364
+2026-09-27 22:08:41.659091,waveform-v2,SVC,tree_depth_unpruned_sampling,0,1,4,0.5364576090483475
+2026-09-27 22:08:41.667780,waveform-v2,SVC,tree_depth_unpruned_sampling,0,2,0,0.0
+2026-09-27 22:08:41.680940,waveform-v2,SVC,tree_depth_unpruned_sampling,0,2,1,0.37635623733928025
+2026-09-27 22:08:42.785822,waveform-v2,SVC,tree_depth_unpruned_sampling,0,2,2,0.5238915131416422
+2026-09-27 22:08:43.965614,waveform-v2,SVC,tree_depth_unpruned_sampling,0,2,3,0.5152472014155383
+2026-09-27 22:08:45.102852,waveform-v2,SVC,tree_depth_unpruned_sampling,0,2,4,0.5676746751930828
+2026-09-27 22:08:45.110894,waveform-v2,SVC,tree_depth_unpruned_sampling,0,3,0,0.32137518684603883
+2026-09-27 22:08:46.217855,waveform-v2,SVC,tree_depth_unpruned_sampling,0,3,1,0.38719139905104794
+2026-09-27 22:08:47.362791,waveform-v2,SVC,tree_depth_unpruned_sampling,0,3,2,0.4784723297257246
+2026-09-27 22:08:48.518045,waveform-v2,SVC,tree_depth_unpruned_sampling,0,3,3,0.6232085518148288
+2026-09-27 22:08:49.744588,waveform-v2,SVC,tree_depth_unpruned_sampling,0,3,4,0.5933690648388781
+2026-09-27 22:08:49.753448,waveform-v2,SVC,tree_depth_unpruned_sampling,0,4,0,0.0
+2026-09-27 22:08:49.767404,waveform-v2,SVC,tree_depth_unpruned_sampling,0,4,1,0.5790583790601767
+2026-09-27 22:08:51.024946,waveform-v2,SVC,tree_depth_unpruned_sampling,0,4,2,0.513403919801757
+2026-09-27 22:08:52.297072,waveform-v2,SVC,tree_depth_unpruned_sampling,0,4,3,0.6038100269079023
+2026-09-27 22:08:53.455569,waveform-v2,SVC,tree_depth_unpruned_sampling,0,4,4,0.632617011481843

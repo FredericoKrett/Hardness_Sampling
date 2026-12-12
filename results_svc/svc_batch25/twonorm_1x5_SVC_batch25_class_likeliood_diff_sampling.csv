@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:52:07.742786,twonorm,SVC,class_likeliood_diff_sampling,0,0,0,0.6581081081081082
+2026-09-27 14:52:07.845361,twonorm,SVC,class_likeliood_diff_sampling,0,0,1,0.0
+2026-09-27 14:52:07.897114,twonorm,SVC,class_likeliood_diff_sampling,0,0,2,0.8675675675675676
+2026-09-27 14:52:08.071943,twonorm,SVC,class_likeliood_diff_sampling,0,0,3,0.8932432432432432
+2026-09-27 14:52:08.211074,twonorm,SVC,class_likeliood_diff_sampling,0,0,4,0.9378378378378378
+2026-09-27 14:52:08.222651,twonorm,SVC,class_likeliood_diff_sampling,0,1,0,0.0
+2026-09-27 14:52:08.237855,twonorm,SVC,class_likeliood_diff_sampling,0,1,1,0.927027027027027
+2026-09-27 14:52:08.343225,twonorm,SVC,class_likeliood_diff_sampling,0,1,2,0.9256756756756757
+2026-09-27 14:52:08.473987,twonorm,SVC,class_likeliood_diff_sampling,0,1,3,0.9337837837837838
+2026-09-27 14:52:08.643233,twonorm,SVC,class_likeliood_diff_sampling,0,1,4,0.9405405405405405
+2026-09-27 14:52:08.655475,twonorm,SVC,class_likeliood_diff_sampling,0,2,0,0.09483846196039714
+2026-09-27 14:52:08.766158,twonorm,SVC,class_likeliood_diff_sampling,0,2,1,0.04717265025852402
+2026-09-27 14:52:08.888518,twonorm,SVC,class_likeliood_diff_sampling,0,2,2,0.8378647814187197
+2026-09-27 14:52:09.019864,twonorm,SVC,class_likeliood_diff_sampling,0,2,3,0.6636646064770026
+2026-09-27 14:52:09.150548,twonorm,SVC,class_likeliood_diff_sampling,0,2,4,0.837860636835215
+2026-09-27 14:52:09.160371,twonorm,SVC,class_likeliood_diff_sampling,0,3,0,0.38056865887960645
+2026-09-27 14:52:09.250854,twonorm,SVC,class_likeliood_diff_sampling,0,3,1,0.6595272307009744
+2026-09-27 14:52:09.352501,twonorm,SVC,class_likeliood_diff_sampling,0,3,2,0.44500607657580393
+2026-09-27 14:52:09.489909,twonorm,SVC,class_likeliood_diff_sampling,0,3,3,0.809487291849255
+2026-09-27 14:52:09.722263,twonorm,SVC,class_likeliood_diff_sampling,0,3,4,0.7365740385773902
+2026-09-27 14:52:09.744462,twonorm,SVC,class_likeliood_diff_sampling,0,4,0,0.0
+2026-09-27 14:52:09.779022,twonorm,SVC,class_likeliood_diff_sampling,0,4,1,0.8743077979573648
+2026-09-27 14:52:09.942983,twonorm,SVC,class_likeliood_diff_sampling,0,4,2,0.8999877632946325
+2026-09-27 14:52:10.105075,twonorm,SVC,class_likeliood_diff_sampling,0,4,3,0.9216171843183234
+2026-09-27 14:52:10.267570,twonorm,SVC,class_likeliood_diff_sampling,0,4,4,0.9256754042198839

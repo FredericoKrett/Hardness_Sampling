@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:09:56.538265,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,0,0,0.0
+2026-09-27 02:09:56.817421,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,0,1,0.0
+2026-09-27 02:09:57.042803,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,0,2,0.0
+2026-09-27 02:09:57.307064,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,0,3,0.0
+2026-09-27 02:09:57.518049,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,0,4,0.0
+2026-09-27 02:09:57.527014,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,1,0,0.0
+2026-09-27 02:09:57.839458,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,1,1,0.0
+2026-09-27 02:09:58.062970,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,1,2,0.0
+2026-09-27 02:09:58.228490,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,1,3,0.0
+2026-09-27 02:09:58.384073,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,1,4,0.0
+2026-09-27 02:09:58.392618,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,2,0,0.0
+2026-09-27 02:09:58.579243,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,2,1,0.0
+2026-09-27 02:09:58.755554,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,2,2,0.0
+2026-09-27 02:09:58.921343,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,2,3,0.0
+2026-09-27 02:09:59.076552,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,2,4,0.0
+2026-09-27 02:09:59.083927,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-09-27 02:09:59.273658,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,3,1,0.0
+2026-09-27 02:09:59.445592,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,3,2,0.0
+2026-09-27 02:09:59.609817,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,3,3,0.0
+2026-09-27 02:09:59.776883,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,3,4,0.0
+2026-09-27 02:09:59.783208,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,4,0,0.0
+2026-09-27 02:09:59.973635,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,4,1,0.0
+2026-09-27 02:10:00.162244,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,4,2,0.0
+2026-09-27 02:10:00.352342,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,4,3,0.0
+2026-09-27 02:10:00.505288,climate-simulation-craches,SVC,local_set_cardinality_sampling,0,4,4,0.0

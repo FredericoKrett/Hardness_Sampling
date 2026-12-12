@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:59:55.116153,balance-scale,SVC,class_balance_sampling,0,0,0,0.14581885568681963
+2026-09-27 01:59:55.131795,balance-scale,SVC,class_balance_sampling,0,0,1,0.5124113475177304
+2026-09-27 01:59:55.143293,balance-scale,SVC,class_balance_sampling,0,0,2,0.6443390634262004
+2026-09-27 01:59:55.154079,balance-scale,SVC,class_balance_sampling,0,0,3,0.6883903133903133
+2026-09-27 01:59:55.166657,balance-scale,SVC,class_balance_sampling,0,0,4,0.7483122112993013
+2026-09-27 01:59:55.172163,balance-scale,SVC,class_balance_sampling,0,1,0,0.021289698249318145
+2026-09-27 01:59:55.181245,balance-scale,SVC,class_balance_sampling,0,1,1,0.46751863684771033
+2026-09-27 01:59:55.191349,balance-scale,SVC,class_balance_sampling,0,1,2,0.5710059171597632
+2026-09-27 01:59:55.201968,balance-scale,SVC,class_balance_sampling,0,1,3,0.628947993350748
+2026-09-27 01:59:55.216024,balance-scale,SVC,class_balance_sampling,0,1,4,0.6590370018975332
+2026-09-27 01:59:55.229787,balance-scale,SVC,class_balance_sampling,0,2,0,0.04272092499436886
+2026-09-27 01:59:55.238857,balance-scale,SVC,class_balance_sampling,0,2,1,0.04699738903394268
+2026-09-27 01:59:55.248519,balance-scale,SVC,class_balance_sampling,0,2,2,0.1663689412885555
+2026-09-27 01:59:55.258648,balance-scale,SVC,class_balance_sampling,0,2,3,0.3015929624346171
+2026-09-27 01:59:55.269740,balance-scale,SVC,class_balance_sampling,0,2,4,0.5547375920208977
+2026-09-27 01:59:55.275033,balance-scale,SVC,class_balance_sampling,0,3,0,0.06015037593984962
+2026-09-27 01:59:55.284196,balance-scale,SVC,class_balance_sampling,0,3,1,0.40666903999050663
+2026-09-27 01:59:55.293967,balance-scale,SVC,class_balance_sampling,0,3,2,0.599691614280631
+2026-09-27 01:59:55.304082,balance-scale,SVC,class_balance_sampling,0,3,3,0.5860437610881135
+2026-09-27 01:59:55.315062,balance-scale,SVC,class_balance_sampling,0,3,4,0.6004498638569906
+2026-09-27 01:59:55.320612,balance-scale,SVC,class_balance_sampling,0,4,0,0.42795118516780095
+2026-09-27 01:59:55.329835,balance-scale,SVC,class_balance_sampling,0,4,1,0.38394743018070876
+2026-09-27 01:59:55.339804,balance-scale,SVC,class_balance_sampling,0,4,2,0.5970149253731343
+2026-09-27 01:59:55.350363,balance-scale,SVC,class_balance_sampling,0,4,3,0.6268656716417911
+2026-09-27 01:59:55.362141,balance-scale,SVC,class_balance_sampling,0,4,4,0.5970149253731343

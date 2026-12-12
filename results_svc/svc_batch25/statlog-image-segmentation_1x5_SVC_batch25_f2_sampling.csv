@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:42:24.754348,statlog-image-segmentation,SVC,f2_sampling,0,0,0,0.6111111111111112
+2026-09-27 12:42:25.284979,statlog-image-segmentation,SVC,f2_sampling,0,0,1,0.12121212121212122
+2026-09-27 12:42:25.438692,statlog-image-segmentation,SVC,f2_sampling,0,0,2,0.5429292929292929
+2026-09-27 12:42:25.807575,statlog-image-segmentation,SVC,f2_sampling,0,0,3,0.5707070707070707
+2026-09-27 12:42:26.208627,statlog-image-segmentation,SVC,f2_sampling,0,0,4,0.5883838383838385
+2026-09-27 12:42:26.217468,statlog-image-segmentation,SVC,f2_sampling,0,1,0,0.5934343434343434
+2026-09-27 12:42:26.702284,statlog-image-segmentation,SVC,f2_sampling,0,1,1,0.18181818181818177
+2026-09-27 12:42:27.066342,statlog-image-segmentation,SVC,f2_sampling,0,1,2,0.6742424242424243
+2026-09-27 12:42:27.555735,statlog-image-segmentation,SVC,f2_sampling,0,1,3,0.7398989898989898
+2026-09-27 12:42:28.033647,statlog-image-segmentation,SVC,f2_sampling,0,1,4,0.744949494949495
+2026-09-27 12:42:28.043452,statlog-image-segmentation,SVC,f2_sampling,0,2,0,0.4696969696969697
+2026-09-27 12:42:28.556754,statlog-image-segmentation,SVC,f2_sampling,0,2,1,0.45707070707070707
+2026-09-27 12:42:28.923172,statlog-image-segmentation,SVC,f2_sampling,0,2,2,0.6792929292929293
+2026-09-27 12:42:29.394034,statlog-image-segmentation,SVC,f2_sampling,0,2,3,0.803030303030303
+2026-09-27 12:42:29.903033,statlog-image-segmentation,SVC,f2_sampling,0,2,4,0.8358585858585859
+2026-09-27 12:42:29.911578,statlog-image-segmentation,SVC,f2_sampling,0,3,0,0.5707070707070707
+2026-09-27 12:42:30.374593,statlog-image-segmentation,SVC,f2_sampling,0,3,1,0.3207070707070707
+2026-09-27 12:42:30.706730,statlog-image-segmentation,SVC,f2_sampling,0,3,2,0.6237373737373737
+2026-09-27 12:42:31.211449,statlog-image-segmentation,SVC,f2_sampling,0,3,3,0.75
+2026-09-27 12:42:31.840565,statlog-image-segmentation,SVC,f2_sampling,0,3,4,0.7474747474747474
+2026-09-27 12:42:31.854979,statlog-image-segmentation,SVC,f2_sampling,0,4,0,0.4696969696969696
+2026-09-27 12:42:32.421493,statlog-image-segmentation,SVC,f2_sampling,0,4,1,0.4494949494949495
+2026-09-27 12:42:32.847500,statlog-image-segmentation,SVC,f2_sampling,0,4,2,0.7550505050505051
+2026-09-27 12:42:33.572772,statlog-image-segmentation,SVC,f2_sampling,0,4,3,0.7727272727272727
+2026-09-27 12:42:34.192268,statlog-image-segmentation,SVC,f2_sampling,0,4,4,0.7398989898989898

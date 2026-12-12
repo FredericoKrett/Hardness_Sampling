@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:40:31.908776,thyroid-ann,SVC,borderline_points_sampling,0,0,0,0.15442601766099506
+2026-09-27 13:40:37.809783,thyroid-ann,SVC,borderline_points_sampling,0,0,1,0.3306281115733478
+2026-09-27 13:40:44.035064,thyroid-ann,SVC,borderline_points_sampling,0,0,2,0.2667445167705311
+2026-09-27 13:40:49.983630,thyroid-ann,SVC,borderline_points_sampling,0,0,3,0.4331021167048056
+2026-09-27 13:40:55.600889,thyroid-ann,SVC,borderline_points_sampling,0,0,4,0.45971654972597475
+2026-09-27 13:40:55.610400,thyroid-ann,SVC,borderline_points_sampling,0,1,0,0.12128637059724379
+2026-09-27 13:41:01.952459,thyroid-ann,SVC,borderline_points_sampling,0,1,1,0.0
+2026-09-27 13:41:07.900308,thyroid-ann,SVC,borderline_points_sampling,0,1,2,0.4287486948231769
+2026-09-27 13:41:14.097476,thyroid-ann,SVC,borderline_points_sampling,0,1,3,0.40868188635227465
+2026-09-27 13:41:19.724911,thyroid-ann,SVC,borderline_points_sampling,0,1,4,0.4520791192501892
+2026-09-27 13:41:19.734228,thyroid-ann,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 13:41:26.528849,thyroid-ann,SVC,borderline_points_sampling,0,2,1,0.027735046602117563
+2026-09-27 13:41:32.475903,thyroid-ann,SVC,borderline_points_sampling,0,2,2,0.0
+2026-09-27 13:41:38.710819,thyroid-ann,SVC,borderline_points_sampling,0,2,3,0.0
+2026-09-27 13:41:44.671852,thyroid-ann,SVC,borderline_points_sampling,0,2,4,0.0
+2026-09-27 13:41:44.683218,thyroid-ann,SVC,borderline_points_sampling,0,3,0,0.006923150948843326
+2026-09-27 13:41:50.891243,thyroid-ann,SVC,borderline_points_sampling,0,3,1,0.36982281490286384
+2026-09-27 13:41:56.967234,thyroid-ann,SVC,borderline_points_sampling,0,3,2,0.36384145558592107
+2026-09-27 13:42:02.868042,thyroid-ann,SVC,borderline_points_sampling,0,3,3,0.22685188650295274
+2026-09-27 13:42:09.133159,thyroid-ann,SVC,borderline_points_sampling,0,3,4,0.42546781967677905
+2026-09-27 13:42:09.142617,thyroid-ann,SVC,borderline_points_sampling,0,4,0,0.0
+2026-09-27 13:42:15.129648,thyroid-ann,SVC,borderline_points_sampling,0,4,1,0.13149778917251886
+2026-09-27 13:42:21.185877,thyroid-ann,SVC,borderline_points_sampling,0,4,2,0.2476816527761474
+2026-09-27 13:42:26.980731,thyroid-ann,SVC,borderline_points_sampling,0,4,3,0.3533447684391081
+2026-09-27 13:42:32.827418,thyroid-ann,SVC,borderline_points_sampling,0,4,4,0.3836435923159811

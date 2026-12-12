@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:53:33.405179,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.13574126141713938
+2026-11-20 13:54:23.737646,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.2203132415757001
+2026-11-20 13:55:27.240718,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.23544864104579488
+2026-11-20 13:55:27.856674,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.024568700426702894
+2026-11-20 13:56:27.051627,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.12092950554889803
+2026-11-20 13:57:27.023731,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.14646176038170267
+2026-11-20 13:57:28.472881,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.13537684817886764
+2026-11-20 13:58:28.505366,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.2507459279669998
+2026-11-20 13:59:30.416611,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.28353108685334605
+2026-11-20 13:59:32.031099,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.24922498825739803
+2026-11-20 14:00:31.417002,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.2842628986516742
+2026-11-20 14:01:18.690466,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.3291893291893292
+2026-11-20 14:01:19.827131,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.18402106112484617
+2026-11-20 14:02:14.763225,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.21684305789486913
+2026-11-20 14:03:12.550549,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.2637567943244038

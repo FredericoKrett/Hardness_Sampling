@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:05:44.054340,heart-disease-processed-va,SVC,expected_error_reduction,0,0,0,0.016897081413210335
+2026-09-27 03:05:45.590906,heart-disease-processed-va,SVC,expected_error_reduction,0,0,1,0.17423616845582157
+2026-09-27 03:05:47.564071,heart-disease-processed-va,SVC,expected_error_reduction,0,0,2,0.15240423797880998
+2026-09-27 03:05:49.926407,heart-disease-processed-va,SVC,expected_error_reduction,0,0,3,0.17627677100494232
+2026-09-27 03:05:52.465877,heart-disease-processed-va,SVC,expected_error_reduction,0,0,4,0.24528301886792458
+2026-09-27 03:05:52.471405,heart-disease-processed-va,SVC,expected_error_reduction,0,1,0,0.055597867479055485
+2026-09-27 03:05:54.228418,heart-disease-processed-va,SVC,expected_error_reduction,0,1,1,0.17423616845582157
+2026-09-27 03:05:56.590165,heart-disease-processed-va,SVC,expected_error_reduction,0,1,2,0.11040508339952348
+2026-09-27 03:05:58.904384,heart-disease-processed-va,SVC,expected_error_reduction,0,1,3,0.07742998352553543
+2026-09-27 03:06:01.400297,heart-disease-processed-va,SVC,expected_error_reduction,0,1,4,0.10373443983402486
+2026-09-27 03:06:01.406984,heart-disease-processed-va,SVC,expected_error_reduction,0,2,0,0.05198776758409773
+2026-09-27 03:06:02.923955,heart-disease-processed-va,SVC,expected_error_reduction,0,2,1,-0.045958795562599075
+2026-09-27 03:06:04.871671,heart-disease-processed-va,SVC,expected_error_reduction,0,2,2,-0.019108280254777066
+2026-09-27 03:06:08.271751,heart-disease-processed-va,SVC,expected_error_reduction,0,2,3,0.07590759075907605
+2026-09-27 03:06:12.419310,heart-disease-processed-va,SVC,expected_error_reduction,0,2,4,0.07438016528925617
+2026-09-27 03:06:12.425810,heart-disease-processed-va,SVC,expected_error_reduction,0,3,0,0.010819165378670781
+2026-09-27 03:06:14.031423,heart-disease-processed-va,SVC,expected_error_reduction,0,3,1,0.09895414320193086
+2026-09-27 03:06:16.215834,heart-disease-processed-va,SVC,expected_error_reduction,0,3,2,-0.06796116504854366
+2026-09-27 03:06:18.753653,heart-disease-processed-va,SVC,expected_error_reduction,0,3,3,0.05537459283387636
+2026-09-27 03:06:21.781400,heart-disease-processed-va,SVC,expected_error_reduction,0,3,4,0.20661157024793386
+2026-09-27 03:06:21.787841,heart-disease-processed-va,SVC,expected_error_reduction,0,4,0,-0.06302201974183763
+2026-09-27 03:06:23.334209,heart-disease-processed-va,SVC,expected_error_reduction,0,4,1,-0.06844741235392315
+2026-09-27 03:06:25.361151,heart-disease-processed-va,SVC,expected_error_reduction,0,4,2,-0.018898931799506746
+2026-09-27 03:06:27.694591,heart-disease-processed-va,SVC,expected_error_reduction,0,4,3,0.035743973399833706
+2026-09-27 03:06:30.202763,heart-disease-processed-va,SVC,expected_error_reduction,0,4,4,0.06744379683597002

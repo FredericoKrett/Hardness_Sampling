@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:12:42.301570,vertebra-column-3c,SVC,random_sampling,0,0,0,0.05320197044334973
+2026-09-27 16:12:42.319897,vertebra-column-3c,SVC,random_sampling,0,0,1,0.49872340425531914
+2026-09-27 16:12:42.330872,vertebra-column-3c,SVC,random_sampling,0,0,2,0.5680327868852459
+2026-09-27 16:12:42.343724,vertebra-column-3c,SVC,random_sampling,0,0,3,0.6137873754152825
+2026-09-27 16:12:42.356951,vertebra-column-3c,SVC,random_sampling,0,0,4,0.7397145256087322
+2026-09-27 16:12:42.365932,vertebra-column-3c,SVC,random_sampling,0,1,0,0.3975708502024292
+2026-09-27 16:12:42.374045,vertebra-column-3c,SVC,random_sampling,0,1,1,0.5571428571428572
+2026-09-27 16:12:42.384862,vertebra-column-3c,SVC,random_sampling,0,1,2,0.5507246376811594
+2026-09-27 16:12:42.401653,vertebra-column-3c,SVC,random_sampling,0,1,3,0.6552609067579127
+2026-09-27 16:12:42.413094,vertebra-column-3c,SVC,random_sampling,0,1,4,0.659915611814346
+2026-09-27 16:12:42.425662,vertebra-column-3c,SVC,random_sampling,0,2,0,0.25
+2026-09-27 16:12:42.435409,vertebra-column-3c,SVC,random_sampling,0,2,1,0.3579121789560894
+2026-09-27 16:12:42.448548,vertebra-column-3c,SVC,random_sampling,0,2,2,0.7408026755852843
+2026-09-27 16:12:42.458437,vertebra-column-3c,SVC,random_sampling,0,2,3,0.815004262574595
+2026-09-27 16:12:42.471079,vertebra-column-3c,SVC,random_sampling,0,2,4,0.739057239057239
+2026-09-27 16:12:42.497852,vertebra-column-3c,SVC,random_sampling,0,3,0,0.04851485148514845
+2026-09-27 16:12:42.507014,vertebra-column-3c,SVC,random_sampling,0,3,1,0.515625
+2026-09-27 16:12:42.516677,vertebra-column-3c,SVC,random_sampling,0,3,2,0.5807269653423499
+2026-09-27 16:12:42.527140,vertebra-column-3c,SVC,random_sampling,0,3,3,0.5931091058244462
+2026-09-27 16:12:42.539745,vertebra-column-3c,SVC,random_sampling,0,3,4,0.6197874080130825
+2026-09-27 16:12:42.549686,vertebra-column-3c,SVC,random_sampling,0,4,0,0.38332058148431514
+2026-09-27 16:12:42.556967,vertebra-column-3c,SVC,random_sampling,0,4,1,0.6340640809443507
+2026-09-27 16:12:42.566839,vertebra-column-3c,SVC,random_sampling,0,4,2,0.6850127011007621
+2026-09-27 16:12:42.577307,vertebra-column-3c,SVC,random_sampling,0,4,3,0.6850127011007621
+2026-09-27 16:12:42.589601,vertebra-column-3c,SVC,random_sampling,0,4,4,0.6850127011007621

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:06:20.946383,spambase,SVC,class_likeliood_diff_sampling,0,0,0,0.632873349802527
+2026-11-18 04:06:21.508553,spambase,SVC,class_likeliood_diff_sampling,0,0,1,0.7162066635076244
+2026-11-18 04:06:22.098621,spambase,SVC,class_likeliood_diff_sampling,0,0,2,0.717915852707492
+2026-11-18 04:06:22.285078,spambase,SVC,class_likeliood_diff_sampling,0,1,0,0.7291402121820342
+2026-11-18 04:06:22.878695,spambase,SVC,class_likeliood_diff_sampling,0,1,1,0.7653772346227654
+2026-11-18 04:06:23.672728,spambase,SVC,class_likeliood_diff_sampling,0,1,2,0.7753414900923359
+2026-11-18 04:06:23.862761,spambase,SVC,class_likeliood_diff_sampling,0,2,0,0.6731022605844943
+2026-11-18 04:06:24.430589,spambase,SVC,class_likeliood_diff_sampling,0,2,1,0.6925006218389852
+2026-11-18 04:06:24.958210,spambase,SVC,class_likeliood_diff_sampling,0,2,2,0.674159091259066
+2026-11-18 04:06:25.413577,spambase,SVC,class_likeliood_diff_sampling,0,3,0,0.6638971232933906
+2026-11-18 04:06:25.946930,spambase,SVC,class_likeliood_diff_sampling,0,3,1,0.6990466695744284
+2026-11-18 04:06:26.491057,spambase,SVC,class_likeliood_diff_sampling,0,3,2,0.7042941630239136
+2026-11-18 04:06:26.640450,spambase,SVC,class_likeliood_diff_sampling,0,4,0,0.6812361665597915
+2026-11-18 04:06:27.106637,spambase,SVC,class_likeliood_diff_sampling,0,4,1,0.7096108641873928
+2026-11-18 04:06:27.720752,spambase,SVC,class_likeliood_diff_sampling,0,4,2,0.713669184164661

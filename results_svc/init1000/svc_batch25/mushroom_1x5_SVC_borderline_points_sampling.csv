@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:57:07.065623,mushroom,SVC,borderline_points_sampling,0,0,0,0.9987676613093428
+2026-11-20 13:06:46.101724,mushroom,SVC,borderline_points_sampling,0,0,1,1.0
+2026-11-20 13:16:36.615361,mushroom,SVC,borderline_points_sampling,0,0,2,1.0
+2026-11-20 13:16:42.049039,mushroom,SVC,borderline_points_sampling,0,1,0,0.9987675510214916
+2026-11-20 13:26:49.951113,mushroom,SVC,borderline_points_sampling,0,1,1,0.9987675510214916
+2026-11-20 13:36:05.591150,mushroom,SVC,borderline_points_sampling,0,1,2,0.9987675510214916
+2026-11-20 13:36:10.030598,mushroom,SVC,borderline_points_sampling,0,2,0,0.9987675510214916
+2026-11-20 13:47:16.367669,mushroom,SVC,borderline_points_sampling,0,2,1,0.9987675510214916
+2026-11-20 13:57:06.886121,mushroom,SVC,borderline_points_sampling,0,2,2,0.9987675510214916
+2026-11-20 13:57:08.107540,mushroom,SVC,borderline_points_sampling,0,3,0,0.996302322141695
+2026-11-20 14:07:13.619048,mushroom,SVC,borderline_points_sampling,0,3,1,0.996302322141695
+2026-11-20 14:14:33.022821,mushroom,SVC,borderline_points_sampling,0,3,2,0.996302322141695
+2026-11-20 14:14:34.657351,mushroom,SVC,borderline_points_sampling,0,4,0,0.997533582911253
+2026-11-20 14:18:16.879041,mushroom,SVC,borderline_points_sampling,0,4,1,0.997533582911253
+2026-11-20 14:20:40.447380,mushroom,SVC,borderline_points_sampling,0,4,2,0.997533582911253

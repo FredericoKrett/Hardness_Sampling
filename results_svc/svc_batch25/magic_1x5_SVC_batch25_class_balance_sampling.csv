@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:24:21.750477,magic,SVC,class_balance_sampling,0,0,0,0.06778457811741878
+2026-09-27 03:24:21.833577,magic,SVC,class_balance_sampling,0,0,1,0.25197030673342313
+2026-09-27 03:24:21.925335,magic,SVC,class_balance_sampling,0,0,2,0.1486878618017713
+2026-09-27 03:24:22.036659,magic,SVC,class_balance_sampling,0,0,3,0.06874914365468454
+2026-09-27 03:24:22.169271,magic,SVC,class_balance_sampling,0,0,4,0.15855804578692045
+2026-09-27 03:24:22.181342,magic,SVC,class_balance_sampling,0,1,0,0.0
+2026-09-27 03:24:22.255602,magic,SVC,class_balance_sampling,0,1,1,0.4247667921917252
+2026-09-27 03:24:22.356576,magic,SVC,class_balance_sampling,0,1,2,0.40417504936588056
+2026-09-27 03:24:22.478519,magic,SVC,class_balance_sampling,0,1,3,0.4448821571453996
+2026-09-27 03:24:22.621429,magic,SVC,class_balance_sampling,0,1,4,0.36413178138131574
+2026-09-27 03:24:22.632233,magic,SVC,class_balance_sampling,0,2,0,0.3012547939997976
+2026-09-27 03:24:22.706789,magic,SVC,class_balance_sampling,0,2,1,0.32710296107203407
+2026-09-27 03:24:22.806192,magic,SVC,class_balance_sampling,0,2,2,0.3840692846571905
+2026-09-27 03:24:22.924757,magic,SVC,class_balance_sampling,0,2,3,0.41583963715368644
+2026-09-27 03:24:23.060497,magic,SVC,class_balance_sampling,0,2,4,0.38507828986306636
+2026-09-27 03:24:23.071849,magic,SVC,class_balance_sampling,0,3,0,0.12304825202483105
+2026-09-27 03:24:23.143657,magic,SVC,class_balance_sampling,0,3,1,0.06754381107942764
+2026-09-27 03:24:23.239080,magic,SVC,class_balance_sampling,0,3,2,0.04337400495889343
+2026-09-27 03:24:23.358915,magic,SVC,class_balance_sampling,0,3,3,0.21305915517580487
+2026-09-27 03:24:23.497491,magic,SVC,class_balance_sampling,0,3,4,0.2028614784305225
+2026-09-27 03:24:23.508409,magic,SVC,class_balance_sampling,0,4,0,0.0
+2026-09-27 03:24:23.581693,magic,SVC,class_balance_sampling,0,4,1,0.32638017770808836
+2026-09-27 03:24:23.679733,magic,SVC,class_balance_sampling,0,4,2,0.42725115810106684
+2026-09-27 03:24:23.794254,magic,SVC,class_balance_sampling,0,4,3,0.4995659181512395
+2026-09-27 03:24:23.933213,magic,SVC,class_balance_sampling,0,4,4,0.4523192241322095

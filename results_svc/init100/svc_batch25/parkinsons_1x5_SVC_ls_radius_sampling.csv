@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:57:01.306613,parkinsons,SVC,ls_radius_sampling,0,0,0,0.5517241379310345
+2026-11-18 03:57:01.794006,parkinsons,SVC,ls_radius_sampling,0,0,1,0.6578947368421053
+2026-11-18 03:57:02.223123,parkinsons,SVC,ls_radius_sampling,0,0,2,0.6578947368421053
+2026-11-18 03:57:02.324220,parkinsons,SVC,ls_radius_sampling,0,1,0,0.8433734939759037
+2026-11-18 03:57:02.781560,parkinsons,SVC,ls_radius_sampling,0,1,1,0.7547169811320754
+2026-11-18 03:57:03.083165,parkinsons,SVC,ls_radius_sampling,0,1,2,0.7547169811320754
+2026-11-18 03:57:03.135927,parkinsons,SVC,ls_radius_sampling,0,2,0,0.5979381443298968
+2026-11-18 03:57:03.666346,parkinsons,SVC,ls_radius_sampling,0,2,1,0.7762906309751434
+2026-11-18 03:57:04.101157,parkinsons,SVC,ls_radius_sampling,0,2,2,0.7762906309751434
+2026-11-18 03:57:04.170066,parkinsons,SVC,ls_radius_sampling,0,3,0,0.33047210300429186
+2026-11-18 03:57:04.505292,parkinsons,SVC,ls_radius_sampling,0,3,1,0.2710280373831776
+2026-11-18 03:57:04.781285,parkinsons,SVC,ls_radius_sampling,0,3,2,0.2710280373831776
+2026-11-18 03:57:04.859071,parkinsons,SVC,ls_radius_sampling,0,4,0,0.49785407725321884
+2026-11-18 03:57:05.214874,parkinsons,SVC,ls_radius_sampling,0,4,1,0.49785407725321884
+2026-11-18 03:57:05.287906,parkinsons,SVC,ls_radius_sampling,0,4,2,0.49785407725321884

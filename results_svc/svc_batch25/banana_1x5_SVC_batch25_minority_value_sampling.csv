@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:02:50.985073,banana,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 02:02:51.017106,banana,SVC,minority_value_sampling,0,0,1,0.5476225364495568
+2026-09-27 02:02:51.048823,banana,SVC,minority_value_sampling,0,0,2,0.5899233535544335
+2026-09-27 02:02:51.082811,banana,SVC,minority_value_sampling,0,0,3,0.6091011618123556
+2026-09-27 02:02:51.118008,banana,SVC,minority_value_sampling,0,0,4,0.6144142206931155
+2026-09-27 02:02:51.124818,banana,SVC,minority_value_sampling,0,1,0,0.0
+2026-09-27 02:02:51.148490,banana,SVC,minority_value_sampling,0,1,1,0.47335662808473467
+2026-09-27 02:02:51.178120,banana,SVC,minority_value_sampling,0,1,2,0.43426862765550567
+2026-09-27 02:02:51.212415,banana,SVC,minority_value_sampling,0,1,3,0.4274430630822088
+2026-09-27 02:02:51.249345,banana,SVC,minority_value_sampling,0,1,4,0.6414304123711341
+2026-09-27 02:02:51.255597,banana,SVC,minority_value_sampling,0,2,0,0.0
+2026-09-27 02:02:51.313320,banana,SVC,minority_value_sampling,0,2,1,0.49169032615469843
+2026-09-27 02:02:51.348171,banana,SVC,minority_value_sampling,0,2,2,0.3573574647685813
+2026-09-27 02:02:51.385805,banana,SVC,minority_value_sampling,0,2,3,0.5612955675036491
+2026-09-27 02:02:51.426307,banana,SVC,minority_value_sampling,0,2,4,0.5537168902963627
+2026-09-27 02:02:51.435360,banana,SVC,minority_value_sampling,0,3,0,0.0
+2026-09-27 02:02:51.459429,banana,SVC,minority_value_sampling,0,3,1,0.3870237020939612
+2026-09-27 02:02:51.488728,banana,SVC,minority_value_sampling,0,3,2,0.5963339528442841
+2026-09-27 02:02:51.526715,banana,SVC,minority_value_sampling,0,3,3,0.58681853129973
+2026-09-27 02:02:51.561880,banana,SVC,minority_value_sampling,0,3,4,0.6111091418241111
+2026-09-27 02:02:51.568652,banana,SVC,minority_value_sampling,0,4,0,0.06549118387909325
+2026-09-27 02:02:51.592194,banana,SVC,minority_value_sampling,0,4,1,0.2769736572855136
+2026-09-27 02:02:51.621871,banana,SVC,minority_value_sampling,0,4,2,0.25991703044928294
+2026-09-27 02:02:51.654096,banana,SVC,minority_value_sampling,0,4,3,0.25491362296899067
+2026-09-27 02:02:51.689782,banana,SVC,minority_value_sampling,0,4,4,0.25023690266684706

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:01:56.778666,steel-plates-faults,SVC,kdn_adj,0,0,0,0.9713907479591086
+2026-11-19 14:01:57.143978,steel-plates-faults,SVC,kdn_adj,0,0,1,0.9771525901562317
+2026-11-19 14:01:57.748678,steel-plates-faults,SVC,kdn_adj,0,0,2,0.9886160779608439
+2026-11-19 14:01:57.945714,steel-plates-faults,SVC,kdn_adj,0,1,0,0.9771199433895507
+2026-11-19 14:01:58.462169,steel-plates-faults,SVC,kdn_adj,0,1,1,0.9886003055588201
+2026-11-19 14:01:59.149474,steel-plates-faults,SVC,kdn_adj,0,1,2,0.9886003055588201
+2026-11-19 14:01:59.386618,steel-plates-faults,SVC,kdn_adj,0,2,0,0.9770387028050657
+2026-11-19 14:01:59.997216,steel-plates-faults,SVC,kdn_adj,0,2,1,1.0
+2026-11-19 14:02:00.530823,steel-plates-faults,SVC,kdn_adj,0,2,2,1.0
+2026-11-19 14:02:01.094431,steel-plates-faults,SVC,kdn_adj,0,3,0,0.9828712696450644
+2026-11-19 14:02:01.774008,steel-plates-faults,SVC,kdn_adj,0,3,1,0.9886006404794783
+2026-11-19 14:02:02.312253,steel-plates-faults,SVC,kdn_adj,0,3,2,0.9886006404794783
+2026-11-19 14:02:02.783961,steel-plates-faults,SVC,kdn_adj,0,4,0,0.9886006404794783
+2026-11-19 14:02:03.317352,steel-plates-faults,SVC,kdn_adj,0,4,1,0.9886006404794783
+2026-11-19 14:02:03.947968,steel-plates-faults,SVC,kdn_adj,0,4,2,0.9943101830126702

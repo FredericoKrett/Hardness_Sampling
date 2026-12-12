@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.707524,ionosphere,SVC,hier_kdn_sampling,0,0,0,0.7748074309016765
+2026-11-20 04:00:03.481934,ionosphere,SVC,hier_kdn_sampling,0,0,1,0.844502847130968
+2026-11-20 04:00:05.673967,ionosphere,SVC,hier_kdn_sampling,0,0,2,0.8745583038869258
+2026-11-20 04:00:07.603336,ionosphere,SVC,hier_kdn_sampling,0,1,0,0.8028169014084507
+2026-11-20 04:00:10.388004,ionosphere,SVC,hier_kdn_sampling,0,1,1,0.8372093023255814
+2026-11-20 04:00:11.505180,ionosphere,SVC,hier_kdn_sampling,0,1,2,0.8064516129032258
+2026-11-20 04:00:13.055562,ionosphere,SVC,hier_kdn_sampling,0,2,0,0.8064516129032258
+2026-11-20 04:00:15.261502,ionosphere,SVC,hier_kdn_sampling,0,2,1,0.8064516129032258
+2026-11-20 04:00:16.733007,ionosphere,SVC,hier_kdn_sampling,0,2,2,0.772093023255814
+2026-11-20 04:00:17.516759,ionosphere,SVC,hier_kdn_sampling,0,3,0,0.8733031674208145
+2026-11-20 04:00:19.341569,ionosphere,SVC,hier_kdn_sampling,0,3,1,0.9041095890410958
+2026-11-20 04:00:19.881822,ionosphere,SVC,hier_kdn_sampling,0,3,2,0.9041095890410958
+2026-11-20 04:00:20.310257,ionosphere,SVC,hier_kdn_sampling,0,4,0,0.8733031674208145
+2026-11-20 04:00:22.659454,ionosphere,SVC,hier_kdn_sampling,0,4,1,0.8733031674208145
+2026-11-20 04:00:24.701040,ionosphere,SVC,hier_kdn_sampling,0,4,2,0.8133333333333334

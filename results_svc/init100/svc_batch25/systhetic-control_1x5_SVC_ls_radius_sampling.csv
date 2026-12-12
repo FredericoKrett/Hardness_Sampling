@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:10:01.910075,systhetic-control,SVC,ls_radius_sampling,0,0,0,0.97
+2026-11-18 04:10:05.551459,systhetic-control,SVC,ls_radius_sampling,0,0,1,0.99
+2026-11-18 04:10:08.122108,systhetic-control,SVC,ls_radius_sampling,0,0,2,1.0
+2026-11-18 04:10:08.235890,systhetic-control,SVC,ls_radius_sampling,0,1,0,0.99
+2026-11-18 04:10:11.048432,systhetic-control,SVC,ls_radius_sampling,0,1,1,0.99
+2026-11-18 04:10:13.501546,systhetic-control,SVC,ls_radius_sampling,0,1,2,1.0
+2026-11-18 04:10:13.590645,systhetic-control,SVC,ls_radius_sampling,0,2,0,0.9299999999999999
+2026-11-18 04:10:16.044169,systhetic-control,SVC,ls_radius_sampling,0,2,1,0.96
+2026-11-18 04:10:18.956535,systhetic-control,SVC,ls_radius_sampling,0,2,2,0.98
+2026-11-18 04:10:19.354390,systhetic-control,SVC,ls_radius_sampling,0,3,0,0.98
+2026-11-18 04:10:21.999735,systhetic-control,SVC,ls_radius_sampling,0,3,1,0.98
+2026-11-18 04:10:24.668742,systhetic-control,SVC,ls_radius_sampling,0,3,2,0.99
+2026-11-18 04:10:24.810214,systhetic-control,SVC,ls_radius_sampling,0,4,0,0.89
+2026-11-18 04:10:27.062137,systhetic-control,SVC,ls_radius_sampling,0,4,1,0.9199999999999999
+2026-11-18 04:10:29.268905,systhetic-control,SVC,ls_radius_sampling,0,4,2,0.9400000000000001

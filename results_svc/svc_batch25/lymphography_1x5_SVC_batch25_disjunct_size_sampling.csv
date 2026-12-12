@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:23:00.431035,lymphography,SVC,disjunct_size_sampling,0,0,0,0.15662650602409645
+2026-09-27 03:23:00.452949,lymphography,SVC,disjunct_size_sampling,0,0,1,0.41463414634146345
+2026-09-27 03:23:00.468134,lymphography,SVC,disjunct_size_sampling,0,0,2,0.7945205479452054
+2026-09-27 03:23:00.485568,lymphography,SVC,disjunct_size_sampling,0,0,3,0.7285067873303167
+2026-09-27 03:23:00.503610,lymphography,SVC,disjunct_size_sampling,0,0,4,0.7982062780269058
+2026-09-27 03:23:00.510790,lymphography,SVC,disjunct_size_sampling,0,1,0,0.0
+2026-09-27 03:23:00.523436,lymphography,SVC,disjunct_size_sampling,0,1,1,0.6449704142011834
+2026-09-27 03:23:00.537861,lymphography,SVC,disjunct_size_sampling,0,1,2,0.6788008565310493
+2026-09-27 03:23:00.575289,lymphography,SVC,disjunct_size_sampling,0,1,3,0.7452229299363058
+2026-09-27 03:23:00.592259,lymphography,SVC,disjunct_size_sampling,0,1,4,0.7452229299363058
+2026-09-27 03:23:00.599326,lymphography,SVC,disjunct_size_sampling,0,2,0,0.0
+2026-09-27 03:23:00.612000,lymphography,SVC,disjunct_size_sampling,0,2,1,0.5550847457627119
+2026-09-27 03:23:00.626580,lymphography,SVC,disjunct_size_sampling,0,2,2,0.6848739495798319
+2026-09-27 03:23:00.642397,lymphography,SVC,disjunct_size_sampling,0,2,3,0.6186440677966102
+2026-09-27 03:23:00.659923,lymphography,SVC,disjunct_size_sampling,0,2,4,0.5474137931034482
+2026-09-27 03:23:00.665580,lymphography,SVC,disjunct_size_sampling,0,3,0,0.0
+2026-09-27 03:23:00.679137,lymphography,SVC,disjunct_size_sampling,0,3,1,0.26327944572748263
+2026-09-27 03:23:00.693881,lymphography,SVC,disjunct_size_sampling,0,3,2,0.7967289719626168
+2026-09-27 03:23:00.709823,lymphography,SVC,disjunct_size_sampling,0,3,3,0.7264150943396226
+2026-09-27 03:23:00.727567,lymphography,SVC,disjunct_size_sampling,0,3,4,0.6547619047619048
+2026-09-27 03:23:00.733878,lymphography,SVC,disjunct_size_sampling,0,4,0,0.0
+2026-09-27 03:23:00.745078,lymphography,SVC,disjunct_size_sampling,0,4,1,0.4592074592074592
+2026-09-27 03:23:00.759000,lymphography,SVC,disjunct_size_sampling,0,4,2,0.5427927927927929
+2026-09-27 03:23:00.774379,lymphography,SVC,disjunct_size_sampling,0,4,3,0.6045454545454545
+2026-09-27 03:23:00.791881,lymphography,SVC,disjunct_size_sampling,0,4,4,0.6734234234234234

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:55:09.719767,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,0,0.07060658739234171
+2026-09-27 02:56:46.886123,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,1,0.10794297352342164
+2026-09-27 02:58:26.700715,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,2,0.07420658576855366
+2026-09-27 02:59:36.155201,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,3,0.09097888984248292
+2026-09-27 03:00:42.348956,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,4,0.061469648562300305
+2026-09-27 03:00:42.367391,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,0,0.017711362400134045
+2026-09-27 03:02:11.747486,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,1,0.02302306784673991
+2026-09-27 03:02:33.277285,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,2,0.0
+2026-09-27 03:02:43.525364,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,3,0.10731442009354752
+2026-09-27 03:03:38.904311,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,4,0.07370395108667727
+2026-09-27 03:03:38.914999,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,0,0.05858832289084115
+2026-09-27 03:05:20.744173,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,1,0.04866626300434851
+2026-09-27 03:06:28.517623,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,2,0.023875591987214118
+2026-09-27 03:07:23.317198,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,3,0.011030262280696812
+2026-09-27 03:07:52.369898,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,4,0.011822736170850612
+2026-09-27 03:07:52.387559,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,0,0.045451339266546875
+2026-09-27 03:09:26.090413,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,1,0.021178012812312907
+2026-09-27 03:10:16.543331,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,2,-0.02206691118043791
+2026-09-27 03:12:21.628572,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,3,0.007553646581366036
+2026-09-27 03:14:05.114334,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,4,0.031420335646520914
+2026-09-27 03:14:05.132799,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,0,0.046431697032381036
+2026-09-27 03:15:27.602881,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,1,0.01322680373545937
+2026-09-27 03:15:58.451234,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,2,0.014841649062145579
+2026-09-27 03:16:41.795816,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,3,0.02215122614424936
+2026-09-27 03:17:10.144147,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,4,-0.0025277768719660365

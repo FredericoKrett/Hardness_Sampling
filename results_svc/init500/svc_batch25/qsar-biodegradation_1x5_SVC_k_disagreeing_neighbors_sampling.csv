@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:55:30.405427,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.6291739894551844
+2026-11-19 13:55:32.119341,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.6653706451117818
+2026-11-19 13:55:33.556860,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.682608019088127
+2026-11-19 13:55:33.761746,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.634054274637829
+2026-11-19 13:55:35.344946,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.6845388462133319
+2026-11-19 13:55:37.266332,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.6964964553580602
+2026-11-19 13:55:37.882046,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.7083695930381366
+2026-11-19 13:55:39.790217,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.7083695930381366
+2026-11-19 13:55:41.285734,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.7083695930381366
+2026-11-19 13:55:41.862445,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.8048905784444673
+2026-11-19 13:55:43.277557,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.7947786025083184
+2026-11-19 13:55:44.757322,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.7763363787794659
+2026-11-19 13:55:45.075725,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.6555804937767802
+2026-11-19 13:55:45.723322,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.6651650883030458
+2026-11-19 13:55:47.513680,qsar-biodegradation,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.6889645707314593

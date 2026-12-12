@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:55:17.395001,volcanoes-b5,SVC,ls_radius_sampling,0,0,0,0.017402551590334436
+2026-09-27 16:55:27.890015,volcanoes-b5,SVC,ls_radius_sampling,0,0,1,0.18491092176607282
+2026-09-27 16:55:38.282613,volcanoes-b5,SVC,ls_radius_sampling,0,0,2,0.13129962662840566
+2026-09-27 16:55:48.683945,volcanoes-b5,SVC,ls_radius_sampling,0,0,3,0.07775338347644434
+2026-09-27 16:55:58.665910,volcanoes-b5,SVC,ls_radius_sampling,0,0,4,0.17719989896882316
+2026-09-27 16:55:58.677297,volcanoes-b5,SVC,ls_radius_sampling,0,1,0,0.029943162787474664
+2026-09-27 16:56:09.157137,volcanoes-b5,SVC,ls_radius_sampling,0,1,1,0.14514337733272642
+2026-09-27 16:56:19.609456,volcanoes-b5,SVC,ls_radius_sampling,0,1,2,0.0
+2026-09-27 16:56:29.942275,volcanoes-b5,SVC,ls_radius_sampling,0,1,3,0.0
+2026-09-27 16:56:40.004151,volcanoes-b5,SVC,ls_radius_sampling,0,1,4,0.0
+2026-09-27 16:56:40.012492,volcanoes-b5,SVC,ls_radius_sampling,0,2,0,0.05497128744615409
+2026-09-27 16:56:50.154020,volcanoes-b5,SVC,ls_radius_sampling,0,2,1,0.11665458485019875
+2026-09-27 16:57:00.492642,volcanoes-b5,SVC,ls_radius_sampling,0,2,2,0.0
+2026-09-27 16:57:10.762963,volcanoes-b5,SVC,ls_radius_sampling,0,2,3,0.0
+2026-09-27 16:57:21.223876,volcanoes-b5,SVC,ls_radius_sampling,0,2,4,0.0
+2026-09-27 16:57:21.234182,volcanoes-b5,SVC,ls_radius_sampling,0,3,0,0.05618193714613795
+2026-09-27 16:57:31.375051,volcanoes-b5,SVC,ls_radius_sampling,0,3,1,0.15904666701741466
+2026-09-27 16:57:41.850620,volcanoes-b5,SVC,ls_radius_sampling,0,3,2,0.12968263845675154
+2026-09-27 16:57:51.960953,volcanoes-b5,SVC,ls_radius_sampling,0,3,3,0.25038785629544
+2026-09-27 16:58:02.259011,volcanoes-b5,SVC,ls_radius_sampling,0,3,4,0.25745050574043005
+2026-09-27 16:58:02.267075,volcanoes-b5,SVC,ls_radius_sampling,0,4,0,0.010820362441775644
+2026-09-27 16:58:12.676933,volcanoes-b5,SVC,ls_radius_sampling,0,4,1,0.0
+2026-09-27 16:58:22.597591,volcanoes-b5,SVC,ls_radius_sampling,0,4,2,0.0
+2026-09-27 16:58:33.088590,volcanoes-b5,SVC,ls_radius_sampling,0,4,3,0.0
+2026-09-27 16:58:43.177931,volcanoes-b5,SVC,ls_radius_sampling,0,4,4,0.0

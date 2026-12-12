@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:14:22.241355,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-11-18 04:14:44.627380,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.5210465533033333
+2026-11-18 04:15:06.487365,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.6530028018028993
+2026-11-18 04:15:06.570520,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.03032063810680885
+2026-11-18 04:15:30.193655,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.5725540216086434
+2026-11-18 04:15:53.177550,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.7153008905280202
+2026-11-18 04:15:53.279729,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-11-18 04:16:14.699912,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.2860179601752635
+2026-11-18 04:16:38.136194,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.7035218396361824
+2026-11-18 04:16:38.199129,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0
+2026-11-18 04:16:58.725598,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.12339774249091251
+2026-11-18 04:17:17.211885,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.5082258781680746
+2026-11-18 04:17:17.295052,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-11-18 04:17:35.418195,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.4877836641100657
+2026-11-18 04:17:51.305252,thyroid-sick-euthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.62769021312248

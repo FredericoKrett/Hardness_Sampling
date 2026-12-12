@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:13:35.492634,magic,SVC,tree_depth_pruned_sampling,0,0,0,0.06778457811741878
+2026-09-27 04:15:39.849213,magic,SVC,tree_depth_pruned_sampling,0,0,1,0.40591583328293623
+2026-09-27 04:17:43.880053,magic,SVC,tree_depth_pruned_sampling,0,0,2,0.2979558345274249
+2026-09-27 04:19:41.548827,magic,SVC,tree_depth_pruned_sampling,0,0,3,0.37064982177297123
+2026-09-27 04:21:38.496594,magic,SVC,tree_depth_pruned_sampling,0,0,4,0.35750010567514956
+2026-09-27 04:21:38.508067,magic,SVC,tree_depth_pruned_sampling,0,1,0,0.0
+2026-09-27 04:21:40.847125,magic,SVC,tree_depth_pruned_sampling,0,1,1,0.25965919267152215
+2026-09-27 04:23:51.547713,magic,SVC,tree_depth_pruned_sampling,0,1,2,0.33553956891815495
+2026-09-27 04:26:23.198729,magic,SVC,tree_depth_pruned_sampling,0,1,3,0.4336710587417796
+2026-09-27 04:29:39.901842,magic,SVC,tree_depth_pruned_sampling,0,1,4,0.5132739182872731
+2026-09-27 04:29:39.912591,magic,SVC,tree_depth_pruned_sampling,0,2,0,0.3012547939997976
+2026-09-27 04:31:44.933277,magic,SVC,tree_depth_pruned_sampling,0,2,1,0.05015124735097298
+2026-09-27 04:33:21.378003,magic,SVC,tree_depth_pruned_sampling,0,2,2,0.07768821970368567
+2026-09-27 04:34:11.922947,magic,SVC,tree_depth_pruned_sampling,0,2,3,0.0
+2026-09-27 04:34:13.508285,magic,SVC,tree_depth_pruned_sampling,0,2,4,0.2332387646168419
+2026-09-27 04:34:13.518214,magic,SVC,tree_depth_pruned_sampling,0,3,0,0.12304825202483105
+2026-09-27 04:35:24.660515,magic,SVC,tree_depth_pruned_sampling,0,3,1,0.19436294083646977
+2026-09-27 04:36:35.580079,magic,SVC,tree_depth_pruned_sampling,0,3,2,0.16391053651065357
+2026-09-27 04:37:45.139863,magic,SVC,tree_depth_pruned_sampling,0,3,3,0.2747396070516487
+2026-09-27 04:39:37.863756,magic,SVC,tree_depth_pruned_sampling,0,3,4,0.35420536470454267
+2026-09-27 04:39:37.873936,magic,SVC,tree_depth_pruned_sampling,0,4,0,0.0
+2026-09-27 04:39:39.429439,magic,SVC,tree_depth_pruned_sampling,0,4,1,0.20293325152064878
+2026-09-27 04:41:13.417154,magic,SVC,tree_depth_pruned_sampling,0,4,2,0.4709996296045531
+2026-09-27 04:43:22.313292,magic,SVC,tree_depth_pruned_sampling,0,4,3,0.4422279886841033
+2026-09-27 04:45:29.287778,magic,SVC,tree_depth_pruned_sampling,0,4,4,0.440677095743195

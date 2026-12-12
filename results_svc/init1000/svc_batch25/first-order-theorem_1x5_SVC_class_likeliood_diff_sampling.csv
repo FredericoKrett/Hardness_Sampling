@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:32:20.094152,first-order-theorem,SVC,class_likeliood_diff_sampling,0,0,0,0.21006696222453813
+2026-11-20 03:32:33.637950,first-order-theorem,SVC,class_likeliood_diff_sampling,0,0,1,0.2058624329584906
+2026-11-20 03:32:47.457470,first-order-theorem,SVC,class_likeliood_diff_sampling,0,0,2,0.20499606632961098
+2026-11-20 03:32:55.619588,first-order-theorem,SVC,class_likeliood_diff_sampling,0,1,0,0.22313439850098982
+2026-11-20 03:33:07.465763,first-order-theorem,SVC,class_likeliood_diff_sampling,0,1,1,0.22566170904912586
+2026-11-20 03:33:18.694472,first-order-theorem,SVC,class_likeliood_diff_sampling,0,1,2,0.2409362870557129
+2026-11-20 03:33:23.224189,first-order-theorem,SVC,class_likeliood_diff_sampling,0,2,0,0.29871928989427665
+2026-11-20 03:33:29.255709,first-order-theorem,SVC,class_likeliood_diff_sampling,0,2,1,0.2956783873562747
+2026-11-20 03:33:39.708677,first-order-theorem,SVC,class_likeliood_diff_sampling,0,2,2,0.3046553099004078
+2026-11-20 03:33:46.759448,first-order-theorem,SVC,class_likeliood_diff_sampling,0,3,0,0.20547587251126054
+2026-11-20 03:33:56.025110,first-order-theorem,SVC,class_likeliood_diff_sampling,0,3,1,0.1817487518383165
+2026-11-20 03:34:09.220440,first-order-theorem,SVC,class_likeliood_diff_sampling,0,3,2,0.2110782498642897
+2026-11-20 03:34:15.628404,first-order-theorem,SVC,class_likeliood_diff_sampling,0,4,0,0.1840128633086966
+2026-11-20 03:34:27.426906,first-order-theorem,SVC,class_likeliood_diff_sampling,0,4,1,0.18352740257723954
+2026-11-20 03:34:38.894710,first-order-theorem,SVC,class_likeliood_diff_sampling,0,4,2,0.19108748859804447

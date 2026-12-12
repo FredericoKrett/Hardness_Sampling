@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:07:00.403466,texture,SVC,class_likelihood_sampling,0,0,0,0.5820000000000001
+2026-09-27 13:07:01.073955,texture,SVC,class_likelihood_sampling,0,0,1,0.3330000000000001
+2026-09-27 13:07:01.557785,texture,SVC,class_likelihood_sampling,0,0,2,0.2580000000000001
+2026-09-27 13:07:02.044034,texture,SVC,class_likelihood_sampling,0,0,3,0.359
+2026-09-27 13:07:02.659998,texture,SVC,class_likelihood_sampling,0,0,4,0.42400000000000004
+2026-09-27 13:07:02.680394,texture,SVC,class_likelihood_sampling,0,1,0,0.5569999999999999
+2026-09-27 13:07:03.338844,texture,SVC,class_likelihood_sampling,0,1,1,0.21399999999999997
+2026-09-27 13:07:03.806311,texture,SVC,class_likelihood_sampling,0,1,2,0.3470000000000001
+2026-09-27 13:07:04.324119,texture,SVC,class_likelihood_sampling,0,1,3,0.382
+2026-09-27 13:07:04.885329,texture,SVC,class_likelihood_sampling,0,1,4,0.495
+2026-09-27 13:07:04.915544,texture,SVC,class_likelihood_sampling,0,2,0,0.562
+2026-09-27 13:07:05.513591,texture,SVC,class_likelihood_sampling,0,2,1,0.19199999999999995
+2026-09-27 13:07:05.958765,texture,SVC,class_likelihood_sampling,0,2,2,0.32199999999999995
+2026-09-27 13:07:06.461538,texture,SVC,class_likelihood_sampling,0,2,3,0.506
+2026-09-27 13:07:07.116550,texture,SVC,class_likelihood_sampling,0,2,4,0.523
+2026-09-27 13:07:07.144888,texture,SVC,class_likelihood_sampling,0,3,0,0.5359999999999999
+2026-09-27 13:07:07.726239,texture,SVC,class_likelihood_sampling,0,3,1,0.10699999999999998
+2026-09-27 13:07:08.189643,texture,SVC,class_likelihood_sampling,0,3,2,0.251
+2026-09-27 13:07:08.260692,texture,SVC,class_likelihood_sampling,0,3,3,0.528
+2026-09-27 13:07:09.174972,texture,SVC,class_likelihood_sampling,0,3,4,0.5189999999999999
+2026-09-27 13:07:09.191965,texture,SVC,class_likelihood_sampling,0,4,0,0.546
+2026-09-27 13:07:09.785151,texture,SVC,class_likelihood_sampling,0,4,1,0.136
+2026-09-27 13:07:09.853243,texture,SVC,class_likelihood_sampling,0,4,2,0.495
+2026-09-27 13:07:09.904736,texture,SVC,class_likelihood_sampling,0,4,3,0.585
+2026-09-27 13:07:10.601143,texture,SVC,class_likelihood_sampling,0,4,4,0.6739999999999999

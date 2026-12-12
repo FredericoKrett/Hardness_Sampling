@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:36:56.908865,phoneme,SVC,tree_depth_pruned_sampling,0,0,0,0.03705822711471607
+2026-09-27 10:37:12.832476,phoneme,SVC,tree_depth_pruned_sampling,0,0,1,0.20291244681488574
+2026-09-27 10:37:24.705291,phoneme,SVC,tree_depth_pruned_sampling,0,0,2,0.3806345546260935
+2026-09-27 10:37:39.876367,phoneme,SVC,tree_depth_pruned_sampling,0,0,3,0.35950959391094295
+2026-09-27 10:37:55.335573,phoneme,SVC,tree_depth_pruned_sampling,0,0,4,0.31067810639346016
+2026-09-27 10:37:55.344215,phoneme,SVC,tree_depth_pruned_sampling,0,1,0,0.0
+2026-09-27 10:37:56.809631,phoneme,SVC,tree_depth_pruned_sampling,0,1,1,0.030930637409414707
+2026-09-27 10:38:03.245821,phoneme,SVC,tree_depth_pruned_sampling,0,1,2,0.15411044064471235
+2026-09-27 10:38:16.214405,phoneme,SVC,tree_depth_pruned_sampling,0,1,3,0.1522540701673929
+2026-09-27 10:38:29.321859,phoneme,SVC,tree_depth_pruned_sampling,0,1,4,0.19888342679281623
+2026-09-27 10:38:29.331517,phoneme,SVC,tree_depth_pruned_sampling,0,2,0,0.07929712369660868
+2026-09-27 10:38:36.826286,phoneme,SVC,tree_depth_pruned_sampling,0,2,1,0.24494463819300638
+2026-09-27 10:38:44.377609,phoneme,SVC,tree_depth_pruned_sampling,0,2,2,0.26194868044353203
+2026-09-27 10:38:55.571069,phoneme,SVC,tree_depth_pruned_sampling,0,2,3,0.24602471942304127
+2026-09-27 10:39:06.895174,phoneme,SVC,tree_depth_pruned_sampling,0,2,4,0.27393194619904027
+2026-09-27 10:39:06.904938,phoneme,SVC,tree_depth_pruned_sampling,0,3,0,0.062336720256354505
+2026-09-27 10:39:21.286279,phoneme,SVC,tree_depth_pruned_sampling,0,3,1,0.19809448029208576
+2026-09-27 10:39:33.150023,phoneme,SVC,tree_depth_pruned_sampling,0,3,2,0.2115054537401031
+2026-09-27 10:39:43.992911,phoneme,SVC,tree_depth_pruned_sampling,0,3,3,0.2498526313694961
+2026-09-27 10:39:52.716490,phoneme,SVC,tree_depth_pruned_sampling,0,3,4,0.2681897388146335
+2026-09-27 10:39:52.723977,phoneme,SVC,tree_depth_pruned_sampling,0,4,0,0.21223880739324663
+2026-09-27 10:40:05.055095,phoneme,SVC,tree_depth_pruned_sampling,0,4,1,0.2356741810794798
+2026-09-27 10:40:17.459111,phoneme,SVC,tree_depth_pruned_sampling,0,4,2,0.19162459910664975
+2026-09-27 10:40:27.460555,phoneme,SVC,tree_depth_pruned_sampling,0,4,3,0.2801441349627378
+2026-09-27 10:40:39.034105,phoneme,SVC,tree_depth_pruned_sampling,0,4,4,0.3447176126307674

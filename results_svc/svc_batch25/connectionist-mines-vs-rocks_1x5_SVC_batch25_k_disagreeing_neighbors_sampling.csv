@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:10:37.526737,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 02:10:37.606576,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-09-27 02:10:37.688505,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.0
+2026-09-27 02:10:37.781436,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.0
+2026-09-27 02:10:37.868038,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.1746724890829695
+2026-09-27 02:10:37.876441,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 02:10:37.948800,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.0
+2026-09-27 02:10:38.025824,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.0
+2026-09-27 02:10:38.095340,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.0
+2026-09-27 02:10:38.167631,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.1746724890829695
+2026-09-27 02:10:38.173880,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.17037037037037028
+2026-09-27 02:10:38.247511,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.03950103950103956
+2026-09-27 02:10:38.320332,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.0
+2026-09-27 02:10:38.393634,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.0
+2026-09-27 02:10:38.464110,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.23554603854389733
+2026-09-27 02:10:38.469947,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0
+2026-09-27 02:10:38.547061,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.0
+2026-09-27 02:10:38.619608,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.0
+2026-09-27 02:10:38.692693,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.0
+2026-09-27 02:10:38.768638,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.3462414578587699
+2026-09-27 02:10:38.775276,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.02931228861330326
+2026-09-27 02:10:38.851856,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.11084337349397588
+2026-09-27 02:10:38.928832,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.272189349112426
+2026-09-27 02:10:39.001453,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.49507389162561577
+2026-09-27 02:10:39.075572,connectionist-mines-vs-rocks,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.6019417475728155

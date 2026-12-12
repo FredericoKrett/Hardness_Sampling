@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:58:47.567912,horse-colic-surgical,SVC,kdn_adj,0,0,0,0.0
+2026-11-05 03:58:50.412223,horse-colic-surgical,SVC,kdn_adj,0,0,1,0.15775401069518702
+2026-11-05 03:58:53.894896,horse-colic-surgical,SVC,kdn_adj,0,0,2,0.21965317919075156
+2026-11-05 03:58:55.430567,horse-colic-surgical,SVC,kdn_adj,0,0,3,0.689119170984456
+2026-11-05 03:58:57.513098,horse-colic-surgical,SVC,kdn_adj,0,0,4,0.6465968586387435
+2026-11-05 03:59:00.027654,horse-colic-surgical,SVC,kdn_adj,0,1,0,0.0
+2026-11-05 03:59:01.902042,horse-colic-surgical,SVC,kdn_adj,0,1,1,0.4029850746268657
+2026-11-05 03:59:03.378303,horse-colic-surgical,SVC,kdn_adj,0,1,2,0.455958549222798
+2026-11-05 03:59:06.191685,horse-colic-surgical,SVC,kdn_adj,0,1,3,0.7361809045226131
+2026-11-05 03:59:08.024233,horse-colic-surgical,SVC,kdn_adj,0,1,4,0.6954314720812182
+2026-11-05 03:59:08.539710,horse-colic-surgical,SVC,kdn_adj,0,2,0,0.0
+2026-11-05 03:59:10.528908,horse-colic-surgical,SVC,kdn_adj,0,2,1,0.11538461538461542
+2026-11-05 03:59:13.820396,horse-colic-surgical,SVC,kdn_adj,0,2,2,0.4878048780487805
+2026-11-05 03:59:15.847700,horse-colic-surgical,SVC,kdn_adj,0,2,3,0.5100502512562815
+2026-11-05 03:59:18.343961,horse-colic-surgical,SVC,kdn_adj,0,2,4,0.4346733668341709
+2026-11-05 03:59:19.474705,horse-colic-surgical,SVC,kdn_adj,0,3,0,0.0
+2026-11-05 03:59:21.391798,horse-colic-surgical,SVC,kdn_adj,0,3,1,0.4565217391304348
+2026-11-05 03:59:22.895479,horse-colic-surgical,SVC,kdn_adj,0,3,2,0.41099476439790583
+2026-11-05 03:59:26.235995,horse-colic-surgical,SVC,kdn_adj,0,3,3,0.44444444444444453
+2026-11-05 03:59:28.737988,horse-colic-surgical,SVC,kdn_adj,0,3,4,0.4786096256684491
+2026-11-05 03:59:31.193411,horse-colic-surgical,SVC,kdn_adj,0,4,0,0.0
+2026-11-05 03:59:34.221345,horse-colic-surgical,SVC,kdn_adj,0,4,1,0.49612403100775193
+2026-11-05 03:59:37.277531,horse-colic-surgical,SVC,kdn_adj,0,4,2,0.6341463414634146
+2026-11-05 03:59:41.227946,horse-colic-surgical,SVC,kdn_adj,0,4,3,0.7701149425287357
+2026-11-05 03:59:43.771850,horse-colic-surgical,SVC,kdn_adj,0,4,4,0.7286821705426356

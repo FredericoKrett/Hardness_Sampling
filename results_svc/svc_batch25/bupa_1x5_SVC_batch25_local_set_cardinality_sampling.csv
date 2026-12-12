@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:07.016682,bupa,SVC,local_set_cardinality_sampling,0,0,0,0.0
+2026-09-27 02:05:07.137579,bupa,SVC,local_set_cardinality_sampling,0,0,1,0.0
+2026-09-27 02:05:07.230309,bupa,SVC,local_set_cardinality_sampling,0,0,2,0.0
+2026-09-27 02:05:07.319245,bupa,SVC,local_set_cardinality_sampling,0,0,3,0.21232876712328752
+2026-09-27 02:05:07.395763,bupa,SVC,local_set_cardinality_sampling,0,0,4,0.22230858919549157
+2026-09-27 02:05:07.402061,bupa,SVC,local_set_cardinality_sampling,0,1,0,0.08488063660477452
+2026-09-27 02:05:07.500132,bupa,SVC,local_set_cardinality_sampling,0,1,1,0.017455213596692554
+2026-09-27 02:05:07.589828,bupa,SVC,local_set_cardinality_sampling,0,1,2,-0.07668301382077569
+2026-09-27 02:05:07.673770,bupa,SVC,local_set_cardinality_sampling,0,1,3,0.05562913907284772
+2026-09-27 02:05:07.750502,bupa,SVC,local_set_cardinality_sampling,0,1,4,-0.01939058171745156
+2026-09-27 02:05:07.756500,bupa,SVC,local_set_cardinality_sampling,0,2,0,0.0
+2026-09-27 02:05:07.855076,bupa,SVC,local_set_cardinality_sampling,0,2,1,0.021098581302291586
+2026-09-27 02:05:07.947082,bupa,SVC,local_set_cardinality_sampling,0,2,2,0.05479452054794509
+2026-09-27 02:05:08.030663,bupa,SVC,local_set_cardinality_sampling,0,2,3,0.2633451957295373
+2026-09-27 02:05:08.110567,bupa,SVC,local_set_cardinality_sampling,0,2,4,0.16329830234438159
+2026-09-27 02:05:08.117434,bupa,SVC,local_set_cardinality_sampling,0,3,0,0.06380638063806376
+2026-09-27 02:05:08.215246,bupa,SVC,local_set_cardinality_sampling,0,3,1,-0.025213867627194908
+2026-09-27 02:05:08.314072,bupa,SVC,local_set_cardinality_sampling,0,3,2,0.03976143141153077
+2026-09-27 02:05:08.397969,bupa,SVC,local_set_cardinality_sampling,0,3,3,0.03976143141153077
+2026-09-27 02:05:08.475287,bupa,SVC,local_set_cardinality_sampling,0,3,4,0.09869375907111766
+2026-09-27 02:05:08.480330,bupa,SVC,local_set_cardinality_sampling,0,4,0,0.07718761941154006
+2026-09-27 02:05:08.585408,bupa,SVC,local_set_cardinality_sampling,0,4,1,0.053312426499412036
+2026-09-27 02:05:08.679358,bupa,SVC,local_set_cardinality_sampling,0,4,2,0.11538461538461531
+2026-09-27 02:05:08.768286,bupa,SVC,local_set_cardinality_sampling,0,4,3,0.15279672578444747
+2026-09-27 02:05:08.845090,bupa,SVC,local_set_cardinality_sampling,0,4,4,0.3518360375747225

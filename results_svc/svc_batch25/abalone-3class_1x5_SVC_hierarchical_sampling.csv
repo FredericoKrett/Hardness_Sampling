@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:44.876601,abalone-3class,SVC,hierarchical_sampling,0,0,0,0.24012266499035861
+2026-10-22 02:03:47.285002,abalone-3class,SVC,hierarchical_sampling,0,0,1,0.27984735520495496
+2026-10-22 02:03:47.690210,abalone-3class,SVC,hierarchical_sampling,0,0,2,0.29354752481223756
+2026-10-22 02:03:48.239983,abalone-3class,SVC,hierarchical_sampling,0,0,3,0.3567955724901295
+2026-10-22 02:03:48.793224,abalone-3class,SVC,hierarchical_sampling,0,0,4,0.406051786860689
+2026-10-22 02:03:48.991692,abalone-3class,SVC,hierarchical_sampling,0,1,0,0.0
+2026-10-22 02:03:52.319577,abalone-3class,SVC,hierarchical_sampling,0,1,1,0.3772784792206181
+2026-10-22 02:03:52.960745,abalone-3class,SVC,hierarchical_sampling,0,1,2,0.3788329763058299
+2026-10-22 02:03:53.799610,abalone-3class,SVC,hierarchical_sampling,0,1,3,0.40310907733748746
+2026-10-22 02:03:54.842991,abalone-3class,SVC,hierarchical_sampling,0,1,4,0.42578832344676876
+2026-10-22 02:03:55.212935,abalone-3class,SVC,hierarchical_sampling,0,2,0,0.22059572545568074
+2026-10-22 02:03:58.262151,abalone-3class,SVC,hierarchical_sampling,0,2,1,0.34847289626669875
+2026-10-22 02:03:59.005854,abalone-3class,SVC,hierarchical_sampling,0,2,2,0.29755737444578445
+2026-10-22 02:03:59.628883,abalone-3class,SVC,hierarchical_sampling,0,2,3,0.3821185003115696
+2026-10-22 02:04:00.207253,abalone-3class,SVC,hierarchical_sampling,0,2,4,0.3483430508445263
+2026-10-22 02:04:00.399620,abalone-3class,SVC,hierarchical_sampling,0,3,0,0.2178404391438964
+2026-10-22 02:04:03.726316,abalone-3class,SVC,hierarchical_sampling,0,3,1,0.2850824925764307
+2026-10-22 02:04:04.427760,abalone-3class,SVC,hierarchical_sampling,0,3,2,0.3051670805559187
+2026-10-22 02:04:05.306630,abalone-3class,SVC,hierarchical_sampling,0,3,3,0.3460757642114529
+2026-10-22 02:04:06.056033,abalone-3class,SVC,hierarchical_sampling,0,3,4,0.3791794803274837
+2026-10-22 02:04:06.297995,abalone-3class,SVC,hierarchical_sampling,0,4,0,0.12068316263754553
+2026-10-22 02:04:08.931672,abalone-3class,SVC,hierarchical_sampling,0,4,1,0.33897980464344235
+2026-10-22 02:04:09.428160,abalone-3class,SVC,hierarchical_sampling,0,4,2,0.3265519130161003
+2026-10-22 02:04:09.851789,abalone-3class,SVC,hierarchical_sampling,0,4,3,0.34787800291739635
+2026-10-22 02:04:10.220183,abalone-3class,SVC,hierarchical_sampling,0,4,4,0.32251813681698327

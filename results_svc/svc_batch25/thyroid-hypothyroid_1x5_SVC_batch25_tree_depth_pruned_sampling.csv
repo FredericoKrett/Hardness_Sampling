@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:10:36.922465,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-09-27 14:10:38.541549,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,0,1,0.0
+2026-09-27 14:10:40.048557,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,0,2,0.0
+2026-09-27 14:10:41.665069,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,0,3,0.0
+2026-09-27 14:10:43.490613,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,0,4,0.0
+2026-09-27 14:10:43.505083,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,1,0,0.36702752054258514
+2026-09-27 14:10:48.273121,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,1,1,0.6572982134030083
+2026-09-27 14:10:56.075567,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,1,2,0.72457074003414
+2026-09-27 14:11:01.874012,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,1,3,0.7900497512437811
+2026-09-27 14:11:07.951389,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,1,4,0.783549379837732
+2026-09-27 14:11:07.963390,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,2,0,0.06164698665848789
+2026-09-27 14:11:10.958146,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,2,1,0.7831820517211852
+2026-09-27 14:11:16.120403,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,2,2,0.5313194135939583
+2026-09-27 14:11:20.714132,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,2,3,0.6821970077317
+2026-09-27 14:11:25.517525,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,2,4,0.7195214584124573
+2026-09-27 14:11:25.528826,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,3,0,0.061642432930575586
+2026-09-27 14:11:28.774717,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,3,1,0.0
+2026-09-27 14:11:30.478118,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,3,2,0.1746952988972722
+2026-09-27 14:11:33.558566,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,3,3,0.4744178678916522
+2026-09-27 14:11:38.164026,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,3,4,0.6122949761074519
+2026-09-27 14:11:38.184579,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,4,0,0.0
+2026-09-27 14:11:40.321603,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,4,1,0.6398015287649188
+2026-09-27 14:11:44.749253,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,4,2,0.5503699487763233
+2026-09-27 14:11:48.434451,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,4,3,0.7443365695792881
+2026-09-27 14:11:57.221747,thyroid-hypothyroid,SVC,tree_depth_pruned_sampling,0,4,4,0.6727352011337622

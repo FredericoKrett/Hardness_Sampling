@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:23:16.027988,magic,SVC,density_weighted_sampling,0,0,0,0.06778457811741878
+2026-09-27 03:23:20.041670,magic,SVC,density_weighted_sampling,0,0,1,0.14581665728845516
+2026-09-27 03:23:23.387527,magic,SVC,density_weighted_sampling,0,0,2,0.13786829180254556
+2026-09-27 03:23:26.422768,magic,SVC,density_weighted_sampling,0,0,3,0.10658287800448252
+2026-09-27 03:23:29.157328,magic,SVC,density_weighted_sampling,0,0,4,0.09195303046526271
+2026-09-27 03:23:29.190816,magic,SVC,density_weighted_sampling,0,1,0,0.0
+2026-09-27 03:23:32.217740,magic,SVC,density_weighted_sampling,0,1,1,0.13989690363333784
+2026-09-27 03:23:35.100563,magic,SVC,density_weighted_sampling,0,1,2,0.124713368072489
+2026-09-27 03:23:38.454682,magic,SVC,density_weighted_sampling,0,1,3,0.11377934873335416
+2026-09-27 03:23:41.388386,magic,SVC,density_weighted_sampling,0,1,4,0.10328145870975491
+2026-09-27 03:23:41.397947,magic,SVC,density_weighted_sampling,0,2,0,0.3012547939997976
+2026-09-27 03:23:44.409941,magic,SVC,density_weighted_sampling,0,2,1,0.08289720171966897
+2026-09-27 03:23:47.312200,magic,SVC,density_weighted_sampling,0,2,2,0.3099614200080024
+2026-09-27 03:23:50.629210,magic,SVC,density_weighted_sampling,0,2,3,0.29380988835957145
+2026-09-27 03:23:53.358452,magic,SVC,density_weighted_sampling,0,2,4,0.29122748704734236
+2026-09-27 03:23:53.369570,magic,SVC,density_weighted_sampling,0,3,0,0.12304825202483105
+2026-09-27 03:23:56.241836,magic,SVC,density_weighted_sampling,0,3,1,0.15383203945845125
+2026-09-27 03:23:59.091555,magic,SVC,density_weighted_sampling,0,3,2,0.13346219684269667
+2026-09-27 03:24:02.762084,magic,SVC,density_weighted_sampling,0,3,3,0.10568236440986356
+2026-09-27 03:24:05.837604,magic,SVC,density_weighted_sampling,0,3,4,0.10103257846103741
+2026-09-27 03:24:05.847168,magic,SVC,density_weighted_sampling,0,4,0,0.0
+2026-09-27 03:24:08.855730,magic,SVC,density_weighted_sampling,0,4,1,0.0
+2026-09-27 03:24:11.637101,magic,SVC,density_weighted_sampling,0,4,2,0.0
+2026-09-27 03:24:14.522883,magic,SVC,density_weighted_sampling,0,4,3,0.0
+2026-09-27 03:24:17.555244,magic,SVC,density_weighted_sampling,0,4,4,0.0

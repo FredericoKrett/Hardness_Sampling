@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:13:15.638231,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,0,0,0.33810888252148996
+2026-09-27 22:13:15.743189,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,0,1,0.6053811659192825
+2026-09-27 22:13:15.832179,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,0,2,0.6635718186783179
+2026-09-27 22:13:15.925959,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,0,3,0.5202907328891582
+2026-09-27 22:13:15.998865,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,0,4,0.5202907328891582
+2026-09-27 22:13:16.006061,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,1,0,0.0
+2026-09-27 22:13:16.014534,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,1,1,0.7234443746071653
+2026-09-27 22:13:16.096490,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,1,2,0.7705677867902665
+2026-09-27 22:13:16.174181,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,1,3,0.8183962264150944
+2026-09-27 22:13:16.248880,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,1,4,0.8429506246281975
+2026-09-27 22:13:16.255251,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,2,0,0.4107142857142857
+2026-09-27 22:13:16.340547,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,2,1,0.24137931034482762
+2026-09-27 22:13:16.422196,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,2,2,0.5728155339805825
+2026-09-27 22:13:16.501670,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,2,3,0.5909090909090908
+2026-09-27 22:13:16.574082,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,2,4,0.7522522522522523
+2026-09-27 22:13:16.582646,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,3,0,0.0
+2026-09-27 22:13:16.594787,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,3,1,0.5463917525773196
+2026-09-27 22:13:16.688765,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,3,2,0.714622641509434
+2026-09-27 22:13:16.777274,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,3,3,0.7330097087378641
+2026-09-27 22:13:16.853037,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,3,4,0.7665094339622641
+2026-09-27 22:13:16.859165,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,4,0,0.0
+2026-09-27 22:13:16.895606,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,4,1,0.714622641509434
+2026-09-27 22:13:17.045533,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,4,2,0.6732673267326732
+2026-09-27 22:13:17.153512,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,4,3,0.8183962264150944
+2026-09-27 22:13:17.236048,wholesale-channel,SVC,tree_depth_unpruned_sampling,0,4,4,0.7573529411764706

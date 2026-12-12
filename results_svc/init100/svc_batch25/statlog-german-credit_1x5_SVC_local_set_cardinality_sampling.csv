@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:43.983958,statlog-german-credit,SVC,local_set_cardinality_sampling,0,0,0,0.11676646706586824
+2026-11-18 04:07:49.146979,statlog-german-credit,SVC,local_set_cardinality_sampling,0,0,1,0.11585365853658525
+2026-11-18 04:07:53.969692,statlog-german-credit,SVC,local_set_cardinality_sampling,0,0,2,0.11676646706586824
+2026-11-18 04:07:54.034387,statlog-german-credit,SVC,local_set_cardinality_sampling,0,1,0,0.08385093167701874
+2026-11-18 04:07:57.669459,statlog-german-credit,SVC,local_set_cardinality_sampling,0,1,1,0.08227848101265822
+2026-11-18 04:08:02.411914,statlog-german-credit,SVC,local_set_cardinality_sampling,0,1,2,0.12650602409638567
+2026-11-18 04:08:02.543186,statlog-german-credit,SVC,local_set_cardinality_sampling,0,2,0,0.013157894736842035
+2026-11-18 04:08:08.081811,statlog-german-credit,SVC,local_set_cardinality_sampling,0,2,1,0.048387096774193505
+2026-11-18 04:08:11.025540,statlog-german-credit,SVC,local_set_cardinality_sampling,0,2,2,0.10377358490566024
+2026-11-18 04:08:11.181904,statlog-german-credit,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-11-18 04:08:15.832671,statlog-german-credit,SVC,local_set_cardinality_sampling,0,3,1,0.0
+2026-11-18 04:08:21.352437,statlog-german-credit,SVC,local_set_cardinality_sampling,0,3,2,0.08064516129032262
+2026-11-18 04:08:21.449252,statlog-german-credit,SVC,local_set_cardinality_sampling,0,4,0,0.246987951807229
+2026-11-18 04:08:26.639735,statlog-german-credit,SVC,local_set_cardinality_sampling,0,4,1,0.33333333333333337
+2026-11-18 04:08:32.122972,statlog-german-credit,SVC,local_set_cardinality_sampling,0,4,2,0.23529411764705888

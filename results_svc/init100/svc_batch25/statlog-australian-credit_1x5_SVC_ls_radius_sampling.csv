@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:29.820176,statlog-australian-credit,SVC,ls_radius_sampling,0,0,0,0.7964172813487882
+2026-11-18 04:07:32.014099,statlog-australian-credit,SVC,ls_radius_sampling,0,0,1,0.7673340358271865
+2026-11-18 04:07:33.913011,statlog-australian-credit,SVC,ls_radius_sampling,0,0,2,0.695139911634757
+2026-11-18 04:07:33.983971,statlog-australian-credit,SVC,ls_radius_sampling,0,1,0,0.6723505288150227
+2026-11-18 04:07:35.734254,statlog-australian-credit,SVC,ls_radius_sampling,0,1,1,0.6219178082191781
+2026-11-18 04:07:36.903139,statlog-australian-credit,SVC,ls_radius_sampling,0,1,2,0.6790019031507718
+2026-11-18 04:07:37.027540,statlog-australian-credit,SVC,ls_radius_sampling,0,2,0,0.7011046133853152
+2026-11-18 04:07:38.717532,statlog-australian-credit,SVC,ls_radius_sampling,0,2,1,0.6920297555791711
+2026-11-18 04:07:40.204563,statlog-australian-credit,SVC,ls_radius_sampling,0,2,2,0.7373651934869951
+2026-11-18 04:07:40.297616,statlog-australian-credit,SVC,ls_radius_sampling,0,3,0,0.5759694850603942
+2026-11-18 04:07:40.695557,statlog-australian-credit,SVC,ls_radius_sampling,0,3,1,0.6506329113924051
+2026-11-18 04:07:41.662647,statlog-australian-credit,SVC,ls_radius_sampling,0,3,2,0.606380731037397
+2026-11-18 04:07:41.786168,statlog-australian-credit,SVC,ls_radius_sampling,0,4,0,0.7097181320992849
+2026-11-18 04:07:43.041109,statlog-australian-credit,SVC,ls_radius_sampling,0,4,1,0.6366125974299557
+2026-11-18 04:07:45.407598,statlog-australian-credit,SVC,ls_radius_sampling,0,4,2,0.6806899453092133

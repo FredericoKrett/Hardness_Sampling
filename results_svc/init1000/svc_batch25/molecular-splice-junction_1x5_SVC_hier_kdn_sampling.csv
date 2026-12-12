@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:54:24.769826,molecular-splice-junction,SVC,hier_kdn_sampling,0,0,0,0.9311942546044248
+2026-11-20 12:59:26.319381,molecular-splice-junction,SVC,hier_kdn_sampling,0,0,1,0.9339299868162682
+2026-11-20 12:59:47.243097,molecular-splice-junction,SVC,hier_kdn_sampling,0,0,2,0.9415119833870755
+2026-11-20 13:00:01.203557,molecular-splice-junction,SVC,hier_kdn_sampling,0,1,0,0.936472153295283
+2026-11-20 13:05:00.548280,molecular-splice-junction,SVC,hier_kdn_sampling,0,1,1,0.9415131489792502
+2026-11-20 13:05:25.948787,molecular-splice-junction,SVC,hier_kdn_sampling,0,1,2,0.9389264261269813
+2026-11-20 13:05:41.825478,molecular-splice-junction,SVC,hier_kdn_sampling,0,2,0,0.9285965529370384
+2026-11-20 13:10:39.497511,molecular-splice-junction,SVC,hier_kdn_sampling,0,2,1,0.9363375109762913
+2026-11-20 13:11:00.499283,molecular-splice-junction,SVC,hier_kdn_sampling,0,2,2,0.9388405588707551
+2026-11-20 13:11:13.304826,molecular-splice-junction,SVC,hier_kdn_sampling,0,3,0,0.9285451432777075
+2026-11-20 13:16:15.175195,molecular-splice-junction,SVC,hier_kdn_sampling,0,3,1,0.9285457149028423
+2026-11-20 13:16:47.424783,molecular-splice-junction,SVC,hier_kdn_sampling,0,3,2,0.9335547108139828
+2026-11-20 13:17:12.899045,molecular-splice-junction,SVC,hier_kdn_sampling,0,4,0,0.9214482312149748
+2026-11-20 13:21:54.245252,molecular-splice-junction,SVC,hier_kdn_sampling,0,4,1,0.9240352597049519
+2026-11-20 13:22:12.843529,molecular-splice-junction,SVC,hier_kdn_sampling,0,4,2,0.9164387856754472

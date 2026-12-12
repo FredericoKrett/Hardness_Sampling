@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:44:09.786940,wilt,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-20 12:45:00.407583,wilt,SVC,hier_kdn_sampling,0,0,1,0.0
+2026-11-20 12:45:24.609530,wilt,SVC,hier_kdn_sampling,0,0,2,0.0
+2026-11-20 12:45:24.837494,wilt,SVC,hier_kdn_sampling,0,1,0,0.0
+2026-11-20 12:46:25.224051,wilt,SVC,hier_kdn_sampling,0,1,1,0.0
+2026-11-20 12:46:37.342700,wilt,SVC,hier_kdn_sampling,0,1,2,0.0
+2026-11-20 12:46:37.824641,wilt,SVC,hier_kdn_sampling,0,2,0,0.0
+2026-11-20 12:47:16.864761,wilt,SVC,hier_kdn_sampling,0,2,1,0.0
+2026-11-20 12:47:27.268757,wilt,SVC,hier_kdn_sampling,0,2,2,0.0
+2026-11-20 12:47:27.855693,wilt,SVC,hier_kdn_sampling,0,3,0,0.0
+2026-11-20 12:48:04.464459,wilt,SVC,hier_kdn_sampling,0,3,1,0.0
+2026-11-20 12:48:11.965978,wilt,SVC,hier_kdn_sampling,0,3,2,0.0
+2026-11-20 12:48:12.252577,wilt,SVC,hier_kdn_sampling,0,4,0,0.0
+2026-11-20 12:48:55.664813,wilt,SVC,hier_kdn_sampling,0,4,1,0.0
+2026-11-20 12:49:12.203916,wilt,SVC,hier_kdn_sampling,0,4,2,0.0

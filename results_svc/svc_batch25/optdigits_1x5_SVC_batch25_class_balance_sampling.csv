@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 08:55:54.325845,optdigits,SVC,class_balance_sampling,0,0,0,0.6165718013507977
+2026-09-27 08:55:54.373369,optdigits,SVC,class_balance_sampling,0,0,1,0.0
+2026-09-27 08:55:54.431241,optdigits,SVC,class_balance_sampling,0,0,2,0.5875984243308376
+2026-09-27 08:55:54.508153,optdigits,SVC,class_balance_sampling,0,0,3,0.6301606922126082
+2026-09-27 08:55:54.599526,optdigits,SVC,class_balance_sampling,0,0,4,0.7103291530259878
+2026-09-27 08:55:54.613296,optdigits,SVC,class_balance_sampling,0,1,0,0.48785909246441295
+2026-09-27 08:55:54.654061,optdigits,SVC,class_balance_sampling,0,1,1,0.13816049516394702
+2026-09-27 08:55:54.721140,optdigits,SVC,class_balance_sampling,0,1,2,0.21010903192228536
+2026-09-27 08:55:54.788744,optdigits,SVC,class_balance_sampling,0,1,3,0.20593814113730502
+2026-09-27 08:55:54.863661,optdigits,SVC,class_balance_sampling,0,1,4,0.22516472332468196
+2026-09-27 08:55:54.875837,optdigits,SVC,class_balance_sampling,0,2,0,0.5748252043534408
+2026-09-27 08:55:54.919527,optdigits,SVC,class_balance_sampling,0,2,1,0.09071084379726346
+2026-09-27 08:55:54.975753,optdigits,SVC,class_balance_sampling,0,2,2,0.1161487921924339
+2026-09-27 08:55:55.045472,optdigits,SVC,class_balance_sampling,0,2,3,0.40495891025330977
+2026-09-27 08:55:55.126904,optdigits,SVC,class_balance_sampling,0,2,4,0.45443418192561735
+2026-09-27 08:55:55.141195,optdigits,SVC,class_balance_sampling,0,3,0,0.6145540236353404
+2026-09-27 08:55:55.182935,optdigits,SVC,class_balance_sampling,0,3,1,0.04773306720925896
+2026-09-27 08:55:55.239560,optdigits,SVC,class_balance_sampling,0,3,2,0.15989435689761422
+2026-09-27 08:55:55.307590,optdigits,SVC,class_balance_sampling,0,3,3,0.21334110384728477
+2026-09-27 08:55:55.385196,optdigits,SVC,class_balance_sampling,0,3,4,0.2894719233681393
+2026-09-27 08:55:55.399569,optdigits,SVC,class_balance_sampling,0,4,0,0.40594578337621856
+2026-09-27 08:55:55.443959,optdigits,SVC,class_balance_sampling,0,4,1,0.0346642121685965
+2026-09-27 08:55:55.501867,optdigits,SVC,class_balance_sampling,0,4,2,0.01282502127539864
+2026-09-27 08:55:55.563863,optdigits,SVC,class_balance_sampling,0,4,3,0.12495788583829381
+2026-09-27 08:55:55.637310,optdigits,SVC,class_balance_sampling,0,4,4,0.2561753810865085

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:24:15.127499,mfeat-fourier,SVC,random_sampling,0,0,0,0.38888888888888884
+2026-09-27 04:24:15.149877,mfeat-fourier,SVC,random_sampling,0,0,1,0.33333333333333337
+2026-09-27 04:24:15.165912,mfeat-fourier,SVC,random_sampling,0,0,2,0.5222222222222224
+2026-09-27 04:24:15.187899,mfeat-fourier,SVC,random_sampling,0,0,3,0.5972222222222222
+2026-09-27 04:24:15.214256,mfeat-fourier,SVC,random_sampling,0,0,4,0.6472222222222224
+2026-09-27 04:24:15.224310,mfeat-fourier,SVC,random_sampling,0,1,0,0.2916666666666665
+2026-09-27 04:24:15.236379,mfeat-fourier,SVC,random_sampling,0,1,1,0.3055555555555557
+2026-09-27 04:24:15.269107,mfeat-fourier,SVC,random_sampling,0,1,2,0.5027777777777779
+2026-09-27 04:24:15.293318,mfeat-fourier,SVC,random_sampling,0,1,3,0.5916666666666667
+2026-09-27 04:24:15.324190,mfeat-fourier,SVC,random_sampling,0,1,4,0.6277777777777779
+2026-09-27 04:24:15.337289,mfeat-fourier,SVC,random_sampling,0,2,0,0.43333333333333346
+2026-09-27 04:24:15.348467,mfeat-fourier,SVC,random_sampling,0,2,1,0.3833333333333333
+2026-09-27 04:24:15.365947,mfeat-fourier,SVC,random_sampling,0,2,2,0.4611111111111109
+2026-09-27 04:24:15.387170,mfeat-fourier,SVC,random_sampling,0,2,3,0.5055555555555554
+2026-09-27 04:24:15.414136,mfeat-fourier,SVC,random_sampling,0,2,4,0.5666666666666667
+2026-09-27 04:24:15.423360,mfeat-fourier,SVC,random_sampling,0,3,0,0.36388888888888904
+2026-09-27 04:24:15.434761,mfeat-fourier,SVC,random_sampling,0,3,1,0.24444444444444446
+2026-09-27 04:24:15.450795,mfeat-fourier,SVC,random_sampling,0,3,2,0.44166666666666665
+2026-09-27 04:24:15.471115,mfeat-fourier,SVC,random_sampling,0,3,3,0.5166666666666666
+2026-09-27 04:24:15.497634,mfeat-fourier,SVC,random_sampling,0,3,4,0.586111111111111
+2026-09-27 04:24:15.507054,mfeat-fourier,SVC,random_sampling,0,4,0,0.3833333333333332
+2026-09-27 04:24:15.520045,mfeat-fourier,SVC,random_sampling,0,4,1,0.28055555555555567
+2026-09-27 04:24:15.535680,mfeat-fourier,SVC,random_sampling,0,4,2,0.45833333333333337
+2026-09-27 04:24:15.556748,mfeat-fourier,SVC,random_sampling,0,4,3,0.625
+2026-09-27 04:24:15.584293,mfeat-fourier,SVC,random_sampling,0,4,4,0.6472222222222221

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:58:46.578422,statlog-australian-credit,SVC,disjunct_size_sampling,0,0,0,0.7260188087774295
+2026-11-19 13:58:47.261823,statlog-australian-credit,SVC,disjunct_size_sampling,0,0,1,0.740004186728072
+2026-11-19 13:58:47.468001,statlog-australian-credit,SVC,disjunct_size_sampling,0,0,2,0.7540364856364017
+2026-11-19 13:58:47.609508,statlog-australian-credit,SVC,disjunct_size_sampling,0,1,0,0.666105617504734
+2026-11-19 13:58:48.062396,statlog-australian-credit,SVC,disjunct_size_sampling,0,1,1,0.666105617504734
+2026-11-19 13:58:48.475378,statlog-australian-credit,SVC,disjunct_size_sampling,0,1,2,0.666105617504734
+2026-11-19 13:58:48.741550,statlog-australian-credit,SVC,disjunct_size_sampling,0,2,0,0.7223045964837957
+2026-11-19 13:58:49.242640,statlog-australian-credit,SVC,disjunct_size_sampling,0,2,1,0.7091675447839831
+2026-11-19 13:58:49.877823,statlog-australian-credit,SVC,disjunct_size_sampling,0,2,2,0.7091675447839831
+2026-11-19 13:58:50.456367,statlog-australian-credit,SVC,disjunct_size_sampling,0,3,0,0.6075416052243522
+2026-11-19 13:58:51.070551,statlog-australian-credit,SVC,disjunct_size_sampling,0,3,1,0.6075416052243522
+2026-11-19 13:58:51.326887,statlog-australian-credit,SVC,disjunct_size_sampling,0,3,2,0.6075416052243522
+2026-11-19 13:58:51.599461,statlog-australian-credit,SVC,disjunct_size_sampling,0,4,0,0.7528965662523699
+2026-11-19 13:58:52.017562,statlog-australian-credit,SVC,disjunct_size_sampling,0,4,1,0.7670886075949367
+2026-11-19 13:58:52.461237,statlog-australian-credit,SVC,disjunct_size_sampling,0,4,2,0.7528965662523699

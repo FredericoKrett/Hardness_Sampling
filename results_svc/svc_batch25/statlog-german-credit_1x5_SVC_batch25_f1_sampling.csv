@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:34:03.117958,statlog-german-credit,SVC,f1_sampling,0,0,0,0.0
+2026-09-27 12:34:03.145225,statlog-german-credit,SVC,f1_sampling,0,0,1,0.0
+2026-09-27 12:34:03.162514,statlog-german-credit,SVC,f1_sampling,0,0,2,0.02597402597402587
+2026-09-27 12:34:03.243131,statlog-german-credit,SVC,f1_sampling,0,0,3,0.12650602409638567
+2026-09-27 12:34:03.306640,statlog-german-credit,SVC,f1_sampling,0,0,4,0.10606060606060608
+2026-09-27 12:34:03.314592,statlog-german-credit,SVC,f1_sampling,0,1,0,0.0
+2026-09-27 12:34:03.326014,statlog-german-credit,SVC,f1_sampling,0,1,1,0.0
+2026-09-27 12:34:03.340060,statlog-german-credit,SVC,f1_sampling,0,1,2,0.0
+2026-09-27 12:34:03.395895,statlog-german-credit,SVC,f1_sampling,0,1,3,0.013157894736842035
+2026-09-27 12:34:03.454062,statlog-german-credit,SVC,f1_sampling,0,1,4,0.15714285714285714
+2026-09-27 12:34:03.463658,statlog-german-credit,SVC,f1_sampling,0,2,0,0.0
+2026-09-27 12:34:03.476314,statlog-german-credit,SVC,f1_sampling,0,2,1,0.0
+2026-09-27 12:34:03.491405,statlog-german-credit,SVC,f1_sampling,0,2,2,0.0
+2026-09-27 12:34:03.555062,statlog-german-credit,SVC,f1_sampling,0,2,3,0.08385093167701874
+2026-09-27 12:34:03.618804,statlog-german-credit,SVC,f1_sampling,0,2,4,0.060509554140127375
+2026-09-27 12:34:03.628752,statlog-german-credit,SVC,f1_sampling,0,3,0,0.0
+2026-09-27 12:34:03.644354,statlog-german-credit,SVC,f1_sampling,0,3,1,0.0
+2026-09-27 12:34:03.701849,statlog-german-credit,SVC,f1_sampling,0,3,2,0.0
+2026-09-27 12:34:03.721042,statlog-german-credit,SVC,f1_sampling,0,3,3,0.0
+2026-09-27 12:34:03.740964,statlog-german-credit,SVC,f1_sampling,0,3,4,0.0
+2026-09-27 12:34:03.749655,statlog-german-credit,SVC,f1_sampling,0,4,0,0.0
+2026-09-27 12:34:03.762114,statlog-german-credit,SVC,f1_sampling,0,4,1,0.0
+2026-09-27 12:34:03.779971,statlog-german-credit,SVC,f1_sampling,0,4,2,0.0
+2026-09-27 12:34:03.797807,statlog-german-credit,SVC,f1_sampling,0,4,3,0.14556962025316456
+2026-09-27 12:34:03.854850,statlog-german-credit,SVC,f1_sampling,0,4,4,0.21270718232044206

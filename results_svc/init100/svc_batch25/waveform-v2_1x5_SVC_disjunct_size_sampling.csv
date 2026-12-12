@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:22:16.230150,waveform-v2,SVC,disjunct_size_sampling,0,0,0,0.6510163213525588
+2026-11-18 04:22:18.576144,waveform-v2,SVC,disjunct_size_sampling,0,0,1,0.6882199608176431
+2026-11-18 04:22:21.347565,waveform-v2,SVC,disjunct_size_sampling,0,0,2,0.7317548329087367
+2026-11-18 04:22:21.400450,waveform-v2,SVC,disjunct_size_sampling,0,1,0,0.715107831685707
+2026-11-18 04:22:22.260877,waveform-v2,SVC,disjunct_size_sampling,0,1,1,0.7271871496153639
+2026-11-18 04:22:24.174732,waveform-v2,SVC,disjunct_size_sampling,0,1,2,0.7271523853927582
+2026-11-18 04:22:24.345188,waveform-v2,SVC,disjunct_size_sampling,0,2,0,0.5660040496311782
+2026-11-18 04:22:26.639156,waveform-v2,SVC,disjunct_size_sampling,0,2,1,0.6643712054467759
+2026-11-18 04:22:29.115410,waveform-v2,SVC,disjunct_size_sampling,0,2,2,0.7047985962199235
+2026-11-18 04:22:29.257333,waveform-v2,SVC,disjunct_size_sampling,0,3,0,0.6907673023950522
+2026-11-18 04:22:31.606849,waveform-v2,SVC,disjunct_size_sampling,0,3,1,0.7224630875906495
+2026-11-18 04:22:34.040667,waveform-v2,SVC,disjunct_size_sampling,0,3,2,0.722401869060713
+2026-11-18 04:22:34.167981,waveform-v2,SVC,disjunct_size_sampling,0,4,0,0.6764156441051469
+2026-11-18 04:22:36.345929,waveform-v2,SVC,disjunct_size_sampling,0,4,1,0.719686408538322
+2026-11-18 04:22:38.423038,waveform-v2,SVC,disjunct_size_sampling,0,4,2,0.739236382219518

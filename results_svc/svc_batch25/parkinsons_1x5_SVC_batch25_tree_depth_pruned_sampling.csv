@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:38:05.178788,parkinsons,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-09-27 09:38:06.563777,parkinsons,SVC,tree_depth_pruned_sampling,0,0,1,0.5911949685534591
+2026-09-27 09:38:08.193617,parkinsons,SVC,tree_depth_pruned_sampling,0,0,2,0.5911949685534591
+2026-09-27 09:38:09.770372,parkinsons,SVC,tree_depth_pruned_sampling,0,0,3,0.6578947368421053
+2026-09-27 09:38:11.160226,parkinsons,SVC,tree_depth_pruned_sampling,0,0,4,0.6578947368421053
+2026-09-27 09:38:11.173991,parkinsons,SVC,tree_depth_pruned_sampling,0,1,0,0.30534351145038163
+2026-09-27 09:38:12.705069,parkinsons,SVC,tree_depth_pruned_sampling,0,1,1,0.4347826086956522
+2026-09-27 09:38:14.119041,parkinsons,SVC,tree_depth_pruned_sampling,0,1,2,0.8433734939759037
+2026-09-27 09:38:15.557556,parkinsons,SVC,tree_depth_pruned_sampling,0,1,3,0.7547169811320754
+2026-09-27 09:38:16.876122,parkinsons,SVC,tree_depth_pruned_sampling,0,1,4,0.7547169811320754
+2026-09-27 09:38:16.883372,parkinsons,SVC,tree_depth_pruned_sampling,0,2,0,0.030592734225621254
+2026-09-27 09:38:18.651425,parkinsons,SVC,tree_depth_pruned_sampling,0,2,1,0.1418092909535451
+2026-09-27 09:38:19.856137,parkinsons,SVC,tree_depth_pruned_sampling,0,2,2,0.6904761904761905
+2026-09-27 09:38:21.217254,parkinsons,SVC,tree_depth_pruned_sampling,0,2,3,0.7762906309751434
+2026-09-27 09:38:22.687191,parkinsons,SVC,tree_depth_pruned_sampling,0,2,4,0.7762906309751434
+2026-09-27 09:38:22.695339,parkinsons,SVC,tree_depth_pruned_sampling,0,3,0,0.0
+2026-09-27 09:38:24.167756,parkinsons,SVC,tree_depth_pruned_sampling,0,3,1,0.0
+2026-09-27 09:38:25.557098,parkinsons,SVC,tree_depth_pruned_sampling,0,3,2,0.2710280373831776
+2026-09-27 09:38:27.027499,parkinsons,SVC,tree_depth_pruned_sampling,0,3,3,0.2710280373831776
+2026-09-27 09:38:28.445563,parkinsons,SVC,tree_depth_pruned_sampling,0,3,4,0.2710280373831776
+2026-09-27 09:38:28.456551,parkinsons,SVC,tree_depth_pruned_sampling,0,4,0,0.33047210300429186
+2026-09-27 09:38:30.047236,parkinsons,SVC,tree_depth_pruned_sampling,0,4,1,0.43711340206185556
+2026-09-27 09:38:31.459270,parkinsons,SVC,tree_depth_pruned_sampling,0,4,2,0.38095238095238093
+2026-09-27 09:38:32.798541,parkinsons,SVC,tree_depth_pruned_sampling,0,4,3,0.43711340206185556
+2026-09-27 09:38:34.059314,parkinsons,SVC,tree_depth_pruned_sampling,0,4,4,0.49785407725321884

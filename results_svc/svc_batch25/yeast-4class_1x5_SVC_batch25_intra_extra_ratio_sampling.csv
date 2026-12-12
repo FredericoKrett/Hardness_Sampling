@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:52:28.452413,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,0,0.025508533168370873
+2026-09-27 22:52:29.144243,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,1,0.30038616383205985
+2026-09-27 22:52:29.811551,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,2,0.4672461968332816
+2026-09-27 22:52:30.472880,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,3,0.4833948339483395
+2026-09-27 22:52:31.104433,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,4,0.48442227492027146
+2026-09-27 22:52:31.110409,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,0,0.010056110179989752
+2026-09-27 22:52:31.119045,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,1,0.20058483304306696
+2026-09-27 22:52:31.818764,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,2,0.4270943684054409
+2026-09-27 22:52:32.515247,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,3,0.3876641700791411
+2026-09-27 22:52:33.262178,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,4,0.39726367644319327
+2026-09-27 22:52:33.269270,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,0,0.03049043905322757
+2026-09-27 22:52:33.972250,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,1,0.15994402370760608
+2026-09-27 22:52:34.735064,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,2,0.31345222876542955
+2026-09-27 22:52:35.401926,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,3,0.38770451165096675
+2026-09-27 22:52:36.066942,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,4,0.33479140015681097
+2026-09-27 22:52:36.073696,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,0,0.07407407407407407
+2026-09-27 22:52:36.763642,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,1,0.30517241379310356
+2026-09-27 22:52:37.434912,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,2,0.3580111430018572
+2026-09-27 22:52:38.085299,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,3,0.4213328895914802
+2026-09-27 22:52:38.728908,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,4,0.4074600652337542
+2026-09-27 22:52:38.737997,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,0,0.0
+2026-09-27 22:52:39.440100,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,1,0.21116751269035539
+2026-09-27 22:52:39.451389,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,2,0.2525408841858714
+2026-09-27 22:52:40.137553,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,3,0.4580569563306899
+2026-09-27 22:52:40.775329,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,4,0.5006391851960517

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:59:28.095637,wine-quality-white-5class,SVC,kdn_adj,0,0,0,0.0838451048407024
+2026-11-05 03:59:30.830720,wine-quality-white-5class,SVC,kdn_adj,0,0,1,0.00215418936167755
+2026-11-05 03:59:33.064155,wine-quality-white-5class,SVC,kdn_adj,0,0,2,0.05494327969057888
+2026-11-05 03:59:35.465610,wine-quality-white-5class,SVC,kdn_adj,0,0,3,0.061776170837805844
+2026-11-05 03:59:37.403352,wine-quality-white-5class,SVC,kdn_adj,0,0,4,0.07031746625285129
+2026-11-05 03:59:39.292238,wine-quality-white-5class,SVC,kdn_adj,0,1,0,0.005117117845253927
+2026-11-05 03:59:43.666596,wine-quality-white-5class,SVC,kdn_adj,0,1,1,0.008400019881703802
+2026-11-05 03:59:45.135453,wine-quality-white-5class,SVC,kdn_adj,0,1,2,0.1098762327524
+2026-11-05 03:59:46.724345,wine-quality-white-5class,SVC,kdn_adj,0,1,3,0.039487120223248295
+2026-11-05 03:59:48.438221,wine-quality-white-5class,SVC,kdn_adj,0,1,4,0.02424451767693281
+2026-11-05 03:59:49.933288,wine-quality-white-5class,SVC,kdn_adj,0,2,0,0.06625566935109084
+2026-11-05 03:59:53.586174,wine-quality-white-5class,SVC,kdn_adj,0,2,1,0.006754470966669146
+2026-11-05 03:59:55.490075,wine-quality-white-5class,SVC,kdn_adj,0,2,2,0.06445481888804838
+2026-11-05 03:59:56.912379,wine-quality-white-5class,SVC,kdn_adj,0,2,3,0.08047560065743498
+2026-11-05 03:59:58.901903,wine-quality-white-5class,SVC,kdn_adj,0,2,4,0.09463980793648474
+2026-11-05 03:59:59.994744,wine-quality-white-5class,SVC,kdn_adj,0,3,0,0.11260259203862999
+2026-11-05 04:00:03.430035,wine-quality-white-5class,SVC,kdn_adj,0,3,1,0.0012783728823954066
+2026-11-05 04:00:05.104338,wine-quality-white-5class,SVC,kdn_adj,0,3,2,0.035139626159791826
+2026-11-05 04:00:07.073295,wine-quality-white-5class,SVC,kdn_adj,0,3,3,0.05217375155533288
+2026-11-05 04:00:08.980854,wine-quality-white-5class,SVC,kdn_adj,0,3,4,0.06082371563826061
+2026-11-05 04:00:09.837651,wine-quality-white-5class,SVC,kdn_adj,0,4,0,0.14296597937008382
+2026-11-05 04:00:13.014755,wine-quality-white-5class,SVC,kdn_adj,0,4,1,0.03355335014742189
+2026-11-05 04:00:14.377999,wine-quality-white-5class,SVC,kdn_adj,0,4,2,-0.0015376219518032919
+2026-11-05 04:00:16.198796,wine-quality-white-5class,SVC,kdn_adj,0,4,3,0.02038017338100573
+2026-11-05 04:00:18.538316,wine-quality-white-5class,SVC,kdn_adj,0,4,4,0.03653195602271353

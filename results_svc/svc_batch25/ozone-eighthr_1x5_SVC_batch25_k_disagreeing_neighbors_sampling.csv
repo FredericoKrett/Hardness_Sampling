@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:22:10.464859,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 09:22:14.007361,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-09-27 09:22:16.603578,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.0
+2026-09-27 09:22:18.966593,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.0
+2026-09-27 09:22:21.466526,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.0
+2026-09-27 09:22:21.478034,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 09:22:24.540790,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.0
+2026-09-27 09:22:27.654742,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.0
+2026-09-27 09:22:30.048226,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.0
+2026-09-27 09:22:32.565734,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.0
+2026-09-27 09:22:32.575196,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-09-27 09:22:35.645193,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.0
+2026-09-27 09:22:38.255822,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.0
+2026-09-27 09:22:41.148408,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.0
+2026-09-27 09:22:43.758184,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.0
+2026-09-27 09:22:43.768203,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0
+2026-09-27 09:22:46.959725,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.0
+2026-09-27 09:22:49.600565,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.0
+2026-09-27 09:22:52.056043,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.0
+2026-09-27 09:22:54.785262,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.0
+2026-09-27 09:22:54.797037,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 09:22:58.035338,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.0
+2026-09-27 09:23:00.546221,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.0
+2026-09-27 09:23:03.123916,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.0
+2026-09-27 09:23:05.567226,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.0

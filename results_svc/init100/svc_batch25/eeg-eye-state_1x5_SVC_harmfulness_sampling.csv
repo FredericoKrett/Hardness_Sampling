@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:02.379181,eeg-eye-state,SVC,harmfulness_sampling,0,0,0,0.17450404114621598
+2026-11-20 04:04:55.260502,eeg-eye-state,SVC,harmfulness_sampling,0,0,1,0.1762393464283144
+2026-11-20 04:08:10.184477,eeg-eye-state,SVC,harmfulness_sampling,0,0,2,0.18866773133902026
+2026-11-20 04:08:10.351801,eeg-eye-state,SVC,harmfulness_sampling,0,1,0,0.1585602676425536
+2026-11-20 04:11:13.126411,eeg-eye-state,SVC,harmfulness_sampling,0,1,1,0.1955303289869219
+2026-11-20 04:13:29.407049,eeg-eye-state,SVC,harmfulness_sampling,0,1,2,0.19005136523384702
+2026-11-20 04:13:29.516090,eeg-eye-state,SVC,harmfulness_sampling,0,2,0,0.1388043652552844
+2026-11-20 04:15:35.394175,eeg-eye-state,SVC,harmfulness_sampling,0,2,1,0.06720106158155992
+2026-11-20 04:17:22.545608,eeg-eye-state,SVC,harmfulness_sampling,0,2,2,0.08410810471300789
+2026-11-20 04:17:22.683513,eeg-eye-state,SVC,harmfulness_sampling,0,3,0,0.013944106136857481
+2026-11-20 04:19:13.412699,eeg-eye-state,SVC,harmfulness_sampling,0,3,1,0.11966260756724945
+2026-11-20 04:21:16.454172,eeg-eye-state,SVC,harmfulness_sampling,0,3,2,0.10990271089807568
+2026-11-20 04:21:16.552228,eeg-eye-state,SVC,harmfulness_sampling,0,4,0,0.11271449332486838
+2026-11-20 04:23:04.272953,eeg-eye-state,SVC,harmfulness_sampling,0,4,1,0.09572578932828613
+2026-11-20 04:24:39.445005,eeg-eye-state,SVC,harmfulness_sampling,0,4,2,0.12145940046531467

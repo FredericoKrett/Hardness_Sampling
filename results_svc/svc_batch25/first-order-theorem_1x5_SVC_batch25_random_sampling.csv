@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:45:09.355745,first-order-theorem,SVC,random_sampling,0,0,0,0.07060658739234171
+2026-09-27 02:45:09.378558,first-order-theorem,SVC,random_sampling,0,0,1,0.004222190183922669
+2026-09-27 02:45:09.407379,first-order-theorem,SVC,random_sampling,0,0,2,0.10776454490477838
+2026-09-27 02:45:09.434594,first-order-theorem,SVC,random_sampling,0,0,3,0.1061349730380734
+2026-09-27 02:45:09.470133,first-order-theorem,SVC,random_sampling,0,0,4,0.1544045690083904
+2026-09-27 02:45:09.484696,first-order-theorem,SVC,random_sampling,0,1,0,0.017711362400134045
+2026-09-27 02:45:09.499189,first-order-theorem,SVC,random_sampling,0,1,1,0.011350255453734248
+2026-09-27 02:45:09.520586,first-order-theorem,SVC,random_sampling,0,1,2,0.023472648870978663
+2026-09-27 02:45:09.546558,first-order-theorem,SVC,random_sampling,0,1,3,0.14546311684991065
+2026-09-27 02:45:09.577906,first-order-theorem,SVC,random_sampling,0,1,4,0.09012611504152579
+2026-09-27 02:45:09.589429,first-order-theorem,SVC,random_sampling,0,2,0,0.05858832289084115
+2026-09-27 02:45:09.603805,first-order-theorem,SVC,random_sampling,0,2,1,0.006924778303739387
+2026-09-27 02:45:09.622412,first-order-theorem,SVC,random_sampling,0,2,2,0.03725556322280388
+2026-09-27 02:45:09.646269,first-order-theorem,SVC,random_sampling,0,2,3,0.005708519624424424
+2026-09-27 02:45:09.676383,first-order-theorem,SVC,random_sampling,0,2,4,0.024369706438615246
+2026-09-27 02:45:09.689936,first-order-theorem,SVC,random_sampling,0,3,0,0.045451339266546875
+2026-09-27 02:45:09.704787,first-order-theorem,SVC,random_sampling,0,3,1,0.15038176846405238
+2026-09-27 02:45:09.724871,first-order-theorem,SVC,random_sampling,0,3,2,0.12269075587623368
+2026-09-27 02:45:09.751965,first-order-theorem,SVC,random_sampling,0,3,3,0.09734922878695007
+2026-09-27 02:45:09.785052,first-order-theorem,SVC,random_sampling,0,3,4,0.10828035962410865
+2026-09-27 02:45:09.797886,first-order-theorem,SVC,random_sampling,0,4,0,0.046431697032381036
+2026-09-27 02:45:09.812664,first-order-theorem,SVC,random_sampling,0,4,1,0.11448203262318235
+2026-09-27 02:45:09.832421,first-order-theorem,SVC,random_sampling,0,4,2,0.12220263774663942
+2026-09-27 02:45:09.858099,first-order-theorem,SVC,random_sampling,0,4,3,0.17083042281300076
+2026-09-27 02:45:09.889368,first-order-theorem,SVC,random_sampling,0,4,4,0.163123781237403

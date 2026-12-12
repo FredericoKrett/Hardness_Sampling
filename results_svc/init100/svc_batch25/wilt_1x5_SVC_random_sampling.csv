@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:24:06.808240,wilt,SVC,random_sampling,0,0,0,0.0
+2026-11-18 04:24:06.943588,wilt,SVC,random_sampling,0,0,1,0.0
+2026-11-18 04:24:07.031944,wilt,SVC,random_sampling,0,0,2,0.0
+2026-11-18 04:24:07.160751,wilt,SVC,random_sampling,0,1,0,0.0
+2026-11-18 04:24:07.296253,wilt,SVC,random_sampling,0,1,1,0.0
+2026-11-18 04:24:07.390299,wilt,SVC,random_sampling,0,1,2,0.0
+2026-11-18 04:24:07.508021,wilt,SVC,random_sampling,0,2,0,0.0
+2026-11-18 04:24:07.621101,wilt,SVC,random_sampling,0,2,1,0.0
+2026-11-18 04:24:07.712304,wilt,SVC,random_sampling,0,2,2,0.0
+2026-11-18 04:24:07.843665,wilt,SVC,random_sampling,0,3,0,0.0
+2026-11-18 04:24:07.967913,wilt,SVC,random_sampling,0,3,1,0.0
+2026-11-18 04:24:08.058999,wilt,SVC,random_sampling,0,3,2,0.0
+2026-11-18 04:24:08.167660,wilt,SVC,random_sampling,0,4,0,0.0
+2026-11-18 04:24:08.303292,wilt,SVC,random_sampling,0,4,1,0.0
+2026-11-18 04:24:08.391297,wilt,SVC,random_sampling,0,4,2,0.0

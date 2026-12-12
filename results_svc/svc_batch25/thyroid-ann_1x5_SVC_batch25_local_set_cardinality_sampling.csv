@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:48:11.417035,thyroid-ann,SVC,local_set_cardinality_sampling,0,0,0,0.15442601766099506
+2026-09-27 13:48:15.879805,thyroid-ann,SVC,local_set_cardinality_sampling,0,0,1,0.0
+2026-09-27 13:48:19.933104,thyroid-ann,SVC,local_set_cardinality_sampling,0,0,2,0.3518434845472619
+2026-09-27 13:48:23.986667,thyroid-ann,SVC,local_set_cardinality_sampling,0,0,3,0.35336213623646295
+2026-09-27 13:48:28.385308,thyroid-ann,SVC,local_set_cardinality_sampling,0,0,4,0.38790471426353634
+2026-09-27 13:48:28.393057,thyroid-ann,SVC,local_set_cardinality_sampling,0,1,0,0.12128637059724379
+2026-09-27 13:48:32.376384,thyroid-ann,SVC,local_set_cardinality_sampling,0,1,1,0.0
+2026-09-27 13:48:36.637177,thyroid-ann,SVC,local_set_cardinality_sampling,0,1,2,0.4070006965129892
+2026-09-27 13:48:40.692665,thyroid-ann,SVC,local_set_cardinality_sampling,0,1,3,0.3821015968481758
+2026-09-27 13:48:44.987959,thyroid-ann,SVC,local_set_cardinality_sampling,0,1,4,0.43992829103947084
+2026-09-27 13:48:44.998229,thyroid-ann,SVC,local_set_cardinality_sampling,0,2,0,0.0
+2026-09-27 13:48:48.992048,thyroid-ann,SVC,local_set_cardinality_sampling,0,2,1,0.027735046602117563
+2026-09-27 13:48:52.963751,thyroid-ann,SVC,local_set_cardinality_sampling,0,2,2,0.0
+2026-09-27 13:48:57.371905,thyroid-ann,SVC,local_set_cardinality_sampling,0,2,3,0.0
+2026-09-27 13:49:01.167755,thyroid-ann,SVC,local_set_cardinality_sampling,0,2,4,0.0
+2026-09-27 13:49:01.177241,thyroid-ann,SVC,local_set_cardinality_sampling,0,3,0,0.006923150948843326
+2026-09-27 13:49:05.281506,thyroid-ann,SVC,local_set_cardinality_sampling,0,3,1,0.04383877159309024
+2026-09-27 13:49:09.831049,thyroid-ann,SVC,local_set_cardinality_sampling,0,3,2,0.3734219739028961
+2026-09-27 13:49:13.851495,thyroid-ann,SVC,local_set_cardinality_sampling,0,3,3,0.348887597933774
+2026-09-27 13:49:17.696260,thyroid-ann,SVC,local_set_cardinality_sampling,0,3,4,0.37595696254914135
+2026-09-27 13:49:17.704739,thyroid-ann,SVC,local_set_cardinality_sampling,0,4,0,0.0
+2026-09-27 13:49:21.976513,thyroid-ann,SVC,local_set_cardinality_sampling,0,4,1,0.1777698469347292
+2026-09-27 13:49:26.098954,thyroid-ann,SVC,local_set_cardinality_sampling,0,4,2,0.335975341259357
+2026-09-27 13:49:30.028332,thyroid-ann,SVC,local_set_cardinality_sampling,0,4,3,0.2877929177217734
+2026-09-27 13:49:33.958353,thyroid-ann,SVC,local_set_cardinality_sampling,0,4,4,0.3814130082231507

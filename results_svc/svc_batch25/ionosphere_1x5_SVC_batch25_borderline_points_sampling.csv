@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:14:21.071235,ionosphere,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 03:14:21.152435,ionosphere,SVC,borderline_points_sampling,0,0,1,0.27551020408163274
+2026-09-27 03:14:21.219493,ionosphere,SVC,borderline_points_sampling,0,0,2,0.7491166077738516
+2026-09-27 03:14:21.284502,ionosphere,SVC,borderline_points_sampling,0,0,3,0.8470486859112452
+2026-09-27 03:14:21.348923,ionosphere,SVC,borderline_points_sampling,0,0,4,0.9383145091225021
+2026-09-27 03:14:21.355382,ionosphere,SVC,borderline_points_sampling,0,1,0,0.4466403162055337
+2026-09-27 03:14:21.428271,ionosphere,SVC,borderline_points_sampling,0,1,1,0.6
+2026-09-27 03:14:21.500835,ionosphere,SVC,borderline_points_sampling,0,1,2,0.7046413502109705
+2026-09-27 03:14:21.568296,ionosphere,SVC,borderline_points_sampling,0,1,3,0.6888888888888889
+2026-09-27 03:14:21.637178,ionosphere,SVC,borderline_points_sampling,0,1,4,0.8099547511312217
+2026-09-27 03:14:21.650394,ionosphere,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 03:14:21.727277,ionosphere,SVC,borderline_points_sampling,0,2,1,0.0
+2026-09-27 03:14:21.794566,ionosphere,SVC,borderline_points_sampling,0,2,2,0.6547085201793721
+2026-09-27 03:14:21.860730,ionosphere,SVC,borderline_points_sampling,0,2,3,0.6060606060606061
+2026-09-27 03:14:21.933739,ionosphere,SVC,borderline_points_sampling,0,2,4,0.8064516129032258
+2026-09-27 03:14:21.939820,ionosphere,SVC,borderline_points_sampling,0,3,0,0.4536585365853658
+2026-09-27 03:14:22.010927,ionosphere,SVC,borderline_points_sampling,0,3,1,0.4188679245283018
+2026-09-27 03:14:22.080010,ionosphere,SVC,borderline_points_sampling,0,3,2,0.6394849785407726
+2026-09-27 03:14:22.144739,ionosphere,SVC,borderline_points_sampling,0,3,3,0.8064516129032258
+2026-09-27 03:14:22.209649,ionosphere,SVC,borderline_points_sampling,0,3,4,0.9366515837104072
+2026-09-27 03:14:22.216317,ionosphere,SVC,borderline_points_sampling,0,4,0,0.4466403162055337
+2026-09-27 03:14:22.288014,ionosphere,SVC,borderline_points_sampling,0,4,1,0.5182186234817814
+2026-09-27 03:14:22.356094,ionosphere,SVC,borderline_points_sampling,0,4,2,0.5679012345679013
+2026-09-27 03:14:22.422408,ionosphere,SVC,borderline_points_sampling,0,4,3,0.6255144032921811
+2026-09-27 03:14:22.484814,ionosphere,SVC,borderline_points_sampling,0,4,4,0.6192468619246863

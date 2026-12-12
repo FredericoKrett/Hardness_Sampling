@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:12:55.395143,ozone-eighthr,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-20 13:13:33.239719,ozone-eighthr,SVC,hier_kdn_sampling,0,0,1,0.0
+2026-11-20 13:13:34.145759,ozone-eighthr,SVC,hier_kdn_sampling,0,0,2,0.0
+2026-11-20 13:13:35.448377,ozone-eighthr,SVC,hier_kdn_sampling,0,1,0,0.0
+2026-11-20 13:14:16.075362,ozone-eighthr,SVC,hier_kdn_sampling,0,1,1,0.0
+2026-11-20 13:14:19.554937,ozone-eighthr,SVC,hier_kdn_sampling,0,1,2,0.0
+2026-11-20 13:14:21.243815,ozone-eighthr,SVC,hier_kdn_sampling,0,2,0,0.11104617182933951
+2026-11-20 13:15:11.186091,ozone-eighthr,SVC,hier_kdn_sampling,0,2,1,0.0
+2026-11-20 13:15:12.560004,ozone-eighthr,SVC,hier_kdn_sampling,0,2,2,0.10459750470005125
+2026-11-20 13:15:15.300086,ozone-eighthr,SVC,hier_kdn_sampling,0,3,0,0.0
+2026-11-20 13:16:14.501328,ozone-eighthr,SVC,hier_kdn_sampling,0,3,1,0.0
+2026-11-20 13:16:18.861112,ozone-eighthr,SVC,hier_kdn_sampling,0,3,2,0.0
+2026-11-20 13:16:21.302790,ozone-eighthr,SVC,hier_kdn_sampling,0,4,0,0.11103302881236832
+2026-11-20 13:17:18.065247,ozone-eighthr,SVC,hier_kdn_sampling,0,4,1,0.11103302881236832
+2026-11-20 13:17:22.397958,ozone-eighthr,SVC,hier_kdn_sampling,0,4,2,0.11103302881236832

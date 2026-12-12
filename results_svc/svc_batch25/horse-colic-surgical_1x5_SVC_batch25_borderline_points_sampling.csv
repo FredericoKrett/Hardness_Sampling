@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:12:39.438548,horse-colic-surgical,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 03:12:39.545363,horse-colic-surgical,SVC,borderline_points_sampling,0,0,1,0.18571428571428583
+2026-09-27 03:12:39.644232,horse-colic-surgical,SVC,borderline_points_sampling,0,0,2,0.6192893401015228
+2026-09-27 03:12:39.737637,horse-colic-surgical,SVC,borderline_points_sampling,0,0,3,0.6954314720812182
+2026-09-27 03:12:39.827104,horse-colic-surgical,SVC,borderline_points_sampling,0,0,4,0.6954314720812182
+2026-09-27 03:12:39.833603,horse-colic-surgical,SVC,borderline_points_sampling,0,1,0,0.0
+2026-09-27 03:12:39.936234,horse-colic-surgical,SVC,borderline_points_sampling,0,1,1,0.2647058823529411
+2026-09-27 03:12:40.036353,horse-colic-surgical,SVC,borderline_points_sampling,0,1,2,0.5431472081218274
+2026-09-27 03:12:40.141020,horse-colic-surgical,SVC,borderline_points_sampling,0,1,3,0.6192893401015228
+2026-09-27 03:12:40.231082,horse-colic-surgical,SVC,borderline_points_sampling,0,1,4,0.7361809045226131
+2026-09-27 03:12:40.239093,horse-colic-surgical,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 03:12:40.341058,horse-colic-surgical,SVC,borderline_points_sampling,0,2,1,0.4
+2026-09-27 03:12:40.440506,horse-colic-surgical,SVC,borderline_points_sampling,0,2,2,0.5100502512562815
+2026-09-27 03:12:40.541587,horse-colic-surgical,SVC,borderline_points_sampling,0,2,3,0.5774647887323943
+2026-09-27 03:12:40.634365,horse-colic-surgical,SVC,borderline_points_sampling,0,2,4,0.784688995215311
+2026-09-27 03:12:40.645026,horse-colic-surgical,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 03:12:40.746832,horse-colic-surgical,SVC,borderline_points_sampling,0,3,1,0.4776119402985075
+2026-09-27 03:12:40.846293,horse-colic-surgical,SVC,borderline_points_sampling,0,3,2,0.4672131147540983
+2026-09-27 03:12:40.939626,horse-colic-surgical,SVC,borderline_points_sampling,0,3,3,0.5431472081218274
+2026-09-27 03:12:41.037339,horse-colic-surgical,SVC,borderline_points_sampling,0,3,4,0.5680628272251309
+2026-09-27 03:12:41.043933,horse-colic-surgical,SVC,borderline_points_sampling,0,4,0,0.0
+2026-09-27 03:12:41.149056,horse-colic-surgical,SVC,borderline_points_sampling,0,4,1,0.5189003436426117
+2026-09-27 03:12:41.244542,horse-colic-surgical,SVC,borderline_points_sampling,0,4,2,0.6254681647940075
+2026-09-27 03:12:41.339384,horse-colic-surgical,SVC,borderline_points_sampling,0,4,3,0.6934865900383143
+2026-09-27 03:12:41.435075,horse-colic-surgical,SVC,borderline_points_sampling,0,4,4,0.7701149425287357

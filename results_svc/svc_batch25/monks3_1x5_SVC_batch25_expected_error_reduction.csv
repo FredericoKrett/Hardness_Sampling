@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:27:30.195323,monks3,SVC,expected_error_reduction,0,0,0,0.25858778625954193
+2026-09-27 05:27:32.277893,monks3,SVC,expected_error_reduction,0,0,1,0.451219512195122
+2026-09-27 05:27:34.647488,monks3,SVC,expected_error_reduction,0,0,2,0.8025230470645318
+2026-09-27 05:27:37.670727,monks3,SVC,expected_error_reduction,0,0,3,0.8381662076786004
+2026-09-27 05:27:41.161811,monks3,SVC,expected_error_reduction,0,0,4,0.8918480025982461
+2026-09-27 05:27:41.171312,monks3,SVC,expected_error_reduction,0,1,0,0.11171574903969261
+2026-09-27 05:27:42.979221,monks3,SVC,expected_error_reduction,0,1,1,0.5290469973890339
+2026-09-27 05:27:45.414285,monks3,SVC,expected_error_reduction,0,1,2,0.6027976577748861
+2026-09-27 05:27:48.170987,monks3,SVC,expected_error_reduction,0,1,3,0.7111255692908263
+2026-09-27 05:27:51.210504,monks3,SVC,expected_error_reduction,0,1,4,0.7294002925402243
+2026-09-27 05:27:51.216969,monks3,SVC,expected_error_reduction,0,2,0,0.06606419445310052
+2026-09-27 05:27:53.009903,monks3,SVC,expected_error_reduction,0,2,1,0.5555021624219125
+2026-09-27 05:27:58.065265,monks3,SVC,expected_error_reduction,0,2,2,0.7658607820866461
+2026-09-27 05:28:01.065240,monks3,SVC,expected_error_reduction,0,2,3,0.8560311284046692
+2026-09-27 05:28:04.692927,monks3,SVC,expected_error_reduction,0,2,4,0.8560311284046692
+2026-09-27 05:28:04.699943,monks3,SVC,expected_error_reduction,0,3,0,0.30188679245283023
+2026-09-27 05:28:06.487120,monks3,SVC,expected_error_reduction,0,3,1,0.5095729013254786
+2026-09-27 05:28:08.766527,monks3,SVC,expected_error_reduction,0,3,2,0.8381137578998541
+2026-09-27 05:28:11.887078,monks3,SVC,expected_error_reduction,0,3,3,0.892128279883382
+2026-09-27 05:28:15.478480,monks3,SVC,expected_error_reduction,0,3,4,0.8920233463035019
+2026-09-27 05:28:15.487180,monks3,SVC,expected_error_reduction,0,4,0,0.02764384442301504
+2026-09-27 05:28:17.472505,monks3,SVC,expected_error_reduction,0,4,1,0.3556784900748454
+2026-09-27 05:28:20.004405,monks3,SVC,expected_error_reduction,0,4,2,0.46306540839570454
+2026-09-27 05:28:23.246797,monks3,SVC,expected_error_reduction,0,4,3,0.7292418772563177
+2026-09-27 05:28:26.906084,monks3,SVC,expected_error_reduction,0,4,4,0.8189002304906158

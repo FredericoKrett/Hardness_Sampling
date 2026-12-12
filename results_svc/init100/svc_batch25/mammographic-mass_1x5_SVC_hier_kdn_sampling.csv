@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.706311,mammographic-mass,SVC,hier_kdn_sampling,0,0,0,0.5454346278139892
+2026-11-20 04:00:03.808625,mammographic-mass,SVC,hier_kdn_sampling,0,0,1,0.6005881712231783
+2026-11-20 04:00:06.542434,mammographic-mass,SVC,hier_kdn_sampling,0,0,2,0.5781881761556114
+2026-11-20 04:00:08.282852,mammographic-mass,SVC,hier_kdn_sampling,0,1,0,0.5541153596889177
+2026-11-20 04:00:13.522649,mammographic-mass,SVC,hier_kdn_sampling,0,1,1,0.6275460717749757
+2026-11-20 04:00:15.984106,mammographic-mass,SVC,hier_kdn_sampling,0,1,2,0.628107177445389
+2026-11-20 04:00:16.938933,mammographic-mass,SVC,hier_kdn_sampling,0,2,0,0.5197389885807504
+2026-11-20 04:00:21.496941,mammographic-mass,SVC,hier_kdn_sampling,0,2,1,0.6169111302847282
+2026-11-20 04:00:25.210830,mammographic-mass,SVC,hier_kdn_sampling,0,2,2,0.6038657834726897
+2026-11-20 04:00:25.721164,mammographic-mass,SVC,hier_kdn_sampling,0,3,0,0.6387096774193548
+2026-11-20 04:00:30.586321,mammographic-mass,SVC,hier_kdn_sampling,0,3,1,0.6068541868735855
+2026-11-20 04:00:32.860152,mammographic-mass,SVC,hier_kdn_sampling,0,3,2,0.6169111302847282
+2026-11-20 04:00:34.672632,mammographic-mass,SVC,hier_kdn_sampling,0,4,0,0.5349554112077507
+2026-11-20 04:00:39.669762,mammographic-mass,SVC,hier_kdn_sampling,0,4,1,0.5479632063074902
+2026-11-20 04:00:42.725893,mammographic-mass,SVC,hier_kdn_sampling,0,4,2,0.559488692232055

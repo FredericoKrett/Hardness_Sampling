@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:28:59.212200,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,0,0.0
+2026-09-27 02:28:59.245924,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,1,0.10733961705798278
+2026-09-27 02:29:38.860337,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,2,0.13388665110193199
+2026-09-27 02:30:19.439128,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,3,0.06981798424341212
+2026-09-27 02:30:59.343813,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,4,0.05979519938587241
+2026-09-27 02:30:59.352346,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,0,0.03627982365890525
+2026-09-27 02:31:39.708322,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,1,0.03533281946814937
+2026-09-27 02:32:20.505456,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,2,0.022311161759355325
+2026-09-27 02:32:59.491197,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,3,0.02885117852526209
+2026-09-27 02:33:39.816092,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,4,0.023414446686155888
+2026-09-27 02:33:39.825889,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,0,0.020543470031191946
+2026-09-27 02:34:18.928453,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,1,0.030300362880374188
+2026-09-27 02:34:59.589533,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,2,0.04029305833097796
+2026-09-27 02:35:41.023674,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,3,0.030177924948504575
+2026-09-27 02:36:23.408816,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,4,0.03289831456862147
+2026-09-27 02:36:23.420143,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,0,-0.006960659218551157
+2026-09-27 02:37:07.092650,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,1,0.039169549494810774
+2026-09-27 02:37:50.103130,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,2,0.020673510060334577
+2026-09-27 02:38:34.453548,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,3,0.031232865445772418
+2026-09-27 02:39:14.043475,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,4,0.027415503845627076
+2026-09-27 02:39:14.054302,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,0,0.0031441402437609733
+2026-09-27 02:39:54.773829,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,1,0.008330196827846192
+2026-09-27 02:40:32.097572,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,2,0.03449626634883651
+2026-09-27 02:41:11.285994,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,3,0.0388226781619061
+2026-09-27 02:41:48.108668,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,4,0.0386194989924068

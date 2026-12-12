@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:19.407108,connectionist-vowel,SVC,kdn_adj,0,0,0,0.8611111111111112
+2026-11-19 13:35:20.085874,connectionist-vowel,SVC,kdn_adj,0,0,1,0.8833333333333333
+2026-11-19 13:35:20.388323,connectionist-vowel,SVC,kdn_adj,0,0,2,0.9111111111111111
+2026-11-19 13:35:21.340612,connectionist-vowel,SVC,kdn_adj,0,1,0,0.8722222222222222
+2026-11-19 13:35:22.221686,connectionist-vowel,SVC,kdn_adj,0,1,1,0.8833333333333333
+2026-11-19 13:35:22.739682,connectionist-vowel,SVC,kdn_adj,0,1,2,0.8944444444444445
+2026-11-19 13:35:23.366971,connectionist-vowel,SVC,kdn_adj,0,2,0,0.8666666666666667
+2026-11-19 13:35:24.213603,connectionist-vowel,SVC,kdn_adj,0,2,1,0.9111111111111111
+2026-11-19 13:35:25.237431,connectionist-vowel,SVC,kdn_adj,0,2,2,0.9111111111111111
+2026-11-19 13:35:26.039247,connectionist-vowel,SVC,kdn_adj,0,3,0,0.861111111111111
+2026-11-19 13:35:27.001463,connectionist-vowel,SVC,kdn_adj,0,3,1,0.861111111111111
+2026-11-19 13:35:27.930968,connectionist-vowel,SVC,kdn_adj,0,3,2,0.8888888888888888
+2026-11-19 13:35:28.912724,connectionist-vowel,SVC,kdn_adj,0,4,0,0.8277777777777777
+2026-11-19 13:35:30.032515,connectionist-vowel,SVC,kdn_adj,0,4,1,0.8666666666666667
+2026-11-19 13:35:31.191893,connectionist-vowel,SVC,kdn_adj,0,4,2,0.8722222222222222

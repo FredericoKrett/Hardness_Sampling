@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:36:14.934556,hill-valley-without-noise,SVC,mcm_sampling,0,0,0,0.054668304668304524
+2026-11-19 13:36:16.782625,hill-valley-without-noise,SVC,mcm_sampling,0,0,1,0.0464735387450097
+2026-11-19 13:36:17.974813,hill-valley-without-noise,SVC,mcm_sampling,0,0,2,0.027301652468438853
+2026-11-19 13:36:19.159402,hill-valley-without-noise,SVC,mcm_sampling,0,1,0,-0.05978260869565233
+2026-11-19 13:36:21.932381,hill-valley-without-noise,SVC,mcm_sampling,0,1,1,-0.0521599033329978
+2026-11-19 13:36:23.485887,hill-valley-without-noise,SVC,mcm_sampling,0,1,2,-0.0018099547511312153
+2026-11-19 13:36:24.347038,hill-valley-without-noise,SVC,mcm_sampling,0,2,0,0.03479576399394857
+2026-11-19 13:36:26.179493,hill-valley-without-noise,SVC,mcm_sampling,0,2,1,0.043445383927957604
+2026-11-19 13:36:28.758647,hill-valley-without-noise,SVC,mcm_sampling,0,2,2,0.05078447563996691
+2026-11-19 13:36:29.548184,hill-valley-without-noise,SVC,mcm_sampling,0,3,0,-0.08829385513216614
+2026-11-19 13:36:31.845232,hill-valley-without-noise,SVC,mcm_sampling,0,3,1,-0.06359016618596347
+2026-11-19 13:36:33.794916,hill-valley-without-noise,SVC,mcm_sampling,0,3,2,-0.08829385513216614
+2026-11-19 13:36:34.708378,hill-valley-without-noise,SVC,mcm_sampling,0,4,0,0.03545904343045625
+2026-11-19 13:36:37.095959,hill-valley-without-noise,SVC,mcm_sampling,0,4,1,0.02680965147453085
+2026-11-19 13:36:39.687431,hill-valley-without-noise,SVC,mcm_sampling,0,4,2,0.03492849284928501

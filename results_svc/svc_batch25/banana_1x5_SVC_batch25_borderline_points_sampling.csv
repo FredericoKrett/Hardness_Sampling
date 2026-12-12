@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:00:37.261938,banana,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 02:00:43.886484,banana,SVC,borderline_points_sampling,0,0,1,0.5476225364495568
+2026-09-27 02:00:52.038216,banana,SVC,borderline_points_sampling,0,0,2,0.5218790941418678
+2026-09-27 02:00:58.500690,banana,SVC,borderline_points_sampling,0,0,3,0.586645819920905
+2026-09-27 02:01:04.152339,banana,SVC,borderline_points_sampling,0,0,4,0.6717018039556617
+2026-09-27 02:01:04.159524,banana,SVC,borderline_points_sampling,0,1,0,0.0
+2026-09-27 02:01:11.169544,banana,SVC,borderline_points_sampling,0,1,1,0.47335662808473467
+2026-09-27 02:01:17.721963,banana,SVC,borderline_points_sampling,0,1,2,0.33526198519370376
+2026-09-27 02:01:24.406665,banana,SVC,borderline_points_sampling,0,1,3,0.5459554449102124
+2026-09-27 02:01:30.583272,banana,SVC,borderline_points_sampling,0,1,4,0.6197680469853541
+2026-09-27 02:01:30.591192,banana,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 02:01:37.331446,banana,SVC,borderline_points_sampling,0,2,1,0.49169032615469843
+2026-09-27 02:01:44.055760,banana,SVC,borderline_points_sampling,0,2,2,0.3136331528137508
+2026-09-27 02:01:50.564367,banana,SVC,borderline_points_sampling,0,2,3,0.2890833530425382
+2026-09-27 02:01:57.125427,banana,SVC,borderline_points_sampling,0,2,4,0.3010244419398792
+2026-09-27 02:01:57.132722,banana,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 02:02:04.297991,banana,SVC,borderline_points_sampling,0,3,1,0.3870237020939612
+2026-09-27 02:02:10.886638,banana,SVC,borderline_points_sampling,0,3,2,0.5406078189079317
+2026-09-27 02:02:17.484442,banana,SVC,borderline_points_sampling,0,3,3,0.6470736448059895
+2026-09-27 02:02:24.075470,banana,SVC,borderline_points_sampling,0,3,4,0.6352968871665792
+2026-09-27 02:02:24.082957,banana,SVC,borderline_points_sampling,0,4,0,0.06549118387909325
+2026-09-27 02:02:30.782286,banana,SVC,borderline_points_sampling,0,4,1,0.1164474081428658
+2026-09-27 02:02:37.556007,banana,SVC,borderline_points_sampling,0,4,2,0.309261243820652
+2026-09-27 02:02:44.254328,banana,SVC,borderline_points_sampling,0,4,3,0.4126461937354503
+2026-09-27 02:02:50.969041,banana,SVC,borderline_points_sampling,0,4,4,0.2765161104914914

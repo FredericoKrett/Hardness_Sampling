@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:18:09.720393,vertebra-column-2c,SVC,mcm_sampling,0,0,0,0.5774473358116481
+2026-11-18 04:18:11.275513,vertebra-column-2c,SVC,mcm_sampling,0,0,1,0.5886610373944512
+2026-11-18 04:18:12.392780,vertebra-column-2c,SVC,mcm_sampling,0,0,2,0.6210268948655256
+2026-11-18 04:18:12.453109,vertebra-column-2c,SVC,mcm_sampling,0,1,0,0.5894039735099338
+2026-11-18 04:18:13.591088,vertebra-column-2c,SVC,mcm_sampling,0,1,1,0.5605234460196291
+2026-11-18 04:18:14.689247,vertebra-column-2c,SVC,mcm_sampling,0,1,2,0.5894039735099338
+2026-11-18 04:18:14.785702,vertebra-column-2c,SVC,mcm_sampling,0,2,0,0.5571428571428572
+2026-11-18 04:18:15.866781,vertebra-column-2c,SVC,mcm_sampling,0,2,1,0.5774473358116481
+2026-11-18 04:18:16.940116,vertebra-column-2c,SVC,mcm_sampling,0,2,2,0.6210268948655256
+2026-11-18 04:18:17.117886,vertebra-column-2c,SVC,mcm_sampling,0,3,0,0.6093928980526919
+2026-11-18 04:18:17.991401,vertebra-column-2c,SVC,mcm_sampling,0,3,1,0.6189944134078211
+2026-11-18 04:18:18.723992,vertebra-column-2c,SVC,mcm_sampling,0,3,2,0.6093928980526919
+2026-11-18 04:18:18.810710,vertebra-column-2c,SVC,mcm_sampling,0,4,0,0.654275092936803
+2026-11-18 04:18:20.393426,vertebra-column-2c,SVC,mcm_sampling,0,4,1,0.6105527638190955
+2026-11-18 04:18:21.667097,vertebra-column-2c,SVC,mcm_sampling,0,4,2,0.654275092936803

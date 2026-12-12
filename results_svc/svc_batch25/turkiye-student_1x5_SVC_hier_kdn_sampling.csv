@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:08:46.386810,turkiye-student,SVC,hier_kdn_sampling,0,0,0,0.04283790567405843
+2026-11-11 09:10:41.432160,turkiye-student,SVC,hier_kdn_sampling,0,0,1,0.032990054631799715
+2026-11-11 09:10:59.745794,turkiye-student,SVC,hier_kdn_sampling,0,0,2,0.06800691063295117
+2026-11-11 09:11:14.055561,turkiye-student,SVC,hier_kdn_sampling,0,0,3,0.12484216809384985
+2026-11-11 09:11:27.150270,turkiye-student,SVC,hier_kdn_sampling,0,0,4,0.09256917647807905
+2026-11-11 09:11:27.336729,turkiye-student,SVC,hier_kdn_sampling,0,1,0,0.06799343799020496
+2026-11-11 09:12:39.806275,turkiye-student,SVC,hier_kdn_sampling,0,1,1,0.004302378972102172
+2026-11-11 09:12:53.057338,turkiye-student,SVC,hier_kdn_sampling,0,1,2,0.05424721695061285
+2026-11-11 09:13:03.102812,turkiye-student,SVC,hier_kdn_sampling,0,1,3,0.09686077966741458
+2026-11-11 09:13:11.022757,turkiye-student,SVC,hier_kdn_sampling,0,1,4,0.09739575290871372
+2026-11-11 09:13:11.115556,turkiye-student,SVC,hier_kdn_sampling,0,2,0,-0.0018097795033507058
+2026-11-11 09:14:30.834634,turkiye-student,SVC,hier_kdn_sampling,0,2,1,0.029542236904199992
+2026-11-11 09:14:37.627083,turkiye-student,SVC,hier_kdn_sampling,0,2,2,0.09097195726821816
+2026-11-11 09:14:48.577110,turkiye-student,SVC,hier_kdn_sampling,0,2,3,0.11707903028218603
+2026-11-11 09:14:56.404333,turkiye-student,SVC,hier_kdn_sampling,0,2,4,0.12235306704162496
+2026-11-11 09:14:56.557110,turkiye-student,SVC,hier_kdn_sampling,0,3,0,0.02640115572774726
+2026-11-11 09:15:59.266173,turkiye-student,SVC,hier_kdn_sampling,0,3,1,0.005418928825932867
+2026-11-11 09:16:10.489159,turkiye-student,SVC,hier_kdn_sampling,0,3,2,0.024863730287653873
+2026-11-11 09:16:16.247501,turkiye-student,SVC,hier_kdn_sampling,0,3,3,0.04813943010177657
+2026-11-11 09:16:22.058129,turkiye-student,SVC,hier_kdn_sampling,0,3,4,0.0525731621591623
+2026-11-11 09:16:22.154871,turkiye-student,SVC,hier_kdn_sampling,0,4,0,0.0486340995068153
+2026-11-11 09:17:07.704752,turkiye-student,SVC,hier_kdn_sampling,0,4,1,0.007385208870017701
+2026-11-11 09:17:17.561249,turkiye-student,SVC,hier_kdn_sampling,0,4,2,0.08764776417809772
+2026-11-11 09:17:23.971492,turkiye-student,SVC,hier_kdn_sampling,0,4,3,0.10117236025483867
+2026-11-11 09:17:29.856797,turkiye-student,SVC,hier_kdn_sampling,0,4,4,0.1425193852147244

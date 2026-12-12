@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:13:08.497489,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,0,0,0.15555555555555556
+2026-09-27 02:13:08.713642,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,0,1,0.2777777777777778
+2026-09-27 02:13:08.914198,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,0,2,0.2055555555555556
+2026-09-27 02:13:09.114339,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,0,3,0.2777777777777779
+2026-09-27 02:13:09.308472,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,0,4,0.2944444444444444
+2026-09-27 02:13:09.315944,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,1,0,0.17222222222222228
+2026-09-27 02:13:09.528392,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,1,1,0.07222222222222219
+2026-09-27 02:13:09.738639,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,1,2,0.19444444444444442
+2026-09-27 02:13:09.932021,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,1,3,0.19999999999999996
+2026-09-27 02:13:10.123284,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,1,4,0.23888888888888904
+2026-09-27 02:13:10.131066,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,2,0,0.15000000000000002
+2026-09-27 02:13:10.339233,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,2,1,0.19444444444444442
+2026-09-27 02:13:10.534505,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,2,2,0.21666666666666667
+2026-09-27 02:13:10.726734,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,2,3,0.2833333333333333
+2026-09-27 02:13:10.920297,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,2,4,0.34444444444444444
+2026-09-27 02:13:10.927830,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,3,0,0.1333333333333333
+2026-09-27 02:13:11.134084,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,3,1,0.21111111111111092
+2026-09-27 02:13:11.331619,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,3,2,0.23888888888888893
+2026-09-27 02:13:11.530832,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,3,3,0.2222222222222222
+2026-09-27 02:13:11.722381,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,3,4,0.3055555555555556
+2026-09-27 02:13:11.730411,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,4,0,0.09999999999999998
+2026-09-27 02:13:11.938670,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,4,1,0.09999999999999998
+2026-09-27 02:13:12.145649,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,4,2,0.13888888888888884
+2026-09-27 02:13:12.342170,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,4,3,0.22777777777777775
+2026-09-27 02:13:12.539280,connectionist-vowel,SVC,tree_depth_unpruned_sampling,0,4,4,0.3111111111111111

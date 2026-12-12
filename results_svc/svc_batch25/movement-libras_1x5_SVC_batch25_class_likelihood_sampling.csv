@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:29:10.038906,movement-libras,SVC,class_likelihood_sampling,0,0,0,0.22500517491202654
+2026-09-27 05:29:10.063863,movement-libras,SVC,class_likelihood_sampling,0,0,1,0.27377521613832856
+2026-09-27 05:29:10.334863,movement-libras,SVC,class_likelihood_sampling,0,0,2,0.33085501858736055
+2026-09-27 05:29:10.382661,movement-libras,SVC,class_likelihood_sampling,0,0,3,0.34464211832850633
+2026-09-27 05:29:10.433360,movement-libras,SVC,class_likelihood_sampling,0,0,4,0.4497004751084487
+2026-09-27 05:29:10.444426,movement-libras,SVC,class_likelihood_sampling,0,1,0,0.19636213311285666
+2026-09-27 05:29:11.224475,movement-libras,SVC,class_likelihood_sampling,0,1,1,0.2849162011173184
+2026-09-27 05:29:11.276921,movement-libras,SVC,class_likelihood_sampling,0,1,2,0.3893256102606537
+2026-09-27 05:29:11.316955,movement-libras,SVC,class_likelihood_sampling,0,1,3,0.4042201075713694
+2026-09-27 05:29:11.837453,movement-libras,SVC,class_likelihood_sampling,0,1,4,0.508583247156153
+2026-09-27 05:29:11.859921,movement-libras,SVC,class_likelihood_sampling,0,2,0,0.3152780649162704
+2026-09-27 05:29:11.893226,movement-libras,SVC,class_likelihood_sampling,0,2,1,0.3736536868268434
+2026-09-27 05:29:11.918994,movement-libras,SVC,class_likelihood_sampling,0,2,2,0.43424317617866004
+2026-09-27 05:29:11.957314,movement-libras,SVC,class_likelihood_sampling,0,2,3,0.583384996900186
+2026-09-27 05:29:11.989890,movement-libras,SVC,class_likelihood_sampling,0,2,4,0.5531650806785271
+2026-09-27 05:29:12.001340,movement-libras,SVC,class_likelihood_sampling,0,3,0,0.41995455484404054
+2026-09-27 05:29:12.418621,movement-libras,SVC,class_likelihood_sampling,0,3,1,0.3442351480024839
+2026-09-27 05:29:12.461636,movement-libras,SVC,class_likelihood_sampling,0,3,2,0.41923474663909
+2026-09-27 05:29:12.521933,movement-libras,SVC,class_likelihood_sampling,0,3,3,0.5532574974146846
+2026-09-27 05:29:12.912335,movement-libras,SVC,class_likelihood_sampling,0,3,4,0.6132231404958678
+2026-09-27 05:29:12.934648,movement-libras,SVC,class_likelihood_sampling,0,4,0,0.27001862197392923
+2026-09-27 05:29:12.969041,movement-libras,SVC,class_likelihood_sampling,0,4,1,0.3435557397430584
+2026-09-27 05:29:13.000297,movement-libras,SVC,class_likelihood_sampling,0,4,2,0.5086848635235731
+2026-09-27 05:29:13.486868,movement-libras,SVC,class_likelihood_sampling,0,4,3,0.6278685135414513
+2026-09-27 05:29:14.004016,movement-libras,SVC,class_likelihood_sampling,0,4,4,0.7169459962756053

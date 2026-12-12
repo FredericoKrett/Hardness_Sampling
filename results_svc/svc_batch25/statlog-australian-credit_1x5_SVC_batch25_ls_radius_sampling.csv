@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:30:02.824456,statlog-australian-credit,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 12:30:03.176637,statlog-australian-credit,SVC,ls_radius_sampling,0,0,1,0.0462033705737549
+2026-09-27 12:30:03.518018,statlog-australian-credit,SVC,ls_radius_sampling,0,0,2,0.5622753224783252
+2026-09-27 12:30:03.858477,statlog-australian-credit,SVC,ls_radius_sampling,0,0,3,0.7540364856364017
+2026-09-27 12:30:04.158247,statlog-australian-credit,SVC,ls_radius_sampling,0,0,4,0.6141105614110562
+2026-09-27 12:30:04.165984,statlog-australian-credit,SVC,ls_radius_sampling,0,1,0,0.0
+2026-09-27 12:30:04.507319,statlog-australian-credit,SVC,ls_radius_sampling,0,1,1,0.6321177223288548
+2026-09-27 12:30:04.833040,statlog-australian-credit,SVC,ls_radius_sampling,0,1,2,0.6333687566418704
+2026-09-27 12:30:05.131235,statlog-australian-credit,SVC,ls_radius_sampling,0,1,3,0.6231884057971014
+2026-09-27 12:30:05.421351,statlog-australian-credit,SVC,ls_radius_sampling,0,1,4,0.6067131095630146
+2026-09-27 12:30:05.428873,statlog-australian-credit,SVC,ls_radius_sampling,0,2,0,0.0
+2026-09-27 12:30:05.782384,statlog-australian-credit,SVC,ls_radius_sampling,0,2,1,0.5234189510036693
+2026-09-27 12:30:06.099971,statlog-australian-credit,SVC,ls_radius_sampling,0,2,2,0.6382889494652967
+2026-09-27 12:30:06.422647,statlog-australian-credit,SVC,ls_radius_sampling,0,2,3,0.6649778340721977
+2026-09-27 12:30:06.731380,statlog-australian-credit,SVC,ls_radius_sampling,0,2,4,0.6649778340721977
+2026-09-27 12:30:06.743455,statlog-australian-credit,SVC,ls_radius_sampling,0,3,0,0.0
+2026-09-27 12:30:07.119359,statlog-australian-credit,SVC,ls_radius_sampling,0,3,1,0.6259382819015846
+2026-09-27 12:30:07.452584,statlog-australian-credit,SVC,ls_radius_sampling,0,3,2,0.6586362658636267
+2026-09-27 12:30:07.741758,statlog-australian-credit,SVC,ls_radius_sampling,0,3,3,0.6366125974299557
+2026-09-27 12:30:08.034827,statlog-australian-credit,SVC,ls_radius_sampling,0,3,4,0.5286080273270709
+2026-09-27 12:30:08.043778,statlog-australian-credit,SVC,ls_radius_sampling,0,4,0,0.2983050847457628
+2026-09-27 12:30:08.374658,statlog-australian-credit,SVC,ls_radius_sampling,0,4,1,0.10770121598147075
+2026-09-27 12:30:08.699684,statlog-australian-credit,SVC,ls_radius_sampling,0,4,2,0.5585139318885449
+2026-09-27 12:30:08.983461,statlog-australian-credit,SVC,ls_radius_sampling,0,4,3,0.6004717992708557
+2026-09-27 12:30:09.262921,statlog-australian-credit,SVC,ls_radius_sampling,0,4,4,0.7536231884057971

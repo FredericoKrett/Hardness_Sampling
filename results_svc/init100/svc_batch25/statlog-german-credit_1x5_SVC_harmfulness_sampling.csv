@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:43.217342,statlog-german-credit,SVC,harmfulness_sampling,0,0,0,0.11676646706586824
+2026-11-18 04:07:45.167286,statlog-german-credit,SVC,harmfulness_sampling,0,0,1,0.20454545454545459
+2026-11-18 04:07:47.921750,statlog-german-credit,SVC,harmfulness_sampling,0,0,2,0.25977653631284914
+2026-11-18 04:07:48.068443,statlog-german-credit,SVC,harmfulness_sampling,0,1,0,0.08385093167701874
+2026-11-18 04:07:50.553295,statlog-german-credit,SVC,harmfulness_sampling,0,1,1,0.060509554140127375
+2026-11-18 04:07:52.169858,statlog-german-credit,SVC,harmfulness_sampling,0,1,2,0.0644171779141105
+2026-11-18 04:07:52.259426,statlog-german-credit,SVC,harmfulness_sampling,0,2,0,0.013157894736842035
+2026-11-18 04:07:54.482309,statlog-german-credit,SVC,harmfulness_sampling,0,2,1,0.013157894736842035
+2026-11-18 04:07:57.067833,statlog-german-credit,SVC,harmfulness_sampling,0,2,2,0.0
+2026-11-18 04:07:57.184540,statlog-german-credit,SVC,harmfulness_sampling,0,3,0,0.0
+2026-11-18 04:08:00.495126,statlog-german-credit,SVC,harmfulness_sampling,0,3,1,0.058441558441558406
+2026-11-18 04:08:03.078293,statlog-german-credit,SVC,harmfulness_sampling,0,3,2,0.11392405063291144
+2026-11-18 04:08:03.225934,statlog-german-credit,SVC,harmfulness_sampling,0,4,0,0.246987951807229
+2026-11-18 04:08:06.203882,statlog-german-credit,SVC,harmfulness_sampling,0,4,1,0.2052023121387283
+2026-11-18 04:08:09.049339,statlog-german-credit,SVC,harmfulness_sampling,0,4,2,0.2341040462427746

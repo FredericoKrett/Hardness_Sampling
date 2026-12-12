@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 20:46:13.204511,volcanoes-e1,SVC,usefulness_sampling,0,0,0,0.08055130168453295
+2026-09-27 20:46:13.273415,volcanoes-e1,SVC,usefulness_sampling,0,0,1,0.0
+2026-09-27 20:46:13.335804,volcanoes-e1,SVC,usefulness_sampling,0,0,2,0.0
+2026-09-27 20:46:13.398796,volcanoes-e1,SVC,usefulness_sampling,0,0,3,0.0
+2026-09-27 20:46:13.458304,volcanoes-e1,SVC,usefulness_sampling,0,0,4,0.0
+2026-09-27 20:46:13.466568,volcanoes-e1,SVC,usefulness_sampling,0,1,0,0.05506242542417261
+2026-09-27 20:46:13.546553,volcanoes-e1,SVC,usefulness_sampling,0,1,1,0.0
+2026-09-27 20:46:13.612982,volcanoes-e1,SVC,usefulness_sampling,0,1,2,0.0
+2026-09-27 20:46:13.679982,volcanoes-e1,SVC,usefulness_sampling,0,1,3,0.0
+2026-09-27 20:46:13.742022,volcanoes-e1,SVC,usefulness_sampling,0,1,4,0.0
+2026-09-27 20:46:13.748778,volcanoes-e1,SVC,usefulness_sampling,0,2,0,-0.0031317617583419555
+2026-09-27 20:46:13.817004,volcanoes-e1,SVC,usefulness_sampling,0,2,1,-0.013950892857142794
+2026-09-27 20:46:13.882014,volcanoes-e1,SVC,usefulness_sampling,0,2,2,0.0
+2026-09-27 20:46:13.954291,volcanoes-e1,SVC,usefulness_sampling,0,2,3,0.0
+2026-09-27 20:46:14.017298,volcanoes-e1,SVC,usefulness_sampling,0,2,4,0.0
+2026-09-27 20:46:14.025451,volcanoes-e1,SVC,usefulness_sampling,0,3,0,0.09954908081859182
+2026-09-27 20:46:14.094169,volcanoes-e1,SVC,usefulness_sampling,0,3,1,0.18540433925049304
+2026-09-27 20:46:14.159169,volcanoes-e1,SVC,usefulness_sampling,0,3,2,0.0
+2026-09-27 20:46:14.226872,volcanoes-e1,SVC,usefulness_sampling,0,3,3,0.0
+2026-09-27 20:46:14.288693,volcanoes-e1,SVC,usefulness_sampling,0,3,4,0.0
+2026-09-27 20:46:14.295315,volcanoes-e1,SVC,usefulness_sampling,0,4,0,0.05651739368733277
+2026-09-27 20:46:14.366028,volcanoes-e1,SVC,usefulness_sampling,0,4,1,0.0
+2026-09-27 20:46:14.430017,volcanoes-e1,SVC,usefulness_sampling,0,4,2,0.0
+2026-09-27 20:46:14.494804,volcanoes-e1,SVC,usefulness_sampling,0,4,3,0.0
+2026-09-27 20:46:14.555623,volcanoes-e1,SVC,usefulness_sampling,0,4,4,0.0

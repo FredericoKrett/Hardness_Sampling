@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:46:03.997263,abalone-3class,SVC,tree_depth_pruned_sampling,0,0,0,0.24012266499035861
+2026-09-27 01:46:10.890975,abalone-3class,SVC,tree_depth_pruned_sampling,0,0,1,0.06003574455231209
+2026-09-27 01:46:16.364353,abalone-3class,SVC,tree_depth_pruned_sampling,0,0,2,0.24343731805486413
+2026-09-27 01:46:23.256643,abalone-3class,SVC,tree_depth_pruned_sampling,0,0,3,0.2640284420366529
+2026-09-27 01:46:31.526201,abalone-3class,SVC,tree_depth_pruned_sampling,0,0,4,0.25999796219878746
+2026-09-27 01:46:31.542556,abalone-3class,SVC,tree_depth_pruned_sampling,0,1,0,0.0
+2026-09-27 01:46:32.903796,abalone-3class,SVC,tree_depth_pruned_sampling,0,1,1,0.37796807080292927
+2026-09-27 01:46:40.569491,abalone-3class,SVC,tree_depth_pruned_sampling,0,1,2,0.4247627839959276
+2026-09-27 01:46:51.644067,abalone-3class,SVC,tree_depth_pruned_sampling,0,1,3,0.44332575932824125
+2026-09-27 01:47:03.056851,abalone-3class,SVC,tree_depth_pruned_sampling,0,1,4,0.42420524741180776
+2026-09-27 01:47:03.090765,abalone-3class,SVC,tree_depth_pruned_sampling,0,2,0,0.22059572545568074
+2026-09-27 01:47:19.145465,abalone-3class,SVC,tree_depth_pruned_sampling,0,2,1,0.11607668995706699
+2026-09-27 01:47:26.301994,abalone-3class,SVC,tree_depth_pruned_sampling,0,2,2,0.21123139062271656
+2026-09-27 01:47:35.407180,abalone-3class,SVC,tree_depth_pruned_sampling,0,2,3,0.30368113820861486
+2026-09-27 01:47:44.361673,abalone-3class,SVC,tree_depth_pruned_sampling,0,2,4,0.33111194436869373
+2026-09-27 01:47:44.368851,abalone-3class,SVC,tree_depth_pruned_sampling,0,3,0,0.2178404391438964
+2026-09-27 01:47:51.698460,abalone-3class,SVC,tree_depth_pruned_sampling,0,3,1,0.26226590589835574
+2026-09-27 01:47:58.498582,abalone-3class,SVC,tree_depth_pruned_sampling,0,3,2,0.16172358772478823
+2026-09-27 01:48:06.024784,abalone-3class,SVC,tree_depth_pruned_sampling,0,3,3,0.23546169501319258
+2026-09-27 01:48:13.419405,abalone-3class,SVC,tree_depth_pruned_sampling,0,3,4,0.2620849622435202
+2026-09-27 01:48:13.430626,abalone-3class,SVC,tree_depth_pruned_sampling,0,4,0,0.12068316263754553
+2026-09-27 01:48:18.359568,abalone-3class,SVC,tree_depth_pruned_sampling,0,4,1,0.30969333650745556
+2026-09-27 01:48:27.582971,abalone-3class,SVC,tree_depth_pruned_sampling,0,4,2,0.30528861657529827
+2026-09-27 01:48:36.221919,abalone-3class,SVC,tree_depth_pruned_sampling,0,4,3,0.343938150863622
+2026-09-27 01:48:45.174548,abalone-3class,SVC,tree_depth_pruned_sampling,0,4,4,0.3276334025586005

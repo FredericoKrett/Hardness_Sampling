@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:16:01.411501,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 03:16:04.887548,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,0,1,0.3296001879625641
+2026-09-27 03:16:12.709083,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,0,2,0.4074531286166191
+2026-09-27 03:16:20.265625,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,0,3,0.4082322529329887
+2026-09-27 03:16:27.135997,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,0,4,0.6367052928280614
+2026-09-27 03:16:27.144547,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,1,0,0.013701791181010226
+2026-09-27 03:16:32.789738,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,1,1,0.08872823800177909
+2026-09-27 03:16:38.640464,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,1,2,0.42265146150277166
+2026-09-27 03:16:45.879672,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,1,3,0.42052576994183155
+2026-09-27 03:16:53.508641,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,1,4,0.5573335560610602
+2026-09-27 03:16:53.518302,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,2,0,0.0362286608279524
+2026-09-27 03:16:59.836635,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,2,1,0.22276070471520626
+2026-09-27 03:17:06.858781,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,2,2,0.36437615279645297
+2026-09-27 03:17:14.351358,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,2,3,0.6023061957571094
+2026-09-27 03:17:21.730197,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,2,4,0.6247835347041143
+2026-09-27 03:17:21.738529,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 03:17:25.243263,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,3,1,0.09351526779882424
+2026-09-27 03:17:31.757026,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,3,2,0.2938390496112405
+2026-09-27 03:17:40.269860,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,3,3,0.2779661016949153
+2026-09-27 03:17:47.409029,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,3,4,0.45095142931618737
+2026-09-27 03:17:47.419958,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,4,0,0.0
+2026-09-27 03:17:50.759650,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,4,1,0.17453152783476944
+2026-09-27 03:17:56.901456,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,4,2,0.4428393080078473
+2026-09-27 03:18:03.289057,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,4,3,0.5279795711706952
+2026-09-27 03:18:11.054219,kr-vs-kp,SVC,disjunct_class_percentage_sampling,0,4,4,0.5651131824234354

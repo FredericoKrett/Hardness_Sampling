@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:58:08.755229,pendigits,SVC,ls_radius_sampling,0,0,0,0.7952991164208909
+2026-11-18 04:00:48.846248,pendigits,SVC,ls_radius_sampling,0,0,1,0.8574679915637107
+2026-11-18 04:03:21.949489,pendigits,SVC,ls_radius_sampling,0,0,2,0.8761669219922058
+2026-11-18 04:03:22.257227,pendigits,SVC,ls_radius_sampling,0,1,0,0.8731550338089157
+2026-11-18 04:05:55.986351,pendigits,SVC,ls_radius_sampling,0,1,1,0.8786859297423824
+2026-11-18 04:08:21.092572,pendigits,SVC,ls_radius_sampling,0,1,2,0.9034585242572499
+2026-11-18 04:08:21.371874,pendigits,SVC,ls_radius_sampling,0,2,0,0.8923237917377725
+2026-11-18 04:10:52.332355,pendigits,SVC,ls_radius_sampling,0,2,1,0.9024323488878299
+2026-11-18 04:13:22.514885,pendigits,SVC,ls_radius_sampling,0,2,2,0.9266897347917026
+2026-11-18 04:13:22.819625,pendigits,SVC,ls_radius_sampling,0,3,0,0.9034234882501698
+2026-11-18 04:16:00.495615,pendigits,SVC,ls_radius_sampling,0,3,1,0.9256662478808603
+2026-11-18 04:18:26.386893,pendigits,SVC,ls_radius_sampling,0,3,2,0.9287025913572959
+2026-11-18 04:18:26.699636,pendigits,SVC,ls_radius_sampling,0,4,0,0.8645202629447288
+2026-11-18 04:20:47.601883,pendigits,SVC,ls_radius_sampling,0,4,1,0.9003908168506958
+2026-11-18 04:23:08.498081,pendigits,SVC,ls_radius_sampling,0,4,2,0.9206168899881668

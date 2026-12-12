@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:12:46.615291,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,0,0,0.0
+2026-11-18 04:13:11.916017,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,0,1,0.7681035535474416
+2026-11-18 04:13:40.768956,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,0,2,0.8216307605604939
+2026-11-18 04:13:40.922599,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,1,0,0.5105543957318488
+2026-11-18 04:14:07.578471,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,1,1,0.7996581845803266
+2026-11-18 04:14:35.011617,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,1,2,0.72457074003414
+2026-11-18 04:14:35.092033,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,2,0,0.3970679587526401
+2026-11-18 04:15:05.062177,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,2,1,0.7900497512437811
+2026-11-18 04:15:37.772473,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,2,2,0.8346826847740925
+2026-11-18 04:15:37.795339,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,3,0,0.3970466235274598
+2026-11-18 04:16:08.933104,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,3,1,0.6142309033833275
+2026-11-18 04:16:37.633026,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,3,2,0.6769693325315694
+2026-11-18 04:16:37.710287,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,4,0,0.5781667161079799
+2026-11-18 04:17:09.472417,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,4,1,0.7333183301451558
+2026-11-18 04:17:36.892928,thyroid-hypothyroid,SVC,local_set_cardinality_sampling,0,4,2,0.7611905592372981

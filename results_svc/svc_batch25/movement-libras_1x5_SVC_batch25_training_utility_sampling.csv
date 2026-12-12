@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:28:44.938792,movement-libras,SVC,training_utility_sampling,0,0,0,0.22500517491202654
+2026-09-27 05:28:44.996856,movement-libras,SVC,training_utility_sampling,0,0,1,0.17927461139896372
+2026-09-27 05:28:45.059557,movement-libras,SVC,training_utility_sampling,0,0,2,0.34369173399627084
+2026-09-27 05:28:45.143052,movement-libras,SVC,training_utility_sampling,0,0,3,0.3881865284974093
+2026-09-27 05:28:45.224038,movement-libras,SVC,training_utility_sampling,0,0,4,0.3883133029423953
+2026-09-27 05:28:45.260634,movement-libras,SVC,training_utility_sampling,0,1,0,0.19636213311285666
+2026-09-27 05:28:45.300489,movement-libras,SVC,training_utility_sampling,0,1,1,0.2248447204968943
+2026-09-27 05:28:45.356683,movement-libras,SVC,training_utility_sampling,0,1,2,0.3137173642768337
+2026-09-27 05:28:45.435294,movement-libras,SVC,training_utility_sampling,0,1,3,0.4783688677292487
+2026-09-27 05:28:45.518895,movement-libras,SVC,training_utility_sampling,0,1,4,0.5387476751394917
+2026-09-27 05:28:45.537453,movement-libras,SVC,training_utility_sampling,0,2,0,0.3152780649162704
+2026-09-27 05:28:45.583861,movement-libras,SVC,training_utility_sampling,0,2,1,0.2277227722772277
+2026-09-27 05:28:45.663135,movement-libras,SVC,training_utility_sampling,0,2,2,0.24147903325759146
+2026-09-27 05:28:45.767076,movement-libras,SVC,training_utility_sampling,0,2,3,0.2853598014888338
+2026-09-27 05:28:45.859409,movement-libras,SVC,training_utility_sampling,0,2,4,0.3603305785123968
+2026-09-27 05:28:45.892359,movement-libras,SVC,training_utility_sampling,0,3,0,0.41995455484404054
+2026-09-27 05:28:45.933671,movement-libras,SVC,training_utility_sampling,0,3,1,0.34558975418302007
+2026-09-27 05:28:45.990763,movement-libras,SVC,training_utility_sampling,0,3,2,0.23990892154833376
+2026-09-27 05:28:46.060927,movement-libras,SVC,training_utility_sampling,0,3,3,0.2850641290856434
+2026-09-27 05:28:46.154473,movement-libras,SVC,training_utility_sampling,0,3,4,0.434009102192801
+2026-09-27 05:28:46.176403,movement-libras,SVC,training_utility_sampling,0,4,0,0.27001862197392923
+2026-09-27 05:28:46.224003,movement-libras,SVC,training_utility_sampling,0,4,1,0.17910447761194026
+2026-09-27 05:28:46.281846,movement-libras,SVC,training_utility_sampling,0,4,2,0.23880597014925375
+2026-09-27 05:28:46.353261,movement-libras,SVC,training_utility_sampling,0,4,3,0.3881865284974094
+2026-09-27 05:28:46.443641,movement-libras,SVC,training_utility_sampling,0,4,4,0.5083798882681565

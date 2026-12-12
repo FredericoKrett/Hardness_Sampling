@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:57.943630,cardiotocography-3class,SVC,ls_radius_sampling,0,0,0,0.9056209646790733
+2026-11-18 03:42:07.839384,cardiotocography-3class,SVC,ls_radius_sampling,0,0,1,0.9542553844265815
+2026-11-18 03:42:16.451700,cardiotocography-3class,SVC,ls_radius_sampling,0,0,2,0.9676183526407005
+2026-11-18 03:42:16.746136,cardiotocography-3class,SVC,ls_radius_sampling,0,1,0,0.9118510482146845
+2026-11-18 03:42:25.158390,cardiotocography-3class,SVC,ls_radius_sampling,0,1,1,0.9469859980665482
+2026-11-18 03:42:31.429731,cardiotocography-3class,SVC,ls_radius_sampling,0,1,2,0.9472295514511874
+2026-11-18 03:42:31.516304,cardiotocography-3class,SVC,ls_radius_sampling,0,2,0,0.9270238206737224
+2026-11-18 03:42:42.314807,cardiotocography-3class,SVC,ls_radius_sampling,0,2,1,0.9476326895234575
+2026-11-18 03:42:52.742486,cardiotocography-3class,SVC,ls_radius_sampling,0,2,2,0.9612544443431489
+2026-11-18 03:42:52.922655,cardiotocography-3class,SVC,ls_radius_sampling,0,3,0,0.8494024417743131
+2026-11-18 03:43:06.475481,cardiotocography-3class,SVC,ls_radius_sampling,0,3,1,0.9198592036204783
+2026-11-18 03:43:16.222382,cardiotocography-3class,SVC,ls_radius_sampling,0,3,2,0.9198592036204783
+2026-11-18 03:43:16.664649,cardiotocography-3class,SVC,ls_radius_sampling,0,4,0,0.9200501646026022
+2026-11-18 03:43:25.804487,cardiotocography-3class,SVC,ls_radius_sampling,0,4,1,0.9548133296880221
+2026-11-18 03:43:34.816730,cardiotocography-3class,SVC,ls_radius_sampling,0,4,2,0.9614419209483775

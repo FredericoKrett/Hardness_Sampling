@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:11:04.501668,connectionist-vowel,SVC,class_likelihood_sampling,0,0,0,0.15555555555555556
+2026-09-27 02:11:04.946654,connectionist-vowel,SVC,class_likelihood_sampling,0,0,1,0.15000000000000002
+2026-09-27 02:11:04.963498,connectionist-vowel,SVC,class_likelihood_sampling,0,0,2,0.2777777777777777
+2026-09-27 02:11:04.983653,connectionist-vowel,SVC,class_likelihood_sampling,0,0,3,0.3833333333333333
+2026-09-27 02:11:05.269637,connectionist-vowel,SVC,class_likelihood_sampling,0,0,4,0.47777777777777775
+2026-09-27 02:11:05.277395,connectionist-vowel,SVC,class_likelihood_sampling,0,1,0,0.17222222222222228
+2026-09-27 02:11:05.581805,connectionist-vowel,SVC,class_likelihood_sampling,0,1,1,0.09999999999999998
+2026-09-27 02:11:05.614179,connectionist-vowel,SVC,class_likelihood_sampling,0,1,2,0.2055555555555556
+2026-09-27 02:11:05.872175,connectionist-vowel,SVC,class_likelihood_sampling,0,1,3,0.26111111111111107
+2026-09-27 02:11:05.922636,connectionist-vowel,SVC,class_likelihood_sampling,0,1,4,0.3277777777777777
+2026-09-27 02:11:05.942409,connectionist-vowel,SVC,class_likelihood_sampling,0,2,0,0.15000000000000002
+2026-09-27 02:11:06.373638,connectionist-vowel,SVC,class_likelihood_sampling,0,2,1,0.17222222222222228
+2026-09-27 02:11:06.639467,connectionist-vowel,SVC,class_likelihood_sampling,0,2,2,0.23333333333333328
+2026-09-27 02:11:06.683108,connectionist-vowel,SVC,class_likelihood_sampling,0,2,3,0.33333333333333337
+2026-09-27 02:11:06.874155,connectionist-vowel,SVC,class_likelihood_sampling,0,2,4,0.4
+2026-09-27 02:11:06.891333,connectionist-vowel,SVC,class_likelihood_sampling,0,3,0,0.1333333333333333
+2026-09-27 02:11:07.260627,connectionist-vowel,SVC,class_likelihood_sampling,0,3,1,0.18333333333333324
+2026-09-27 02:11:07.575230,connectionist-vowel,SVC,class_likelihood_sampling,0,3,2,0.2555555555555554
+2026-09-27 02:11:07.872787,connectionist-vowel,SVC,class_likelihood_sampling,0,3,3,0.24444444444444435
+2026-09-27 02:11:08.210541,connectionist-vowel,SVC,class_likelihood_sampling,0,3,4,0.25555555555555554
+2026-09-27 02:11:08.231153,connectionist-vowel,SVC,class_likelihood_sampling,0,4,0,0.09999999999999998
+2026-09-27 02:11:08.605601,connectionist-vowel,SVC,class_likelihood_sampling,0,4,1,0.1166666666666667
+2026-09-27 02:11:08.640530,connectionist-vowel,SVC,class_likelihood_sampling,0,4,2,0.2333333333333335
+2026-09-27 02:11:08.905718,connectionist-vowel,SVC,class_likelihood_sampling,0,4,3,0.2777777777777778
+2026-09-27 02:11:09.245200,connectionist-vowel,SVC,class_likelihood_sampling,0,4,4,0.4111111111111111

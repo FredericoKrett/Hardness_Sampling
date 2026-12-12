@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:02:02.302664,ringnorm,SVC,disjunct_size_sampling,0,0,0,0.0
+2026-09-27 11:02:02.333090,ringnorm,SVC,disjunct_size_sampling,0,0,1,0.8890885262921242
+2026-09-27 11:02:02.770975,ringnorm,SVC,disjunct_size_sampling,0,0,2,0.8919043280265418
+2026-09-27 11:02:03.185051,ringnorm,SVC,disjunct_size_sampling,0,0,3,0.924290451352413
+2026-09-27 11:02:03.599102,ringnorm,SVC,disjunct_size_sampling,0,0,4,0.9405154475317382
+2026-09-27 11:02:03.611329,ringnorm,SVC,disjunct_size_sampling,0,1,0,0.015146627538954238
+2026-09-27 11:02:03.830636,ringnorm,SVC,disjunct_size_sampling,0,1,1,0.5973972567843457
+2026-09-27 11:02:04.082002,ringnorm,SVC,disjunct_size_sampling,0,1,2,0.8809456339114807
+2026-09-27 11:02:04.523312,ringnorm,SVC,disjunct_size_sampling,0,1,3,0.904054054054054
+2026-09-27 11:02:04.962247,ringnorm,SVC,disjunct_size_sampling,0,1,4,0.9107914247252415
+2026-09-27 11:02:04.971076,ringnorm,SVC,disjunct_size_sampling,0,2,0,0.10087496921672867
+2026-09-27 11:02:05.113751,ringnorm,SVC,disjunct_size_sampling,0,2,1,0.009639260492304569
+2026-09-27 11:02:05.273974,ringnorm,SVC,disjunct_size_sampling,0,2,2,0.9134969269125746
+2026-09-27 11:02:05.765566,ringnorm,SVC,disjunct_size_sampling,0,2,3,0.9391518535843761
+2026-09-27 11:02:06.190361,ringnorm,SVC,disjunct_size_sampling,0,2,4,0.9445662500913542
+2026-09-27 11:02:06.198881,ringnorm,SVC,disjunct_size_sampling,0,3,0,0.18730393462765937
+2026-09-27 11:02:06.350901,ringnorm,SVC,disjunct_size_sampling,0,3,1,0.7996132051823919
+2026-09-27 11:02:06.808660,ringnorm,SVC,disjunct_size_sampling,0,3,2,0.9337871693923613
+2026-09-27 11:02:07.308133,ringnorm,SVC,disjunct_size_sampling,0,3,3,0.9432178385143097
+2026-09-27 11:02:07.778615,ringnorm,SVC,disjunct_size_sampling,0,3,4,0.9567451452453453
+2026-09-27 11:02:07.787695,ringnorm,SVC,disjunct_size_sampling,0,4,0,0.6658898922225459
+2026-09-27 11:02:08.076286,ringnorm,SVC,disjunct_size_sampling,0,4,1,0.7248274447163645
+2026-09-27 11:02:08.542565,ringnorm,SVC,disjunct_size_sampling,0,4,2,0.920220152908328
+2026-09-27 11:02:08.965024,ringnorm,SVC,disjunct_size_sampling,0,4,3,0.9107456140350877
+2026-09-27 11:02:09.427722,ringnorm,SVC,disjunct_size_sampling,0,4,4,0.9229223010013888

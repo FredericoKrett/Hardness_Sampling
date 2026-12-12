@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:11.944172,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,0,0,0.33570075757575746
+2026-11-18 03:43:12.338259,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,0,1,0.39495040577096485
+2026-11-18 03:43:12.797081,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,0,2,0.35994525547445244
+2026-11-18 03:43:12.950004,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,1,0,0.32472324723247226
+2026-11-18 03:43:13.163187,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,1,1,0.3405405405405405
+2026-11-18 03:43:13.606598,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,1,2,0.2900626678603401
+2026-11-18 03:43:13.796732,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,2,0,0.21717670286278368
+2026-11-18 03:43:14.129084,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,2,1,0.20126091173617855
+2026-11-18 03:43:14.401236,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,2,2,0.23455598455598448
+2026-11-18 03:43:14.469950,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,3,0,0.20432220039292726
+2026-11-18 03:43:14.599110,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,3,1,0.34097421203438394
+2026-11-18 03:43:14.915548,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,3,2,0.2344045368620038
+2026-11-18 03:43:15.049808,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,4,0,0.30055752660922463
+2026-11-18 03:43:15.203682,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,4,1,0.3085385018334206
+2026-11-18 03:43:15.406344,heart-disease-processed-cleveland,SVC,class_likeliood_diff_sampling,0,4,2,0.26530612244897966

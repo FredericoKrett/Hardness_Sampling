@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:04.638473,habermans-survival,SVC,disjunct_size_sampling,0,0,0,0.0504504504504506
+2026-11-18 03:43:04.679391,habermans-survival,SVC,disjunct_size_sampling,0,0,1,0.3056
+2026-11-18 03:43:04.908268,habermans-survival,SVC,disjunct_size_sampling,0,0,2,0.0504504504504506
+2026-11-18 03:43:05.207904,habermans-survival,SVC,disjunct_size_sampling,0,1,0,0.1920529801324503
+2026-11-18 03:43:05.377978,habermans-survival,SVC,disjunct_size_sampling,0,1,1,0.016963528413910023
+2026-11-18 03:43:05.678113,habermans-survival,SVC,disjunct_size_sampling,0,1,2,0.1616814874696847
+2026-11-18 03:43:05.817577,habermans-survival,SVC,disjunct_size_sampling,0,2,0,0.0560928433268858
+2026-11-18 03:43:06.056492,habermans-survival,SVC,disjunct_size_sampling,0,2,1,0.32739609838846473
+2026-11-18 03:43:06.327357,habermans-survival,SVC,disjunct_size_sampling,0,2,2,0.36347826086956525
+2026-11-18 03:43:06.728138,habermans-survival,SVC,disjunct_size_sampling,0,3,0,0.2925958965209634
+2026-11-18 03:43:07.072647,habermans-survival,SVC,disjunct_size_sampling,0,3,1,0.045217391304347876
+2026-11-18 03:43:07.438167,habermans-survival,SVC,disjunct_size_sampling,0,3,2,0.15130434782608693
+2026-11-18 03:43:07.626875,habermans-survival,SVC,disjunct_size_sampling,0,4,0,0.07493309545049065
+2026-11-18 03:43:07.887968,habermans-survival,SVC,disjunct_size_sampling,0,4,1,0.045217391304347876
+2026-11-18 03:43:08.146057,habermans-survival,SVC,disjunct_size_sampling,0,4,2,0.07493309545049065

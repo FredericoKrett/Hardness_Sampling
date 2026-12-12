@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:12:15.195325,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 16:12:15.221567,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-09-27 16:12:15.244681,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.0
+2026-09-27 16:12:15.271684,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.0
+2026-09-27 16:12:15.291663,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.0
+2026-09-27 16:12:15.298952,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 16:12:15.319672,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,1,1,-0.031695721077654726
+2026-09-27 16:12:15.345318,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.35326842837274
+2026-09-27 16:12:15.377334,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.6403712296983759
+2026-09-27 16:12:15.404824,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.6804123711340206
+2026-09-27 16:12:15.412135,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,2,0,-0.11190817790530838
+2026-09-27 16:12:15.440895,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.18080667593880395
+2026-09-27 16:12:15.467427,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.6210268948655256
+2026-09-27 16:12:15.491609,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.654275092936803
+2026-09-27 16:12:15.515620,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.654275092936803
+2026-09-27 16:12:15.523353,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.18628281117696865
+2026-09-27 16:12:15.543182,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.24068157614483487
+2026-09-27 16:12:15.562963,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.6281352235550708
+2026-09-27 16:12:15.605327,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.13084112149532712
+2026-09-27 16:12:15.625802,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.6721504112808461
+2026-09-27 16:12:15.634586,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 16:12:15.657140,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.0
+2026-09-27 16:12:15.681936,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.0
+2026-09-27 16:12:15.707902,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.0
+2026-09-27 16:12:15.725469,vertebra-column-2c,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.0

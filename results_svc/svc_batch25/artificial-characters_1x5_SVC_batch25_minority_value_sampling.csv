@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:51:32.200371,artificial-characters,SVC,minority_value_sampling,0,0,0,0.09257016875044066
+2026-09-27 01:51:32.310449,artificial-characters,SVC,minority_value_sampling,0,0,1,0.07406407665380443
+2026-09-27 01:51:32.377310,artificial-characters,SVC,minority_value_sampling,0,0,2,0.0890412775245284
+2026-09-27 01:51:32.487203,artificial-characters,SVC,minority_value_sampling,0,0,3,0.12113730825127544
+2026-09-27 01:51:32.607872,artificial-characters,SVC,minority_value_sampling,0,0,4,0.15090306521094998
+2026-09-27 01:51:32.621066,artificial-characters,SVC,minority_value_sampling,0,1,0,0.147976297402156
+2026-09-27 01:51:32.739436,artificial-characters,SVC,minority_value_sampling,0,1,1,0.06591017395802357
+2026-09-27 01:51:32.796895,artificial-characters,SVC,minority_value_sampling,0,1,2,0.10798547626738886
+2026-09-27 01:51:32.864979,artificial-characters,SVC,minority_value_sampling,0,1,3,0.1490199487767382
+2026-09-27 01:51:32.976717,artificial-characters,SVC,minority_value_sampling,0,1,4,0.15022667110051502
+2026-09-27 01:51:32.988731,artificial-characters,SVC,minority_value_sampling,0,2,0,0.14996104355164364
+2026-09-27 01:51:33.048292,artificial-characters,SVC,minority_value_sampling,0,2,1,0.12348232304118534
+2026-09-27 01:51:33.129900,artificial-characters,SVC,minority_value_sampling,0,2,2,0.06819839533187444
+2026-09-27 01:51:33.227766,artificial-characters,SVC,minority_value_sampling,0,2,3,0.11041440299408423
+2026-09-27 01:51:33.321622,artificial-characters,SVC,minority_value_sampling,0,2,4,0.14728497669544027
+2026-09-27 01:51:33.333830,artificial-characters,SVC,minority_value_sampling,0,3,0,0.09675183125230424
+2026-09-27 01:51:33.392535,artificial-characters,SVC,minority_value_sampling,0,3,1,0.042503887420928255
+2026-09-27 01:51:33.458950,artificial-characters,SVC,minority_value_sampling,0,3,2,0.09696203769746736
+2026-09-27 01:51:33.575934,artificial-characters,SVC,minority_value_sampling,0,3,3,0.11894480644850525
+2026-09-27 01:51:33.687125,artificial-characters,SVC,minority_value_sampling,0,3,4,0.13229194094426755
+2026-09-27 01:51:33.700687,artificial-characters,SVC,minority_value_sampling,0,4,0,0.1523614400437897
+2026-09-27 01:51:33.756338,artificial-characters,SVC,minority_value_sampling,0,4,1,0.035766983024014154
+2026-09-27 01:51:33.822123,artificial-characters,SVC,minority_value_sampling,0,4,2,0.07701916363212558
+2026-09-27 01:51:33.906211,artificial-characters,SVC,minority_value_sampling,0,4,3,0.09630268653360674
+2026-09-27 01:51:34.007650,artificial-characters,SVC,minority_value_sampling,0,4,4,0.08761280812382277

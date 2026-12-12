@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:02.406064,bupa,SVC,disjunct_size_sampling,0,0,0,0.0
+2026-09-27 02:05:02.426576,bupa,SVC,disjunct_size_sampling,0,0,1,0.0
+2026-09-27 02:05:02.440990,bupa,SVC,disjunct_size_sampling,0,0,2,0.0
+2026-09-27 02:05:02.454538,bupa,SVC,disjunct_size_sampling,0,0,3,0.08488063660477452
+2026-09-27 02:05:02.469825,bupa,SVC,disjunct_size_sampling,0,0,4,0.31851851851851853
+2026-09-27 02:05:02.476078,bupa,SVC,disjunct_size_sampling,0,1,0,0.08488063660477452
+2026-09-27 02:05:02.487481,bupa,SVC,disjunct_size_sampling,0,1,1,0.05006257822277849
+2026-09-27 02:05:02.501084,bupa,SVC,disjunct_size_sampling,0,1,2,0.15926892950391636
+2026-09-27 02:05:02.515661,bupa,SVC,disjunct_size_sampling,0,1,3,0.09936842105263155
+2026-09-27 02:05:02.530521,bupa,SVC,disjunct_size_sampling,0,1,4,0.16941596076683008
+2026-09-27 02:05:02.536818,bupa,SVC,disjunct_size_sampling,0,2,0,0.0
+2026-09-27 02:05:02.548546,bupa,SVC,disjunct_size_sampling,0,2,1,0.021098581302291586
+2026-09-27 02:05:02.560771,bupa,SVC,disjunct_size_sampling,0,2,2,0.0
+2026-09-27 02:05:02.574060,bupa,SVC,disjunct_size_sampling,0,2,3,0.23272438443208898
+2026-09-27 02:05:02.589380,bupa,SVC,disjunct_size_sampling,0,2,4,0.3898947368421052
+2026-09-27 02:05:02.595065,bupa,SVC,disjunct_size_sampling,0,3,0,0.06380638063806376
+2026-09-27 02:05:02.606803,bupa,SVC,disjunct_size_sampling,0,3,1,-0.03603603603603611
+2026-09-27 02:05:02.633472,bupa,SVC,disjunct_size_sampling,0,3,2,0.04212541886069887
+2026-09-27 02:05:02.650526,bupa,SVC,disjunct_size_sampling,0,3,3,0.05014749262536877
+2026-09-27 02:05:02.667962,bupa,SVC,disjunct_size_sampling,0,3,4,0.12658227848101256
+2026-09-27 02:05:02.674015,bupa,SVC,disjunct_size_sampling,0,4,0,0.07718761941154006
+2026-09-27 02:05:02.692074,bupa,SVC,disjunct_size_sampling,0,4,1,0.02450518378887845
+2026-09-27 02:05:02.705311,bupa,SVC,disjunct_size_sampling,0,4,2,0.0108749382105785
+2026-09-27 02:05:02.718371,bupa,SVC,disjunct_size_sampling,0,4,3,0.16724137931034488
+2026-09-27 02:05:02.732146,bupa,SVC,disjunct_size_sampling,0,4,4,0.13339107838891295

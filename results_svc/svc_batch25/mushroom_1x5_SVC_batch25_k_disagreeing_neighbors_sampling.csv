@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 06:22:31.005657,mushroom,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.24451843940441043
+2026-09-27 06:23:31.259217,mushroom,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.8345591028582717
+2026-09-27 06:24:27.836033,mushroom,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.7373020424098973
+2026-09-27 06:25:19.302625,mushroom,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.8555791456666147
+2026-09-27 06:26:12.833326,mushroom,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.8555791456666147
+2026-09-27 06:26:12.848116,mushroom,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.04471177181578534
+2026-09-27 06:27:07.090787,mushroom,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.7337900941590753
+2026-09-27 06:28:05.048411,mushroom,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.8106898465797775
+2026-09-27 06:28:57.135376,mushroom,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.8364899538512904
+2026-09-27 06:29:56.055286,mushroom,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.9097404252567024
+2026-09-27 06:29:56.075769,mushroom,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.14499829514056262
+2026-09-27 06:30:51.053834,mushroom,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.5486635517110585
+2026-09-27 06:31:48.784078,mushroom,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.8357314577013729
+2026-09-27 06:32:40.261694,mushroom,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.9134613775274983
+2026-09-27 06:33:36.340262,mushroom,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.9024182042213106
+2026-09-27 06:33:36.369283,mushroom,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.08755373753402984
+2026-09-27 06:34:31.693204,mushroom,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.7407421409803217
+2026-09-27 06:35:28.593398,mushroom,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.8428743169648534
+2026-09-27 06:36:21.017810,mushroom,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.9469144271962233
+2026-09-27 06:37:18.430399,mushroom,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.9630381082790088
+2026-09-27 06:37:18.455500,mushroom,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.014913957934990396
+2026-09-27 06:38:14.965838,mushroom,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.771296666222755
+2026-09-27 06:39:07.723188,mushroom,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.4899619245413638
+2026-09-27 06:40:06.165035,mushroom,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.9395967244871004
+2026-09-27 06:40:58.616596,mushroom,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.9531463296490378

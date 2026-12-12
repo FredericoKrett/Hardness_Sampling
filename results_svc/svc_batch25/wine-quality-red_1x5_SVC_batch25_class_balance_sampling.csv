@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:29:26.001680,wine-quality-red,SVC,class_balance_sampling,0,0,0,0.163659469374543
+2026-09-27 22:29:26.037193,wine-quality-red,SVC,class_balance_sampling,0,0,1,-0.0031510058980366296
+2026-09-27 22:29:26.057042,wine-quality-red,SVC,class_balance_sampling,0,0,2,0.07568479813059836
+2026-09-27 22:29:26.093406,wine-quality-red,SVC,class_balance_sampling,0,0,3,0.1381222472194935
+2026-09-27 22:29:26.119945,wine-quality-red,SVC,class_balance_sampling,0,0,4,0.1616881249800326
+2026-09-27 22:29:26.126548,wine-quality-red,SVC,class_balance_sampling,0,1,0,0.1914861036674067
+2026-09-27 22:29:26.140523,wine-quality-red,SVC,class_balance_sampling,0,1,1,-0.005601146281099423
+2026-09-27 22:29:26.158495,wine-quality-red,SVC,class_balance_sampling,0,1,2,0.07354095786443349
+2026-09-27 22:29:26.180415,wine-quality-red,SVC,class_balance_sampling,0,1,3,0.21651667548967712
+2026-09-27 22:29:26.207714,wine-quality-red,SVC,class_balance_sampling,0,1,4,0.1496104582067872
+2026-09-27 22:29:26.215078,wine-quality-red,SVC,class_balance_sampling,0,2,0,0.07836268309312755
+2026-09-27 22:29:26.230404,wine-quality-red,SVC,class_balance_sampling,0,2,1,0.0
+2026-09-27 22:29:26.250312,wine-quality-red,SVC,class_balance_sampling,0,2,2,0.259456579648375
+2026-09-27 22:29:26.274077,wine-quality-red,SVC,class_balance_sampling,0,2,3,0.2070250133049495
+2026-09-27 22:29:26.300517,wine-quality-red,SVC,class_balance_sampling,0,2,4,0.1832164147152784
+2026-09-27 22:29:26.307972,wine-quality-red,SVC,class_balance_sampling,0,3,0,0.13334703599366426
+2026-09-27 22:29:26.323015,wine-quality-red,SVC,class_balance_sampling,0,3,1,0.0
+2026-09-27 22:29:26.343767,wine-quality-red,SVC,class_balance_sampling,0,3,2,0.2016917790113667
+2026-09-27 22:29:26.373485,wine-quality-red,SVC,class_balance_sampling,0,3,3,0.2544268406337372
+2026-09-27 22:29:26.404543,wine-quality-red,SVC,class_balance_sampling,0,3,4,0.2035630075975896
+2026-09-27 22:29:26.411496,wine-quality-red,SVC,class_balance_sampling,0,4,0,0.10943606923506422
+2026-09-27 22:29:26.428414,wine-quality-red,SVC,class_balance_sampling,0,4,1,0.03427574529221611
+2026-09-27 22:29:26.450033,wine-quality-red,SVC,class_balance_sampling,0,4,2,0.21908765532144792
+2026-09-27 22:29:26.477448,wine-quality-red,SVC,class_balance_sampling,0,4,3,0.2704931233291462
+2026-09-27 22:29:26.506244,wine-quality-red,SVC,class_balance_sampling,0,4,4,0.2209429824561403

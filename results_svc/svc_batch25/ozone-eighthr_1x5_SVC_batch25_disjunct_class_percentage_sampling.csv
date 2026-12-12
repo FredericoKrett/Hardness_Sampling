@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:20:12.970912,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 09:20:16.000222,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,0,1,0.0
+2026-09-27 09:20:18.932617,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,0,2,0.0
+2026-09-27 09:20:21.872041,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,0,3,0.0
+2026-09-27 09:20:25.057932,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,0,4,0.0
+2026-09-27 09:20:25.080036,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,1,0,0.0
+2026-09-27 09:20:28.068800,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,1,1,0.0
+2026-09-27 09:20:30.877012,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,1,2,0.0
+2026-09-27 09:20:33.657220,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,1,3,0.0
+2026-09-27 09:20:36.546969,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,1,4,0.0
+2026-09-27 09:20:36.558788,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,2,0,0.0
+2026-09-27 09:20:39.792898,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,2,1,0.0
+2026-09-27 09:20:42.751153,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,2,2,0.0
+2026-09-27 09:20:45.706814,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,2,3,0.0
+2026-09-27 09:20:48.661989,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,2,4,0.0
+2026-09-27 09:20:48.670985,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 09:20:51.796563,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,3,1,0.0
+2026-09-27 09:20:54.844881,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,3,2,0.0
+2026-09-27 09:20:57.884386,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,3,3,0.0
+2026-09-27 09:21:00.860059,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,3,4,0.0
+2026-09-27 09:21:00.869467,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,4,0,0.0
+2026-09-27 09:21:04.162024,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,4,1,0.0
+2026-09-27 09:21:07.416309,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,4,2,0.0
+2026-09-27 09:21:10.289015,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,4,3,0.0
+2026-09-27 09:21:13.129323,ozone-eighthr,SVC,disjunct_class_percentage_sampling,0,4,4,0.0

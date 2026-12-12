@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:07:58.436895,user-knowledge,SVC,random_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:07:58.455798,user-knowledge,SVC,random_sampling,0,0,1,0.5219224283305228
+2026-09-27 16:07:58.467649,user-knowledge,SVC,random_sampling,0,0,2,0.70297670405522
+2026-09-27 16:07:58.480301,user-knowledge,SVC,random_sampling,0,0,3,0.7401625320786998
+2026-09-27 16:07:58.495101,user-knowledge,SVC,random_sampling,0,0,4,0.8120253164556962
+2026-09-27 16:07:58.503683,user-knowledge,SVC,random_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:07:58.513137,user-knowledge,SVC,random_sampling,0,1,1,0.3320964749536178
+2026-09-27 16:07:58.523800,user-knowledge,SVC,random_sampling,0,1,2,0.5782165328704708
+2026-09-27 16:07:58.536030,user-knowledge,SVC,random_sampling,0,1,3,0.6124401913875598
+2026-09-27 16:07:58.549716,user-knowledge,SVC,random_sampling,0,1,4,0.6665944540727903
+2026-09-27 16:07:58.558237,user-knowledge,SVC,random_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:07:58.568669,user-knowledge,SVC,random_sampling,0,2,1,0.3862307858843905
+2026-09-27 16:07:58.583586,user-knowledge,SVC,random_sampling,0,2,2,0.7023989626107628
+2026-09-27 16:07:58.596052,user-knowledge,SVC,random_sampling,0,2,3,0.705328482773379
+2026-09-27 16:07:58.612019,user-knowledge,SVC,random_sampling,0,2,4,0.792263304124813
+2026-09-27 16:07:58.620809,user-knowledge,SVC,random_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:07:58.630961,user-knowledge,SVC,random_sampling,0,3,1,0.40886699507389157
+2026-09-27 16:07:58.640356,user-knowledge,SVC,random_sampling,0,3,2,0.5342588446036722
+2026-09-27 16:07:58.651345,user-knowledge,SVC,random_sampling,0,3,3,0.6330275229357798
+2026-09-27 16:07:58.666695,user-knowledge,SVC,random_sampling,0,3,4,0.7136465324384788
+2026-09-27 16:07:58.674625,user-knowledge,SVC,random_sampling,0,4,0,0.30835734870317
+2026-09-27 16:07:58.685130,user-knowledge,SVC,random_sampling,0,4,1,0.5512676688355396
+2026-09-27 16:07:58.711650,user-knowledge,SVC,random_sampling,0,4,2,0.5680539932508437
+2026-09-27 16:07:58.723659,user-knowledge,SVC,random_sampling,0,4,3,0.7314835533676438
+2026-09-27 16:07:58.739059,user-knowledge,SVC,random_sampling,0,4,4,0.823477493380406

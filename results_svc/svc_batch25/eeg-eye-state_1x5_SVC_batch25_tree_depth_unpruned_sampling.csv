@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:41:48.188822,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,0,0,0.0
+2026-09-27 02:41:48.217235,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,0,1,-0.011688881390247818
+2026-09-27 02:41:51.298127,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,0,2,-0.023332767193567028
+2026-09-27 02:41:54.419519,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,0,3,0.03199899689664898
+2026-09-27 02:41:57.976398,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,0,4,0.011306745730133128
+2026-09-27 02:41:57.987528,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,1,0,0.03627982365890525
+2026-09-27 02:42:00.756787,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,1,1,0.09331506276921941
+2026-09-27 02:42:03.591368,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,1,2,0.07244307240159498
+2026-09-27 02:42:06.472447,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,1,3,0.09558796740463671
+2026-09-27 02:42:09.487911,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,1,4,0.09674814651691988
+2026-09-27 02:42:09.497464,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,2,0,0.020543470031191946
+2026-09-27 02:42:12.411691,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,2,1,0.006723836394131877
+2026-09-27 02:42:15.171905,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,2,2,0.049702928708152516
+2026-09-27 02:42:18.008005,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,2,3,0.06336345867927362
+2026-09-27 02:42:21.059742,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,2,4,0.06558862314647029
+2026-09-27 02:42:21.069890,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,3,0,-0.006960659218551157
+2026-09-27 02:42:24.388322,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,3,1,0.005824603167167819
+2026-09-27 02:42:27.109090,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,3,2,0.031572300568301515
+2026-09-27 02:42:29.857019,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,3,3,0.0344973733051237
+2026-09-27 02:42:32.644529,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,3,4,0.029008557019460146
+2026-09-27 02:42:32.653422,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,4,0,0.0031441402437609733
+2026-09-27 02:42:35.611500,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,4,1,0.01204232442319797
+2026-09-27 02:42:39.017886,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,4,2,0.014574967084405643
+2026-09-27 02:42:42.109307,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,4,3,0.027220645151149303
+2026-09-27 02:42:45.289547,eeg-eye-state,SVC,tree_depth_unpruned_sampling,0,4,4,0.05149439019750124

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:00:36.351794,banana,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 02:01:21.446274,banana,SVC,expected_error_reduction,0,0,1,0.0
+2026-09-27 02:02:33.970062,banana,SVC,expected_error_reduction,0,0,2,0.23069479388426561
+2026-09-27 02:04:30.578218,banana,SVC,expected_error_reduction,0,0,3,0.6681313852576074
+2026-09-27 02:07:06.527870,banana,SVC,expected_error_reduction,0,0,4,0.6864191669253666
+2026-09-27 02:07:06.540625,banana,SVC,expected_error_reduction,0,1,0,0.0
+2026-09-27 02:07:54.029559,banana,SVC,expected_error_reduction,0,1,1,-0.0978018599646453
+2026-09-27 02:09:23.731468,banana,SVC,expected_error_reduction,0,1,2,0.34832406939531757
+2026-09-27 02:11:41.098223,banana,SVC,expected_error_reduction,0,1,3,0.5238835622354668
+2026-09-27 02:14:30.710009,banana,SVC,expected_error_reduction,0,1,4,0.5448201825013419
+2026-09-27 02:14:30.726740,banana,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 02:15:14.547785,banana,SVC,expected_error_reduction,0,2,1,-0.011379910973485563
+2026-09-27 02:16:42.598281,banana,SVC,expected_error_reduction,0,2,2,0.47579229506030696
+2026-09-27 02:18:48.075002,banana,SVC,expected_error_reduction,0,2,3,0.5297683961479455
+2026-09-27 02:21:40.408971,banana,SVC,expected_error_reduction,0,2,4,0.6773971486023804
+2026-09-27 02:21:40.415691,banana,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 02:22:26.393117,banana,SVC,expected_error_reduction,0,3,1,0.3125583951635065
+2026-09-27 02:23:46.944273,banana,SVC,expected_error_reduction,0,3,2,0.43158857979502196
+2026-09-27 02:25:50.201375,banana,SVC,expected_error_reduction,0,3,3,0.55009319234531
+2026-09-27 02:28:33.767139,banana,SVC,expected_error_reduction,0,3,4,0.60454335580386
+2026-09-27 02:28:33.773845,banana,SVC,expected_error_reduction,0,4,0,0.06549118387909325
+2026-09-27 02:29:21.177257,banana,SVC,expected_error_reduction,0,4,1,0.28936230750080016
+2026-09-27 02:30:42.250588,banana,SVC,expected_error_reduction,0,4,2,0.2520199662441197
+2026-09-27 02:32:27.884672,banana,SVC,expected_error_reduction,0,4,3,0.4718325808935663
+2026-09-27 02:34:42.578075,banana,SVC,expected_error_reduction,0,4,4,0.6190215055357116

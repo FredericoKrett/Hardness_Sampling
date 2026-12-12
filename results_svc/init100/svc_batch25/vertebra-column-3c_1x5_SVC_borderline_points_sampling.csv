@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:18:28.147118,vertebra-column-3c,SVC,borderline_points_sampling,0,0,0,0.7350427350427351
+2026-11-18 04:18:28.434570,vertebra-column-3c,SVC,borderline_points_sampling,0,0,1,0.7682724252491695
+2026-11-18 04:18:28.638157,vertebra-column-3c,SVC,borderline_points_sampling,0,0,2,0.8185618729096991
+2026-11-18 04:18:28.718062,vertebra-column-3c,SVC,borderline_points_sampling,0,1,0,0.6850127011007621
+2026-11-18 04:18:29.031444,vertebra-column-3c,SVC,borderline_points_sampling,0,1,1,0.6650041562759768
+2026-11-18 04:18:29.300032,vertebra-column-3c,SVC,borderline_points_sampling,0,1,2,0.7167774086378738
+2026-11-18 04:18:29.446540,vertebra-column-3c,SVC,borderline_points_sampling,0,2,0,0.788034188034188
+2026-11-18 04:18:29.695073,vertebra-column-3c,SVC,borderline_points_sampling,0,2,1,0.8950930626057529
+2026-11-18 04:18:29.992192,vertebra-column-3c,SVC,borderline_points_sampling,0,2,2,0.8950930626057529
+2026-11-18 04:18:30.120590,vertebra-column-3c,SVC,borderline_points_sampling,0,3,0,0.6672171758876961
+2026-11-18 04:18:30.356997,vertebra-column-3c,SVC,borderline_points_sampling,0,3,1,0.6197874080130825
+2026-11-18 04:18:30.576075,vertebra-column-3c,SVC,borderline_points_sampling,0,3,2,0.6460032626427405
+2026-11-18 04:18:30.655185,vertebra-column-3c,SVC,borderline_points_sampling,0,4,0,0.7663316582914572
+2026-11-18 04:18:30.880629,vertebra-column-3c,SVC,borderline_points_sampling,0,4,1,0.7144053601340034
+2026-11-18 04:18:31.086655,vertebra-column-3c,SVC,borderline_points_sampling,0,4,2,0.6955810147299509

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:03:18.432105,habermans-survival,SVC,minority_value_sampling,0,0,0,-0.010291595197255754
+2026-09-27 03:03:18.446128,habermans-survival,SVC,minority_value_sampling,0,0,1,0.0
+2026-09-27 03:03:18.454998,habermans-survival,SVC,minority_value_sampling,0,0,2,0.0
+2026-09-27 03:03:18.464779,habermans-survival,SVC,minority_value_sampling,0,0,3,0.0
+2026-09-27 03:03:18.475660,habermans-survival,SVC,minority_value_sampling,0,0,4,0.16216216216216228
+2026-09-27 03:03:18.481327,habermans-survival,SVC,minority_value_sampling,0,1,0,0.1392285983066791
+2026-09-27 03:03:18.490143,habermans-survival,SVC,minority_value_sampling,0,1,1,0.0
+2026-09-27 03:03:18.498800,habermans-survival,SVC,minority_value_sampling,0,1,2,0.1392285983066791
+2026-09-27 03:03:18.508436,habermans-survival,SVC,minority_value_sampling,0,1,3,0.0
+2026-09-27 03:03:18.519331,habermans-survival,SVC,minority_value_sampling,0,1,4,0.0560928433268858
+2026-09-27 03:03:18.524049,habermans-survival,SVC,minority_value_sampling,0,2,0,0.17069486404833834
+2026-09-27 03:03:18.533527,habermans-survival,SVC,minority_value_sampling,0,2,1,0.0
+2026-09-27 03:03:18.543063,habermans-survival,SVC,minority_value_sampling,0,2,2,0.0
+2026-09-27 03:03:18.553447,habermans-survival,SVC,minority_value_sampling,0,2,3,0.0
+2026-09-27 03:03:18.567055,habermans-survival,SVC,minority_value_sampling,0,2,4,0.0
+2026-09-27 03:03:18.572788,habermans-survival,SVC,minority_value_sampling,0,3,0,0.0
+2026-09-27 03:03:18.580680,habermans-survival,SVC,minority_value_sampling,0,3,1,0.0
+2026-09-27 03:03:18.590210,habermans-survival,SVC,minority_value_sampling,0,3,2,0.0
+2026-09-27 03:03:18.602611,habermans-survival,SVC,minority_value_sampling,0,3,3,0.0
+2026-09-27 03:03:18.616213,habermans-survival,SVC,minority_value_sampling,0,3,4,0.0
+2026-09-27 03:03:18.625194,habermans-survival,SVC,minority_value_sampling,0,4,0,0.1062271062271063
+2026-09-27 03:03:18.641566,habermans-survival,SVC,minority_value_sampling,0,4,1,0.10413885180240323
+2026-09-27 03:03:18.659835,habermans-survival,SVC,minority_value_sampling,0,4,2,-0.005494505494505475
+2026-09-27 03:03:18.669097,habermans-survival,SVC,minority_value_sampling,0,4,3,0.07493309545049065
+2026-09-27 03:03:18.679674,habermans-survival,SVC,minority_value_sampling,0,4,4,0.22391857506361323

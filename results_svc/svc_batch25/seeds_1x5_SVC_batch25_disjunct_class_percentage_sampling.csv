@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:55:03.119617,seeds,SVC,disjunct_class_percentage_sampling,0,0,0,0.6785714285714286
+2026-09-27 11:55:05.200036,seeds,SVC,disjunct_class_percentage_sampling,0,0,1,0.3928571428571429
+2026-09-27 11:55:06.953137,seeds,SVC,disjunct_class_percentage_sampling,0,0,2,0.3928571428571429
+2026-09-27 11:55:08.686501,seeds,SVC,disjunct_class_percentage_sampling,0,0,3,0.8928571428571429
+2026-09-27 11:55:10.582426,seeds,SVC,disjunct_class_percentage_sampling,0,0,4,0.9642857142857143
+2026-09-27 11:55:10.592790,seeds,SVC,disjunct_class_percentage_sampling,0,1,0,0.6071428571428572
+2026-09-27 11:55:12.472261,seeds,SVC,disjunct_class_percentage_sampling,0,1,1,0.6428571428571428
+2026-09-27 11:55:14.248234,seeds,SVC,disjunct_class_percentage_sampling,0,1,2,0.7857142857142857
+2026-09-27 11:55:15.992429,seeds,SVC,disjunct_class_percentage_sampling,0,1,3,0.8571428571428572
+2026-09-27 11:55:17.524023,seeds,SVC,disjunct_class_percentage_sampling,0,1,4,0.8571428571428572
+2026-09-27 11:55:17.531455,seeds,SVC,disjunct_class_percentage_sampling,0,2,0,0.5357142857142857
+2026-09-27 11:55:19.352091,seeds,SVC,disjunct_class_percentage_sampling,0,2,1,0.03571428571428559
+2026-09-27 11:55:21.140523,seeds,SVC,disjunct_class_percentage_sampling,0,2,2,0.2857142857142858
+2026-09-27 11:55:22.974119,seeds,SVC,disjunct_class_percentage_sampling,0,2,3,0.4642857142857142
+2026-09-27 11:55:24.677663,seeds,SVC,disjunct_class_percentage_sampling,0,2,4,0.5
+2026-09-27 11:55:24.685151,seeds,SVC,disjunct_class_percentage_sampling,0,3,0,0.6071428571428572
+2026-09-27 11:55:26.434074,seeds,SVC,disjunct_class_percentage_sampling,0,3,1,0.8571428571428572
+2026-09-27 11:55:28.174208,seeds,SVC,disjunct_class_percentage_sampling,0,3,2,0.8571428571428572
+2026-09-27 11:55:29.771685,seeds,SVC,disjunct_class_percentage_sampling,0,3,3,0.8571428571428572
+2026-09-27 11:55:31.371074,seeds,SVC,disjunct_class_percentage_sampling,0,3,4,0.8214285714285714
+2026-09-27 11:55:31.380027,seeds,SVC,disjunct_class_percentage_sampling,0,4,0,0.4642857142857143
+2026-09-27 11:55:33.314916,seeds,SVC,disjunct_class_percentage_sampling,0,4,1,0.0
+2026-09-27 11:55:35.027752,seeds,SVC,disjunct_class_percentage_sampling,0,4,2,0.3214285714285714
+2026-09-27 11:55:36.735064,seeds,SVC,disjunct_class_percentage_sampling,0,4,3,0.4285714285714286
+2026-09-27 11:55:38.427568,seeds,SVC,disjunct_class_percentage_sampling,0,4,4,0.4285714285714286

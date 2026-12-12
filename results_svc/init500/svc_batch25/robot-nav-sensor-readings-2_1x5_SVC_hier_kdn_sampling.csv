@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:45:46.413546,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,0,0,0.8847887488655055
+2026-11-20 12:46:14.631846,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,0,1,0.8804013112148604
+2026-11-20 12:46:22.873454,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,0,2,0.9039885012506674
+2026-11-20 12:46:23.620120,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,1,0,0.8870734422769605
+2026-11-20 12:46:47.444792,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,1,1,0.8938027702525893
+2026-11-20 12:46:56.195080,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,1,2,0.8979705060528435
+2026-11-20 12:46:56.928752,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,2,0,0.9008190584174129
+2026-11-20 12:47:22.331023,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,2,1,0.9134749380327328
+2026-11-20 12:47:34.959396,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,2,2,0.9352150045167689
+2026-11-20 12:47:35.674299,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,3,0,0.8782640891235491
+2026-11-20 12:48:03.124558,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,3,1,0.8893851293463989
+2026-11-20 12:48:12.114495,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,3,2,0.9047706394164721
+2026-11-20 12:48:12.802362,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,4,0,0.8607598935522269
+2026-11-20 12:48:43.165222,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,4,1,0.8783970007092917
+2026-11-20 12:48:53.953142,robot-nav-sensor-readings-2,SVC,hier_kdn_sampling,0,4,2,0.8891355929619901

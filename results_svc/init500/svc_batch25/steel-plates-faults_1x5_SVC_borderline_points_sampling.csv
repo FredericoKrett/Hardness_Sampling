@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:01:45.515736,steel-plates-faults,SVC,borderline_points_sampling,0,0,0,0.9713907479591086
+2026-11-19 14:01:51.864176,steel-plates-faults,SVC,borderline_points_sampling,0,0,1,1.0
+2026-11-19 14:01:57.531870,steel-plates-faults,SVC,borderline_points_sampling,0,0,2,0.9943376177236932
+2026-11-19 14:01:58.003979,steel-plates-faults,SVC,borderline_points_sampling,0,1,0,0.9771199433895507
+2026-11-19 14:02:02.179486,steel-plates-faults,SVC,borderline_points_sampling,0,1,1,0.9886003055588201
+2026-11-19 14:02:07.467886,steel-plates-faults,SVC,borderline_points_sampling,0,1,2,0.9942900871203202
+2026-11-19 14:02:07.949243,steel-plates-faults,SVC,borderline_points_sampling,0,2,0,0.9770387028050657
+2026-11-19 14:02:13.203331,steel-plates-faults,SVC,borderline_points_sampling,0,2,1,1.0
+2026-11-19 14:02:18.454553,steel-plates-faults,SVC,borderline_points_sampling,0,2,2,0.9942900871203202
+2026-11-19 14:02:18.960073,steel-plates-faults,SVC,borderline_points_sampling,0,3,0,0.9828712696450644
+2026-11-19 14:02:24.715291,steel-plates-faults,SVC,borderline_points_sampling,0,3,1,0.9886006404794783
+2026-11-19 14:02:29.300456,steel-plates-faults,SVC,borderline_points_sampling,0,3,2,0.9886006404794783
+2026-11-19 14:02:29.432184,steel-plates-faults,SVC,borderline_points_sampling,0,4,0,0.9886006404794783
+2026-11-19 14:02:36.218491,steel-plates-faults,SVC,borderline_points_sampling,0,4,1,0.9886006404794783
+2026-11-19 14:02:42.103955,steel-plates-faults,SVC,borderline_points_sampling,0,4,2,0.9886006404794783

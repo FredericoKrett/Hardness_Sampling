@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:18.761674,artificial-characters,SVC,local_set_cardinality_sampling,0,0,0,0.20247515441421748
+2026-11-18 03:42:23.301809,artificial-characters,SVC,local_set_cardinality_sampling,0,0,1,0.2647103884903399
+2026-11-18 03:43:47.160694,artificial-characters,SVC,local_set_cardinality_sampling,0,0,2,0.2694536780618113
+2026-11-18 03:43:47.462375,artificial-characters,SVC,local_set_cardinality_sampling,0,1,0,0.22936204478431754
+2026-11-18 03:45:17.098805,artificial-characters,SVC,local_set_cardinality_sampling,0,1,1,0.2676778746744588
+2026-11-18 03:46:48.172639,artificial-characters,SVC,local_set_cardinality_sampling,0,1,2,0.2981750504499677
+2026-11-18 03:46:48.241229,artificial-characters,SVC,local_set_cardinality_sampling,0,2,0,0.26127766987356305
+2026-11-18 03:48:12.331593,artificial-characters,SVC,local_set_cardinality_sampling,0,2,1,0.24255569515122644
+2026-11-18 03:49:46.104123,artificial-characters,SVC,local_set_cardinality_sampling,0,2,2,0.3011136698252104
+2026-11-18 03:49:46.324597,artificial-characters,SVC,local_set_cardinality_sampling,0,3,0,0.2334805039587271
+2026-11-18 03:51:21.768563,artificial-characters,SVC,local_set_cardinality_sampling,0,3,1,0.27015076226744694
+2026-11-18 03:52:45.336500,artificial-characters,SVC,local_set_cardinality_sampling,0,3,2,0.2918791721744216
+2026-11-18 03:52:45.422631,artificial-characters,SVC,local_set_cardinality_sampling,0,4,0,0.27178442811802017
+2026-11-18 03:54:08.249307,artificial-characters,SVC,local_set_cardinality_sampling,0,4,1,0.30660829544274626
+2026-11-18 03:55:34.277155,artificial-characters,SVC,local_set_cardinality_sampling,0,4,2,0.3464565151121699

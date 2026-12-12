@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:53:08.394731,pendigits,SVC,class_balance_sampling,0,0,0,0.4466050477218556
+2026-09-27 09:53:08.465488,pendigits,SVC,class_balance_sampling,0,0,1,0.14298513467403595
+2026-09-27 09:53:08.570838,pendigits,SVC,class_balance_sampling,0,0,2,0.24302284088114579
+2026-09-27 09:53:08.654027,pendigits,SVC,class_balance_sampling,0,0,3,0.32563418273316447
+2026-09-27 09:53:08.747661,pendigits,SVC,class_balance_sampling,0,0,4,0.35882868969152615
+2026-09-27 09:53:08.758665,pendigits,SVC,class_balance_sampling,0,1,0,0.664871883811716
+2026-09-27 09:53:08.811144,pendigits,SVC,class_balance_sampling,0,1,1,0.13281062248778142
+2026-09-27 09:53:08.880466,pendigits,SVC,class_balance_sampling,0,1,2,0.19707634013477116
+2026-09-27 09:53:08.964810,pendigits,SVC,class_balance_sampling,0,1,3,0.25498113469468353
+2026-09-27 09:53:09.150168,pendigits,SVC,class_balance_sampling,0,1,4,0.36501252143334273
+2026-09-27 09:53:09.167873,pendigits,SVC,class_balance_sampling,0,2,0,0.6894812346920345
+2026-09-27 09:53:09.225822,pendigits,SVC,class_balance_sampling,0,2,1,0.12050438475943381
+2026-09-27 09:53:09.293769,pendigits,SVC,class_balance_sampling,0,2,2,0.17730672773371148
+2026-09-27 09:53:09.373271,pendigits,SVC,class_balance_sampling,0,2,3,0.2925887064473698
+2026-09-27 09:53:09.472167,pendigits,SVC,class_balance_sampling,0,2,4,0.3850258063760925
+2026-09-27 09:53:09.485980,pendigits,SVC,class_balance_sampling,0,3,0,0.5564209390277437
+2026-09-27 09:53:09.547275,pendigits,SVC,class_balance_sampling,0,3,1,0.3065227075459134
+2026-09-27 09:53:09.641359,pendigits,SVC,class_balance_sampling,0,3,2,0.3414099900122838
+2026-09-27 09:53:09.739583,pendigits,SVC,class_balance_sampling,0,3,3,0.4022234769679759
+2026-09-27 09:53:09.840040,pendigits,SVC,class_balance_sampling,0,3,4,0.44244094426564007
+2026-09-27 09:53:09.863361,pendigits,SVC,class_balance_sampling,0,4,0,0.6123954120155017
+2026-09-27 09:53:09.948846,pendigits,SVC,class_balance_sampling,0,4,1,0.27418118782887657
+2026-09-27 09:53:10.048318,pendigits,SVC,class_balance_sampling,0,4,2,0.3191142551648203
+2026-09-27 09:53:10.139774,pendigits,SVC,class_balance_sampling,0,4,3,0.32153763607431995
+2026-09-27 09:53:10.245728,pendigits,SVC,class_balance_sampling,0,4,4,0.4509561462403817

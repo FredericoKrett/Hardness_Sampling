@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:20:03.127350,waveform-v2,SVC,ls_radius_sampling,0,0,0,0.7676604304727586
+2026-11-19 14:21:20.905402,waveform-v2,SVC,ls_radius_sampling,0,0,1,0.7736654505556438
+2026-11-19 14:22:35.230535,waveform-v2,SVC,ls_radius_sampling,0,0,2,0.7721733760608177
+2026-11-19 14:22:36.370484,waveform-v2,SVC,ls_radius_sampling,0,1,0,0.7586387826999474
+2026-11-19 14:23:44.284174,waveform-v2,SVC,ls_radius_sampling,0,1,1,0.7480840139813373
+2026-11-19 14:25:03.703323,waveform-v2,SVC,ls_radius_sampling,0,1,2,0.7585714628469973
+2026-11-19 14:25:04.521593,waveform-v2,SVC,ls_radius_sampling,0,2,0,0.7435762860548987
+2026-11-19 14:26:05.339455,waveform-v2,SVC,ls_radius_sampling,0,2,1,0.7345789627585793
+2026-11-19 14:27:00.770954,waveform-v2,SVC,ls_radius_sampling,0,2,2,0.7346040352181945
+2026-11-19 14:27:01.522474,waveform-v2,SVC,ls_radius_sampling,0,3,0,0.7660401241187136
+2026-11-19 14:27:55.158032,waveform-v2,SVC,ls_radius_sampling,0,3,1,0.7629585177406046
+2026-11-19 14:28:39.037299,waveform-v2,SVC,ls_radius_sampling,0,3,2,0.7554751807308442
+2026-11-19 14:28:39.183841,waveform-v2,SVC,ls_radius_sampling,0,4,0,0.7615809432697599
+2026-11-19 14:29:18.347600,waveform-v2,SVC,ls_radius_sampling,0,4,1,0.7585211294011773
+2026-11-19 14:29:58.396289,waveform-v2,SVC,ls_radius_sampling,0,4,2,0.7645107147624783

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 15:32:28.604921,twonorm,SVC,local_set_cardinality_sampling,0,0,0,0.6581081081081082
+2026-09-27 15:32:42.474081,twonorm,SVC,local_set_cardinality_sampling,0,0,1,0.2608108108108108
+2026-09-27 15:32:55.945114,twonorm,SVC,local_set_cardinality_sampling,0,0,2,0.9472972972972973
+2026-09-27 15:33:09.454269,twonorm,SVC,local_set_cardinality_sampling,0,0,3,0.9135135135135135
+2026-09-27 15:33:22.083843,twonorm,SVC,local_set_cardinality_sampling,0,0,4,0.9445945945945946
+2026-09-27 15:33:22.096836,twonorm,SVC,local_set_cardinality_sampling,0,1,0,0.0
+2026-09-27 15:33:35.911301,twonorm,SVC,local_set_cardinality_sampling,0,1,1,0.8986486486486487
+2026-09-27 15:33:49.287845,twonorm,SVC,local_set_cardinality_sampling,0,1,2,0.8837837837837837
+2026-09-27 15:34:03.221596,twonorm,SVC,local_set_cardinality_sampling,0,1,3,0.8986486486486487
+2026-09-27 15:34:16.367793,twonorm,SVC,local_set_cardinality_sampling,0,1,4,0.9310810810810811
+2026-09-27 15:34:16.379937,twonorm,SVC,local_set_cardinality_sampling,0,2,0,0.09483846196039714
+2026-09-27 15:34:30.500775,twonorm,SVC,local_set_cardinality_sampling,0,2,1,0.025607262898922234
+2026-09-27 15:34:44.058466,twonorm,SVC,local_set_cardinality_sampling,0,2,2,0.8986575318452729
+2026-09-27 15:34:58.230399,twonorm,SVC,local_set_cardinality_sampling,0,2,3,0.90000237393926
+2026-09-27 15:35:11.485899,twonorm,SVC,local_set_cardinality_sampling,0,2,4,0.9351343059535093
+2026-09-27 15:35:11.498096,twonorm,SVC,local_set_cardinality_sampling,0,3,0,0.38056865887960645
+2026-09-27 15:35:25.436628,twonorm,SVC,local_set_cardinality_sampling,0,3,1,0.005390855242041526
+2026-09-27 15:35:39.073027,twonorm,SVC,local_set_cardinality_sampling,0,3,2,0.8878521737542681
+2026-09-27 15:35:52.856309,twonorm,SVC,local_set_cardinality_sampling,0,3,3,0.9297247247338652
+2026-09-27 15:36:05.204782,twonorm,SVC,local_set_cardinality_sampling,0,3,4,0.9472951798647864
+2026-09-27 15:36:05.212963,twonorm,SVC,local_set_cardinality_sampling,0,4,0,0.0
+2026-09-27 15:36:18.765375,twonorm,SVC,local_set_cardinality_sampling,0,4,1,0.8851472999572726
+2026-09-27 15:36:32.440862,twonorm,SVC,local_set_cardinality_sampling,0,4,2,0.9135095648997854
+2026-09-27 15:36:46.260063,twonorm,SVC,local_set_cardinality_sampling,0,4,3,0.9297265214810757
+2026-09-27 15:36:59.558904,twonorm,SVC,local_set_cardinality_sampling,0,4,4,0.9459456498118142

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:31.354287,horse-colic-surgical,SVC,hierarchical_sampling,0,0,0,0.6031746031746033
+2026-11-18 03:43:31.551764,horse-colic-surgical,SVC,hierarchical_sampling,0,0,1,0.689119170984456
+2026-11-18 03:43:31.845018,horse-colic-surgical,SVC,hierarchical_sampling,0,0,2,0.7361809045226131
+2026-11-18 03:43:32.074571,horse-colic-surgical,SVC,hierarchical_sampling,0,1,0,0.7014925373134329
+2026-11-18 03:43:32.333058,horse-colic-surgical,SVC,hierarchical_sampling,0,1,1,0.7014925373134329
+2026-11-18 03:43:32.730930,horse-colic-surgical,SVC,hierarchical_sampling,0,1,2,0.7014925373134329
+2026-11-18 03:43:33.042619,horse-colic-surgical,SVC,hierarchical_sampling,0,2,0,0.4346733668341709
+2026-11-18 03:43:33.394548,horse-colic-surgical,SVC,hierarchical_sampling,0,2,1,0.46700507614213194
+2026-11-18 03:43:33.602991,horse-colic-surgical,SVC,hierarchical_sampling,0,2,2,0.46700507614213194
+2026-11-18 03:43:33.756197,horse-colic-surgical,SVC,hierarchical_sampling,0,3,0,0.5238095238095238
+2026-11-18 03:43:33.896105,horse-colic-surgical,SVC,hierarchical_sampling,0,3,1,0.4786096256684491
+2026-11-18 03:43:34.080281,horse-colic-surgical,SVC,hierarchical_sampling,0,3,2,0.4786096256684491
+2026-11-18 03:43:34.568105,horse-colic-surgical,SVC,hierarchical_sampling,0,4,0,0.7701149425287357
+2026-11-18 03:43:34.851781,horse-colic-surgical,SVC,hierarchical_sampling,0,4,1,0.7286821705426356
+2026-11-18 03:43:35.054134,horse-colic-surgical,SVC,hierarchical_sampling,0,4,2,0.7286821705426356

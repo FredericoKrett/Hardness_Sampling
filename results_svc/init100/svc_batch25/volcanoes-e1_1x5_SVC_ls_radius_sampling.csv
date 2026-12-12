@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:21:27.438275,volcanoes-e1,SVC,ls_radius_sampling,0,0,0,0.0
+2026-11-18 04:21:30.628751,volcanoes-e1,SVC,ls_radius_sampling,0,0,1,0.0
+2026-11-18 04:21:34.288993,volcanoes-e1,SVC,ls_radius_sampling,0,0,2,0.0
+2026-11-18 04:21:34.415392,volcanoes-e1,SVC,ls_radius_sampling,0,1,0,0.0
+2026-11-18 04:21:36.182072,volcanoes-e1,SVC,ls_radius_sampling,0,1,1,0.0
+2026-11-18 04:21:37.983903,volcanoes-e1,SVC,ls_radius_sampling,0,1,2,0.0
+2026-11-18 04:21:38.098660,volcanoes-e1,SVC,ls_radius_sampling,0,2,0,-0.006064281382656134
+2026-11-18 04:21:40.948829,volcanoes-e1,SVC,ls_radius_sampling,0,2,1,0.0
+2026-11-18 04:21:42.410191,volcanoes-e1,SVC,ls_radius_sampling,0,2,2,0.0
+2026-11-18 04:21:42.448319,volcanoes-e1,SVC,ls_radius_sampling,0,3,0,0.0
+2026-11-18 04:21:45.451263,volcanoes-e1,SVC,ls_radius_sampling,0,3,1,0.0
+2026-11-18 04:21:48.180760,volcanoes-e1,SVC,ls_radius_sampling,0,3,2,0.0
+2026-11-18 04:21:48.342411,volcanoes-e1,SVC,ls_radius_sampling,0,4,0,0.0
+2026-11-18 04:21:51.542149,volcanoes-e1,SVC,ls_radius_sampling,0,4,1,0.0
+2026-11-18 04:21:52.722300,volcanoes-e1,SVC,ls_radius_sampling,0,4,2,0.0

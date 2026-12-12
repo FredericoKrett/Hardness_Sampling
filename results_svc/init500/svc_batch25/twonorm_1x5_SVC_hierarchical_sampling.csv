@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:11:35.797225,twonorm,SVC,hierarchical_sampling,0,0,0,0.95
+2026-11-19 14:12:06.621671,twonorm,SVC,hierarchical_sampling,0,0,1,0.9486486486486486
+2026-11-19 14:12:08.026451,twonorm,SVC,hierarchical_sampling,0,0,2,0.9527027027027027
+2026-11-19 14:12:08.587553,twonorm,SVC,hierarchical_sampling,0,1,0,0.9418918918918919
+2026-11-19 14:12:39.356328,twonorm,SVC,hierarchical_sampling,0,1,1,0.9418918918918919
+2026-11-19 14:12:41.078421,twonorm,SVC,hierarchical_sampling,0,1,2,0.9459459459459459
+2026-11-19 14:12:41.614387,twonorm,SVC,hierarchical_sampling,0,2,0,0.9581079551057528
+2026-11-19 14:13:14.943408,twonorm,SVC,hierarchical_sampling,0,2,1,0.9540536345291685
+2026-11-19 14:13:16.603771,twonorm,SVC,hierarchical_sampling,0,2,2,0.9540536345291685
+2026-11-19 14:13:17.105945,twonorm,SVC,hierarchical_sampling,0,3,0,0.954053802340042
+2026-11-19 14:13:49.047888,twonorm,SVC,hierarchical_sampling,0,3,1,0.9567565198494513
+2026-11-19 14:13:50.277679,twonorm,SVC,hierarchical_sampling,0,3,2,0.954053802340042
+2026-11-19 14:13:50.740544,twonorm,SVC,hierarchical_sampling,0,4,0,0.9391891891891891
+2026-11-19 14:14:18.711596,twonorm,SVC,hierarchical_sampling,0,4,1,0.9472969123222229
+2026-11-19 14:14:18.870865,twonorm,SVC,hierarchical_sampling,0,4,2,0.9459462420768331

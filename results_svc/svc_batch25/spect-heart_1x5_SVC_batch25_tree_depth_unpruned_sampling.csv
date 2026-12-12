@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:26:50.271625,spect-heart,SVC,tree_depth_unpruned_sampling,0,0,0,0.0
+2026-09-27 12:26:50.338669,spect-heart,SVC,tree_depth_unpruned_sampling,0,0,1,0.38636363636363635
+2026-09-27 12:26:50.407825,spect-heart,SVC,tree_depth_unpruned_sampling,0,0,2,0.286509040333797
+2026-09-27 12:26:50.481170,spect-heart,SVC,tree_depth_unpruned_sampling,0,0,3,0.4367176634214186
+2026-09-27 12:26:50.535826,spect-heart,SVC,tree_depth_unpruned_sampling,0,0,4,0.4553314121037464
+2026-09-27 12:26:50.542828,spect-heart,SVC,tree_depth_unpruned_sampling,0,1,0,0.15967523680649542
+2026-09-27 12:26:50.600494,spect-heart,SVC,tree_depth_unpruned_sampling,0,1,1,0.03857566765578635
+2026-09-27 12:26:50.654199,spect-heart,SVC,tree_depth_unpruned_sampling,0,1,2,0.24447717231222388
+2026-09-27 12:26:50.711848,spect-heart,SVC,tree_depth_unpruned_sampling,0,1,3,0.09869375907111755
+2026-09-27 12:26:50.770389,spect-heart,SVC,tree_depth_unpruned_sampling,0,1,4,0.23318385650224216
+2026-09-27 12:26:50.778535,spect-heart,SVC,tree_depth_unpruned_sampling,0,2,0,0.0
+2026-09-27 12:26:50.848290,spect-heart,SVC,tree_depth_unpruned_sampling,0,2,1,0.5274888558692422
+2026-09-27 12:26:50.911453,spect-heart,SVC,tree_depth_unpruned_sampling,0,2,2,0.20180722891566272
+2026-09-27 12:26:50.973319,spect-heart,SVC,tree_depth_unpruned_sampling,0,2,3,0.41758241758241754
+2026-09-27 12:26:51.030184,spect-heart,SVC,tree_depth_unpruned_sampling,0,2,4,0.41758241758241754
+2026-09-27 12:26:51.039434,spect-heart,SVC,tree_depth_unpruned_sampling,0,3,0,-0.12620734063103667
+2026-09-27 12:26:51.109988,spect-heart,SVC,tree_depth_unpruned_sampling,0,3,1,0.0
+2026-09-27 12:26:51.123342,spect-heart,SVC,tree_depth_unpruned_sampling,0,3,2,0.3356545961002785
+2026-09-27 12:26:51.180859,spect-heart,SVC,tree_depth_unpruned_sampling,0,3,3,0.3686054660126139
+2026-09-27 12:26:51.231600,spect-heart,SVC,tree_depth_unpruned_sampling,0,3,4,0.4284687275341481
+2026-09-27 12:26:51.237689,spect-heart,SVC,tree_depth_unpruned_sampling,0,4,0,0.0
+2026-09-27 12:26:51.247345,spect-heart,SVC,tree_depth_unpruned_sampling,0,4,1,0.39428571428571424
+2026-09-27 12:26:51.318384,spect-heart,SVC,tree_depth_unpruned_sampling,0,4,2,0.06302843966179861
+2026-09-27 12:26:51.382940,spect-heart,SVC,tree_depth_unpruned_sampling,0,4,3,0.3526717557251908
+2026-09-27 12:26:51.438416,spect-heart,SVC,tree_depth_unpruned_sampling,0,4,4,0.21512081060015587

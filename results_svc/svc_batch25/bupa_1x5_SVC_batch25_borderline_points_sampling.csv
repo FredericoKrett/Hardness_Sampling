@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:04:48.523364,bupa,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 02:04:48.567145,bupa,SVC,borderline_points_sampling,0,0,1,0.0
+2026-09-27 02:04:48.596178,bupa,SVC,borderline_points_sampling,0,0,2,0.0
+2026-09-27 02:04:48.624409,bupa,SVC,borderline_points_sampling,0,0,3,0.09976976208749033
+2026-09-27 02:04:48.652312,bupa,SVC,borderline_points_sampling,0,0,4,0.35566382460414137
+2026-09-27 02:04:48.658224,bupa,SVC,borderline_points_sampling,0,1,0,0.08488063660477452
+2026-09-27 02:04:48.689189,bupa,SVC,borderline_points_sampling,0,1,1,0.0167644593461862
+2026-09-27 02:04:48.718582,bupa,SVC,borderline_points_sampling,0,1,2,0.18539571491036289
+2026-09-27 02:04:48.746739,bupa,SVC,borderline_points_sampling,0,1,3,0.17791898332009537
+2026-09-27 02:04:48.773358,bupa,SVC,borderline_points_sampling,0,1,4,0.1495962600934977
+2026-09-27 02:04:48.779357,bupa,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 02:04:48.810275,bupa,SVC,borderline_points_sampling,0,2,1,0.021098581302291586
+2026-09-27 02:04:48.839954,bupa,SVC,borderline_points_sampling,0,2,2,0.13717317165593024
+2026-09-27 02:04:48.870145,bupa,SVC,borderline_points_sampling,0,2,3,0.2937007874015747
+2026-09-27 02:04:48.896639,bupa,SVC,borderline_points_sampling,0,2,4,0.39549436795994997
+2026-09-27 02:04:48.903162,bupa,SVC,borderline_points_sampling,0,3,0,0.06380638063806376
+2026-09-27 02:04:48.938020,bupa,SVC,borderline_points_sampling,0,3,1,0.0
+2026-09-27 02:04:48.968858,bupa,SVC,borderline_points_sampling,0,3,2,0.027285129604365577
+2026-09-27 02:04:49.000624,bupa,SVC,borderline_points_sampling,0,3,3,0.12743190661478587
+2026-09-27 02:04:49.031150,bupa,SVC,borderline_points_sampling,0,3,4,0.24822359071530087
+2026-09-27 02:04:49.038551,bupa,SVC,borderline_points_sampling,0,4,0,0.07718761941154006
+2026-09-27 02:04:49.073274,bupa,SVC,borderline_points_sampling,0,4,1,0.03456790123456799
+2026-09-27 02:04:49.105398,bupa,SVC,borderline_points_sampling,0,4,2,0.021515892420537863
+2026-09-27 02:04:49.135638,bupa,SVC,borderline_points_sampling,0,4,3,0.10775862068965514
+2026-09-27 02:04:49.162963,bupa,SVC,borderline_points_sampling,0,4,4,0.24573677306515085

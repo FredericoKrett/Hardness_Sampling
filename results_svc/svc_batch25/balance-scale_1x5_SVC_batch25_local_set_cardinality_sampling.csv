@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:00:08.757219,balance-scale,SVC,local_set_cardinality_sampling,0,0,0,0.14581885568681963
+2026-09-27 02:00:08.965422,balance-scale,SVC,local_set_cardinality_sampling,0,0,1,0.6287275751455388
+2026-09-27 02:00:09.159234,balance-scale,SVC,local_set_cardinality_sampling,0,0,2,0.6216791839479878
+2026-09-27 02:00:09.345556,balance-scale,SVC,local_set_cardinality_sampling,0,0,3,0.700922866583115
+2026-09-27 02:00:09.517873,balance-scale,SVC,local_set_cardinality_sampling,0,0,4,0.7656433091164753
+2026-09-27 02:00:09.524419,balance-scale,SVC,local_set_cardinality_sampling,0,1,0,0.021289698249318145
+2026-09-27 02:00:09.728118,balance-scale,SVC,local_set_cardinality_sampling,0,1,1,0.6816761199212872
+2026-09-27 02:00:09.935061,balance-scale,SVC,local_set_cardinality_sampling,0,1,2,0.7039668442865601
+2026-09-27 02:00:10.119572,balance-scale,SVC,local_set_cardinality_sampling,0,1,3,0.7628364757500297
+2026-09-27 02:00:10.292856,balance-scale,SVC,local_set_cardinality_sampling,0,1,4,0.8221484467631017
+2026-09-27 02:00:10.298752,balance-scale,SVC,local_set_cardinality_sampling,0,2,0,0.04272092499436886
+2026-09-27 02:00:10.498175,balance-scale,SVC,local_set_cardinality_sampling,0,2,1,0.40532825880114176
+2026-09-27 02:00:10.691188,balance-scale,SVC,local_set_cardinality_sampling,0,2,2,0.65899656031313
+2026-09-27 02:00:10.881343,balance-scale,SVC,local_set_cardinality_sampling,0,2,3,0.7938508658263635
+2026-09-27 02:00:11.056766,balance-scale,SVC,local_set_cardinality_sampling,0,2,4,0.7204237786933491
+2026-09-27 02:00:11.062315,balance-scale,SVC,local_set_cardinality_sampling,0,3,0,0.06015037593984962
+2026-09-27 02:00:11.277424,balance-scale,SVC,local_set_cardinality_sampling,0,3,1,0.36920549231310884
+2026-09-27 02:00:11.471437,balance-scale,SVC,local_set_cardinality_sampling,0,3,2,0.6146549679867205
+2026-09-27 02:00:11.657153,balance-scale,SVC,local_set_cardinality_sampling,0,3,3,0.7483420180009475
+2026-09-27 02:00:11.831283,balance-scale,SVC,local_set_cardinality_sampling,0,3,4,0.764567392583873
+2026-09-27 02:00:11.837500,balance-scale,SVC,local_set_cardinality_sampling,0,4,0,0.42795118516780095
+2026-09-27 02:00:12.040387,balance-scale,SVC,local_set_cardinality_sampling,0,4,1,0.5223277650398516
+2026-09-27 02:00:12.228962,balance-scale,SVC,local_set_cardinality_sampling,0,4,2,0.7359774700774466
+2026-09-27 02:00:12.406023,balance-scale,SVC,local_set_cardinality_sampling,0,4,3,0.7477445394112061
+2026-09-27 02:00:12.566318,balance-scale,SVC,local_set_cardinality_sampling,0,4,4,0.732905982905983

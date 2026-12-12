@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:03:15.746367,banknote-authentication,SVC,random_sampling,0,0,0,0.3856332703213611
+2026-09-27 02:03:15.757035,banknote-authentication,SVC,random_sampling,0,0,1,0.8746682394573873
+2026-09-27 02:03:15.763734,banknote-authentication,SVC,random_sampling,0,0,2,0.9124761298535964
+2026-09-27 02:03:15.773170,banknote-authentication,SVC,random_sampling,0,0,3,0.9338677354709419
+2026-09-27 02:03:15.796393,banknote-authentication,SVC,random_sampling,0,0,4,0.9486488649398458
+2026-09-27 02:03:15.802530,banknote-authentication,SVC,random_sampling,0,1,0,0.5243276420042406
+2026-09-27 02:03:15.808431,banknote-authentication,SVC,random_sampling,0,1,1,0.7362652418139471
+2026-09-27 02:03:15.815416,banknote-authentication,SVC,random_sampling,0,1,2,0.9337579958782753
+2026-09-27 02:03:15.822296,banknote-authentication,SVC,random_sampling,0,1,3,0.9558752741081457
+2026-09-27 02:03:15.830205,banknote-authentication,SVC,random_sampling,0,1,4,0.9926397773198083
+2026-09-27 02:03:15.836179,banknote-authentication,SVC,random_sampling,0,2,0,0.35907238794707985
+2026-09-27 02:03:15.842341,banknote-authentication,SVC,random_sampling,0,2,1,0.8531933133304758
+2026-09-27 02:03:15.848770,banknote-authentication,SVC,random_sampling,0,2,2,0.8592896913346667
+2026-09-27 02:03:15.855471,banknote-authentication,SVC,random_sampling,0,2,3,0.9705439690389164
+2026-09-27 02:03:15.862998,banknote-authentication,SVC,random_sampling,0,2,4,0.9558870881184931
+2026-09-27 02:03:15.867727,banknote-authentication,SVC,random_sampling,0,3,0,0.5218419274938078
+2026-09-27 02:03:15.874660,banknote-authentication,SVC,random_sampling,0,3,1,0.8962345812594676
+2026-09-27 02:03:15.881396,banknote-authentication,SVC,random_sampling,0,3,2,0.9409927856142996
+2026-09-27 02:03:15.888335,banknote-authentication,SVC,random_sampling,0,3,3,0.9558870881184931
+2026-09-27 02:03:15.895271,banknote-authentication,SVC,random_sampling,0,3,4,0.963209624577045
+2026-09-27 02:03:15.899856,banknote-authentication,SVC,random_sampling,0,4,0,0.3110006358749061
+2026-09-27 02:03:15.906765,banknote-authentication,SVC,random_sampling,0,4,1,0.9557445892107247
+2026-09-27 02:03:15.913315,banknote-authentication,SVC,random_sampling,0,4,2,0.9778185546980409
+2026-09-27 02:03:15.920069,banknote-authentication,SVC,random_sampling,0,4,3,1.0
+2026-09-27 02:03:15.927377,banknote-authentication,SVC,random_sampling,0,4,4,1.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:00:30.066025,banana,SVC,density_weighted_sampling,0,0,0,0.0
+2026-09-27 02:00:30.434953,banana,SVC,density_weighted_sampling,0,0,1,0.13075921571675642
+2026-09-27 02:00:30.680903,banana,SVC,density_weighted_sampling,0,0,2,0.16165835170360054
+2026-09-27 02:00:31.033542,banana,SVC,density_weighted_sampling,0,0,3,0.17945253079031698
+2026-09-27 02:00:31.302813,banana,SVC,density_weighted_sampling,0,0,4,0.19769474594179226
+2026-09-27 02:00:31.336087,banana,SVC,density_weighted_sampling,0,1,0,0.0
+2026-09-27 02:00:31.702039,banana,SVC,density_weighted_sampling,0,1,1,0.2295514511873351
+2026-09-27 02:00:32.016928,banana,SVC,density_weighted_sampling,0,1,2,0.20386266094420613
+2026-09-27 02:00:32.374169,banana,SVC,density_weighted_sampling,0,1,3,0.19904970880834139
+2026-09-27 02:00:32.695509,banana,SVC,density_weighted_sampling,0,1,4,0.20868085949758042
+2026-09-27 02:00:32.729303,banana,SVC,density_weighted_sampling,0,2,0,0.0
+2026-09-27 02:00:33.003914,banana,SVC,density_weighted_sampling,0,2,1,0.12107811368228427
+2026-09-27 02:00:33.301572,banana,SVC,density_weighted_sampling,0,2,2,0.11238519133206348
+2026-09-27 02:00:33.629839,banana,SVC,density_weighted_sampling,0,2,3,0.11010655473038411
+2026-09-27 02:00:33.888011,banana,SVC,density_weighted_sampling,0,2,4,0.09860500668832406
+2026-09-27 02:00:33.898778,banana,SVC,density_weighted_sampling,0,3,0,0.0
+2026-09-27 02:00:34.188037,banana,SVC,density_weighted_sampling,0,3,1,0.017955062852618053
+2026-09-27 02:00:34.411473,banana,SVC,density_weighted_sampling,0,3,2,0.2482141334924558
+2026-09-27 02:00:34.694167,banana,SVC,density_weighted_sampling,0,3,3,0.2373188405797102
+2026-09-27 02:00:35.038285,banana,SVC,density_weighted_sampling,0,3,4,0.23697876497506298
+2026-09-27 02:00:35.047381,banana,SVC,density_weighted_sampling,0,4,0,0.06549118387909325
+2026-09-27 02:00:35.391022,banana,SVC,density_weighted_sampling,0,4,1,0.185648435183438
+2026-09-27 02:00:35.694898,banana,SVC,density_weighted_sampling,0,4,2,0.1681543372510501
+2026-09-27 02:00:36.026489,banana,SVC,density_weighted_sampling,0,4,3,0.09602592529421805
+2026-09-27 02:00:36.335921,banana,SVC,density_weighted_sampling,0,4,4,0.05873420361451265

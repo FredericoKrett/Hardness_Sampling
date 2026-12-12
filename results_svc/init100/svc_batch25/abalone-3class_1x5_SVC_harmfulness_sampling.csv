@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:18.705660,abalone-3class,SVC,harmfulness_sampling,0,0,0,0.3643994160989851
+2026-11-18 03:41:24.231091,abalone-3class,SVC,harmfulness_sampling,0,0,1,0.42975546975546974
+2026-11-18 03:41:30.355445,abalone-3class,SVC,harmfulness_sampling,0,0,2,0.4247562116308824
+2026-11-18 03:41:30.570303,abalone-3class,SVC,harmfulness_sampling,0,1,0,0.40520087087131995
+2026-11-18 03:41:37.976106,abalone-3class,SVC,harmfulness_sampling,0,1,1,0.4100855106583615
+2026-11-18 03:41:45.754887,abalone-3class,SVC,harmfulness_sampling,0,1,2,0.46477956448193913
+2026-11-18 03:41:46.201649,abalone-3class,SVC,harmfulness_sampling,0,2,0,0.41201727795000376
+2026-11-18 03:41:52.156043,abalone-3class,SVC,harmfulness_sampling,0,2,1,0.43171138003227905
+2026-11-18 03:42:00.797598,abalone-3class,SVC,harmfulness_sampling,0,2,2,0.42274144778215217
+2026-11-18 03:42:00.922454,abalone-3class,SVC,harmfulness_sampling,0,3,0,0.3942789121796444
+2026-11-18 03:42:07.939321,abalone-3class,SVC,harmfulness_sampling,0,3,1,0.365794504645633
+2026-11-18 03:42:16.700755,abalone-3class,SVC,harmfulness_sampling,0,3,2,0.3630517604343342
+2026-11-18 03:42:16.923683,abalone-3class,SVC,harmfulness_sampling,0,4,0,0.34428907051101776
+2026-11-18 03:42:25.300187,abalone-3class,SVC,harmfulness_sampling,0,4,1,0.3531449721331583
+2026-11-18 03:42:31.514183,abalone-3class,SVC,harmfulness_sampling,0,4,2,0.37824555496561807

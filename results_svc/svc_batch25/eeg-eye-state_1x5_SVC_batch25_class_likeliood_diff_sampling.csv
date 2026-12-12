@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:18:52.741549,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-09-27 02:18:52.764514,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,0,1,-0.04219907116857047
+2026-09-27 02:18:52.975226,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,0,2,-0.05876357819232658
+2026-09-27 02:18:53.357363,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,0,3,-0.006915331517953316
+2026-09-27 02:18:53.779975,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,0,4,0.02402793703742323
+2026-09-27 02:18:53.795387,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,1,0,0.03627982365890525
+2026-09-27 02:18:54.082217,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,1,1,0.04385178029257519
+2026-09-27 02:18:54.285953,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,1,2,0.05068156987020711
+2026-09-27 02:18:54.542774,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,1,3,0.16386242879708957
+2026-09-27 02:18:54.768782,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,1,4,0.03439688299168542
+2026-09-27 02:18:54.785578,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,2,0,0.020543470031191946
+2026-09-27 02:18:55.224086,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,2,1,0.0280410568736299
+2026-09-27 02:18:55.432719,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,2,2,0.04506031319245407
+2026-09-27 02:18:55.631090,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,2,3,0.08825882722106881
+2026-09-27 02:18:55.887775,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,2,4,0.15726341484825257
+2026-09-27 02:18:55.903334,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,3,0,-0.006960659218551157
+2026-09-27 02:18:56.158814,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,3,1,-0.02703263171927528
+2026-09-27 02:18:56.384079,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,3,2,-0.028058953746252557
+2026-09-27 02:18:56.673794,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,3,3,0.0031408097334357787
+2026-09-27 02:18:57.023186,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,3,4,0.002596549449118024
+2026-09-27 02:18:57.047822,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,4,0,0.0031441402437609733
+2026-09-27 02:18:57.555559,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,4,1,0.014498825533317827
+2026-09-27 02:18:57.888835,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,4,2,0.0019056430509623024
+2026-09-27 02:18:58.399398,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,4,3,0.02673800443186447
+2026-09-27 02:18:58.897970,eeg-eye-state,SVC,class_likeliood_diff_sampling,0,4,4,0.04924102184376156

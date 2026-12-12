@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:12:01.412058,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,0,0,0.7218628719275549
+2026-09-27 14:12:01.551837,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,0,1,0.0
+2026-09-27 14:12:01.561689,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,0,2,0.7772020725388601
+2026-09-27 14:12:01.666237,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,0,3,0.7218628719275549
+2026-09-27 14:12:01.746668,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,0,4,0.7218628719275549
+2026-09-27 14:12:01.755787,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,1,0,0.3163751987281399
+2026-09-27 14:12:01.881247,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,1,1,0.0
+2026-09-27 14:12:01.891861,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,1,2,0.7828282828282829
+2026-09-27 14:12:01.997145,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,1,3,0.7204161248374512
+2026-09-27 14:12:02.078455,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,1,4,0.6546184738955824
+2026-09-27 14:12:02.088390,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,2,0,0.6431535269709543
+2026-09-27 14:12:02.229656,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,2,1,0.11492281303602048
+2026-09-27 14:12:02.242075,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,2,2,0.7766233766233767
+2026-09-27 14:12:02.350821,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,2,3,0.7121820615796519
+2026-09-27 14:12:02.435869,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,2,4,0.7121820615796519
+2026-09-27 14:12:02.447934,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,3,0,0.31746031746031755
+2026-09-27 14:12:02.575053,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,3,1,0.0
+2026-09-27 14:12:02.584261,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,3,2,0.6658031088082901
+2026-09-27 14:12:02.681261,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,3,3,0.7215025906735751
+2026-09-27 14:12:02.773488,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,3,4,0.6762860727728983
+2026-09-27 14:12:02.799603,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,4,0,0.22075782537067545
+2026-09-27 14:12:02.812611,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,4,1,0.7892156862745098
+2026-09-27 14:12:02.916068,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,4,2,0.5700000000000001
+2026-09-27 14:12:03.014066,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,4,3,0.4926253687315634
+2026-09-27 14:12:03.086155,thyroid-newthyroid,SVC,intra_extra_ratio_sampling,0,4,4,0.31854199683042783

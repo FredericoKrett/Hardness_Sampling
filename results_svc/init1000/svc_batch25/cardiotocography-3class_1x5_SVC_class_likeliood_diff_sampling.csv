@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:31:37.943830,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,0,0,0.9872060545995135
+2026-11-20 03:31:43.110712,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,0,1,0.9872060545995135
+2026-11-20 03:31:44.700831,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,0,2,0.9872060545995135
+2026-11-20 03:31:46.094410,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,1,0,0.9673066863595803
+2026-11-20 03:31:48.581125,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,1,1,0.9739543434962463
+2026-11-20 03:31:50.297385,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,1,2,0.9675780415611364
+2026-11-20 03:31:51.428702,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,2,0,0.9742572458281595
+2026-11-20 03:31:53.185101,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,2,1,0.9676884712465408
+2026-11-20 03:31:55.206965,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,2,2,0.9676884712465408
+2026-11-20 03:31:56.613126,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,3,0,0.9337820572746253
+2026-11-20 03:31:58.250976,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,3,1,0.9337820572746253
+2026-11-20 03:32:00.239983,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,3,2,0.9337820572746253
+2026-11-20 03:32:01.916400,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,4,0,0.9742852821055816
+2026-11-20 03:32:03.848292,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,4,1,0.9679998795289583
+2026-11-20 03:32:05.233971,cardiotocography-3class,SVC,class_likeliood_diff_sampling,0,4,2,0.9679998795289583

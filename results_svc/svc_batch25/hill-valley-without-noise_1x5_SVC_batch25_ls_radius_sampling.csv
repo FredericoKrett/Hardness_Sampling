@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:11:38.399313,hill-valley-without-noise,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 03:11:39.626031,hill-valley-without-noise,SVC,ls_radius_sampling,0,0,1,0.0
+2026-09-27 03:11:40.692864,hill-valley-without-noise,SVC,ls_radius_sampling,0,0,2,0.025300833076211005
+2026-09-27 03:11:41.687574,hill-valley-without-noise,SVC,ls_radius_sampling,0,0,3,0.0
+2026-09-27 03:11:42.661070,hill-valley-without-noise,SVC,ls_radius_sampling,0,0,4,0.0
+2026-09-27 03:11:42.668255,hill-valley-without-noise,SVC,ls_radius_sampling,0,1,0,0.0012330456226881115
+2026-09-27 03:11:43.715663,hill-valley-without-noise,SVC,ls_radius_sampling,0,1,1,0.0
+2026-09-27 03:11:44.745880,hill-valley-without-noise,SVC,ls_radius_sampling,0,1,2,-0.0028183190739807795
+2026-09-27 03:11:45.705136,hill-valley-without-noise,SVC,ls_radius_sampling,0,1,3,0.0
+2026-09-27 03:11:46.605262,hill-valley-without-noise,SVC,ls_radius_sampling,0,1,4,0.0
+2026-09-27 03:11:46.612237,hill-valley-without-noise,SVC,ls_radius_sampling,0,2,0,0.0
+2026-09-27 03:11:47.632916,hill-valley-without-noise,SVC,ls_radius_sampling,0,2,1,-0.04190114584039595
+2026-09-27 03:11:48.586313,hill-valley-without-noise,SVC,ls_radius_sampling,0,2,2,-0.03376729048006499
+2026-09-27 03:11:49.532747,hill-valley-without-noise,SVC,ls_radius_sampling,0,2,3,-0.025215210465667992
+2026-09-27 03:11:50.468548,hill-valley-without-noise,SVC,ls_radius_sampling,0,2,4,-0.03376729048006499
+2026-09-27 03:11:50.476184,hill-valley-without-noise,SVC,ls_radius_sampling,0,3,0,0.017613870923352093
+2026-09-27 03:11:51.581530,hill-valley-without-noise,SVC,ls_radius_sampling,0,3,1,0.0
+2026-09-27 03:11:52.661118,hill-valley-without-noise,SVC,ls_radius_sampling,0,3,2,-0.03262216104611171
+2026-09-27 03:11:53.720337,hill-valley-without-noise,SVC,ls_radius_sampling,0,3,3,-0.00701561317834809
+2026-09-27 03:11:54.625403,hill-valley-without-noise,SVC,ls_radius_sampling,0,3,4,-0.007154158354543583
+2026-09-27 03:11:54.632532,hill-valley-without-noise,SVC,ls_radius_sampling,0,4,0,0.0
+2026-09-27 03:11:55.665005,hill-valley-without-noise,SVC,ls_radius_sampling,0,4,1,0.0
+2026-09-27 03:11:56.619125,hill-valley-without-noise,SVC,ls_radius_sampling,0,4,2,0.023200596974425114
+2026-09-27 03:11:57.592181,hill-valley-without-noise,SVC,ls_radius_sampling,0,4,3,0.023598019936258208
+2026-09-27 03:11:58.500313,hill-valley-without-noise,SVC,ls_radius_sampling,0,4,4,0.0030211480362538623

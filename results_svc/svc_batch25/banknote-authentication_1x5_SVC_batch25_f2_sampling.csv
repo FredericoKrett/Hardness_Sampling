@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:03:48.886556,banknote-authentication,SVC,f2_sampling,0,0,0,0.3856332703213611
+2026-09-27 02:03:48.906904,banknote-authentication,SVC,f2_sampling,0,0,1,0.5941292226959659
+2026-09-27 02:03:48.920027,banknote-authentication,SVC,f2_sampling,0,0,2,0.6799844840961986
+2026-09-27 02:03:48.933058,banknote-authentication,SVC,f2_sampling,0,0,3,0.6737661047810853
+2026-09-27 02:03:48.946686,banknote-authentication,SVC,f2_sampling,0,0,4,0.721667532893837
+2026-09-27 02:03:48.952343,banknote-authentication,SVC,f2_sampling,0,1,0,0.5243276420042406
+2026-09-27 02:03:48.964908,banknote-authentication,SVC,f2_sampling,0,1,1,0.5364101146884068
+2026-09-27 02:03:48.977972,banknote-authentication,SVC,f2_sampling,0,1,2,0.5776673275067712
+2026-09-27 02:03:48.991056,banknote-authentication,SVC,f2_sampling,0,1,3,0.6104058446067946
+2026-09-27 02:03:49.005063,banknote-authentication,SVC,f2_sampling,0,1,4,0.6183735775742437
+2026-09-27 02:03:49.011201,banknote-authentication,SVC,f2_sampling,0,2,0,0.35907238794707985
+2026-09-27 02:03:49.043912,banknote-authentication,SVC,f2_sampling,0,2,1,0.49858240115469865
+2026-09-27 02:03:49.059221,banknote-authentication,SVC,f2_sampling,0,2,2,0.3065693430656934
+2026-09-27 02:03:49.074068,banknote-authentication,SVC,f2_sampling,0,2,3,0.40174672489082963
+2026-09-27 02:03:49.088857,banknote-authentication,SVC,f2_sampling,0,2,4,0.46838621319333484
+2026-09-27 02:03:49.096299,banknote-authentication,SVC,f2_sampling,0,3,0,0.5218419274938078
+2026-09-27 02:03:49.109867,banknote-authentication,SVC,f2_sampling,0,3,1,0.523451526032316
+2026-09-27 02:03:49.126226,banknote-authentication,SVC,f2_sampling,0,3,2,0.5771833883805295
+2026-09-27 02:03:49.143466,banknote-authentication,SVC,f2_sampling,0,3,3,0.5592866414583215
+2026-09-27 02:03:49.159598,banknote-authentication,SVC,f2_sampling,0,3,4,0.6882734890948443
+2026-09-27 02:03:49.166554,banknote-authentication,SVC,f2_sampling,0,4,0,0.3110006358749061
+2026-09-27 02:03:49.180135,banknote-authentication,SVC,f2_sampling,0,4,1,0.5112407271079902
+2026-09-27 02:03:49.194987,banknote-authentication,SVC,f2_sampling,0,4,2,0.5267568945013874
+2026-09-27 02:03:49.209151,banknote-authentication,SVC,f2_sampling,0,4,3,0.543823014842824
+2026-09-27 02:03:49.223327,banknote-authentication,SVC,f2_sampling,0,4,4,0.6567180800712735

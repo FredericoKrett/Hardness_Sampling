@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:15:11.110136,iris,SVC,class_likelihood_sampling,0,0,0,0.8
+2026-09-27 03:15:11.303296,iris,SVC,class_likelihood_sampling,0,0,1,0.5
+2026-09-27 03:15:11.448320,iris,SVC,class_likelihood_sampling,0,0,2,0.5
+2026-09-27 03:15:11.530611,iris,SVC,class_likelihood_sampling,0,0,3,0.95
+2026-09-27 03:15:11.664177,iris,SVC,class_likelihood_sampling,0,0,4,1.0
+2026-09-27 03:15:11.680335,iris,SVC,class_likelihood_sampling,0,1,0,0.5
+2026-09-27 03:15:11.793856,iris,SVC,class_likelihood_sampling,0,1,1,0.44999999999999996
+2026-09-27 03:15:11.864880,iris,SVC,class_likelihood_sampling,0,1,2,0.65
+2026-09-27 03:15:11.934916,iris,SVC,class_likelihood_sampling,0,1,3,0.85
+2026-09-27 03:15:12.004842,iris,SVC,class_likelihood_sampling,0,1,4,0.95
+2026-09-27 03:15:12.014313,iris,SVC,class_likelihood_sampling,0,2,0,0.5
+2026-09-27 03:15:12.108108,iris,SVC,class_likelihood_sampling,0,2,1,0.75
+2026-09-27 03:15:12.303492,iris,SVC,class_likelihood_sampling,0,2,2,0.75
+2026-09-27 03:15:12.449310,iris,SVC,class_likelihood_sampling,0,2,3,0.85
+2026-09-27 03:15:12.606631,iris,SVC,class_likelihood_sampling,0,2,4,0.85
+2026-09-27 03:15:12.628525,iris,SVC,class_likelihood_sampling,0,3,0,0.5
+2026-09-27 03:15:12.807433,iris,SVC,class_likelihood_sampling,0,3,1,0.9
+2026-09-27 03:15:12.971882,iris,SVC,class_likelihood_sampling,0,3,2,1.0
+2026-09-27 03:15:13.096063,iris,SVC,class_likelihood_sampling,0,3,3,1.0
+2026-09-27 03:15:13.120503,iris,SVC,class_likelihood_sampling,0,3,4,1.0
+2026-09-27 03:15:13.145176,iris,SVC,class_likelihood_sampling,0,4,0,0.5
+2026-09-27 03:15:13.290042,iris,SVC,class_likelihood_sampling,0,4,1,0.65
+2026-09-27 03:15:13.462641,iris,SVC,class_likelihood_sampling,0,4,2,0.8
+2026-09-27 03:15:13.639147,iris,SVC,class_likelihood_sampling,0,4,3,0.85
+2026-09-27 03:15:13.667304,iris,SVC,class_likelihood_sampling,0,4,4,0.9

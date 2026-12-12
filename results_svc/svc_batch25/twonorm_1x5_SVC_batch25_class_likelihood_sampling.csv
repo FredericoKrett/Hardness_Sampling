@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:52:04.351381,twonorm,SVC,class_likelihood_sampling,0,0,0,0.6581081081081082
+2026-09-27 14:52:04.439774,twonorm,SVC,class_likelihood_sampling,0,0,1,0.0
+2026-09-27 14:52:04.539633,twonorm,SVC,class_likelihood_sampling,0,0,2,0.822972972972973
+2026-09-27 14:52:04.646130,twonorm,SVC,class_likelihood_sampling,0,0,3,0.9216216216216216
+2026-09-27 14:52:04.844158,twonorm,SVC,class_likelihood_sampling,0,0,4,0.8905405405405405
+2026-09-27 14:52:04.862994,twonorm,SVC,class_likelihood_sampling,0,1,0,0.0
+2026-09-27 14:52:04.944626,twonorm,SVC,class_likelihood_sampling,0,1,1,0.9027027027027027
+2026-09-27 14:52:05.042390,twonorm,SVC,class_likelihood_sampling,0,1,2,0.9283783783783783
+2026-09-27 14:52:05.161399,twonorm,SVC,class_likelihood_sampling,0,1,3,0.9351351351351351
+2026-09-27 14:52:05.329501,twonorm,SVC,class_likelihood_sampling,0,1,4,0.9337837837837838
+2026-09-27 14:52:05.354943,twonorm,SVC,class_likelihood_sampling,0,2,0,0.09483846196039714
+2026-09-27 14:52:05.494135,twonorm,SVC,class_likelihood_sampling,0,2,1,0.04717265025852402
+2026-09-27 14:52:05.681881,twonorm,SVC,class_likelihood_sampling,0,2,2,0.8378647814187197
+2026-09-27 14:52:05.866169,twonorm,SVC,class_likelihood_sampling,0,2,3,0.6636646064770026
+2026-09-27 14:52:06.092034,twonorm,SVC,class_likelihood_sampling,0,2,4,0.837860636835215
+2026-09-27 14:52:06.118812,twonorm,SVC,class_likelihood_sampling,0,3,0,0.38056865887960645
+2026-09-27 14:52:06.273880,twonorm,SVC,class_likelihood_sampling,0,3,1,0.6595272307009744
+2026-09-27 14:52:06.468517,twonorm,SVC,class_likelihood_sampling,0,3,2,0.44500607657580393
+2026-09-27 14:52:06.672473,twonorm,SVC,class_likelihood_sampling,0,3,3,0.809487291849255
+2026-09-27 14:52:06.870432,twonorm,SVC,class_likelihood_sampling,0,3,4,0.7365740385773902
+2026-09-27 14:52:06.892663,twonorm,SVC,class_likelihood_sampling,0,4,0,0.0
+2026-09-27 14:52:06.965728,twonorm,SVC,class_likelihood_sampling,0,4,1,0.7824943953147021
+2026-09-27 14:52:07.108770,twonorm,SVC,class_likelihood_sampling,0,4,2,0.9256718751141403
+2026-09-27 14:52:07.392985,twonorm,SVC,class_likelihood_sampling,0,4,3,0.9297270348205464
+2026-09-27 14:52:07.652643,twonorm,SVC,class_likelihood_sampling,0,4,4,0.9472978747493636

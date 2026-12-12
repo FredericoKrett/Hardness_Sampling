@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:55.572203,statlog-german-credit,SVC,kdn_adj,0,0,0,0.11676646706586824
+2026-11-18 04:07:55.694485,statlog-german-credit,SVC,kdn_adj,0,0,1,0.12721893491124248
+2026-11-18 04:07:55.876336,statlog-german-credit,SVC,kdn_adj,0,0,2,0.14634146341463405
+2026-11-18 04:07:55.969448,statlog-german-credit,SVC,kdn_adj,0,1,0,0.08385093167701874
+2026-11-18 04:07:56.111946,statlog-german-credit,SVC,kdn_adj,0,1,1,0.1149068322981367
+2026-11-18 04:07:56.311860,statlog-german-credit,SVC,kdn_adj,0,1,2,0.20731707317073167
+2026-11-18 04:07:56.464755,statlog-german-credit,SVC,kdn_adj,0,2,0,0.013157894736842035
+2026-11-18 04:07:56.575989,statlog-german-credit,SVC,kdn_adj,0,2,1,0.023178807947019986
+2026-11-18 04:07:56.740375,statlog-german-credit,SVC,kdn_adj,0,2,2,0.1149068322981367
+2026-11-18 04:07:56.766912,statlog-german-credit,SVC,kdn_adj,0,3,0,0.0
+2026-11-18 04:07:56.827933,statlog-german-credit,SVC,kdn_adj,0,3,1,0.046052631578947345
+2026-11-18 04:07:56.939395,statlog-german-credit,SVC,kdn_adj,0,3,2,0.023178807947019986
+2026-11-18 04:07:57.011827,statlog-german-credit,SVC,kdn_adj,0,4,0,0.246987951807229
+2026-11-18 04:07:57.168271,statlog-german-credit,SVC,kdn_adj,0,4,1,0.2168674698795181
+2026-11-18 04:07:57.342775,statlog-german-credit,SVC,kdn_adj,0,4,2,0.29190751445086704

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:37:19.539390,mfeat-fourier,SVC,hierarchical_sampling,0,0,0,0.7833333333333333
+2026-11-19 13:37:22.637880,mfeat-fourier,SVC,hierarchical_sampling,0,0,1,0.7694444444444444
+2026-11-19 13:37:24.952729,mfeat-fourier,SVC,hierarchical_sampling,0,0,2,0.7694444444444444
+2026-11-19 13:37:26.972065,mfeat-fourier,SVC,hierarchical_sampling,0,1,0,0.75
+2026-11-19 13:37:29.484429,mfeat-fourier,SVC,hierarchical_sampling,0,1,1,0.7666666666666667
+2026-11-19 13:37:31.509645,mfeat-fourier,SVC,hierarchical_sampling,0,1,2,0.7694444444444444
+2026-11-19 13:37:33.040910,mfeat-fourier,SVC,hierarchical_sampling,0,2,0,0.7833333333333333
+2026-11-19 13:37:36.050302,mfeat-fourier,SVC,hierarchical_sampling,0,2,1,0.7888888888888889
+2026-11-19 13:37:38.191693,mfeat-fourier,SVC,hierarchical_sampling,0,2,2,0.788888888888889
+2026-11-19 13:37:39.456698,mfeat-fourier,SVC,hierarchical_sampling,0,3,0,0.7416666666666667
+2026-11-19 13:37:41.156364,mfeat-fourier,SVC,hierarchical_sampling,0,3,1,0.775
+2026-11-19 13:37:42.530325,mfeat-fourier,SVC,hierarchical_sampling,0,3,2,0.7722222222222223
+2026-11-19 13:37:44.203842,mfeat-fourier,SVC,hierarchical_sampling,0,4,0,0.7749999999999999
+2026-11-19 13:37:48.542375,mfeat-fourier,SVC,hierarchical_sampling,0,4,1,0.7666666666666666
+2026-11-19 13:37:50.429356,mfeat-fourier,SVC,hierarchical_sampling,0,4,2,0.775

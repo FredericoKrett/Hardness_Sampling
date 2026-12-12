@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:36:39.621425,kr-vs-kp,SVC,borderline_points_sampling,0,0,0,0.8841056361465124
+2026-11-19 13:37:05.795805,kr-vs-kp,SVC,borderline_points_sampling,0,0,1,0.8872533667397432
+2026-11-19 13:37:30.085091,kr-vs-kp,SVC,borderline_points_sampling,0,0,2,0.9092385032177298
+2026-11-19 13:37:30.747974,kr-vs-kp,SVC,borderline_points_sampling,0,1,0,0.8617644745122719
+2026-11-19 13:37:58.081035,kr-vs-kp,SVC,borderline_points_sampling,0,1,1,0.8712446984701124
+2026-11-19 13:38:13.329537,kr-vs-kp,SVC,borderline_points_sampling,0,1,2,0.8775952258159582
+2026-11-19 13:38:13.942464,kr-vs-kp,SVC,borderline_points_sampling,0,2,0,0.9247061596017321
+2026-11-19 13:38:44.991531,kr-vs-kp,SVC,borderline_points_sampling,0,2,1,0.9122571280049433
+2026-11-19 13:39:07.915236,kr-vs-kp,SVC,borderline_points_sampling,0,2,2,0.9123319352436204
+2026-11-19 13:39:08.551354,kr-vs-kp,SVC,borderline_points_sampling,0,3,0,0.8807168191151764
+2026-11-19 13:39:39.291863,kr-vs-kp,SVC,borderline_points_sampling,0,3,1,0.8933640914891529
+2026-11-19 13:39:59.716279,kr-vs-kp,SVC,borderline_points_sampling,0,3,2,0.8933944395921452
+2026-11-19 13:40:00.485735,kr-vs-kp,SVC,borderline_points_sampling,0,4,0,0.8649772234752996
+2026-11-19 13:40:34.035875,kr-vs-kp,SVC,borderline_points_sampling,0,4,1,0.890185160634584
+2026-11-19 13:40:59.267512,kr-vs-kp,SVC,borderline_points_sampling,0,4,2,0.9028127345785314

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:11:22.762616,thyroid-newthyroid,SVC,expected_error_reduction,0,0,0,0.7218628719275549
+2026-09-27 14:11:24.098077,thyroid-newthyroid,SVC,expected_error_reduction,0,0,1,0.8421052631578947
+2026-09-27 14:11:25.753120,thyroid-newthyroid,SVC,expected_error_reduction,0,0,2,0.8421052631578947
+2026-09-27 14:11:27.187501,thyroid-newthyroid,SVC,expected_error_reduction,0,0,3,0.8948655256723717
+2026-09-27 14:11:28.350839,thyroid-newthyroid,SVC,expected_error_reduction,0,0,4,0.8948655256723717
+2026-09-27 14:11:28.358986,thyroid-newthyroid,SVC,expected_error_reduction,0,1,0,0.3163751987281399
+2026-09-27 14:11:29.428496,thyroid-newthyroid,SVC,expected_error_reduction,0,1,1,0.0
+2026-09-27 14:11:30.639337,thyroid-newthyroid,SVC,expected_error_reduction,0,1,2,0.7766233766233767
+2026-09-27 14:11:31.855846,thyroid-newthyroid,SVC,expected_error_reduction,0,1,3,0.7766233766233767
+2026-09-27 14:11:32.919369,thyroid-newthyroid,SVC,expected_error_reduction,0,1,4,0.8373266078184112
+2026-09-27 14:11:32.930086,thyroid-newthyroid,SVC,expected_error_reduction,0,2,0,0.6431535269709543
+2026-09-27 14:11:34.145833,thyroid-newthyroid,SVC,expected_error_reduction,0,2,1,0.11492281303602048
+2026-09-27 14:11:35.255556,thyroid-newthyroid,SVC,expected_error_reduction,0,2,2,0.49037037037037046
+2026-09-27 14:11:36.678922,thyroid-newthyroid,SVC,expected_error_reduction,0,2,3,0.8946078431372548
+2026-09-27 14:11:38.059899,thyroid-newthyroid,SVC,expected_error_reduction,0,2,4,0.8946078431372548
+2026-09-27 14:11:38.067548,thyroid-newthyroid,SVC,expected_error_reduction,0,3,0,0.31746031746031755
+2026-09-27 14:11:39.536305,thyroid-newthyroid,SVC,expected_error_reduction,0,3,1,0.0
+2026-09-27 14:11:41.089026,thyroid-newthyroid,SVC,expected_error_reduction,0,3,2,0.7121820615796519
+2026-09-27 14:11:42.538446,thyroid-newthyroid,SVC,expected_error_reduction,0,3,3,0.7766233766233767
+2026-09-27 14:11:43.821291,thyroid-newthyroid,SVC,expected_error_reduction,0,3,4,0.8373266078184112
+2026-09-27 14:11:43.832429,thyroid-newthyroid,SVC,expected_error_reduction,0,4,0,0.22075782537067545
+2026-09-27 14:11:45.134573,thyroid-newthyroid,SVC,expected_error_reduction,0,4,1,0.0
+2026-09-27 14:11:46.424509,thyroid-newthyroid,SVC,expected_error_reduction,0,4,2,0.8512110726643598
+2026-09-27 14:11:47.842611,thyroid-newthyroid,SVC,expected_error_reduction,0,4,3,1.0
+2026-09-27 14:11:49.164617,thyroid-newthyroid,SVC,expected_error_reduction,0,4,4,1.0

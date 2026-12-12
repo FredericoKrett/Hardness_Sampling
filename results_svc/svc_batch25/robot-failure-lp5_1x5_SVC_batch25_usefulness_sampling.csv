@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:36:27.937393,robot-failure-lp5,SVC,usefulness_sampling,0,0,0,0.18012422360248437
+2026-09-27 11:36:28.065601,robot-failure-lp5,SVC,usefulness_sampling,0,0,1,0.1992337164750958
+2026-09-27 11:36:28.223236,robot-failure-lp5,SVC,usefulness_sampling,0,0,2,0.1992337164750958
+2026-09-27 11:36:28.353025,robot-failure-lp5,SVC,usefulness_sampling,0,0,3,0.22496909765142148
+2026-09-27 11:36:28.491171,robot-failure-lp5,SVC,usefulness_sampling,0,0,4,0.2702702702702702
+2026-09-27 11:36:28.505091,robot-failure-lp5,SVC,usefulness_sampling,0,1,0,0.2240099009900991
+2026-09-27 11:36:28.620736,robot-failure-lp5,SVC,usefulness_sampling,0,1,1,0.1992337164750958
+2026-09-27 11:36:28.754686,robot-failure-lp5,SVC,usefulness_sampling,0,1,2,0.24619289340101524
+2026-09-27 11:36:28.867945,robot-failure-lp5,SVC,usefulness_sampling,0,1,3,0.24619289340101524
+2026-09-27 11:36:28.983122,robot-failure-lp5,SVC,usefulness_sampling,0,1,4,0.2278325123152709
+2026-09-27 11:36:28.989165,robot-failure-lp5,SVC,usefulness_sampling,0,2,0,0.12740384615384615
+2026-09-27 11:36:29.125306,robot-failure-lp5,SVC,usefulness_sampling,0,2,1,0.15487804878048783
+2026-09-27 11:36:29.289384,robot-failure-lp5,SVC,usefulness_sampling,0,2,2,0.1189320388349514
+2026-09-27 11:36:29.472648,robot-failure-lp5,SVC,usefulness_sampling,0,2,3,0.2756097560975611
+2026-09-27 11:36:29.652733,robot-failure-lp5,SVC,usefulness_sampling,0,2,4,0.3158536585365853
+2026-09-27 11:36:29.665907,robot-failure-lp5,SVC,usefulness_sampling,0,3,0,0.1901840490797545
+2026-09-27 11:36:29.820622,robot-failure-lp5,SVC,usefulness_sampling,0,3,1,0.141263940520446
+2026-09-27 11:36:29.992130,robot-failure-lp5,SVC,usefulness_sampling,0,3,2,0.10480887792848348
+2026-09-27 11:36:30.133015,robot-failure-lp5,SVC,usefulness_sampling,0,3,3,0.15073529411764708
+2026-09-27 11:36:30.288315,robot-failure-lp5,SVC,usefulness_sampling,0,3,4,0.23629719853836784
+2026-09-27 11:36:30.308931,robot-failure-lp5,SVC,usefulness_sampling,0,4,0,0.22349936143039595
+2026-09-27 11:36:30.501498,robot-failure-lp5,SVC,usefulness_sampling,0,4,1,0.0713422007255139
+2026-09-27 11:36:30.774802,robot-failure-lp5,SVC,usefulness_sampling,0,4,2,0.10519307589880156
+2026-09-27 11:36:31.083612,robot-failure-lp5,SVC,usefulness_sampling,0,4,3,0.0916129032258064
+2026-09-27 11:36:31.277982,robot-failure-lp5,SVC,usefulness_sampling,0,4,4,0.0916129032258064

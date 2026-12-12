@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:21:37.213079,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,0,0,0.0
+2026-09-27 14:21:37.234889,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,0,1,0.3193787981093855
+2026-09-27 14:21:37.449274,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,0,2,0.39403706688154716
+2026-09-27 14:21:37.677663,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,0,3,0.4774494556765163
+2026-09-27 14:21:37.906403,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,0,4,0.5414407436096049
+2026-09-27 14:21:37.917239,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,1,0,0.0
+2026-09-27 14:21:37.931627,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,1,1,0.14679306769367506
+2026-09-27 14:21:38.160656,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,1,2,0.3235547886108714
+2026-09-27 14:21:38.362197,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,1,3,0.41922177918328063
+2026-09-27 14:21:38.598971,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,1,4,0.3721124408572224
+2026-09-27 14:21:38.609808,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,2,0,0.005596859076100524
+2026-09-27 14:21:38.832022,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,2,1,0.055404178019981876
+2026-09-27 14:21:39.043765,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,2,2,0.21410579345088154
+2026-09-27 14:21:39.257663,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,2,3,0.23645187382043675
+2026-09-27 14:21:39.483789,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,2,4,0.1751396248030932
+2026-09-27 14:21:39.493814,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,3,0,0.0345529988683515
+2026-09-27 14:21:39.746156,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,3,1,-0.11271529888551157
+2026-09-27 14:21:39.975632,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,3,2,0.07573546355326832
+2026-09-27 14:21:40.270638,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,3,3,0.16794351810124675
+2026-09-27 14:21:40.525020,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,3,4,0.15733193748597918
+2026-09-27 14:21:40.533944,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,4,0,0.0
+2026-09-27 14:21:40.547076,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,4,1,0.1858969565542511
+2026-09-27 14:21:40.794317,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,4,2,0.20689152764624463
+2026-09-27 14:21:41.076098,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,4,3,0.38960301114977625
+2026-09-27 14:21:41.308049,tic-tac-toe,SVC,tree_depth_unpruned_sampling,0,4,4,0.4813306177868296

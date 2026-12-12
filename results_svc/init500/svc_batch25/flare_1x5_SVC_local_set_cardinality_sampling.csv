@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:58.952373,flare,SVC,local_set_cardinality_sampling,0,0,0,0.5947114417856425
+2026-11-19 13:36:02.023705,flare,SVC,local_set_cardinality_sampling,0,0,1,0.5996986186688992
+2026-11-19 13:36:06.318386,flare,SVC,local_set_cardinality_sampling,0,0,2,0.585255464664074
+2026-11-19 13:36:07.220381,flare,SVC,local_set_cardinality_sampling,0,1,0,0.6523725365967521
+2026-11-19 13:36:10.673676,flare,SVC,local_set_cardinality_sampling,0,1,1,0.6762494177147801
+2026-11-19 13:36:14.003168,flare,SVC,local_set_cardinality_sampling,0,1,2,0.6776010603048377
+2026-11-19 13:36:14.179706,flare,SVC,local_set_cardinality_sampling,0,2,0,0.6335330140666455
+2026-11-19 13:36:16.839481,flare,SVC,local_set_cardinality_sampling,0,2,1,0.6468484129239307
+2026-11-19 13:36:18.174367,flare,SVC,local_set_cardinality_sampling,0,2,2,0.629005621632442
+2026-11-19 13:36:18.442815,flare,SVC,local_set_cardinality_sampling,0,3,0,0.6284043441938179
+2026-11-19 13:36:22.345531,flare,SVC,local_set_cardinality_sampling,0,3,1,0.6421598127716482
+2026-11-19 13:36:25.146449,flare,SVC,local_set_cardinality_sampling,0,3,2,0.648183301695141
+2026-11-19 13:36:25.902871,flare,SVC,local_set_cardinality_sampling,0,4,0,0.6641915441733597
+2026-11-19 13:36:28.408469,flare,SVC,local_set_cardinality_sampling,0,4,1,0.6597738668102433
+2026-11-19 13:36:30.339576,flare,SVC,local_set_cardinality_sampling,0,4,2,0.6831410019177069

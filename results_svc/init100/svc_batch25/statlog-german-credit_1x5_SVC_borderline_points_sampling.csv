@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:45.810805,statlog-german-credit,SVC,borderline_points_sampling,0,0,0,0.11676646706586824
+2026-11-18 04:07:48.467020,statlog-german-credit,SVC,borderline_points_sampling,0,0,1,0.1470588235294118
+2026-11-18 04:07:51.911026,statlog-german-credit,SVC,borderline_points_sampling,0,0,2,0.1358024691358024
+2026-11-18 04:07:52.039382,statlog-german-credit,SVC,borderline_points_sampling,0,1,0,0.08385093167701874
+2026-11-18 04:07:55.695425,statlog-german-credit,SVC,borderline_points_sampling,0,1,1,0.07407407407407407
+2026-11-18 04:07:59.639165,statlog-german-credit,SVC,borderline_points_sampling,0,1,2,0.09638554216867479
+2026-11-18 04:07:59.927564,statlog-german-credit,SVC,borderline_points_sampling,0,2,0,0.013157894736842035
+2026-11-18 04:08:04.079915,statlog-german-credit,SVC,borderline_points_sampling,0,2,1,0.14556962025316456
+2026-11-18 04:08:07.525758,statlog-german-credit,SVC,borderline_points_sampling,0,2,2,0.18711656441717794
+2026-11-18 04:08:07.539553,statlog-german-credit,SVC,borderline_points_sampling,0,3,0,0.0
+2026-11-18 04:08:09.091848,statlog-german-credit,SVC,borderline_points_sampling,0,3,1,0.058441558441558406
+2026-11-18 04:08:12.917732,statlog-german-credit,SVC,borderline_points_sampling,0,3,2,0.14556962025316456
+2026-11-18 04:08:13.041239,statlog-german-credit,SVC,borderline_points_sampling,0,4,0,0.246987951807229
+2026-11-18 04:08:16.693633,statlog-german-credit,SVC,borderline_points_sampling,0,4,1,0.2403314917127073
+2026-11-18 04:08:18.766240,statlog-german-credit,SVC,borderline_points_sampling,0,4,2,0.3285714285714286

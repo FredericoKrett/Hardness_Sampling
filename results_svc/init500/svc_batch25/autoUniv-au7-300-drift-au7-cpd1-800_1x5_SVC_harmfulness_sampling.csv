@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:28.763194,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,0,0,0.1912411092463837
+2026-11-19 13:34:30.534064,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,0,1,0.17350527549824146
+2026-11-19 13:34:32.429504,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,0,2,0.19199446425719913
+2026-11-19 13:34:33.373619,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,1,0,0.1987482126959289
+2026-11-19 13:34:34.598761,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,1,1,0.21073063639527723
+2026-11-19 13:34:36.158656,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,1,2,0.19744913124543995
+2026-11-19 13:34:36.768193,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,2,0,0.14851590860559472
+2026-11-19 13:34:37.541451,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,2,1,0.13306883980270212
+2026-11-19 13:34:38.845273,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,2,2,0.1281062553556127
+2026-11-19 13:34:39.799586,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,3,0,0.17666871608436463
+2026-11-19 13:34:41.196675,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,3,1,0.19059000456535158
+2026-11-19 13:34:42.800947,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,3,2,0.20375335120643434
+2026-11-19 13:34:44.081208,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,4,0,0.14016172506738545
+2026-11-19 13:34:45.452736,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,4,1,0.1950497713209578
+2026-11-19 13:34:46.883953,autoUniv-au7-300-drift-au7-cpd1-800,SVC,harmfulness_sampling,0,4,2,0.16693714162068596

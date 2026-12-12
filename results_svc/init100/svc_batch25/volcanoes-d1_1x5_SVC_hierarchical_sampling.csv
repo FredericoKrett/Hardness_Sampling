@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:19:40.005115,volcanoes-d1,SVC,hierarchical_sampling,0,0,0,-0.0006291849457400467
+2026-11-18 04:19:58.968914,volcanoes-d1,SVC,hierarchical_sampling,0,0,1,0.0
+2026-11-18 04:19:59.643915,volcanoes-d1,SVC,hierarchical_sampling,0,0,2,0.0
+2026-11-18 04:19:59.789953,volcanoes-d1,SVC,hierarchical_sampling,0,1,0,0.0
+2026-11-18 04:20:21.962411,volcanoes-d1,SVC,hierarchical_sampling,0,1,1,0.0
+2026-11-18 04:20:22.813286,volcanoes-d1,SVC,hierarchical_sampling,0,1,2,0.0
+2026-11-18 04:20:22.918102,volcanoes-d1,SVC,hierarchical_sampling,0,2,0,0.0
+2026-11-18 04:20:43.610741,volcanoes-d1,SVC,hierarchical_sampling,0,2,1,0.0
+2026-11-18 04:20:44.466735,volcanoes-d1,SVC,hierarchical_sampling,0,2,2,0.0
+2026-11-18 04:20:44.587393,volcanoes-d1,SVC,hierarchical_sampling,0,3,0,0.008727819201202136
+2026-11-18 04:21:02.619138,volcanoes-d1,SVC,hierarchical_sampling,0,3,1,0.0
+2026-11-18 04:21:03.242038,volcanoes-d1,SVC,hierarchical_sampling,0,3,2,0.027060759062801476
+2026-11-18 04:21:03.334855,volcanoes-d1,SVC,hierarchical_sampling,0,4,0,0.0
+2026-11-18 04:21:23.660873,volcanoes-d1,SVC,hierarchical_sampling,0,4,1,0.0
+2026-11-18 04:21:24.431243,volcanoes-d1,SVC,hierarchical_sampling,0,4,2,0.0

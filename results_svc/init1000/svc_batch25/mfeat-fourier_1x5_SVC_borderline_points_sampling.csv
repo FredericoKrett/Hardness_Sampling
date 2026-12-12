@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:36:09.665329,mfeat-fourier,SVC,borderline_points_sampling,0,0,0,0.8055555555555555
+2026-11-20 03:36:22.474949,mfeat-fourier,SVC,borderline_points_sampling,0,0,1,0.8027777777777777
+2026-11-20 03:36:33.439640,mfeat-fourier,SVC,borderline_points_sampling,0,0,2,0.8083333333333332
+2026-11-20 03:36:41.235345,mfeat-fourier,SVC,borderline_points_sampling,0,1,0,0.7694444444444444
+2026-11-20 03:36:50.605179,mfeat-fourier,SVC,borderline_points_sampling,0,1,1,0.7666666666666666
+2026-11-20 03:37:04.150540,mfeat-fourier,SVC,borderline_points_sampling,0,1,2,0.7694444444444444
+2026-11-20 03:37:10.440696,mfeat-fourier,SVC,borderline_points_sampling,0,2,0,0.8138888888888889
+2026-11-20 03:37:24.318805,mfeat-fourier,SVC,borderline_points_sampling,0,2,1,0.8027777777777778
+2026-11-20 03:37:37.974032,mfeat-fourier,SVC,borderline_points_sampling,0,2,2,0.8027777777777778
+2026-11-20 03:37:44.965599,mfeat-fourier,SVC,borderline_points_sampling,0,3,0,0.8
+2026-11-20 03:37:55.866968,mfeat-fourier,SVC,borderline_points_sampling,0,3,1,0.8
+2026-11-20 03:38:08.934778,mfeat-fourier,SVC,borderline_points_sampling,0,3,2,0.7944444444444444
+2026-11-20 03:38:17.334454,mfeat-fourier,SVC,borderline_points_sampling,0,4,0,0.8111111111111111
+2026-11-20 03:38:30.753834,mfeat-fourier,SVC,borderline_points_sampling,0,4,1,0.8138888888888889
+2026-11-20 03:38:43.451018,mfeat-fourier,SVC,borderline_points_sampling,0,4,2,0.8138888888888889

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:51.710990,phoneme,SVC,hierarchical_sampling,0,0,0,0.03705822711471607
+2026-10-22 02:03:56.481419,phoneme,SVC,hierarchical_sampling,0,0,1,0.26036656733475516
+2026-10-22 02:03:57.368068,phoneme,SVC,hierarchical_sampling,0,0,2,0.2685609055466467
+2026-10-22 02:03:57.970329,phoneme,SVC,hierarchical_sampling,0,0,3,0.27159489625497557
+2026-10-22 02:03:58.669360,phoneme,SVC,hierarchical_sampling,0,0,4,0.3073344229411984
+2026-10-22 02:03:58.968865,phoneme,SVC,hierarchical_sampling,0,1,0,0.0
+2026-10-22 02:04:03.499593,phoneme,SVC,hierarchical_sampling,0,1,1,0.42262175392751045
+2026-10-22 02:04:04.269641,phoneme,SVC,hierarchical_sampling,0,1,2,0.12100314355571073
+2026-10-22 02:04:05.025319,phoneme,SVC,hierarchical_sampling,0,1,3,0.11109235368755821
+2026-10-22 02:04:05.497645,phoneme,SVC,hierarchical_sampling,0,1,4,0.5179227052156365
+2026-10-22 02:04:05.883566,phoneme,SVC,hierarchical_sampling,0,2,0,0.07929712369660868
+2026-10-22 02:04:10.483789,phoneme,SVC,hierarchical_sampling,0,2,1,0.20100158458877204
+2026-10-22 02:04:10.679594,phoneme,SVC,hierarchical_sampling,0,2,2,0.39818033008688014
+2026-10-22 02:04:10.971061,phoneme,SVC,hierarchical_sampling,0,2,3,0.4675562495273793
+2026-10-22 02:04:11.267942,phoneme,SVC,hierarchical_sampling,0,2,4,0.4894033492635457
+2026-10-22 02:04:11.313950,phoneme,SVC,hierarchical_sampling,0,3,0,0.062336720256354505
+2026-10-22 02:04:16.502151,phoneme,SVC,hierarchical_sampling,0,3,1,0.25968536523700714
+2026-10-22 02:04:16.678637,phoneme,SVC,hierarchical_sampling,0,3,2,0.2942695392050826
+2026-10-22 02:04:16.852850,phoneme,SVC,hierarchical_sampling,0,3,3,0.3773747261821875
+2026-10-22 02:04:17.139957,phoneme,SVC,hierarchical_sampling,0,3,4,0.4713807719856422
+2026-10-22 02:04:17.211114,phoneme,SVC,hierarchical_sampling,0,4,0,0.21223880739324663
+2026-10-22 02:04:19.574609,phoneme,SVC,hierarchical_sampling,0,4,1,0.09532841906795542
+2026-10-22 02:04:19.851394,phoneme,SVC,hierarchical_sampling,0,4,2,0.16592985558502793
+2026-10-22 02:04:20.116800,phoneme,SVC,hierarchical_sampling,0,4,3,0.1484085681191576
+2026-10-22 02:04:20.397732,phoneme,SVC,hierarchical_sampling,0,4,4,0.240470588235294

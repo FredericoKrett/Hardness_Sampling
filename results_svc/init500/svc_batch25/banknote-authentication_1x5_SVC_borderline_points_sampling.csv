@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:56.474038,banknote-authentication,SVC,borderline_points_sampling,0,0,0,0.9852917580360485
+2026-11-19 13:34:57.107212,banknote-authentication,SVC,borderline_points_sampling,0,0,1,1.0
+2026-11-19 13:34:57.993386,banknote-authentication,SVC,borderline_points_sampling,0,0,2,1.0
+2026-11-19 13:34:58.357539,banknote-authentication,SVC,borderline_points_sampling,0,1,0,1.0
+2026-11-19 13:34:59.309552,banknote-authentication,SVC,borderline_points_sampling,0,1,1,1.0
+2026-11-19 13:35:00.272488,banknote-authentication,SVC,borderline_points_sampling,0,1,2,1.0
+2026-11-19 13:35:00.711411,banknote-authentication,SVC,borderline_points_sampling,0,2,0,1.0
+2026-11-19 13:35:01.677916,banknote-authentication,SVC,borderline_points_sampling,0,2,1,1.0
+2026-11-19 13:35:02.596428,banknote-authentication,SVC,borderline_points_sampling,0,2,2,1.0
+2026-11-19 13:35:02.808699,banknote-authentication,SVC,borderline_points_sampling,0,3,0,0.9926181367530578
+2026-11-19 13:35:03.471405,banknote-authentication,SVC,borderline_points_sampling,0,3,1,1.0
+2026-11-19 13:35:04.309214,banknote-authentication,SVC,borderline_points_sampling,0,3,2,1.0
+2026-11-19 13:35:04.626535,banknote-authentication,SVC,borderline_points_sampling,0,4,0,1.0
+2026-11-19 13:35:05.714139,banknote-authentication,SVC,borderline_points_sampling,0,4,1,1.0
+2026-11-19 13:35:06.419841,banknote-authentication,SVC,borderline_points_sampling,0,4,2,1.0

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:09:25.371720,systhetic-control,SVC,random_sampling,0,0,0,0.97
+2026-11-18 04:09:25.610889,systhetic-control,SVC,random_sampling,0,0,1,0.98
+2026-11-18 04:09:25.814210,systhetic-control,SVC,random_sampling,0,0,2,0.98
+2026-11-18 04:09:25.970992,systhetic-control,SVC,random_sampling,0,1,0,0.99
+2026-11-18 04:09:26.117744,systhetic-control,SVC,random_sampling,0,1,1,1.0
+2026-11-18 04:09:26.327081,systhetic-control,SVC,random_sampling,0,1,2,1.0
+2026-11-18 04:09:26.462828,systhetic-control,SVC,random_sampling,0,2,0,0.9299999999999999
+2026-11-18 04:09:26.614818,systhetic-control,SVC,random_sampling,0,2,1,0.99
+2026-11-18 04:09:26.799061,systhetic-control,SVC,random_sampling,0,2,2,0.99
+2026-11-18 04:09:26.905099,systhetic-control,SVC,random_sampling,0,3,0,0.98
+2026-11-18 04:09:27.062487,systhetic-control,SVC,random_sampling,0,3,1,0.98
+2026-11-18 04:09:27.218363,systhetic-control,SVC,random_sampling,0,3,2,0.99
+2026-11-18 04:09:27.507644,systhetic-control,SVC,random_sampling,0,4,0,0.89
+2026-11-18 04:09:27.680702,systhetic-control,SVC,random_sampling,0,4,1,0.9
+2026-11-18 04:09:27.880648,systhetic-control,SVC,random_sampling,0,4,2,0.9400000000000001

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:11:30.165286,user-knowledge,SVC,minority_value_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:11:30.195668,user-knowledge,SVC,minority_value_sampling,0,0,1,0.07142857142857129
+2026-09-27 16:11:30.212744,user-knowledge,SVC,minority_value_sampling,0,0,2,0.5977979274611399
+2026-09-27 16:11:30.232301,user-knowledge,SVC,minority_value_sampling,0,0,3,0.7016897746967071
+2026-09-27 16:11:30.255109,user-knowledge,SVC,minority_value_sampling,0,0,4,0.7543327556325823
+2026-09-27 16:11:30.265730,user-knowledge,SVC,minority_value_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:11:30.281892,user-knowledge,SVC,minority_value_sampling,0,1,1,0.30002215820961664
+2026-09-27 16:11:30.302905,user-knowledge,SVC,minority_value_sampling,0,1,2,0.31857427496125745
+2026-09-27 16:11:30.325149,user-knowledge,SVC,minority_value_sampling,0,1,3,0.41381578947368425
+2026-09-27 16:11:30.378838,user-knowledge,SVC,minority_value_sampling,0,1,4,0.5154881435590686
+2026-09-27 16:11:30.384425,user-knowledge,SVC,minority_value_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:11:30.398683,user-knowledge,SVC,minority_value_sampling,0,2,1,0.2382445141065831
+2026-09-27 16:11:30.414783,user-knowledge,SVC,minority_value_sampling,0,2,2,0.44093867087359495
+2026-09-27 16:11:30.430898,user-knowledge,SVC,minority_value_sampling,0,2,3,0.6528571428571428
+2026-09-27 16:11:30.454580,user-knowledge,SVC,minority_value_sampling,0,2,4,0.7157308009909166
+2026-09-27 16:11:30.466069,user-knowledge,SVC,minority_value_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:11:30.482003,user-knowledge,SVC,minority_value_sampling,0,3,1,0.11752227407721672
+2026-09-27 16:11:30.496620,user-knowledge,SVC,minority_value_sampling,0,3,2,0.5375722543352601
+2026-09-27 16:11:30.512059,user-knowledge,SVC,minority_value_sampling,0,3,3,0.607318161535029
+2026-09-27 16:11:30.533153,user-knowledge,SVC,minority_value_sampling,0,3,4,0.6980461811722913
+2026-09-27 16:11:30.539753,user-knowledge,SVC,minority_value_sampling,0,4,0,0.30835734870317
+2026-09-27 16:11:30.550262,user-knowledge,SVC,minority_value_sampling,0,4,1,0.4042553191489362
+2026-09-27 16:11:30.566258,user-knowledge,SVC,minority_value_sampling,0,4,2,0.4752433347439695
+2026-09-27 16:11:30.582343,user-knowledge,SVC,minority_value_sampling,0,4,3,0.46262188515709646
+2026-09-27 16:11:30.599658,user-knowledge,SVC,minority_value_sampling,0,4,4,0.6726959517657192

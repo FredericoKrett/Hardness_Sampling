@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:16.953674,car-evaluation,SVC,margin_sampling,0,0,0,0.0
+2026-09-27 02:05:16.973046,car-evaluation,SVC,margin_sampling,0,0,1,0.0
+2026-09-27 02:05:16.987696,car-evaluation,SVC,margin_sampling,0,0,2,0.16506648867895468
+2026-09-27 02:05:17.006981,car-evaluation,SVC,margin_sampling,0,0,3,0.4421518806506255
+2026-09-27 02:05:17.030630,car-evaluation,SVC,margin_sampling,0,0,4,0.6238576061320754
+2026-09-27 02:05:17.037426,car-evaluation,SVC,margin_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:05:17.047322,car-evaluation,SVC,margin_sampling,0,1,1,0.0
+2026-09-27 02:05:17.060672,car-evaluation,SVC,margin_sampling,0,1,2,0.38761061946902664
+2026-09-27 02:05:17.079498,car-evaluation,SVC,margin_sampling,0,1,3,0.5262350750356009
+2026-09-27 02:05:17.102018,car-evaluation,SVC,margin_sampling,0,1,4,0.584719316895854
+2026-09-27 02:05:17.108978,car-evaluation,SVC,margin_sampling,0,2,0,0.0
+2026-09-27 02:05:17.135648,car-evaluation,SVC,margin_sampling,0,2,1,0.0045644416166423785
+2026-09-27 02:05:17.149021,car-evaluation,SVC,margin_sampling,0,2,2,0.0045644416166423785
+2026-09-27 02:05:17.166174,car-evaluation,SVC,margin_sampling,0,2,3,0.3971648055753545
+2026-09-27 02:05:17.188345,car-evaluation,SVC,margin_sampling,0,2,4,0.5918261252074462
+2026-09-27 02:05:17.195627,car-evaluation,SVC,margin_sampling,0,3,0,0.0
+2026-09-27 02:05:17.208471,car-evaluation,SVC,margin_sampling,0,3,1,0.0
+2026-09-27 02:05:17.222519,car-evaluation,SVC,margin_sampling,0,3,2,0.0
+2026-09-27 02:05:17.239779,car-evaluation,SVC,margin_sampling,0,3,3,0.43609501369165127
+2026-09-27 02:05:17.261545,car-evaluation,SVC,margin_sampling,0,3,4,0.6311544593454
+2026-09-27 02:05:17.268479,car-evaluation,SVC,margin_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:05:17.278584,car-evaluation,SVC,margin_sampling,0,4,1,0.23623509248018293
+2026-09-27 02:05:17.292375,car-evaluation,SVC,margin_sampling,0,4,2,0.38384104885028314
+2026-09-27 02:05:17.311136,car-evaluation,SVC,margin_sampling,0,4,3,0.5274058921298241
+2026-09-27 02:05:17.336256,car-evaluation,SVC,margin_sampling,0,4,4,0.6430616882517044

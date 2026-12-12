@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:14:54.593695,ionosphere,SVC,tree_depth_unpruned_sampling,0,0,0,0.0
+2026-09-27 03:14:54.608253,ionosphere,SVC,tree_depth_unpruned_sampling,0,0,1,0.6324173636001593
+2026-09-27 03:14:54.685753,ionosphere,SVC,tree_depth_unpruned_sampling,0,0,2,0.6267691063485645
+2026-09-27 03:14:54.755372,ionosphere,SVC,tree_depth_unpruned_sampling,0,0,3,0.5693489688637283
+2026-09-27 03:14:54.836080,ionosphere,SVC,tree_depth_unpruned_sampling,0,0,4,0.4964539007092198
+2026-09-27 03:14:54.844521,ionosphere,SVC,tree_depth_unpruned_sampling,0,1,0,0.4466403162055337
+2026-09-27 03:14:54.925771,ionosphere,SVC,tree_depth_unpruned_sampling,0,1,1,0.19672131147540994
+2026-09-27 03:14:54.997338,ionosphere,SVC,tree_depth_unpruned_sampling,0,1,2,0.5864978902953586
+2026-09-27 03:14:55.082922,ionosphere,SVC,tree_depth_unpruned_sampling,0,1,3,0.8133333333333334
+2026-09-27 03:14:55.158855,ionosphere,SVC,tree_depth_unpruned_sampling,0,1,4,0.8064516129032258
+2026-09-27 03:14:55.165917,ionosphere,SVC,tree_depth_unpruned_sampling,0,2,0,0.0
+2026-09-27 03:14:55.174537,ionosphere,SVC,tree_depth_unpruned_sampling,0,2,1,0.6206896551724138
+2026-09-27 03:14:55.271995,ionosphere,SVC,tree_depth_unpruned_sampling,0,2,2,0.6723404255319149
+2026-09-27 03:14:55.345502,ionosphere,SVC,tree_depth_unpruned_sampling,0,2,3,0.8064516129032258
+2026-09-27 03:14:55.416559,ionosphere,SVC,tree_depth_unpruned_sampling,0,2,4,0.772093023255814
+2026-09-27 03:14:55.422165,ionosphere,SVC,tree_depth_unpruned_sampling,0,3,0,0.4536585365853658
+2026-09-27 03:14:55.508518,ionosphere,SVC,tree_depth_unpruned_sampling,0,3,1,0.542713567839196
+2026-09-27 03:14:55.585386,ionosphere,SVC,tree_depth_unpruned_sampling,0,3,2,0.6956521739130435
+2026-09-27 03:14:55.658752,ionosphere,SVC,tree_depth_unpruned_sampling,0,3,3,0.8733031674208145
+2026-09-27 03:14:55.721904,ionosphere,SVC,tree_depth_unpruned_sampling,0,3,4,0.772093023255814
+2026-09-27 03:14:55.728555,ionosphere,SVC,tree_depth_unpruned_sampling,0,4,0,0.4466403162055337
+2026-09-27 03:14:55.919284,ionosphere,SVC,tree_depth_unpruned_sampling,0,4,1,0.44978165938864634
+2026-09-27 03:14:56.067731,ionosphere,SVC,tree_depth_unpruned_sampling,0,4,2,0.7878787878787878
+2026-09-27 03:14:56.165514,ionosphere,SVC,tree_depth_unpruned_sampling,0,4,3,0.759656652360515
+2026-09-27 03:14:56.260829,ionosphere,SVC,tree_depth_unpruned_sampling,0,4,4,0.7554585152838428

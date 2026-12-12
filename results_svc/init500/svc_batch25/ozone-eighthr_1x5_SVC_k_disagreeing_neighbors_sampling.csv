@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:44:35.458830,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-11-19 13:44:54.760480,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-11-19 13:45:08.940376,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.0
+2026-11-19 13:45:09.164212,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-11-19 13:45:26.653723,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.0
+2026-11-19 13:45:38.023218,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.0
+2026-11-19 13:45:38.386694,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-11-19 13:45:53.459902,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.0
+2026-11-19 13:46:07.683830,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.0
+2026-11-19 13:46:07.807605,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0
+2026-11-19 13:46:22.408330,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.0
+2026-11-19 13:46:39.236684,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.0
+2026-11-19 13:46:39.401814,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-11-19 13:46:49.828750,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.0
+2026-11-19 13:47:04.512788,ozone-eighthr,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.0

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:08:10.592470,statlog-heart,SVC,class_likeliood_diff_sampling,0,0,0,0.6186440677966101
+2026-11-18 04:08:10.813643,statlog-heart,SVC,class_likeliood_diff_sampling,0,0,1,0.6186440677966101
+2026-11-18 04:08:11.009327,statlog-heart,SVC,class_likeliood_diff_sampling,0,0,2,0.6186440677966101
+2026-11-18 04:08:11.158679,statlog-heart,SVC,class_likeliood_diff_sampling,0,1,0,0.7341772151898733
+2026-11-18 04:08:11.332634,statlog-heart,SVC,class_likeliood_diff_sampling,0,1,1,0.8132780082987552
+2026-11-18 04:08:11.485501,statlog-heart,SVC,class_likeliood_diff_sampling,0,1,2,0.8132780082987552
+2026-11-18 04:08:11.535214,statlog-heart,SVC,class_likeliood_diff_sampling,0,2,0,0.6218487394957983
+2026-11-18 04:08:11.659088,statlog-heart,SVC,class_likeliood_diff_sampling,0,2,1,0.47058823529411764
+2026-11-18 04:08:11.844961,statlog-heart,SVC,class_likeliood_diff_sampling,0,2,2,0.5104602510460252
+2026-11-18 04:08:11.982155,statlog-heart,SVC,class_likeliood_diff_sampling,0,3,0,0.475
+2026-11-18 04:08:12.158202,statlog-heart,SVC,class_likeliood_diff_sampling,0,3,1,0.5462184873949579
+2026-11-18 04:08:12.378120,statlog-heart,SVC,class_likeliood_diff_sampling,0,3,2,0.5063291139240507
+2026-11-18 04:08:12.417150,statlog-heart,SVC,class_likeliood_diff_sampling,0,4,0,0.6666666666666667
+2026-11-18 04:08:12.630722,statlog-heart,SVC,class_likeliood_diff_sampling,0,4,1,0.775
+2026-11-18 04:08:12.850538,statlog-heart,SVC,class_likeliood_diff_sampling,0,4,2,0.775

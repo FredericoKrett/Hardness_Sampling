@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:19:28.737014,tic-tac-toe,SVC,class_balance_sampling,0,0,0,0.0
+2026-09-27 14:19:28.767460,tic-tac-toe,SVC,class_balance_sampling,0,0,1,0.15094339622641506
+2026-09-27 14:19:28.785597,tic-tac-toe,SVC,class_balance_sampling,0,0,2,0.1657754010695187
+2026-09-27 14:19:28.806273,tic-tac-toe,SVC,class_balance_sampling,0,0,3,0.24832214765100669
+2026-09-27 14:19:28.831823,tic-tac-toe,SVC,class_balance_sampling,0,0,4,0.20879120879120883
+2026-09-27 14:19:28.840877,tic-tac-toe,SVC,class_balance_sampling,0,1,0,0.0
+2026-09-27 14:19:28.855105,tic-tac-toe,SVC,class_balance_sampling,0,1,1,0.17647058823529416
+2026-09-27 14:19:28.872691,tic-tac-toe,SVC,class_balance_sampling,0,1,2,0.11010402719126577
+2026-09-27 14:19:28.892236,tic-tac-toe,SVC,class_balance_sampling,0,1,3,0.21652892561983483
+2026-09-27 14:19:28.915580,tic-tac-toe,SVC,class_balance_sampling,0,1,4,0.11294603361840161
+2026-09-27 14:19:28.924166,tic-tac-toe,SVC,class_balance_sampling,0,2,0,0.005596859076100524
+2026-09-27 14:19:28.941628,tic-tac-toe,SVC,class_balance_sampling,0,2,1,0.1363383416805788
+2026-09-27 14:19:28.960595,tic-tac-toe,SVC,class_balance_sampling,0,2,2,0.15208390836323493
+2026-09-27 14:19:29.008608,tic-tac-toe,SVC,class_balance_sampling,0,2,3,0.14433582518688903
+2026-09-27 14:19:29.032346,tic-tac-toe,SVC,class_balance_sampling,0,2,4,0.1718977343587611
+2026-09-27 14:19:29.041944,tic-tac-toe,SVC,class_balance_sampling,0,3,0,0.0345529988683515
+2026-09-27 14:19:29.061907,tic-tac-toe,SVC,class_balance_sampling,0,3,1,-0.0032721949539309403
+2026-09-27 14:19:29.085072,tic-tac-toe,SVC,class_balance_sampling,0,3,2,0.02962197537242739
+2026-09-27 14:19:29.110628,tic-tac-toe,SVC,class_balance_sampling,0,3,3,0.05102725929904661
+2026-09-27 14:19:29.131938,tic-tac-toe,SVC,class_balance_sampling,0,3,4,0.13066065928003312
+2026-09-27 14:19:29.140037,tic-tac-toe,SVC,class_balance_sampling,0,4,0,0.0
+2026-09-27 14:19:29.157164,tic-tac-toe,SVC,class_balance_sampling,0,4,1,0.0821810336373443
+2026-09-27 14:19:29.175169,tic-tac-toe,SVC,class_balance_sampling,0,4,2,-0.026062443487048448
+2026-09-27 14:19:29.193737,tic-tac-toe,SVC,class_balance_sampling,0,4,3,0.018856882762208205
+2026-09-27 14:19:29.215112,tic-tac-toe,SVC,class_balance_sampling,0,4,4,-0.02655706607650954

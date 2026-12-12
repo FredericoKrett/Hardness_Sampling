@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:23:05.703197,lymphography,SVC,harmfulness_sampling,0,0,0,0.15662650602409645
+2026-09-27 03:23:05.773580,lymphography,SVC,harmfulness_sampling,0,0,1,0.569377990430622
+2026-09-27 03:23:05.834759,lymphography,SVC,harmfulness_sampling,0,0,2,0.7982062780269058
+2026-09-27 03:23:05.894538,lymphography,SVC,harmfulness_sampling,0,0,3,0.7982062780269058
+2026-09-27 03:23:05.957127,lymphography,SVC,harmfulness_sampling,0,0,4,0.8666666666666667
+2026-09-27 03:23:05.964034,lymphography,SVC,harmfulness_sampling,0,1,0,0.0
+2026-09-27 03:23:06.022394,lymphography,SVC,harmfulness_sampling,0,1,1,0.6449704142011834
+2026-09-27 03:23:06.081580,lymphography,SVC,harmfulness_sampling,0,1,2,0.7452229299363058
+2026-09-27 03:23:06.144396,lymphography,SVC,harmfulness_sampling,0,1,3,0.7452229299363058
+2026-09-27 03:23:06.206081,lymphography,SVC,harmfulness_sampling,0,1,4,0.7473684210526316
+2026-09-27 03:23:06.211803,lymphography,SVC,harmfulness_sampling,0,2,0,0.0
+2026-09-27 03:23:06.286351,lymphography,SVC,harmfulness_sampling,0,2,1,0.4871794871794872
+2026-09-27 03:23:06.347368,lymphography,SVC,harmfulness_sampling,0,2,2,0.6218487394957983
+2026-09-27 03:23:06.406771,lymphography,SVC,harmfulness_sampling,0,2,3,0.4078947368421052
+2026-09-27 03:23:06.471890,lymphography,SVC,harmfulness_sampling,0,2,4,0.5512820512820513
+2026-09-27 03:23:06.478604,lymphography,SVC,harmfulness_sampling,0,3,0,0.0
+2026-09-27 03:23:06.539691,lymphography,SVC,harmfulness_sampling,0,3,1,0.26327944572748263
+2026-09-27 03:23:06.603379,lymphography,SVC,harmfulness_sampling,0,3,2,0.5703703703703704
+2026-09-27 03:23:06.666289,lymphography,SVC,harmfulness_sampling,0,3,3,0.7264150943396226
+2026-09-27 03:23:06.728032,lymphography,SVC,harmfulness_sampling,0,3,4,0.6547619047619048
+2026-09-27 03:23:06.734249,lymphography,SVC,harmfulness_sampling,0,4,0,0.0
+2026-09-27 03:23:06.792869,lymphography,SVC,harmfulness_sampling,0,4,1,0.4592074592074592
+2026-09-27 03:23:06.850638,lymphography,SVC,harmfulness_sampling,0,4,2,0.5311778290993071
+2026-09-27 03:23:06.912627,lymphography,SVC,harmfulness_sampling,0,4,3,0.5944055944055944
+2026-09-27 03:23:06.975915,lymphography,SVC,harmfulness_sampling,0,4,4,0.6734234234234234

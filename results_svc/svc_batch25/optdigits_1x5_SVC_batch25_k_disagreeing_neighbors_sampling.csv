@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:05:48.733601,optdigits,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.6165718013507977
+2026-09-27 09:06:02.677822,optdigits,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.4361747267643149
+2026-09-27 09:06:17.917265,optdigits,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.6285127112461257
+2026-09-27 09:06:32.196285,optdigits,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.7075409916764019
+2026-09-27 09:06:47.748191,optdigits,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.825074362827291
+2026-09-27 09:06:47.775789,optdigits,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.48785909246441295
+2026-09-27 09:07:01.855788,optdigits,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.5464048046717362
+2026-09-27 09:07:16.502404,optdigits,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.6708817795801653
+2026-09-27 09:07:30.578338,optdigits,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.8458085938599207
+2026-09-27 09:07:45.715797,optdigits,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.8695188745950168
+2026-09-27 09:07:45.728908,optdigits,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.5748252043534408
+2026-09-27 09:08:00.291250,optdigits,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.2929724563018772
+2026-09-27 09:08:15.406081,optdigits,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.5068814477855753
+2026-09-27 09:08:29.061908,optdigits,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.7775958364955646
+2026-09-27 09:08:43.940214,optdigits,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.8526999785394891
+2026-09-27 09:08:43.955943,optdigits,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.6145540236353404
+2026-09-27 09:08:58.939630,optdigits,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.2656882666739353
+2026-09-27 09:09:13.480855,optdigits,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.6460804655225034
+2026-09-27 09:09:26.998260,optdigits,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.786473037366163
+2026-09-27 09:09:41.389325,optdigits,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.8685229811261016
+2026-09-27 09:09:41.403975,optdigits,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.40594578337621856
+2026-09-27 09:09:55.885440,optdigits,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.11340660769231448
+2026-09-27 09:10:10.615097,optdigits,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.2911879146936105
+2026-09-27 09:10:24.388393,optdigits,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.5919481729560577
+2026-09-27 09:10:39.257846,optdigits,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.6867908340687973

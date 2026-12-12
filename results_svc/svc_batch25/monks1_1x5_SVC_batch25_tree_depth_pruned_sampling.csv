@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:27:22.430463,monks1,SVC,tree_depth_pruned_sampling,0,0,0,-0.017857142857142794
+2026-09-27 05:27:23.865060,monks1,SVC,tree_depth_pruned_sampling,0,0,1,0.3392857142857143
+2026-09-27 05:27:25.288846,monks1,SVC,tree_depth_pruned_sampling,0,0,2,0.4464285714285714
+2026-09-27 05:27:26.708741,monks1,SVC,tree_depth_pruned_sampling,0,0,3,0.4107142857142857
+2026-09-27 05:27:28.141479,monks1,SVC,tree_depth_pruned_sampling,0,0,4,0.5
+2026-09-27 05:27:28.147676,monks1,SVC,tree_depth_pruned_sampling,0,1,0,0.05531914893617018
+2026-09-27 05:27:30.422676,monks1,SVC,tree_depth_pruned_sampling,0,1,1,0.05624591236102017
+2026-09-27 05:27:31.928865,monks1,SVC,tree_depth_pruned_sampling,0,1,2,0.3663350187571359
+2026-09-27 05:27:33.335299,monks1,SVC,tree_depth_pruned_sampling,0,1,3,0.1342216444588885
+2026-09-27 05:27:34.743219,monks1,SVC,tree_depth_pruned_sampling,0,1,4,0.17029574260643487
+2026-09-27 05:27:34.752032,monks1,SVC,tree_depth_pruned_sampling,0,2,0,0.017699115044247815
+2026-09-27 05:27:35.997388,monks1,SVC,tree_depth_pruned_sampling,0,2,1,0.4965986394557824
+2026-09-27 05:27:37.459073,monks1,SVC,tree_depth_pruned_sampling,0,2,2,0.3889248704663213
+2026-09-27 05:27:38.880731,monks1,SVC,tree_depth_pruned_sampling,0,2,3,0.47904191616766467
+2026-09-27 05:27:40.311695,monks1,SVC,tree_depth_pruned_sampling,0,2,4,0.6399610768731754
+2026-09-27 05:27:40.319438,monks1,SVC,tree_depth_pruned_sampling,0,3,0,0.0
+2026-09-27 05:27:41.550805,monks1,SVC,tree_depth_pruned_sampling,0,3,1,0.20378219758721883
+2026-09-27 05:27:43.108416,monks1,SVC,tree_depth_pruned_sampling,0,3,2,0.4585365853658536
+2026-09-27 05:27:44.971417,monks1,SVC,tree_depth_pruned_sampling,0,3,3,0.4400325467860049
+2026-09-27 05:27:46.380415,monks1,SVC,tree_depth_pruned_sampling,0,3,4,0.6214065291538087
+2026-09-27 05:27:46.391818,monks1,SVC,tree_depth_pruned_sampling,0,4,0,-0.016683022571148287
+2026-09-27 05:27:47.769964,monks1,SVC,tree_depth_pruned_sampling,0,4,1,0.331869204489995
+2026-09-27 05:27:49.147900,monks1,SVC,tree_depth_pruned_sampling,0,4,2,0.4775198831358546
+2026-09-27 05:27:50.549367,monks1,SVC,tree_depth_pruned_sampling,0,4,3,0.38693957115009747
+2026-09-27 05:27:51.960917,monks1,SVC,tree_depth_pruned_sampling,0,4,4,0.5127621524955291

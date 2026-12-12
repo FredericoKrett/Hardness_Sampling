@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:12.759639,connectionist-vowel,SVC,hierarchical_sampling,0,0,0,0.3666666666666667
+2026-11-18 03:42:13.406275,connectionist-vowel,SVC,hierarchical_sampling,0,0,1,0.5444444444444445
+2026-11-18 03:42:13.793939,connectionist-vowel,SVC,hierarchical_sampling,0,0,2,0.5722222222222222
+2026-11-18 03:42:14.089546,connectionist-vowel,SVC,hierarchical_sampling,0,1,0,0.40555555555555556
+2026-11-18 03:42:14.592184,connectionist-vowel,SVC,hierarchical_sampling,0,1,1,0.4722222222222222
+2026-11-18 03:42:15.010579,connectionist-vowel,SVC,hierarchical_sampling,0,1,2,0.5333333333333333
+2026-11-18 03:42:15.463327,connectionist-vowel,SVC,hierarchical_sampling,0,2,0,0.4833333333333333
+2026-11-18 03:42:15.752926,connectionist-vowel,SVC,hierarchical_sampling,0,2,1,0.4444444444444444
+2026-11-18 03:42:15.957295,connectionist-vowel,SVC,hierarchical_sampling,0,2,2,0.5111111111111111
+2026-11-18 03:42:16.175347,connectionist-vowel,SVC,hierarchical_sampling,0,3,0,0.4388888888888889
+2026-11-18 03:42:16.523962,connectionist-vowel,SVC,hierarchical_sampling,0,3,1,0.4388888888888889
+2026-11-18 03:42:16.893554,connectionist-vowel,SVC,hierarchical_sampling,0,3,2,0.5222222222222221
+2026-11-18 03:42:17.083595,connectionist-vowel,SVC,hierarchical_sampling,0,4,0,0.3944444444444445
+2026-11-18 03:42:17.336921,connectionist-vowel,SVC,hierarchical_sampling,0,4,1,0.5333333333333332
+2026-11-18 03:42:17.662669,connectionist-vowel,SVC,hierarchical_sampling,0,4,2,0.5277777777777778

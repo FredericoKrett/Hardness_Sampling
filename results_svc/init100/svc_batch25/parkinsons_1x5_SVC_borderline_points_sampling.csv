@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:56:59.179876,parkinsons,SVC,borderline_points_sampling,0,0,0,0.5517241379310345
+2026-11-18 03:56:59.294557,parkinsons,SVC,borderline_points_sampling,0,0,1,0.5517241379310345
+2026-11-18 03:56:59.492149,parkinsons,SVC,borderline_points_sampling,0,0,2,0.5517241379310345
+2026-11-18 03:56:59.560646,parkinsons,SVC,borderline_points_sampling,0,1,0,0.8433734939759037
+2026-11-18 03:56:59.941250,parkinsons,SVC,borderline_points_sampling,0,1,1,0.8433734939759037
+2026-11-18 03:57:00.336274,parkinsons,SVC,borderline_points_sampling,0,1,2,0.7547169811320754
+2026-11-18 03:57:00.433028,parkinsons,SVC,borderline_points_sampling,0,2,0,0.5979381443298968
+2026-11-18 03:57:00.747675,parkinsons,SVC,borderline_points_sampling,0,2,1,0.6904761904761905
+2026-11-18 03:57:01.168615,parkinsons,SVC,borderline_points_sampling,0,2,2,0.7762906309751434
+2026-11-18 03:57:01.222249,parkinsons,SVC,borderline_points_sampling,0,3,0,0.33047210300429186
+2026-11-18 03:57:01.579132,parkinsons,SVC,borderline_points_sampling,0,3,1,0.38926174496644284
+2026-11-18 03:57:01.703906,parkinsons,SVC,borderline_points_sampling,0,3,2,0.38926174496644284
+2026-11-18 03:57:01.725779,parkinsons,SVC,borderline_points_sampling,0,4,0,0.49785407725321884
+2026-11-18 03:57:01.842112,parkinsons,SVC,borderline_points_sampling,0,4,1,0.43711340206185556
+2026-11-18 03:57:01.964143,parkinsons,SVC,borderline_points_sampling,0,4,2,0.43711340206185556

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:17.234088,connectionist-vowel,SVC,borderline_points_sampling,0,0,0,0.3666666666666667
+2026-11-18 03:42:18.806465,connectionist-vowel,SVC,borderline_points_sampling,0,0,1,0.49444444444444446
+2026-11-18 03:42:20.609379,connectionist-vowel,SVC,borderline_points_sampling,0,0,2,0.5222222222222224
+2026-11-18 03:42:21.034940,connectionist-vowel,SVC,borderline_points_sampling,0,1,0,0.40555555555555556
+2026-11-18 03:42:22.155721,connectionist-vowel,SVC,borderline_points_sampling,0,1,1,0.5222222222222221
+2026-11-18 03:42:22.894666,connectionist-vowel,SVC,borderline_points_sampling,0,1,2,0.5444444444444445
+2026-11-18 03:42:22.938880,connectionist-vowel,SVC,borderline_points_sampling,0,2,0,0.4833333333333333
+2026-11-18 03:42:23.590377,connectionist-vowel,SVC,borderline_points_sampling,0,2,1,0.4722222222222222
+2026-11-18 03:42:24.898520,connectionist-vowel,SVC,borderline_points_sampling,0,2,2,0.5833333333333333
+2026-11-18 03:42:25.156985,connectionist-vowel,SVC,borderline_points_sampling,0,3,0,0.4388888888888889
+2026-11-18 03:42:26.991348,connectionist-vowel,SVC,borderline_points_sampling,0,3,1,0.4944444444444446
+2026-11-18 03:42:28.424071,connectionist-vowel,SVC,borderline_points_sampling,0,3,2,0.5444444444444445
+2026-11-18 03:42:28.689909,connectionist-vowel,SVC,borderline_points_sampling,0,4,0,0.3944444444444445
+2026-11-18 03:42:30.149333,connectionist-vowel,SVC,borderline_points_sampling,0,4,1,0.538888888888889
+2026-11-18 03:42:31.633404,connectionist-vowel,SVC,borderline_points_sampling,0,4,2,0.5388888888888889

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:25:14.201135,spect-heart,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 12:25:14.266850,spect-heart,SVC,class_likelihood_sampling,0,0,1,0.08760951188986243
+2026-09-27 12:25:14.311520,spect-heart,SVC,class_likelihood_sampling,0,0,2,0.31390134529147984
+2026-09-27 12:25:14.347028,spect-heart,SVC,class_likelihood_sampling,0,0,3,0.3338171262699565
+2026-09-27 12:25:14.393618,spect-heart,SVC,class_likelihood_sampling,0,0,4,0.41219158200290273
+2026-09-27 12:25:14.418733,spect-heart,SVC,class_likelihood_sampling,0,1,0,0.15967523680649542
+2026-09-27 12:25:14.516610,spect-heart,SVC,class_likelihood_sampling,0,1,1,0.1346153846153847
+2026-09-27 12:25:14.563791,spect-heart,SVC,class_likelihood_sampling,0,1,2,0.15246636771300448
+2026-09-27 12:25:14.664579,spect-heart,SVC,class_likelihood_sampling,0,1,3,0.08541973490427102
+2026-09-27 12:25:14.766477,spect-heart,SVC,class_likelihood_sampling,0,1,4,0.1649484536082474
+2026-09-27 12:25:14.794253,spect-heart,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 12:25:14.849402,spect-heart,SVC,class_likelihood_sampling,0,2,1,0.3436532507739938
+2026-09-27 12:25:14.970189,spect-heart,SVC,class_likelihood_sampling,0,2,2,0.4006462035541196
+2026-09-27 12:25:15.077105,spect-heart,SVC,class_likelihood_sampling,0,2,3,0.4092356687898089
+2026-09-27 12:25:15.188863,spect-heart,SVC,class_likelihood_sampling,0,2,4,0.45533596837944657
+2026-09-27 12:25:15.205735,spect-heart,SVC,class_likelihood_sampling,0,3,0,-0.12620734063103667
+2026-09-27 12:25:15.311236,spect-heart,SVC,class_likelihood_sampling,0,3,1,0.02692778457772338
+2026-09-27 12:25:15.327430,spect-heart,SVC,class_likelihood_sampling,0,3,2,0.3134715025906736
+2026-09-27 12:25:15.422995,spect-heart,SVC,class_likelihood_sampling,0,3,3,0.3764705882352941
+2026-09-27 12:25:15.572022,spect-heart,SVC,class_likelihood_sampling,0,3,4,0.3782991202346041
+2026-09-27 12:25:15.613463,spect-heart,SVC,class_likelihood_sampling,0,4,0,0.0
+2026-09-27 12:25:15.666291,spect-heart,SVC,class_likelihood_sampling,0,4,1,0.16845582163501227
+2026-09-27 12:25:15.750807,spect-heart,SVC,class_likelihood_sampling,0,4,2,0.3782991202346041
+2026-09-27 12:25:15.891367,spect-heart,SVC,class_likelihood_sampling,0,4,3,0.3526717557251908
+2026-09-27 12:25:15.985942,spect-heart,SVC,class_likelihood_sampling,0,4,4,0.24682124158563945

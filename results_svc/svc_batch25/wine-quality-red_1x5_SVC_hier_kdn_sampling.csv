@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:09:30.187258,wine-quality-red,SVC,hier_kdn_sampling,0,0,0,0.163659469374543
+2026-11-11 09:09:46.120325,wine-quality-red,SVC,hier_kdn_sampling,0,0,1,0.15396416098181942
+2026-11-11 09:09:57.267619,wine-quality-red,SVC,hier_kdn_sampling,0,0,2,0.2709391902966727
+2026-11-11 09:10:02.840376,wine-quality-red,SVC,hier_kdn_sampling,0,0,3,0.27387890363550293
+2026-11-11 09:10:05.485535,wine-quality-red,SVC,hier_kdn_sampling,0,0,4,0.35399843709299306
+2026-11-11 09:10:05.531203,wine-quality-red,SVC,hier_kdn_sampling,0,1,0,0.1914861036674067
+2026-11-11 09:10:19.077320,wine-quality-red,SVC,hier_kdn_sampling,0,1,1,0.2127856293752477
+2026-11-11 09:10:24.701081,wine-quality-red,SVC,hier_kdn_sampling,0,1,2,0.1482479784366577
+2026-11-11 09:10:34.197739,wine-quality-red,SVC,hier_kdn_sampling,0,1,3,0.21935570110947733
+2026-11-11 09:10:36.724470,wine-quality-red,SVC,hier_kdn_sampling,0,1,4,0.16233159930638918
+2026-11-11 09:10:36.802643,wine-quality-red,SVC,hier_kdn_sampling,0,2,0,0.07836268309312755
+2026-11-11 09:10:49.476540,wine-quality-red,SVC,hier_kdn_sampling,0,2,1,-0.021184139054861495
+2026-11-11 09:10:53.236431,wine-quality-red,SVC,hier_kdn_sampling,0,2,2,0.012012417330274139
+2026-11-11 09:10:55.998293,wine-quality-red,SVC,hier_kdn_sampling,0,2,3,0.217138323194922
+2026-11-11 09:10:58.160915,wine-quality-red,SVC,hier_kdn_sampling,0,2,4,0.2764032987496674
+2026-11-11 09:10:58.221558,wine-quality-red,SVC,hier_kdn_sampling,0,3,0,0.13334703599366426
+2026-11-11 09:11:08.723828,wine-quality-red,SVC,hier_kdn_sampling,0,3,1,0.09882907066747904
+2026-11-11 09:11:17.037298,wine-quality-red,SVC,hier_kdn_sampling,0,3,2,0.22275125466477919
+2026-11-11 09:11:20.756660,wine-quality-red,SVC,hier_kdn_sampling,0,3,3,0.2183834163586693
+2026-11-11 09:11:23.498091,wine-quality-red,SVC,hier_kdn_sampling,0,3,4,0.2004900222444307
+2026-11-11 09:11:23.548898,wine-quality-red,SVC,hier_kdn_sampling,0,4,0,0.10943606923506422
+2026-11-11 09:11:31.990652,wine-quality-red,SVC,hier_kdn_sampling,0,4,1,0.23038674845903762
+2026-11-11 09:11:37.899452,wine-quality-red,SVC,hier_kdn_sampling,0,4,2,0.19150882560249538
+2026-11-11 09:11:45.074148,wine-quality-red,SVC,hier_kdn_sampling,0,4,3,0.1737040851355991
+2026-11-11 09:11:46.686013,wine-quality-red,SVC,hier_kdn_sampling,0,4,4,0.2567420186396986

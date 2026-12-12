@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:30:40.475499,banknote-authentication,SVC,hierarchical_sampling,0,0,0,1.0
+2026-11-20 03:30:41.691782,banknote-authentication,SVC,hierarchical_sampling,0,0,1,1.0
+2026-11-20 03:30:42.722318,banknote-authentication,SVC,hierarchical_sampling,0,0,2,1.0
+2026-11-20 03:30:43.212834,banknote-authentication,SVC,hierarchical_sampling,0,1,0,1.0
+2026-11-20 03:30:44.203522,banknote-authentication,SVC,hierarchical_sampling,0,1,1,1.0
+2026-11-20 03:30:44.978429,banknote-authentication,SVC,hierarchical_sampling,0,1,2,1.0
+2026-11-20 03:30:45.481446,banknote-authentication,SVC,hierarchical_sampling,0,2,0,1.0
+2026-11-20 03:30:46.291573,banknote-authentication,SVC,hierarchical_sampling,0,2,1,1.0
+2026-11-20 03:30:47.150170,banknote-authentication,SVC,hierarchical_sampling,0,2,2,1.0
+2026-11-20 03:30:47.609248,banknote-authentication,SVC,hierarchical_sampling,0,3,0,1.0
+2026-11-20 03:30:48.702749,banknote-authentication,SVC,hierarchical_sampling,0,3,1,1.0
+2026-11-20 03:30:49.578889,banknote-authentication,SVC,hierarchical_sampling,0,3,2,1.0
+2026-11-20 03:30:50.214119,banknote-authentication,SVC,hierarchical_sampling,0,4,0,1.0
+2026-11-20 03:30:51.876117,banknote-authentication,SVC,hierarchical_sampling,0,4,1,1.0
+2026-11-20 03:30:53.209994,banknote-authentication,SVC,hierarchical_sampling,0,4,2,1.0

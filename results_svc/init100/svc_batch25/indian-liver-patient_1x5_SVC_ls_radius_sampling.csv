@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:42.698352,indian-liver-patient,SVC,ls_radius_sampling,0,0,0,0.1934306569343066
+2026-11-18 03:43:43.873484,indian-liver-patient,SVC,ls_radius_sampling,0,0,1,0.16541353383458646
+2026-11-18 03:43:44.786815,indian-liver-patient,SVC,ls_radius_sampling,0,0,2,0.2556390977443609
+2026-11-18 03:43:45.050569,indian-liver-patient,SVC,ls_radius_sampling,0,1,0,0.2137757244855102
+2026-11-18 03:43:46.658178,indian-liver-patient,SVC,ls_radius_sampling,0,1,1,0.1800262812089357
+2026-11-18 03:43:48.127881,indian-liver-patient,SVC,ls_radius_sampling,0,1,2,0.23042647994907706
+2026-11-18 03:43:48.259660,indian-liver-patient,SVC,ls_radius_sampling,0,2,0,0.030310206014681373
+2026-11-18 03:43:49.863672,indian-liver-patient,SVC,ls_radius_sampling,0,2,1,0.10301868711068507
+2026-11-18 03:43:50.974391,indian-liver-patient,SVC,ls_radius_sampling,0,2,2,0.02404317958783131
+2026-11-18 03:43:51.164460,indian-liver-patient,SVC,ls_radius_sampling,0,3,0,0.09221658206429784
+2026-11-18 03:43:52.200373,indian-liver-patient,SVC,ls_radius_sampling,0,3,1,0.08625443087829854
+2026-11-18 03:43:53.661876,indian-liver-patient,SVC,ls_radius_sampling,0,3,2,0.1073573573573573
+2026-11-18 03:43:53.795695,indian-liver-patient,SVC,ls_radius_sampling,0,4,0,0.016472868217054182
+2026-11-18 03:43:54.470383,indian-liver-patient,SVC,ls_radius_sampling,0,4,1,0.0
+2026-11-18 03:43:55.393169,indian-liver-patient,SVC,ls_radius_sampling,0,4,2,0.0

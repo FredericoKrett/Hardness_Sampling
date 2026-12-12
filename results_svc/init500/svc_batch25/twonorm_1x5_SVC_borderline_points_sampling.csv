@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:12:12.311332,twonorm,SVC,borderline_points_sampling,0,0,0,0.95
+2026-11-19 14:15:15.946144,twonorm,SVC,borderline_points_sampling,0,0,1,0.9527027027027027
+2026-11-19 14:18:03.282738,twonorm,SVC,borderline_points_sampling,0,0,2,0.9527027027027027
+2026-11-19 14:18:03.734179,twonorm,SVC,borderline_points_sampling,0,1,0,0.9418918918918919
+2026-11-19 14:20:34.936185,twonorm,SVC,borderline_points_sampling,0,1,1,0.9472972972972973
+2026-11-19 14:23:38.163147,twonorm,SVC,borderline_points_sampling,0,1,2,0.9513513513513514
+2026-11-19 14:23:38.600292,twonorm,SVC,borderline_points_sampling,0,2,0,0.9581079551057528
+2026-11-19 14:26:09.134512,twonorm,SVC,borderline_points_sampling,0,2,1,0.9567571515964974
+2026-11-19 14:28:15.468680,twonorm,SVC,borderline_points_sampling,0,2,2,0.9527028754460356
+2026-11-19 14:28:15.707681,twonorm,SVC,borderline_points_sampling,0,3,0,0.954053802340042
+2026-11-19 14:29:39.607572,twonorm,SVC,borderline_points_sampling,0,3,1,0.9540536345291685
+2026-11-19 14:30:55.778854,twonorm,SVC,borderline_points_sampling,0,3,2,0.9527020117167526
+2026-11-19 14:30:55.919963,twonorm,SVC,borderline_points_sampling,0,4,0,0.9391891891891891
+2026-11-19 14:32:04.032464,twonorm,SVC,borderline_points_sampling,0,4,1,0.9391896333847086
+2026-11-19 14:33:08.308954,twonorm,SVC,borderline_points_sampling,0,4,2,0.9364876463176348

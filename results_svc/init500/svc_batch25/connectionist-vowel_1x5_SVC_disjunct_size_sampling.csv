@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:12.665760,connectionist-vowel,SVC,disjunct_size_sampling,0,0,0,0.8611111111111112
+2026-11-19 13:35:13.748703,connectionist-vowel,SVC,disjunct_size_sampling,0,0,1,0.8666666666666667
+2026-11-19 13:35:14.870315,connectionist-vowel,SVC,disjunct_size_sampling,0,0,2,0.8944444444444445
+2026-11-19 13:35:15.745440,connectionist-vowel,SVC,disjunct_size_sampling,0,1,0,0.8722222222222222
+2026-11-19 13:35:16.968407,connectionist-vowel,SVC,disjunct_size_sampling,0,1,1,0.8888888888888888
+2026-11-19 13:35:18.125480,connectionist-vowel,SVC,disjunct_size_sampling,0,1,2,0.8944444444444445
+2026-11-19 13:35:18.943103,connectionist-vowel,SVC,disjunct_size_sampling,0,2,0,0.8666666666666667
+2026-11-19 13:35:19.712269,connectionist-vowel,SVC,disjunct_size_sampling,0,2,1,0.8833333333333333
+2026-11-19 13:35:21.052034,connectionist-vowel,SVC,disjunct_size_sampling,0,2,2,0.9222222222222223
+2026-11-19 13:35:21.880752,connectionist-vowel,SVC,disjunct_size_sampling,0,3,0,0.861111111111111
+2026-11-19 13:35:22.802110,connectionist-vowel,SVC,disjunct_size_sampling,0,3,1,0.8611111111111112
+2026-11-19 13:35:23.743371,connectionist-vowel,SVC,disjunct_size_sampling,0,3,2,0.861111111111111
+2026-11-19 13:35:24.515507,connectionist-vowel,SVC,disjunct_size_sampling,0,4,0,0.8277777777777777
+2026-11-19 13:35:25.029731,connectionist-vowel,SVC,disjunct_size_sampling,0,4,1,0.85
+2026-11-19 13:35:26.035783,connectionist-vowel,SVC,disjunct_size_sampling,0,4,2,0.8555555555555556

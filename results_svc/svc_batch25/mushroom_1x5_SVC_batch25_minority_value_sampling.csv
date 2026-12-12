@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 06:40:58.760000,mushroom,SVC,minority_value_sampling,0,0,0,0.24451843940441043
+2026-09-27 06:40:58.827673,mushroom,SVC,minority_value_sampling,0,0,1,0.5429431469149785
+2026-09-27 06:40:58.902445,mushroom,SVC,minority_value_sampling,0,0,2,0.5732415832353805
+2026-09-27 06:40:58.993013,mushroom,SVC,minority_value_sampling,0,0,3,0.6092158916866693
+2026-09-27 06:40:59.095043,mushroom,SVC,minority_value_sampling,0,0,4,0.8150362088057463
+2026-09-27 06:40:59.114628,mushroom,SVC,minority_value_sampling,0,1,0,0.04471177181578534
+2026-09-27 06:40:59.174206,mushroom,SVC,minority_value_sampling,0,1,1,0.8080599942541831
+2026-09-27 06:40:59.241406,mushroom,SVC,minority_value_sampling,0,1,2,0.6093658746851001
+2026-09-27 06:40:59.324184,mushroom,SVC,minority_value_sampling,0,1,3,0.8033719194934054
+2026-09-27 06:40:59.415100,mushroom,SVC,minority_value_sampling,0,1,4,0.7862315231417445
+2026-09-27 06:40:59.431349,mushroom,SVC,minority_value_sampling,0,2,0,0.14499829514056262
+2026-09-27 06:40:59.484528,mushroom,SVC,minority_value_sampling,0,2,1,0.6084024797692036
+2026-09-27 06:40:59.555187,mushroom,SVC,minority_value_sampling,0,2,2,0.6625377759018423
+2026-09-27 06:40:59.644055,mushroom,SVC,minority_value_sampling,0,2,3,0.9126524654527726
+2026-09-27 06:40:59.748294,mushroom,SVC,minority_value_sampling,0,2,4,0.8717621848688484
+2026-09-27 06:40:59.769269,mushroom,SVC,minority_value_sampling,0,3,0,0.08755373753402984
+2026-09-27 06:40:59.835238,mushroom,SVC,minority_value_sampling,0,3,1,0.3399469585674959
+2026-09-27 06:40:59.916558,mushroom,SVC,minority_value_sampling,0,3,2,0.5888951516349228
+2026-09-27 06:41:00.001453,mushroom,SVC,minority_value_sampling,0,3,3,0.8987261921048232
+2026-09-27 06:41:00.118304,mushroom,SVC,minority_value_sampling,0,3,4,0.8794411824378545
+2026-09-27 06:41:00.138378,mushroom,SVC,minority_value_sampling,0,4,0,0.014913957934990396
+2026-09-27 06:41:00.195257,mushroom,SVC,minority_value_sampling,0,4,1,0.8203698787717901
+2026-09-27 06:41:00.264412,mushroom,SVC,minority_value_sampling,0,4,2,0.423863342248296
+2026-09-27 06:41:00.346326,mushroom,SVC,minority_value_sampling,0,4,3,0.7586846990188278
+2026-09-27 06:41:00.445330,mushroom,SVC,minority_value_sampling,0,4,4,0.7476028456541912

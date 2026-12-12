@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:59:03.172214,systhetic-control,SVC,random_sampling,0,0,0,0.65
+2026-09-27 12:59:03.191277,systhetic-control,SVC,random_sampling,0,0,1,0.72
+2026-09-27 12:59:03.207979,systhetic-control,SVC,random_sampling,0,0,2,0.89
+2026-09-27 12:59:03.235106,systhetic-control,SVC,random_sampling,0,0,3,0.95
+2026-09-27 12:59:03.252531,systhetic-control,SVC,random_sampling,0,0,4,0.96
+2026-09-27 12:59:03.262353,systhetic-control,SVC,random_sampling,0,1,0,0.5700000000000001
+2026-09-27 12:59:03.273489,systhetic-control,SVC,random_sampling,0,1,1,0.75
+2026-09-27 12:59:03.288067,systhetic-control,SVC,random_sampling,0,1,2,0.84
+2026-09-27 12:59:03.302593,systhetic-control,SVC,random_sampling,0,1,3,0.92
+2026-09-27 12:59:03.324185,systhetic-control,SVC,random_sampling,0,1,4,0.9299999999999999
+2026-09-27 12:59:03.331869,systhetic-control,SVC,random_sampling,0,2,0,0.74
+2026-09-27 12:59:03.344174,systhetic-control,SVC,random_sampling,0,2,1,0.73
+2026-09-27 12:59:03.358350,systhetic-control,SVC,random_sampling,0,2,2,0.9299999999999999
+2026-09-27 12:59:03.376067,systhetic-control,SVC,random_sampling,0,2,3,0.95
+2026-09-27 12:59:03.396012,systhetic-control,SVC,random_sampling,0,2,4,0.98
+2026-09-27 12:59:03.405047,systhetic-control,SVC,random_sampling,0,3,0,0.6799999999999999
+2026-09-27 12:59:03.413493,systhetic-control,SVC,random_sampling,0,3,1,0.87
+2026-09-27 12:59:03.425657,systhetic-control,SVC,random_sampling,0,3,2,0.9
+2026-09-27 12:59:03.440980,systhetic-control,SVC,random_sampling,0,3,3,0.96
+2026-09-27 12:59:03.462582,systhetic-control,SVC,random_sampling,0,3,4,0.97
+2026-09-27 12:59:03.473679,systhetic-control,SVC,random_sampling,0,4,0,0.6200000000000001
+2026-09-27 12:59:03.487334,systhetic-control,SVC,random_sampling,0,4,1,0.85
+2026-09-27 12:59:03.502236,systhetic-control,SVC,random_sampling,0,4,2,0.85
+2026-09-27 12:59:03.520517,systhetic-control,SVC,random_sampling,0,4,3,0.89
+2026-09-27 12:59:03.539769,systhetic-control,SVC,random_sampling,0,4,4,0.89

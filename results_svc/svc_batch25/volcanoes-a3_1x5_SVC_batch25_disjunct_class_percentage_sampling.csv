@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:14:35.035432,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,0,0,0.06500871764412841
+2026-09-27 16:14:39.364803,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,0,1,0.014352247885181857
+2026-09-27 16:14:42.580165,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,0,2,0.2182252077072654
+2026-09-27 16:14:45.459982,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,0,3,0.22827548035107137
+2026-09-27 16:14:48.141153,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,0,4,0.21175900500726852
+2026-09-27 16:14:48.149293,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,1,0,0.05085820245019568
+2026-09-27 16:14:52.346167,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,1,1,0.1495370678745087
+2026-09-27 16:14:55.759463,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,1,2,0.26781135886877483
+2026-09-27 16:14:58.605974,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,1,3,0.24403183023872677
+2026-09-27 16:15:01.227313,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,1,4,0.18428113909806976
+2026-09-27 16:15:01.239023,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,2,0,0.01962284777261547
+2026-09-27 16:15:06.015686,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,2,1,0.0
+2026-09-27 16:15:08.404424,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,2,2,0.4418133468405724
+2026-09-27 16:15:11.501475,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,2,3,0.3898961937716262
+2026-09-27 16:15:14.322307,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,2,4,0.3896850121149187
+2026-09-27 16:15:14.330182,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,3,0,0.37431003835718957
+2026-09-27 16:15:18.138341,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,3,1,0.18545454545454543
+2026-09-27 16:15:21.312880,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,3,2,0.2601006003569689
+2026-09-27 16:15:24.593665,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,3,3,0.09861310377809662
+2026-09-27 16:15:27.343805,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,3,4,0.14933308460031713
+2026-09-27 16:15:27.354496,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,4,0,0.020968101717599663
+2026-09-27 16:15:31.529142,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,4,1,0.11783123329515088
+2026-09-27 16:15:34.941681,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,4,2,0.1615658362989324
+2026-09-27 16:15:37.971435,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,4,3,0.2257859132510942
+2026-09-27 16:15:40.822055,volcanoes-a3,SVC,disjunct_class_percentage_sampling,0,4,4,0.2257859132510942

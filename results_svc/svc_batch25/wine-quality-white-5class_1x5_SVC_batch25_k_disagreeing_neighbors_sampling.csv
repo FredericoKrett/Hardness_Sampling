@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:43:52.223207,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0838451048407024
+2026-09-27 22:43:54.484788,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-09-27 22:43:56.669788,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.07704032516846715
+2026-09-27 22:43:59.103291,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.06487682794638439
+2026-09-27 22:44:01.351871,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.06456822542805485
+2026-09-27 22:44:01.359298,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.005117117845253927
+2026-09-27 22:44:03.639085,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.10689856175872292
+2026-09-27 22:44:05.834212,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.07147885548681776
+2026-09-27 22:44:08.058345,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.12986202593080487
+2026-09-27 22:44:10.234891,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.13742101900276893
+2026-09-27 22:44:10.242718,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.06625566935109084
+2026-09-27 22:44:12.749502,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.05887677417174031
+2026-09-27 22:44:15.036404,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.06489420175514038
+2026-09-27 22:44:17.278914,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.13103984834289406
+2026-09-27 22:44:19.443496,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.15420069906007206
+2026-09-27 22:44:19.450731,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.11260259203862999
+2026-09-27 22:44:21.655335,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.09418242690745993
+2026-09-27 22:44:23.891721,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.0996106852889751
+2026-09-27 22:44:26.395769,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.13334728410751617
+2026-09-27 22:44:28.722762,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.1718966105347831
+2026-09-27 22:44:28.730190,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.14296597937008382
+2026-09-27 22:44:30.954131,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.058075641082618534
+2026-09-27 22:44:33.202525,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.09691682013784231
+2026-09-27 22:44:35.361614,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.09791348619028817
+2026-09-27 22:44:37.594190,wine-quality-white-5class,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.11459017221352463

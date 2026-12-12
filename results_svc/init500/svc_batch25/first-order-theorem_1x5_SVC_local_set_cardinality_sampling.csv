@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:39.970775,first-order-theorem,SVC,local_set_cardinality_sampling,0,0,0,0.1344750419725067
+2026-11-19 13:37:06.378700,first-order-theorem,SVC,local_set_cardinality_sampling,0,0,1,0.14413859035015775
+2026-11-19 13:38:47.027805,first-order-theorem,SVC,local_set_cardinality_sampling,0,0,2,0.15913440306197568
+2026-11-19 13:38:48.442737,first-order-theorem,SVC,local_set_cardinality_sampling,0,1,0,0.17510283589263576
+2026-11-19 13:40:25.744567,first-order-theorem,SVC,local_set_cardinality_sampling,0,1,1,0.1503240021941038
+2026-11-19 13:42:07.137422,first-order-theorem,SVC,local_set_cardinality_sampling,0,1,2,0.12321191973337886
+2026-11-19 13:42:08.543388,first-order-theorem,SVC,local_set_cardinality_sampling,0,2,0,0.17508866272208368
+2026-11-19 13:43:54.695189,first-order-theorem,SVC,local_set_cardinality_sampling,0,2,1,0.1775493103648258
+2026-11-19 13:45:41.358503,first-order-theorem,SVC,local_set_cardinality_sampling,0,2,2,0.19090765625604822
+2026-11-19 13:45:43.234498,first-order-theorem,SVC,local_set_cardinality_sampling,0,3,0,0.15220113597400076
+2026-11-19 13:47:31.322232,first-order-theorem,SVC,local_set_cardinality_sampling,0,3,1,0.12200753472278358
+2026-11-19 13:49:15.320796,first-order-theorem,SVC,local_set_cardinality_sampling,0,3,2,0.1255565923096954
+2026-11-19 13:49:16.653341,first-order-theorem,SVC,local_set_cardinality_sampling,0,4,0,0.1974646273816223
+2026-11-19 13:51:00.352171,first-order-theorem,SVC,local_set_cardinality_sampling,0,4,1,0.2246692392502757
+2026-11-19 13:52:41.083880,first-order-theorem,SVC,local_set_cardinality_sampling,0,4,2,0.21990657456344487

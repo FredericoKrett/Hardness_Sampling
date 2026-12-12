@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:53.768362,banknote-authentication,SVC,disjunct_size_sampling,0,0,0,0.9852917580360485
+2026-11-19 13:34:54.071822,banknote-authentication,SVC,disjunct_size_sampling,0,0,1,0.9852917580360485
+2026-11-19 13:34:54.407649,banknote-authentication,SVC,disjunct_size_sampling,0,0,2,0.9852917580360485
+2026-11-19 13:34:54.676932,banknote-authentication,SVC,disjunct_size_sampling,0,1,0,1.0
+2026-11-19 13:34:54.948745,banknote-authentication,SVC,disjunct_size_sampling,0,1,1,1.0
+2026-11-19 13:34:55.229121,banknote-authentication,SVC,disjunct_size_sampling,0,1,2,1.0
+2026-11-19 13:34:55.520118,banknote-authentication,SVC,disjunct_size_sampling,0,2,0,1.0
+2026-11-19 13:34:55.859541,banknote-authentication,SVC,disjunct_size_sampling,0,2,1,1.0
+2026-11-19 13:34:56.003054,banknote-authentication,SVC,disjunct_size_sampling,0,2,2,1.0
+2026-11-19 13:34:56.178571,banknote-authentication,SVC,disjunct_size_sampling,0,3,0,0.9926181367530578
+2026-11-19 13:34:56.483158,banknote-authentication,SVC,disjunct_size_sampling,0,3,1,1.0
+2026-11-19 13:34:56.930645,banknote-authentication,SVC,disjunct_size_sampling,0,3,2,1.0
+2026-11-19 13:34:57.083387,banknote-authentication,SVC,disjunct_size_sampling,0,4,0,1.0
+2026-11-19 13:34:57.335197,banknote-authentication,SVC,disjunct_size_sampling,0,4,1,1.0
+2026-11-19 13:34:57.881402,banknote-authentication,SVC,disjunct_size_sampling,0,4,2,1.0

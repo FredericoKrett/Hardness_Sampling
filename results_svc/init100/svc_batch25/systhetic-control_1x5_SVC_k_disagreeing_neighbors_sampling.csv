@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:09:28.346066,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.97
+2026-11-18 04:09:30.362991,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.99
+2026-11-18 04:09:32.110561,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.99
+2026-11-18 04:09:32.238362,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.99
+2026-11-18 04:09:33.788378,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.97
+2026-11-18 04:09:35.368987,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,1,2,1.0
+2026-11-18 04:09:35.625373,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.9299999999999999
+2026-11-18 04:09:37.168075,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.94
+2026-11-18 04:09:38.240002,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.98
+2026-11-18 04:09:38.399197,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.98
+2026-11-18 04:09:40.121956,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,3,1,1.0
+2026-11-18 04:09:41.571819,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.99
+2026-11-18 04:09:41.751364,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.89
+2026-11-18 04:09:43.020758,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.94
+2026-11-18 04:09:44.249884,systhetic-control,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.9199999999999999

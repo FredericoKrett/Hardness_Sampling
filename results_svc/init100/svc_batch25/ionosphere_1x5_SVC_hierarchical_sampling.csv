@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:45.218884,ionosphere,SVC,hierarchical_sampling,0,0,0,0.7748074309016765
+2026-11-18 03:43:45.463608,ionosphere,SVC,hierarchical_sampling,0,0,1,0.9067017082785809
+2026-11-18 03:43:45.609735,ionosphere,SVC,hierarchical_sampling,0,0,2,0.9067017082785809
+2026-11-18 03:43:45.661643,ionosphere,SVC,hierarchical_sampling,0,1,0,0.8028169014084507
+2026-11-18 03:43:45.804087,ionosphere,SVC,hierarchical_sampling,0,1,1,0.772093023255814
+2026-11-18 03:43:45.967834,ionosphere,SVC,hierarchical_sampling,0,1,2,0.8064516129032258
+2026-11-18 03:43:46.037277,ionosphere,SVC,hierarchical_sampling,0,2,0,0.8064516129032258
+2026-11-18 03:43:46.263991,ionosphere,SVC,hierarchical_sampling,0,2,1,0.8064516129032258
+2026-11-18 03:43:46.408486,ionosphere,SVC,hierarchical_sampling,0,2,2,0.8064516129032258
+2026-11-18 03:43:46.641650,ionosphere,SVC,hierarchical_sampling,0,3,0,0.8733031674208145
+2026-11-18 03:43:46.860923,ionosphere,SVC,hierarchical_sampling,0,3,1,0.9366515837104072
+2026-11-18 03:43:47.071399,ionosphere,SVC,hierarchical_sampling,0,3,2,0.9366515837104072
+2026-11-18 03:43:47.379403,ionosphere,SVC,hierarchical_sampling,0,4,0,0.8733031674208145
+2026-11-18 03:43:47.536573,ionosphere,SVC,hierarchical_sampling,0,4,1,0.905829596412556
+2026-11-18 03:43:47.738840,ionosphere,SVC,hierarchical_sampling,0,4,2,0.905829596412556

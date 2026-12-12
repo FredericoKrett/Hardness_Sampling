@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:03:06.195002,habermans-survival,SVC,borderline_points_sampling,0,0,0,-0.010291595197255754
+2026-09-27 03:03:06.224142,habermans-survival,SVC,borderline_points_sampling,0,0,1,0.0
+2026-09-27 03:03:06.247444,habermans-survival,SVC,borderline_points_sampling,0,0,2,0.0
+2026-09-27 03:03:06.270875,habermans-survival,SVC,borderline_points_sampling,0,0,3,0.0
+2026-09-27 03:03:06.316401,habermans-survival,SVC,borderline_points_sampling,0,0,4,0.16216216216216228
+2026-09-27 03:03:06.322236,habermans-survival,SVC,borderline_points_sampling,0,1,0,0.1392285983066791
+2026-09-27 03:03:06.347283,habermans-survival,SVC,borderline_points_sampling,0,1,1,0.0
+2026-09-27 03:03:06.370419,habermans-survival,SVC,borderline_points_sampling,0,1,2,-0.005494505494505475
+2026-09-27 03:03:06.392663,habermans-survival,SVC,borderline_points_sampling,0,1,3,0.0
+2026-09-27 03:03:06.414617,habermans-survival,SVC,borderline_points_sampling,0,1,4,0.0
+2026-09-27 03:03:06.421172,habermans-survival,SVC,borderline_points_sampling,0,2,0,0.17069486404833834
+2026-09-27 03:03:06.447342,habermans-survival,SVC,borderline_points_sampling,0,2,1,0.0
+2026-09-27 03:03:06.471256,habermans-survival,SVC,borderline_points_sampling,0,2,2,0.0
+2026-09-27 03:03:06.493363,habermans-survival,SVC,borderline_points_sampling,0,2,3,0.0
+2026-09-27 03:03:06.514187,habermans-survival,SVC,borderline_points_sampling,0,2,4,0.17408123791102503
+2026-09-27 03:03:06.520372,habermans-survival,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 03:03:06.559614,habermans-survival,SVC,borderline_points_sampling,0,3,1,0.0
+2026-09-27 03:03:06.583395,habermans-survival,SVC,borderline_points_sampling,0,3,2,0.0
+2026-09-27 03:03:06.607224,habermans-survival,SVC,borderline_points_sampling,0,3,3,0.0
+2026-09-27 03:03:06.628454,habermans-survival,SVC,borderline_points_sampling,0,3,4,0.0
+2026-09-27 03:03:06.634187,habermans-survival,SVC,borderline_points_sampling,0,4,0,0.1062271062271063
+2026-09-27 03:03:06.661654,habermans-survival,SVC,borderline_points_sampling,0,4,1,-0.09031044214487305
+2026-09-27 03:03:06.685459,habermans-survival,SVC,borderline_points_sampling,0,4,2,-0.0608695652173914
+2026-09-27 03:03:06.708437,habermans-survival,SVC,borderline_points_sampling,0,4,3,0.22391857506361323
+2026-09-27 03:03:06.729734,habermans-survival,SVC,borderline_points_sampling,0,4,4,0.07493309545049065

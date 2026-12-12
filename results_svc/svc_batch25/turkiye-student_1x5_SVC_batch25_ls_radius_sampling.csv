@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:36:21.652104,turkiye-student,SVC,ls_radius_sampling,0,0,0,0.04283790567405843
+2026-09-27 14:36:34.372404,turkiye-student,SVC,ls_radius_sampling,0,0,1,0.005322354490645109
+2026-09-27 14:36:46.319450,turkiye-student,SVC,ls_radius_sampling,0,0,2,0.0
+2026-09-27 14:36:58.709496,turkiye-student,SVC,ls_radius_sampling,0,0,3,0.0469389408857015
+2026-09-27 14:37:10.558086,turkiye-student,SVC,ls_radius_sampling,0,0,4,0.06162630505544375
+2026-09-27 14:37:10.575891,turkiye-student,SVC,ls_radius_sampling,0,1,0,0.06799343799020496
+2026-09-27 14:37:23.711793,turkiye-student,SVC,ls_radius_sampling,0,1,1,0.018727480501314453
+2026-09-27 14:37:35.213765,turkiye-student,SVC,ls_radius_sampling,0,1,2,0.02607645670589609
+2026-09-27 14:37:48.268410,turkiye-student,SVC,ls_radius_sampling,0,1,3,0.04956956036012361
+2026-09-27 14:37:59.052904,turkiye-student,SVC,ls_radius_sampling,0,1,4,0.042138174184917276
+2026-09-27 14:37:59.066528,turkiye-student,SVC,ls_radius_sampling,0,2,0,-0.0018097795033507058
+2026-09-27 14:38:11.399608,turkiye-student,SVC,ls_radius_sampling,0,2,1,-0.0005901942426433937
+2026-09-27 14:38:23.380943,turkiye-student,SVC,ls_radius_sampling,0,2,2,0.035593114774518986
+2026-09-27 14:38:35.795463,turkiye-student,SVC,ls_radius_sampling,0,2,3,0.08290555444154812
+2026-09-27 14:38:47.005668,turkiye-student,SVC,ls_radius_sampling,0,2,4,0.09900883565088803
+2026-09-27 14:38:47.020337,turkiye-student,SVC,ls_radius_sampling,0,3,0,0.02640115572774726
+2026-09-27 14:38:58.859766,turkiye-student,SVC,ls_radius_sampling,0,3,1,0.011404508710837757
+2026-09-27 14:39:10.487258,turkiye-student,SVC,ls_radius_sampling,0,3,2,0.037523549697598524
+2026-09-27 14:39:23.094757,turkiye-student,SVC,ls_radius_sampling,0,3,3,0.034302887283700345
+2026-09-27 14:39:34.143102,turkiye-student,SVC,ls_radius_sampling,0,3,4,0.038227489000243864
+2026-09-27 14:39:34.157046,turkiye-student,SVC,ls_radius_sampling,0,4,0,0.0486340995068153
+2026-09-27 14:39:46.419413,turkiye-student,SVC,ls_radius_sampling,0,4,1,0.04610872286818035
+2026-09-27 14:39:57.801228,turkiye-student,SVC,ls_radius_sampling,0,4,2,0.03378783899563853
+2026-09-27 14:40:10.079582,turkiye-student,SVC,ls_radius_sampling,0,4,3,0.10392229842295853
+2026-09-27 14:40:20.524044,turkiye-student,SVC,ls_radius_sampling,0,4,4,0.09364434631655238

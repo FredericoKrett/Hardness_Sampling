@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:06:15.247818,car-evaluation,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 02:06:16.153062,car-evaluation,SVC,ls_radius_sampling,0,0,1,0.0
+2026-09-27 02:06:17.016323,car-evaluation,SVC,ls_radius_sampling,0,0,2,0.08855303070618914
+2026-09-27 02:06:17.884848,car-evaluation,SVC,ls_radius_sampling,0,0,3,0.15702818454594403
+2026-09-27 02:06:18.757633,car-evaluation,SVC,ls_radius_sampling,0,0,4,0.27044909236324854
+2026-09-27 02:06:18.763809,car-evaluation,SVC,ls_radius_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:06:19.701661,car-evaluation,SVC,ls_radius_sampling,0,1,1,0.20276497695852536
+2026-09-27 02:06:20.611189,car-evaluation,SVC,ls_radius_sampling,0,1,2,0.48095618461298684
+2026-09-27 02:06:21.674980,car-evaluation,SVC,ls_radius_sampling,0,1,3,0.5439666365031278
+2026-09-27 02:06:22.579970,car-evaluation,SVC,ls_radius_sampling,0,1,4,0.5331684281538116
+2026-09-27 02:06:22.592192,car-evaluation,SVC,ls_radius_sampling,0,2,0,0.0
+2026-09-27 02:06:23.428822,car-evaluation,SVC,ls_radius_sampling,0,2,1,0.12450296927446436
+2026-09-27 02:06:24.223813,car-evaluation,SVC,ls_radius_sampling,0,2,2,0.3622562232440145
+2026-09-27 02:06:25.049860,car-evaluation,SVC,ls_radius_sampling,0,2,3,0.42767873552655755
+2026-09-27 02:06:25.828911,car-evaluation,SVC,ls_radius_sampling,0,2,4,0.5451414605243667
+2026-09-27 02:06:25.836154,car-evaluation,SVC,ls_radius_sampling,0,3,0,0.0
+2026-09-27 02:06:26.649270,car-evaluation,SVC,ls_radius_sampling,0,3,1,0.08804013594432758
+2026-09-27 02:06:27.448939,car-evaluation,SVC,ls_radius_sampling,0,3,2,0.36814431162488426
+2026-09-27 02:06:28.225999,car-evaluation,SVC,ls_radius_sampling,0,3,3,0.5495534703967412
+2026-09-27 02:06:29.021826,car-evaluation,SVC,ls_radius_sampling,0,3,4,0.5868960283329117
+2026-09-27 02:06:29.027384,car-evaluation,SVC,ls_radius_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:06:29.852136,car-evaluation,SVC,ls_radius_sampling,0,4,1,0.24170027331281907
+2026-09-27 02:06:30.660330,car-evaluation,SVC,ls_radius_sampling,0,4,2,0.3126703153266619
+2026-09-27 02:06:31.443407,car-evaluation,SVC,ls_radius_sampling,0,4,3,0.258227662537565
+2026-09-27 02:06:32.229539,car-evaluation,SVC,ls_radius_sampling,0,4,4,0.6053320407174019

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:10:00.519503,climate-simulation-craches,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 02:10:00.723755,climate-simulation-craches,SVC,ls_radius_sampling,0,0,1,0.0
+2026-09-27 02:10:00.909189,climate-simulation-craches,SVC,ls_radius_sampling,0,0,2,0.0
+2026-09-27 02:10:01.085717,climate-simulation-craches,SVC,ls_radius_sampling,0,0,3,0.0
+2026-09-27 02:10:01.242997,climate-simulation-craches,SVC,ls_radius_sampling,0,0,4,0.0
+2026-09-27 02:10:01.248633,climate-simulation-craches,SVC,ls_radius_sampling,0,1,0,0.0
+2026-09-27 02:10:01.434864,climate-simulation-craches,SVC,ls_radius_sampling,0,1,1,0.0
+2026-09-27 02:10:01.621809,climate-simulation-craches,SVC,ls_radius_sampling,0,1,2,0.0
+2026-09-27 02:10:01.789872,climate-simulation-craches,SVC,ls_radius_sampling,0,1,3,0.0
+2026-09-27 02:10:01.955100,climate-simulation-craches,SVC,ls_radius_sampling,0,1,4,0.0
+2026-09-27 02:10:01.961268,climate-simulation-craches,SVC,ls_radius_sampling,0,2,0,0.0
+2026-09-27 02:10:02.149467,climate-simulation-craches,SVC,ls_radius_sampling,0,2,1,0.0
+2026-09-27 02:10:02.328440,climate-simulation-craches,SVC,ls_radius_sampling,0,2,2,0.0
+2026-09-27 02:10:02.498515,climate-simulation-craches,SVC,ls_radius_sampling,0,2,3,0.0
+2026-09-27 02:10:02.657067,climate-simulation-craches,SVC,ls_radius_sampling,0,2,4,0.0
+2026-09-27 02:10:02.663102,climate-simulation-craches,SVC,ls_radius_sampling,0,3,0,0.0
+2026-09-27 02:10:02.863418,climate-simulation-craches,SVC,ls_radius_sampling,0,3,1,0.0
+2026-09-27 02:10:03.051234,climate-simulation-craches,SVC,ls_radius_sampling,0,3,2,0.0
+2026-09-27 02:10:03.220944,climate-simulation-craches,SVC,ls_radius_sampling,0,3,3,0.0
+2026-09-27 02:10:03.390402,climate-simulation-craches,SVC,ls_radius_sampling,0,3,4,0.0
+2026-09-27 02:10:03.417421,climate-simulation-craches,SVC,ls_radius_sampling,0,4,0,0.0
+2026-09-27 02:10:03.606920,climate-simulation-craches,SVC,ls_radius_sampling,0,4,1,0.0
+2026-09-27 02:10:03.794952,climate-simulation-craches,SVC,ls_radius_sampling,0,4,2,0.0
+2026-09-27 02:10:03.964310,climate-simulation-craches,SVC,ls_radius_sampling,0,4,3,0.0
+2026-09-27 02:10:04.123246,climate-simulation-craches,SVC,ls_radius_sampling,0,4,4,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:52.570393,statlog-german-credit,SVC,hierarchical_sampling,0,0,0,0.0
+2026-10-22 02:03:53.322523,statlog-german-credit,SVC,hierarchical_sampling,0,0,1,0.0
+2026-10-22 02:03:53.901036,statlog-german-credit,SVC,hierarchical_sampling,0,0,2,0.0
+2026-10-22 02:03:54.749644,statlog-german-credit,SVC,hierarchical_sampling,0,0,3,0.0
+2026-10-22 02:03:55.158211,statlog-german-credit,SVC,hierarchical_sampling,0,0,4,0.0
+2026-10-22 02:03:55.534582,statlog-german-credit,SVC,hierarchical_sampling,0,1,0,0.0
+2026-10-22 02:03:56.261905,statlog-german-credit,SVC,hierarchical_sampling,0,1,1,0.0
+2026-10-22 02:03:56.829633,statlog-german-credit,SVC,hierarchical_sampling,0,1,2,0.08064516129032262
+2026-10-22 02:03:57.439356,statlog-german-credit,SVC,hierarchical_sampling,0,1,3,0.14021164021164012
+2026-10-22 02:03:57.890674,statlog-german-credit,SVC,hierarchical_sampling,0,1,4,0.16666666666666663
+2026-10-22 02:03:58.178086,statlog-german-credit,SVC,hierarchical_sampling,0,2,0,0.0
+2026-10-22 02:03:58.935624,statlog-german-credit,SVC,hierarchical_sampling,0,2,1,0.046052631578947345
+2026-10-22 02:03:59.351804,statlog-german-credit,SVC,hierarchical_sampling,0,2,2,0.0
+2026-10-22 02:03:59.769245,statlog-german-credit,SVC,hierarchical_sampling,0,2,3,0.0
+2026-10-22 02:04:00.190834,statlog-german-credit,SVC,hierarchical_sampling,0,2,4,0.0
+2026-10-22 02:04:00.396278,statlog-german-credit,SVC,hierarchical_sampling,0,3,0,0.0
+2026-10-22 02:04:00.747504,statlog-german-credit,SVC,hierarchical_sampling,0,3,1,0.0
+2026-10-22 02:04:01.067498,statlog-german-credit,SVC,hierarchical_sampling,0,3,2,0.023178807947019986
+2026-10-22 02:04:01.324915,statlog-german-credit,SVC,hierarchical_sampling,0,3,3,0.023178807947019986
+2026-10-22 02:04:01.541188,statlog-german-credit,SVC,hierarchical_sampling,0,3,4,0.023178807947019986
+2026-10-22 02:04:01.767414,statlog-german-credit,SVC,hierarchical_sampling,0,4,0,0.0
+2026-10-22 02:04:02.532206,statlog-german-credit,SVC,hierarchical_sampling,0,4,1,0.1149068322981367
+2026-10-22 02:04:03.198142,statlog-german-credit,SVC,hierarchical_sampling,0,4,2,0.2663043478260869
+2026-10-22 02:04:03.693847,statlog-german-credit,SVC,hierarchical_sampling,0,4,3,0.21875
+2026-10-22 02:04:04.228688,statlog-german-credit,SVC,hierarchical_sampling,0,4,4,0.26315789473684215

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:05:29.111658,seeds,SVC,random_sampling,0,0,0,0.8928571428571429
+2026-11-18 04:05:29.203091,seeds,SVC,random_sampling,0,0,1,0.9285714285714286
+2026-11-18 04:05:29.320487,seeds,SVC,random_sampling,0,0,2,0.8928571428571429
+2026-11-18 04:05:29.389267,seeds,SVC,random_sampling,0,1,0,0.8214285714285714
+2026-11-18 04:05:29.509517,seeds,SVC,random_sampling,0,1,1,0.8571428571428572
+2026-11-18 04:05:29.646072,seeds,SVC,random_sampling,0,1,2,0.8214285714285714
+2026-11-18 04:05:29.733368,seeds,SVC,random_sampling,0,2,0,1.0
+2026-11-18 04:05:29.834774,seeds,SVC,random_sampling,0,2,1,1.0
+2026-11-18 04:05:29.941518,seeds,SVC,random_sampling,0,2,2,1.0
+2026-11-18 04:05:30.046617,seeds,SVC,random_sampling,0,3,0,0.8214285714285714
+2026-11-18 04:05:30.150325,seeds,SVC,random_sampling,0,3,1,0.8214285714285714
+2026-11-18 04:05:30.238284,seeds,SVC,random_sampling,0,3,2,0.8214285714285714
+2026-11-18 04:05:30.287962,seeds,SVC,random_sampling,0,4,0,0.75
+2026-11-18 04:05:30.348057,seeds,SVC,random_sampling,0,4,1,0.75
+2026-11-18 04:05:30.440600,seeds,SVC,random_sampling,0,4,2,0.8571428571428572

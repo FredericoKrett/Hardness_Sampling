@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:59:30.707647,hill-valley-without-noise,SVC,kdn_adj,0,0,0,0.0
+2026-11-05 03:59:33.590477,hill-valley-without-noise,SVC,kdn_adj,0,0,1,0.0
+2026-11-05 03:59:37.380904,hill-valley-without-noise,SVC,kdn_adj,0,0,2,0.0
+2026-11-05 03:59:41.847952,hill-valley-without-noise,SVC,kdn_adj,0,0,3,0.0
+2026-11-05 03:59:45.088578,hill-valley-without-noise,SVC,kdn_adj,0,0,4,0.008435346157802726
+2026-11-05 03:59:46.399991,hill-valley-without-noise,SVC,kdn_adj,0,1,0,0.0012330456226881115
+2026-11-05 03:59:48.762707,hill-valley-without-noise,SVC,kdn_adj,0,1,1,-0.014787430683918634
+2026-11-05 03:59:52.224156,hill-valley-without-noise,SVC,kdn_adj,0,1,2,-0.03335007533902545
+2026-11-05 03:59:56.180357,hill-valley-without-noise,SVC,kdn_adj,0,1,3,-0.02593486127864897
+2026-11-05 03:59:58.742829,hill-valley-without-noise,SVC,kdn_adj,0,1,4,-0.027380712703845456
+2026-11-05 03:59:59.931431,hill-valley-without-noise,SVC,kdn_adj,0,2,0,0.0
+2026-11-05 04:00:03.191778,hill-valley-without-noise,SVC,kdn_adj,0,2,1,0.05221932114882499
+2026-11-05 04:00:06.773086,hill-valley-without-noise,SVC,kdn_adj,0,2,2,0.0
+2026-11-05 04:00:09.593954,hill-valley-without-noise,SVC,kdn_adj,0,2,3,0.06188679245283024
+2026-11-05 04:00:13.066299,hill-valley-without-noise,SVC,kdn_adj,0,2,4,0.053519967064635576
+2026-11-05 04:00:14.143087,hill-valley-without-noise,SVC,kdn_adj,0,3,0,0.017613870923352093
+2026-11-05 04:00:17.041156,hill-valley-without-noise,SVC,kdn_adj,0,3,1,-0.07020911895783333
+2026-11-05 04:00:20.685966,hill-valley-without-noise,SVC,kdn_adj,0,3,2,-0.07079646017699126
+2026-11-05 04:00:23.375458,hill-valley-without-noise,SVC,kdn_adj,0,3,3,-0.07902318562217037
+2026-11-05 04:00:26.327606,hill-valley-without-noise,SVC,kdn_adj,0,3,4,-0.07079646017699126
+2026-11-05 04:00:26.999933,hill-valley-without-noise,SVC,kdn_adj,0,4,0,0.0
+2026-11-05 04:00:29.695391,hill-valley-without-noise,SVC,kdn_adj,0,4,1,0.0
+2026-11-05 04:00:31.936807,hill-valley-without-noise,SVC,kdn_adj,0,4,2,0.03559158994090972
+2026-11-05 04:00:34.450092,hill-valley-without-noise,SVC,kdn_adj,0,4,3,0.0
+2026-11-05 04:00:36.768997,hill-valley-without-noise,SVC,kdn_adj,0,4,4,0.0

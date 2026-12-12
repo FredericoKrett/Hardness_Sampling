@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:45:22.956049,abalone-3class,SVC,disjunct_class_percentage_sampling,0,0,0,0.24012266499035861
+2026-09-27 01:45:34.614046,abalone-3class,SVC,disjunct_class_percentage_sampling,0,0,1,0.007303053347551436
+2026-09-27 01:45:45.960936,abalone-3class,SVC,disjunct_class_percentage_sampling,0,0,2,0.2276719513906127
+2026-09-27 01:45:58.559532,abalone-3class,SVC,disjunct_class_percentage_sampling,0,0,3,0.261771809988832
+2026-09-27 01:46:10.444003,abalone-3class,SVC,disjunct_class_percentage_sampling,0,0,4,0.3059450764700541
+2026-09-27 01:46:10.450875,abalone-3class,SVC,disjunct_class_percentage_sampling,0,1,0,0.0
+2026-09-27 01:46:13.644649,abalone-3class,SVC,disjunct_class_percentage_sampling,0,1,1,0.3674712638694375
+2026-09-27 01:46:21.920871,abalone-3class,SVC,disjunct_class_percentage_sampling,0,1,2,0.3518874625365973
+2026-09-27 01:46:31.571350,abalone-3class,SVC,disjunct_class_percentage_sampling,0,1,3,0.35681855122717665
+2026-09-27 01:46:42.193757,abalone-3class,SVC,disjunct_class_percentage_sampling,0,1,4,0.3774254373526553
+2026-09-27 01:46:42.200862,abalone-3class,SVC,disjunct_class_percentage_sampling,0,2,0,0.22059572545568074
+2026-09-27 01:46:55.245147,abalone-3class,SVC,disjunct_class_percentage_sampling,0,2,1,-0.04843212008645881
+2026-09-27 01:47:10.974625,abalone-3class,SVC,disjunct_class_percentage_sampling,0,2,2,-0.05593209328511728
+2026-09-27 01:47:22.444576,abalone-3class,SVC,disjunct_class_percentage_sampling,0,2,3,0.04017813817570115
+2026-09-27 01:47:32.487264,abalone-3class,SVC,disjunct_class_percentage_sampling,0,2,4,0.005768792030158454
+2026-09-27 01:47:32.497550,abalone-3class,SVC,disjunct_class_percentage_sampling,0,3,0,0.2178404391438964
+2026-09-27 01:47:41.694440,abalone-3class,SVC,disjunct_class_percentage_sampling,0,3,1,0.198163458220175
+2026-09-27 01:47:53.284306,abalone-3class,SVC,disjunct_class_percentage_sampling,0,3,2,0.2660051550231679
+2026-09-27 01:48:03.645489,abalone-3class,SVC,disjunct_class_percentage_sampling,0,3,3,0.34187796103632506
+2026-09-27 01:48:13.694776,abalone-3class,SVC,disjunct_class_percentage_sampling,0,3,4,0.3629113247166539
+2026-09-27 01:48:13.701728,abalone-3class,SVC,disjunct_class_percentage_sampling,0,4,0,0.12068316263754553
+2026-09-27 01:48:20.120223,abalone-3class,SVC,disjunct_class_percentage_sampling,0,4,1,0.29307823225486307
+2026-09-27 01:48:30.077386,abalone-3class,SVC,disjunct_class_percentage_sampling,0,4,2,0.31117338186960675
+2026-09-27 01:48:39.740196,abalone-3class,SVC,disjunct_class_percentage_sampling,0,4,3,0.39693538942026163
+2026-09-27 01:48:49.820377,abalone-3class,SVC,disjunct_class_percentage_sampling,0,4,4,0.41401610848394554

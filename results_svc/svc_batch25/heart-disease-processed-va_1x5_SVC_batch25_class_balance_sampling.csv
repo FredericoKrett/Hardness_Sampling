@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:06:05.962684,heart-disease-processed-va,SVC,class_balance_sampling,0,0,0,0.016897081413210335
+2026-09-27 03:06:05.977785,heart-disease-processed-va,SVC,class_balance_sampling,0,0,1,0.11789652247667515
+2026-09-27 03:06:05.990862,heart-disease-processed-va,SVC,class_balance_sampling,0,0,2,0.18297872340425536
+2026-09-27 03:06:06.004954,heart-disease-processed-va,SVC,class_balance_sampling,0,0,3,0.09319899244332486
+2026-09-27 03:06:06.020013,heart-disease-processed-va,SVC,class_balance_sampling,0,0,4,0.0893760539629006
+2026-09-27 03:06:06.025938,heart-disease-processed-va,SVC,class_balance_sampling,0,1,0,0.055597867479055485
+2026-09-27 03:06:06.035175,heart-disease-processed-va,SVC,class_balance_sampling,0,1,1,0.19327731092436973
+2026-09-27 03:06:06.056988,heart-disease-processed-va,SVC,class_balance_sampling,0,1,2,0.16805324459234616
+2026-09-27 03:06:06.070955,heart-disease-processed-va,SVC,class_balance_sampling,0,1,3,0.12162162162162171
+2026-09-27 03:06:06.085947,heart-disease-processed-va,SVC,class_balance_sampling,0,1,4,0.19123841617523174
+2026-09-27 03:06:06.091562,heart-disease-processed-va,SVC,class_balance_sampling,0,2,0,0.05198776758409773
+2026-09-27 03:06:06.101467,heart-disease-processed-va,SVC,class_balance_sampling,0,2,1,-0.0033444816053511683
+2026-09-27 03:06:06.112645,heart-disease-processed-va,SVC,class_balance_sampling,0,2,2,0.06735751295336789
+2026-09-27 03:06:06.126218,heart-disease-processed-va,SVC,class_balance_sampling,0,2,3,0.02777777777777779
+2026-09-27 03:06:06.141382,heart-disease-processed-va,SVC,class_balance_sampling,0,2,4,-0.0362694300518136
+2026-09-27 03:06:06.147377,heart-disease-processed-va,SVC,class_balance_sampling,0,3,0,0.010819165378670781
+2026-09-27 03:06:06.157415,heart-disease-processed-va,SVC,class_balance_sampling,0,3,1,0.0228013029315961
+2026-09-27 03:06:06.168441,heart-disease-processed-va,SVC,class_balance_sampling,0,3,2,0.07438016528925617
+2026-09-27 03:06:06.182591,heart-disease-processed-va,SVC,class_balance_sampling,0,3,3,0.011532125205930721
+2026-09-27 03:06:06.197239,heart-disease-processed-va,SVC,class_balance_sampling,0,3,4,0.004149377593360981
+2026-09-27 03:06:06.204379,heart-disease-processed-va,SVC,class_balance_sampling,0,4,0,-0.06302201974183763
+2026-09-27 03:06:06.213640,heart-disease-processed-va,SVC,class_balance_sampling,0,4,1,-0.05531914893617018
+2026-09-27 03:06:06.224773,heart-disease-processed-va,SVC,class_balance_sampling,0,4,2,-0.012658227848101333
+2026-09-27 03:06:06.237264,heart-disease-processed-va,SVC,class_balance_sampling,0,4,3,0.06197654941373543
+2026-09-27 03:06:06.253471,heart-disease-processed-va,SVC,class_balance_sampling,0,4,4,0.026028547439126748

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:35.687998,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.1344750419725067
+2026-11-19 13:36:43.821286,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.11816316059517706
+2026-11-19 13:38:08.967207,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.1674602094953067
+2026-11-19 13:38:10.424028,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.17510283589263576
+2026-11-19 13:39:28.925954,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.135057952749022
+2026-11-19 13:40:56.754299,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.12705776823592574
+2026-11-19 13:40:58.038952,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.17508866272208368
+2026-11-19 13:42:23.566588,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.18143322571958675
+2026-11-19 13:43:53.320374,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.17629344357484245
+2026-11-19 13:43:54.265209,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.15220113597400076
+2026-11-19 13:45:32.558976,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.15883653067994774
+2026-11-19 13:46:50.251269,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.15720662619996828
+2026-11-19 13:46:51.706854,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.1974646273816223
+2026-11-19 13:48:19.225697,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.1945987157856307
+2026-11-19 13:49:48.836531,first-order-theorem,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.20454275639887365

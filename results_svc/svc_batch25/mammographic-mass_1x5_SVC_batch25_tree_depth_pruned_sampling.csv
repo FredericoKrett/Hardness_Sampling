@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:23:41.092221,mammographic-mass,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-09-27 04:23:42.229976,mammographic-mass,SVC,tree_depth_pruned_sampling,0,0,1,0.51807621322332
+2026-09-27 04:23:43.713221,mammographic-mass,SVC,tree_depth_pruned_sampling,0,0,2,0.5127571574367513
+2026-09-27 04:23:45.133054,mammographic-mass,SVC,tree_depth_pruned_sampling,0,0,3,0.5158776751881304
+2026-09-27 04:23:46.504579,mammographic-mass,SVC,tree_depth_pruned_sampling,0,0,4,0.5642404042576067
+2026-09-27 04:23:46.511623,mammographic-mass,SVC,tree_depth_pruned_sampling,0,1,0,0.0
+2026-09-27 04:23:47.614557,mammographic-mass,SVC,tree_depth_pruned_sampling,0,1,1,0.549344978165939
+2026-09-27 04:23:49.123592,mammographic-mass,SVC,tree_depth_pruned_sampling,0,1,2,0.5791780821917808
+2026-09-27 04:23:50.632111,mammographic-mass,SVC,tree_depth_pruned_sampling,0,1,3,0.5849097394876229
+2026-09-27 04:23:52.370719,mammographic-mass,SVC,tree_depth_pruned_sampling,0,1,4,0.6032626427406199
+2026-09-27 04:23:52.376972,mammographic-mass,SVC,tree_depth_pruned_sampling,0,2,0,0.0
+2026-09-27 04:23:53.737983,mammographic-mass,SVC,tree_depth_pruned_sampling,0,2,1,0.5269382391590013
+2026-09-27 04:23:55.257146,mammographic-mass,SVC,tree_depth_pruned_sampling,0,2,2,0.49809388955451483
+2026-09-27 04:23:56.741635,mammographic-mass,SVC,tree_depth_pruned_sampling,0,2,3,0.4856767986004811
+2026-09-27 04:23:58.233151,mammographic-mass,SVC,tree_depth_pruned_sampling,0,2,4,0.48724656638325703
+2026-09-27 04:23:58.241334,mammographic-mass,SVC,tree_depth_pruned_sampling,0,3,0,0.4979722518676628
+2026-09-27 04:23:59.789323,mammographic-mass,SVC,tree_depth_pruned_sampling,0,3,1,0.6258525495290679
+2026-09-27 04:24:01.318209,mammographic-mass,SVC,tree_depth_pruned_sampling,0,3,2,0.7076672104404568
+2026-09-27 04:24:02.833052,mammographic-mass,SVC,tree_depth_pruned_sampling,0,3,3,0.7081116299272451
+2026-09-27 04:24:04.371102,mammographic-mass,SVC,tree_depth_pruned_sampling,0,3,4,0.7183221038904586
+2026-09-27 04:24:04.378835,mammographic-mass,SVC,tree_depth_pruned_sampling,0,4,0,0.0
+2026-09-27 04:24:05.675498,mammographic-mass,SVC,tree_depth_pruned_sampling,0,4,1,0.55472114853672
+2026-09-27 04:24:07.295870,mammographic-mass,SVC,tree_depth_pruned_sampling,0,4,2,0.5765795567317235
+2026-09-27 04:24:08.805933,mammographic-mass,SVC,tree_depth_pruned_sampling,0,4,3,0.4771811349526196
+2026-09-27 04:24:10.308042,mammographic-mass,SVC,tree_depth_pruned_sampling,0,4,4,0.47035915188230204

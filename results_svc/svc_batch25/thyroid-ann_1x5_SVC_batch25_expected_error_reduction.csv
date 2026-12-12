@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:36:51.457614,thyroid-ann,SVC,expected_error_reduction,0,0,0,0.15442601766099506
+2026-09-27 13:37:53.699679,thyroid-ann,SVC,expected_error_reduction,0,0,1,0.03280413597474496
+2026-09-27 13:39:19.513352,thyroid-ann,SVC,expected_error_reduction,0,0,2,0.06460478003288805
+2026-09-27 13:41:15.084049,thyroid-ann,SVC,expected_error_reduction,0,0,3,0.2100527329036579
+2026-09-27 13:43:31.666158,thyroid-ann,SVC,expected_error_reduction,0,0,4,0.2100527329036579
+2026-09-27 13:43:31.675223,thyroid-ann,SVC,expected_error_reduction,0,1,0,0.12128637059724379
+2026-09-27 13:44:32.745480,thyroid-ann,SVC,expected_error_reduction,0,1,1,0.034046321317882655
+2026-09-27 13:46:22.583820,thyroid-ann,SVC,expected_error_reduction,0,1,2,0.0954472843450479
+2026-09-27 13:49:00.645664,thyroid-ann,SVC,expected_error_reduction,0,1,3,0.06460478003288805
+2026-09-27 13:51:51.616830,thyroid-ann,SVC,expected_error_reduction,0,1,4,0.10813116618904905
+2026-09-27 13:51:51.627362,thyroid-ann,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 13:52:52.823519,thyroid-ann,SVC,expected_error_reduction,0,2,1,0.18155116635450352
+2026-09-27 13:54:25.886378,thyroid-ann,SVC,expected_error_reduction,0,2,2,0.12762548949804198
+2026-09-27 13:56:20.336480,thyroid-ann,SVC,expected_error_reduction,0,2,3,0.033423457020324565
+2026-09-27 13:58:10.692737,thyroid-ann,SVC,expected_error_reduction,0,2,4,0.09718958973432146
+2026-09-27 13:58:10.701291,thyroid-ann,SVC,expected_error_reduction,0,3,0,0.006923150948843326
+2026-09-27 13:59:11.457208,thyroid-ann,SVC,expected_error_reduction,0,3,1,0.00106392166302538
+2026-09-27 14:00:39.712640,thyroid-ann,SVC,expected_error_reduction,0,3,2,0.31922577732633606
+2026-09-27 14:02:43.962045,thyroid-ann,SVC,expected_error_reduction,0,3,3,0.32478469628839257
+2026-09-27 14:04:58.164084,thyroid-ann,SVC,expected_error_reduction,0,3,4,0.31922577732633606
+2026-09-27 14:04:58.173537,thyroid-ann,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 14:06:02.053817,thyroid-ann,SVC,expected_error_reduction,0,4,1,0.0
+2026-09-27 14:07:20.514230,thyroid-ann,SVC,expected_error_reduction,0,4,2,0.0
+2026-09-27 14:08:52.745201,thyroid-ann,SVC,expected_error_reduction,0,4,3,0.15441683919944793
+2026-09-27 14:10:51.352250,thyroid-ann,SVC,expected_error_reduction,0,4,4,0.18262976661140162

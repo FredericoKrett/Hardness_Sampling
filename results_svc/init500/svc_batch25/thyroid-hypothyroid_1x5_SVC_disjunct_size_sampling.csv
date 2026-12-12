@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:05:52.818809,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,0,0,0.6698424840919364
+2026-11-19 14:05:53.218489,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,0,1,0.791070303357638
+2026-11-19 14:05:53.701519,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,0,2,0.8193493150684932
+2026-11-19 14:05:53.948409,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,1,0,0.6695207267411507
+2026-11-19 14:05:54.440581,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,1,1,0.7135846298423306
+2026-11-19 14:05:54.703290,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,1,2,0.6557911908646004
+2026-11-19 14:05:54.744597,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,2,0,0.63982327542926
+2026-11-19 14:05:55.086385,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,2,1,0.7195214584124573
+2026-11-19 14:05:55.604599,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,2,2,0.7680043980208906
+2026-11-19 14:05:55.941351,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,3,0,0.5639796659404502
+2026-11-19 14:05:56.482551,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,3,1,0.6257894736842105
+2026-11-19 14:05:56.760183,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,3,2,0.6389657245941069
+2026-11-19 14:05:56.823839,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,4,0,0.7195029165609941
+2026-11-19 14:05:57.170868,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,4,1,0.7529765484064943
+2026-11-19 14:05:57.678802,thyroid-hypothyroid,SVC,disjunct_size_sampling,0,4,2,0.7679882525697503

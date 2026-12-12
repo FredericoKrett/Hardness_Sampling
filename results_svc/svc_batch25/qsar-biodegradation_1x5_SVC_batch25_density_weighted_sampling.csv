@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:41:00.467012,qsar-biodegradation,SVC,density_weighted_sampling,0,0,0,0.0
+2026-09-27 10:41:00.520293,qsar-biodegradation,SVC,density_weighted_sampling,0,0,1,0.39103616094165583
+2026-09-27 10:41:00.554471,qsar-biodegradation,SVC,density_weighted_sampling,0,0,2,0.37686026984770393
+2026-09-27 10:41:00.599040,qsar-biodegradation,SVC,density_weighted_sampling,0,0,3,0.4387980306717221
+2026-09-27 10:41:00.647446,qsar-biodegradation,SVC,density_weighted_sampling,0,0,4,0.45691584601611457
+2026-09-27 10:41:00.662363,qsar-biodegradation,SVC,density_weighted_sampling,0,1,0,0.350176799361241
+2026-09-27 10:41:00.690382,qsar-biodegradation,SVC,density_weighted_sampling,0,1,1,0.2405291100512913
+2026-09-27 10:41:00.717288,qsar-biodegradation,SVC,density_weighted_sampling,0,1,2,0.37913082842915347
+2026-09-27 10:41:00.744594,qsar-biodegradation,SVC,density_weighted_sampling,0,1,3,0.4924359865291068
+2026-09-27 10:41:00.779661,qsar-biodegradation,SVC,density_weighted_sampling,0,1,4,0.4869820686860501
+2026-09-27 10:41:00.791018,qsar-biodegradation,SVC,density_weighted_sampling,0,2,0,0.0
+2026-09-27 10:41:00.821574,qsar-biodegradation,SVC,density_weighted_sampling,0,2,1,0.06885928393005825
+2026-09-27 10:41:00.864358,qsar-biodegradation,SVC,density_weighted_sampling,0,2,2,0.17898832684824906
+2026-09-27 10:41:00.904439,qsar-biodegradation,SVC,density_weighted_sampling,0,2,3,0.21296478071380887
+2026-09-27 10:41:00.947771,qsar-biodegradation,SVC,density_weighted_sampling,0,2,4,0.1896033768110431
+2026-09-27 10:41:00.959721,qsar-biodegradation,SVC,density_weighted_sampling,0,3,0,0.0
+2026-09-27 10:41:00.985215,qsar-biodegradation,SVC,density_weighted_sampling,0,3,1,0.1061659955023273
+2026-09-27 10:41:01.010264,qsar-biodegradation,SVC,density_weighted_sampling,0,3,2,0.1696146693768109
+2026-09-27 10:41:01.049439,qsar-biodegradation,SVC,density_weighted_sampling,0,3,3,0.16047745358090193
+2026-09-27 10:41:01.081777,qsar-biodegradation,SVC,density_weighted_sampling,0,3,4,0.2637199957703288
+2026-09-27 10:41:01.090798,qsar-biodegradation,SVC,density_weighted_sampling,0,4,0,0.13213769592766889
+2026-09-27 10:41:01.112224,qsar-biodegradation,SVC,density_weighted_sampling,0,4,1,0.029252214516239716
+2026-09-27 10:41:01.139313,qsar-biodegradation,SVC,density_weighted_sampling,0,4,2,0.4346246423543303
+2026-09-27 10:41:01.173859,qsar-biodegradation,SVC,density_weighted_sampling,0,4,3,0.4377150055719754
+2026-09-27 10:41:01.195654,qsar-biodegradation,SVC,density_weighted_sampling,0,4,4,0.3845405930967428

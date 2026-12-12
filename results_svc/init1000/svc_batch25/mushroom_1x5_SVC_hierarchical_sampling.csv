@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:38:01.240925,mushroom,SVC,hierarchical_sampling,0,0,0,0.9987676613093428
+2026-11-20 03:38:58.415519,mushroom,SVC,hierarchical_sampling,0,0,1,1.0
+2026-11-20 03:39:02.752507,mushroom,SVC,hierarchical_sampling,0,0,2,1.0
+2026-11-20 03:39:06.486806,mushroom,SVC,hierarchical_sampling,0,1,0,0.9987675510214916
+2026-11-20 03:40:14.059303,mushroom,SVC,hierarchical_sampling,0,1,1,1.0
+2026-11-20 03:40:17.169388,mushroom,SVC,hierarchical_sampling,0,1,2,1.0
+2026-11-20 03:40:20.867988,mushroom,SVC,hierarchical_sampling,0,2,0,0.9987675510214916
+2026-11-20 03:41:24.349346,mushroom,SVC,hierarchical_sampling,0,2,1,0.9987675510214916
+2026-11-20 03:41:25.135808,mushroom,SVC,hierarchical_sampling,0,2,2,1.0
+2026-11-20 03:41:28.236661,mushroom,SVC,hierarchical_sampling,0,3,0,0.996302322141695
+2026-11-20 03:42:34.098634,mushroom,SVC,hierarchical_sampling,0,3,1,0.996302322141695
+2026-11-20 03:42:36.652824,mushroom,SVC,hierarchical_sampling,0,3,2,0.996302322141695
+2026-11-20 03:42:40.051624,mushroom,SVC,hierarchical_sampling,0,4,0,0.997533582911253
+2026-11-20 03:43:38.275943,mushroom,SVC,hierarchical_sampling,0,4,1,0.997533582911253
+2026-11-20 03:43:41.750324,mushroom,SVC,hierarchical_sampling,0,4,2,0.997533582911253

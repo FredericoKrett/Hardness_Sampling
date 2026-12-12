@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:02.514640,eeg-eye-state,SVC,borderline_points_sampling,0,0,0,0.17450404114621598
+2026-11-20 04:09:21.534174,eeg-eye-state,SVC,borderline_points_sampling,0,0,1,0.15860940856506578
+2026-11-20 04:15:10.352232,eeg-eye-state,SVC,borderline_points_sampling,0,0,2,0.13181397427303776
+2026-11-20 04:15:10.436532,eeg-eye-state,SVC,borderline_points_sampling,0,1,0,0.1585602676425536
+2026-11-20 04:19:27.309228,eeg-eye-state,SVC,borderline_points_sampling,0,1,1,0.12936408779862885
+2026-11-20 04:23:58.660520,eeg-eye-state,SVC,borderline_points_sampling,0,1,2,0.13709128173792395
+2026-11-20 04:23:58.783896,eeg-eye-state,SVC,borderline_points_sampling,0,2,0,0.1388043652552844
+2026-11-20 04:26:57.481974,eeg-eye-state,SVC,borderline_points_sampling,0,2,1,0.09066071592083247
+2026-11-20 04:29:20.465806,eeg-eye-state,SVC,borderline_points_sampling,0,2,2,0.11252829108103601
+2026-11-20 04:29:20.526708,eeg-eye-state,SVC,borderline_points_sampling,0,3,0,0.013944106136857481
+2026-11-20 04:30:46.855576,eeg-eye-state,SVC,borderline_points_sampling,0,3,1,0.047015768371387656
+2026-11-20 04:32:08.743171,eeg-eye-state,SVC,borderline_points_sampling,0,3,2,0.036363627421713174
+2026-11-20 04:32:08.781913,eeg-eye-state,SVC,borderline_points_sampling,0,4,0,0.11271449332486838
+2026-11-20 04:33:29.806033,eeg-eye-state,SVC,borderline_points_sampling,0,4,1,0.07525943933501056
+2026-11-20 04:34:52.221165,eeg-eye-state,SVC,borderline_points_sampling,0,4,2,0.07843798674822033

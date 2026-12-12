@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:18:58.989782,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 02:19:09.382600,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,0,1,0.016119204564338352
+2026-09-27 02:19:45.189777,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,0,2,0.0391884342340133
+2026-09-27 02:20:30.675115,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,0,3,0.01336653481066341
+2026-09-27 02:21:21.604841,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,0,4,0.011836158382932283
+2026-09-27 02:21:21.614298,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,1,0,0.03627982365890525
+2026-09-27 02:22:17.446894,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,1,1,0.0027163302378486742
+2026-09-27 02:22:35.259356,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,1,2,0.02068660474294859
+2026-09-27 02:23:18.495976,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,1,3,0.08427005434530177
+2026-09-27 02:24:17.157874,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,1,4,0.04372426715317668
+2026-09-27 02:24:17.174424,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,2,0,0.020543470031191946
+2026-09-27 02:25:13.773683,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,2,1,0.022635427446855427
+2026-09-27 02:26:00.758044,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,2,2,0.043425900391985905
+2026-09-27 02:26:58.704634,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,2,3,0.07182522737237151
+2026-09-27 02:27:55.040881,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,2,4,0.09770948395309487
+2026-09-27 02:27:55.053559,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,3,0,-0.006960659218551157
+2026-09-27 02:29:06.222372,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,3,1,0.05286536155439647
+2026-09-27 02:30:21.753737,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,3,2,0.07073973211343543
+2026-09-27 02:31:28.791176,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,3,3,0.06758383411446722
+2026-09-27 02:32:35.432177,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,3,4,0.07470613592348829
+2026-09-27 02:32:35.442070,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,4,0,0.0031441402437609733
+2026-09-27 02:33:11.449203,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,4,1,0.050077427506318606
+2026-09-27 02:34:06.625434,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,4,2,0.030501935122533963
+2026-09-27 02:34:57.092377,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,4,3,0.04031757356060317
+2026-09-27 02:35:49.436879,eeg-eye-state,SVC,disjunct_class_percentage_sampling,0,4,4,0.07858882818319657

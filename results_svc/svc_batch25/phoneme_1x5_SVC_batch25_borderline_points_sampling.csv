@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:30:21.201455,phoneme,SVC,borderline_points_sampling,0,0,0,0.03705822711471607
+2026-09-27 10:30:29.532607,phoneme,SVC,borderline_points_sampling,0,0,1,0.3349412415072134
+2026-09-27 10:30:38.004041,phoneme,SVC,borderline_points_sampling,0,0,2,0.48130434953609924
+2026-09-27 10:30:45.859181,phoneme,SVC,borderline_points_sampling,0,0,3,0.5235354095216116
+2026-09-27 10:30:53.721298,phoneme,SVC,borderline_points_sampling,0,0,4,0.528176111609304
+2026-09-27 10:30:53.730247,phoneme,SVC,borderline_points_sampling,0,1,0,0.0
+2026-09-27 10:31:01.830769,phoneme,SVC,borderline_points_sampling,0,1,1,0.41321883829058303
+2026-09-27 10:31:12.094467,phoneme,SVC,borderline_points_sampling,0,1,2,0.4544647324993346
+2026-09-27 10:31:20.148177,phoneme,SVC,borderline_points_sampling,0,1,3,0.4043461049566046
+2026-09-27 10:31:28.325607,phoneme,SVC,borderline_points_sampling,0,1,4,0.4825688073394495
+2026-09-27 10:31:28.340869,phoneme,SVC,borderline_points_sampling,0,2,0,0.07929712369660868
+2026-09-27 10:31:36.613655,phoneme,SVC,borderline_points_sampling,0,2,1,0.2487913087992718
+2026-09-27 10:31:44.762553,phoneme,SVC,borderline_points_sampling,0,2,2,0.4163594141696756
+2026-09-27 10:31:52.488570,phoneme,SVC,borderline_points_sampling,0,2,3,0.46471796249736097
+2026-09-27 10:32:00.635662,phoneme,SVC,borderline_points_sampling,0,2,4,0.47787446769116826
+2026-09-27 10:32:00.643870,phoneme,SVC,borderline_points_sampling,0,3,0,0.062336720256354505
+2026-09-27 10:32:08.694296,phoneme,SVC,borderline_points_sampling,0,3,1,0.33440008513743613
+2026-09-27 10:32:16.607018,phoneme,SVC,borderline_points_sampling,0,3,2,0.420286799169189
+2026-09-27 10:32:24.894470,phoneme,SVC,borderline_points_sampling,0,3,3,0.5384131094927043
+2026-09-27 10:32:32.631507,phoneme,SVC,borderline_points_sampling,0,3,4,0.5186654686841541
+2026-09-27 10:32:32.639653,phoneme,SVC,borderline_points_sampling,0,4,0,0.21223880739324663
+2026-09-27 10:32:41.323540,phoneme,SVC,borderline_points_sampling,0,4,1,0.2990899918047154
+2026-09-27 10:32:49.419655,phoneme,SVC,borderline_points_sampling,0,4,2,0.4537865521625447
+2026-09-27 10:32:57.482329,phoneme,SVC,borderline_points_sampling,0,4,3,0.5082319255547603
+2026-09-27 10:33:05.524100,phoneme,SVC,borderline_points_sampling,0,4,4,0.5246478873239437

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:12:15.414173,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,0,0,0.7218628719275549
+2026-09-27 14:12:15.478245,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,0,1,0.0
+2026-09-27 14:12:15.527985,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,0,2,0.6666666666666667
+2026-09-27 14:12:15.566782,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,0,3,0.6116129032258064
+2026-09-27 14:12:15.597950,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,0,4,0.6116129032258064
+2026-09-27 14:12:15.604583,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,1,0,0.3163751987281399
+2026-09-27 14:12:15.688181,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,1,1,0.6536912751677852
+2026-09-27 14:12:15.739670,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,1,2,0.6536912751677852
+2026-09-27 14:12:15.782772,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,1,3,0.5825242718446602
+2026-09-27 14:12:15.817932,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,1,4,0.6536912751677852
+2026-09-27 14:12:15.826427,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,2,0,0.6431535269709543
+2026-09-27 14:12:15.879972,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,2,1,0.11492281303602048
+2026-09-27 14:12:15.944260,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,2,2,0.40644171779141103
+2026-09-27 14:12:15.990560,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,2,3,0.6075619295958279
+2026-09-27 14:12:16.026779,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,2,4,0.5509138381201044
+2026-09-27 14:12:16.036103,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,3,0,0.31746031746031755
+2026-09-27 14:12:16.092966,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,3,1,0.5071633237822349
+2026-09-27 14:12:16.139948,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,3,2,0.6075619295958279
+2026-09-27 14:12:16.178843,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,3,3,0.6075619295958279
+2026-09-27 14:12:16.210658,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,3,4,0.5376344086021506
+2026-09-27 14:12:16.216217,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,4,0,0.22075782537067545
+2026-09-27 14:12:16.268642,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,4,1,0.8620320855614974
+2026-09-27 14:12:16.316661,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,4,2,0.9488703923900119
+2026-09-27 14:12:16.359022,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,4,3,0.9488703923900119
+2026-09-27 14:12:16.392939,thyroid-newthyroid,SVC,tree_depth_unpruned_sampling,0,4,4,0.9488703923900119

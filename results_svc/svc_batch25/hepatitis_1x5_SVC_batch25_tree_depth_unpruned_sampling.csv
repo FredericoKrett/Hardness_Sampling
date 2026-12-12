@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:07:20.540843,hepatitis,SVC,tree_depth_unpruned_sampling,0,0,0,-0.05156037991858886
+2026-09-27 03:07:20.582112,hepatitis,SVC,tree_depth_unpruned_sampling,0,0,1,0.7633587786259541
+2026-09-27 03:07:20.614126,hepatitis,SVC,tree_depth_unpruned_sampling,0,0,2,0.5267175572519084
+2026-09-27 03:07:20.641191,hepatitis,SVC,tree_depth_unpruned_sampling,0,0,3,0.6690391459074734
+2026-09-27 03:07:20.663527,hepatitis,SVC,tree_depth_unpruned_sampling,0,0,4,0.7633587786259541
+2026-09-27 03:07:20.669656,hepatitis,SVC,tree_depth_unpruned_sampling,0,1,0,0.36734693877551017
+2026-09-27 03:07:20.704767,hepatitis,SVC,tree_depth_unpruned_sampling,0,1,1,0.5267175572519084
+2026-09-27 03:07:20.734473,hepatitis,SVC,tree_depth_unpruned_sampling,0,1,2,0.0
+2026-09-27 03:07:20.751422,hepatitis,SVC,tree_depth_unpruned_sampling,0,1,3,0.24390243902439024
+2026-09-27 03:07:20.770982,hepatitis,SVC,tree_depth_unpruned_sampling,0,1,4,0.4464285714285715
+2026-09-27 03:07:20.775953,hepatitis,SVC,tree_depth_unpruned_sampling,0,2,0,0.0
+2026-09-27 03:07:20.783425,hepatitis,SVC,tree_depth_unpruned_sampling,0,2,1,0.6172839506172839
+2026-09-27 03:07:20.814621,hepatitis,SVC,tree_depth_unpruned_sampling,0,2,2,0.7633587786259541
+2026-09-27 03:07:20.840541,hepatitis,SVC,tree_depth_unpruned_sampling,0,2,3,0.6690391459074734
+2026-09-27 03:07:20.862190,hepatitis,SVC,tree_depth_unpruned_sampling,0,2,4,0.5267175572519084
+2026-09-27 03:07:20.872285,hepatitis,SVC,tree_depth_unpruned_sampling,0,3,0,0.0
+2026-09-27 03:07:20.883917,hepatitis,SVC,tree_depth_unpruned_sampling,0,3,1,0.31974921630094044
+2026-09-27 03:07:20.916954,hepatitis,SVC,tree_depth_unpruned_sampling,0,3,2,0.3841059602649006
+2026-09-27 03:07:20.942579,hepatitis,SVC,tree_depth_unpruned_sampling,0,3,3,0.3841059602649006
+2026-09-27 03:07:20.964631,hepatitis,SVC,tree_depth_unpruned_sampling,0,3,4,0.23859649122807014
+2026-09-27 03:07:20.970035,hepatitis,SVC,tree_depth_unpruned_sampling,0,4,0,0.021052631578947323
+2026-09-27 03:07:21.006766,hepatitis,SVC,tree_depth_unpruned_sampling,0,4,1,0.4464285714285714
+2026-09-27 03:07:21.037500,hepatitis,SVC,tree_depth_unpruned_sampling,0,4,2,0.2790697674418605
+2026-09-27 03:07:21.064634,hepatitis,SVC,tree_depth_unpruned_sampling,0,4,3,0.3297297297297297
+2026-09-27 03:07:21.085213,hepatitis,SVC,tree_depth_unpruned_sampling,0,4,4,0.43927648578811374

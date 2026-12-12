@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:08:07.099698,statlog-heart,SVC,harmfulness_sampling,0,0,0,0.6186440677966101
+2026-11-18 04:08:07.549741,statlog-heart,SVC,harmfulness_sampling,0,0,1,0.6610878661087867
+2026-11-18 04:08:07.843364,statlog-heart,SVC,harmfulness_sampling,0,0,2,0.7364016736401674
+2026-11-18 04:08:07.917274,statlog-heart,SVC,harmfulness_sampling,0,1,0,0.7341772151898733
+2026-11-18 04:08:08.189494,statlog-heart,SVC,harmfulness_sampling,0,1,1,0.775
+2026-11-18 04:08:08.442379,statlog-heart,SVC,harmfulness_sampling,0,1,2,0.775
+2026-11-18 04:08:08.561331,statlog-heart,SVC,harmfulness_sampling,0,2,0,0.6218487394957983
+2026-11-18 04:08:08.853414,statlog-heart,SVC,harmfulness_sampling,0,2,1,0.4661016949152542
+2026-11-18 04:08:09.118509,statlog-heart,SVC,harmfulness_sampling,0,2,2,0.5462184873949579
+2026-11-18 04:08:09.264717,statlog-heart,SVC,harmfulness_sampling,0,3,0,0.475
+2026-11-18 04:08:09.559486,statlog-heart,SVC,harmfulness_sampling,0,3,1,0.5063291139240507
+2026-11-18 04:08:09.836751,statlog-heart,SVC,harmfulness_sampling,0,3,2,0.5063291139240507
+2026-11-18 04:08:09.961829,statlog-heart,SVC,harmfulness_sampling,0,4,0,0.6666666666666667
+2026-11-18 04:08:10.141364,statlog-heart,SVC,harmfulness_sampling,0,4,1,0.7385892116182573
+2026-11-18 04:08:10.339266,statlog-heart,SVC,harmfulness_sampling,0,4,2,0.7385892116182573

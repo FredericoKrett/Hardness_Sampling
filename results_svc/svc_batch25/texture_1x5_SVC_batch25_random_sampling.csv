@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:03:35.950947,texture,SVC,random_sampling,0,0,0,0.5820000000000001
+2026-09-27 13:03:36.004839,texture,SVC,random_sampling,0,0,1,0.508
+2026-09-27 13:03:36.041020,texture,SVC,random_sampling,0,0,2,0.581
+2026-09-27 13:03:36.070680,texture,SVC,random_sampling,0,0,3,0.583
+2026-09-27 13:03:36.104677,texture,SVC,random_sampling,0,0,4,0.721
+2026-09-27 13:03:36.119676,texture,SVC,random_sampling,0,1,0,0.5569999999999999
+2026-09-27 13:03:36.145829,texture,SVC,random_sampling,0,1,1,0.472
+2026-09-27 13:03:36.173410,texture,SVC,random_sampling,0,1,2,0.646
+2026-09-27 13:03:36.196228,texture,SVC,random_sampling,0,1,3,0.665
+2026-09-27 13:03:36.223691,texture,SVC,random_sampling,0,1,4,0.778
+2026-09-27 13:03:36.237086,texture,SVC,random_sampling,0,2,0,0.562
+2026-09-27 13:03:36.253333,texture,SVC,random_sampling,0,2,1,0.546
+2026-09-27 13:03:36.272696,texture,SVC,random_sampling,0,2,2,0.6940000000000001
+2026-09-27 13:03:36.297040,texture,SVC,random_sampling,0,2,3,0.796
+2026-09-27 13:03:36.324131,texture,SVC,random_sampling,0,2,4,0.793
+2026-09-27 13:03:36.335526,texture,SVC,random_sampling,0,3,0,0.5359999999999999
+2026-09-27 13:03:36.351608,texture,SVC,random_sampling,0,3,1,0.44199999999999995
+2026-09-27 13:03:36.394266,texture,SVC,random_sampling,0,3,2,0.5700000000000001
+2026-09-27 13:03:36.419948,texture,SVC,random_sampling,0,3,3,0.75
+2026-09-27 13:03:36.451645,texture,SVC,random_sampling,0,3,4,0.781
+2026-09-27 13:03:36.466518,texture,SVC,random_sampling,0,4,0,0.546
+2026-09-27 13:03:36.487015,texture,SVC,random_sampling,0,4,1,0.41100000000000003
+2026-09-27 13:03:36.513116,texture,SVC,random_sampling,0,4,2,0.649
+2026-09-27 13:03:36.542248,texture,SVC,random_sampling,0,4,3,0.729
+2026-09-27 13:03:36.573065,texture,SVC,random_sampling,0,4,4,0.8

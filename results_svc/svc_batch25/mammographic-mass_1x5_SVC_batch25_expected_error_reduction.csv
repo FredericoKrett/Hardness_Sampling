@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:20:38.384761,mammographic-mass,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 04:20:42.378115,mammographic-mass,SVC,expected_error_reduction,0,0,1,0.3022257372048356
+2026-09-27 04:20:47.604472,mammographic-mass,SVC,expected_error_reduction,0,0,2,0.5836479344191565
+2026-09-27 04:20:53.365754,mammographic-mass,SVC,expected_error_reduction,0,0,3,0.615806746650885
+2026-09-27 04:21:00.431464,mammographic-mass,SVC,expected_error_reduction,0,0,4,0.5735840922562914
+2026-09-27 04:21:00.443344,mammographic-mass,SVC,expected_error_reduction,0,1,0,0.0
+2026-09-27 04:21:03.933044,mammographic-mass,SVC,expected_error_reduction,0,1,1,0.5416931890515595
+2026-09-27 04:21:08.478518,mammographic-mass,SVC,expected_error_reduction,0,1,2,0.5874073278177716
+2026-09-27 04:21:14.783531,mammographic-mass,SVC,expected_error_reduction,0,1,3,0.5674283875120696
+2026-09-27 04:21:21.315089,mammographic-mass,SVC,expected_error_reduction,0,1,4,0.5700117308307561
+2026-09-27 04:21:21.320987,mammographic-mass,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 04:21:24.622516,mammographic-mass,SVC,expected_error_reduction,0,2,1,0.5036303630363037
+2026-09-27 04:21:30.371785,mammographic-mass,SVC,expected_error_reduction,0,2,2,0.5481869718686491
+2026-09-27 04:21:37.650256,mammographic-mass,SVC,expected_error_reduction,0,2,3,0.6275460717749757
+2026-09-27 04:21:45.493662,mammographic-mass,SVC,expected_error_reduction,0,2,4,0.5514018691588785
+2026-09-27 04:21:45.500296,mammographic-mass,SVC,expected_error_reduction,0,3,0,0.4979722518676628
+2026-09-27 04:21:48.812111,mammographic-mass,SVC,expected_error_reduction,0,3,1,0.3246535069298615
+2026-09-27 04:21:54.209519,mammographic-mass,SVC,expected_error_reduction,0,3,2,0.6381649795390911
+2026-09-27 04:22:00.976453,mammographic-mass,SVC,expected_error_reduction,0,3,3,0.6988316745997404
+2026-09-27 04:22:09.778460,mammographic-mass,SVC,expected_error_reduction,0,3,4,0.7089964274114973
+2026-09-27 04:22:09.786885,mammographic-mass,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 04:22:13.796361,mammographic-mass,SVC,expected_error_reduction,0,4,1,0.4771811349526196
+2026-09-27 04:22:19.219428,mammographic-mass,SVC,expected_error_reduction,0,4,2,0.5574580177807047
+2026-09-27 04:22:25.056224,mammographic-mass,SVC,expected_error_reduction,0,4,3,0.5554598320051691
+2026-09-27 04:22:31.639763,mammographic-mass,SVC,expected_error_reduction,0,4,4,0.5547886108714408

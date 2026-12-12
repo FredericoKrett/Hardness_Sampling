@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:18:21.266255,waveform-v2,SVC,hierarchical_sampling,0,0,0,0.7676604304727586
+2026-11-19 14:18:31.495311,waveform-v2,SVC,hierarchical_sampling,0,0,1,0.7781511899640395
+2026-11-19 14:18:32.873664,waveform-v2,SVC,hierarchical_sampling,0,0,2,0.775166376881108
+2026-11-19 14:18:33.636183,waveform-v2,SVC,hierarchical_sampling,0,1,0,0.7586387826999474
+2026-11-19 14:18:41.831312,waveform-v2,SVC,hierarchical_sampling,0,1,1,0.7676329139732073
+2026-11-19 14:18:43.520072,waveform-v2,SVC,hierarchical_sampling,0,1,2,0.760119940029985
+2026-11-19 14:18:44.468720,waveform-v2,SVC,hierarchical_sampling,0,2,0,0.7435762860548987
+2026-11-19 14:18:55.902308,waveform-v2,SVC,hierarchical_sampling,0,2,1,0.758546479802638
+2026-11-19 14:18:57.198961,waveform-v2,SVC,hierarchical_sampling,0,2,2,0.7690250607809053
+2026-11-19 14:18:58.130479,waveform-v2,SVC,hierarchical_sampling,0,3,0,0.7660401241187136
+2026-11-19 14:19:09.408076,waveform-v2,SVC,hierarchical_sampling,0,3,1,0.772029522176878
+2026-11-19 14:19:10.938550,waveform-v2,SVC,hierarchical_sampling,0,3,2,0.7720534534651624
+2026-11-19 14:19:11.849645,waveform-v2,SVC,hierarchical_sampling,0,4,0,0.7615809432697599
+2026-11-19 14:19:24.519442,waveform-v2,SVC,hierarchical_sampling,0,4,1,0.7585895632720261
+2026-11-19 14:19:26.032248,waveform-v2,SVC,hierarchical_sampling,0,4,2,0.7555983716554087

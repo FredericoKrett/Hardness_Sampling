@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:25.183648,heart-disease-processed-va,SVC,ls_radius_sampling,0,0,0,0.18566775244299683
+2026-11-18 03:43:25.775545,heart-disease-processed-va,SVC,ls_radius_sampling,0,0,1,0.11330049261083752
+2026-11-18 03:43:26.208039,heart-disease-processed-va,SVC,ls_radius_sampling,0,0,2,0.07970419063270329
+2026-11-18 03:43:26.529880,heart-disease-processed-va,SVC,ls_radius_sampling,0,1,0,0.29589270746018437
+2026-11-18 03:43:27.321700,heart-disease-processed-va,SVC,ls_radius_sampling,0,1,1,0.23076923076923073
+2026-11-18 03:43:27.645581,heart-disease-processed-va,SVC,ls_radius_sampling,0,1,2,0.23269391159299413
+2026-11-18 03:43:27.764443,heart-disease-processed-va,SVC,ls_radius_sampling,0,2,0,-0.05610561056105601
+2026-11-18 03:43:28.275955,heart-disease-processed-va,SVC,ls_radius_sampling,0,2,1,-0.029900332225913706
+2026-11-18 03:43:28.806371,heart-disease-processed-va,SVC,ls_radius_sampling,0,2,2,0.06666666666666665
+2026-11-18 03:43:28.988921,heart-disease-processed-va,SVC,ls_radius_sampling,0,3,0,0.10373443983402486
+2026-11-18 03:43:29.483890,heart-disease-processed-va,SVC,ls_radius_sampling,0,3,1,0.17355371900826444
+2026-11-18 03:43:30.066457,heart-disease-processed-va,SVC,ls_radius_sampling,0,3,2,0.20726672171758886
+2026-11-18 03:43:30.328300,heart-disease-processed-va,SVC,ls_radius_sampling,0,4,0,0.14614121510673228
+2026-11-18 03:43:30.734244,heart-disease-processed-va,SVC,ls_radius_sampling,0,4,1,0.14262159934047824
+2026-11-18 03:43:31.107198,heart-disease-processed-va,SVC,ls_radius_sampling,0,4,2,0.17218543046357626

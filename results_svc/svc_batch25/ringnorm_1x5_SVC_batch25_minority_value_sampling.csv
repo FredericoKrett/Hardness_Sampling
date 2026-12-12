@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:20:44.530590,ringnorm,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 11:20:44.574905,ringnorm,SVC,minority_value_sampling,0,0,1,0.8890885262921242
+2026-09-27 11:20:44.632264,ringnorm,SVC,minority_value_sampling,0,0,2,0.9067615242463862
+2026-09-27 11:20:44.691360,ringnorm,SVC,minority_value_sampling,0,0,3,0.8285799753394474
+2026-09-27 11:20:44.749487,ringnorm,SVC,minority_value_sampling,0,0,4,0.9486322327259442
+2026-09-27 11:20:44.762916,ringnorm,SVC,minority_value_sampling,0,1,0,0.015146627538954238
+2026-09-27 11:20:44.800550,ringnorm,SVC,minority_value_sampling,0,1,1,0.730312345681262
+2026-09-27 11:20:44.847493,ringnorm,SVC,minority_value_sampling,0,1,2,0.7982618241697923
+2026-09-27 11:20:44.903472,ringnorm,SVC,minority_value_sampling,0,1,3,0.920219278209228
+2026-09-27 11:20:44.959659,ringnorm,SVC,minority_value_sampling,0,1,4,0.9107800172082767
+2026-09-27 11:20:44.968548,ringnorm,SVC,minority_value_sampling,0,2,0,0.10087496921672867
+2026-09-27 11:20:45.005236,ringnorm,SVC,minority_value_sampling,0,2,1,0.0
+2026-09-27 11:20:45.051019,ringnorm,SVC,minority_value_sampling,0,2,2,0.893128487126425
+2026-09-27 11:20:45.104245,ringnorm,SVC,minority_value_sampling,0,2,3,0.9405184902365193
+2026-09-27 11:20:45.165866,ringnorm,SVC,minority_value_sampling,0,2,4,0.9459383441426205
+2026-09-27 11:20:45.176102,ringnorm,SVC,minority_value_sampling,0,3,0,0.18730393462765937
+2026-09-27 11:20:45.216457,ringnorm,SVC,minority_value_sampling,0,3,1,0.0
+2026-09-27 11:20:45.270140,ringnorm,SVC,minority_value_sampling,0,3,2,0.9134415922653044
+2026-09-27 11:20:45.321937,ringnorm,SVC,minority_value_sampling,0,3,3,0.9486296052042668
+2026-09-27 11:20:45.381396,ringnorm,SVC,minority_value_sampling,0,3,4,0.9540440672827002
+2026-09-27 11:20:45.391002,ringnorm,SVC,minority_value_sampling,0,4,0,0.6658898922225459
+2026-09-27 11:20:45.427787,ringnorm,SVC,minority_value_sampling,0,4,1,0.3151577150090521
+2026-09-27 11:20:45.478025,ringnorm,SVC,minority_value_sampling,0,4,2,0.8592291258157979
+2026-09-27 11:20:45.535227,ringnorm,SVC,minority_value_sampling,0,4,3,0.9066735878576964
+2026-09-27 11:20:45.585972,ringnorm,SVC,minority_value_sampling,0,4,4,0.9216032966069497

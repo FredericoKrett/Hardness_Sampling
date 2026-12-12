@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:07:59.358027,horse-colic-surgical,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-11 09:08:03.574612,horse-colic-surgical,SVC,hier_kdn_sampling,0,0,1,0.3220338983050848
+2026-11-11 09:08:05.435478,horse-colic-surgical,SVC,hier_kdn_sampling,0,0,2,0.4
+2026-11-11 09:08:05.976163,horse-colic-surgical,SVC,hier_kdn_sampling,0,0,3,0.7761194029850746
+2026-11-11 09:08:06.643041,horse-colic-surgical,SVC,hier_kdn_sampling,0,0,4,0.7761194029850746
+2026-11-11 09:08:06.704766,horse-colic-surgical,SVC,hier_kdn_sampling,0,1,0,0.0
+2026-11-11 09:08:10.287033,horse-colic-surgical,SVC,hier_kdn_sampling,0,1,1,0.5680628272251309
+2026-11-11 09:08:12.042928,horse-colic-surgical,SVC,hier_kdn_sampling,0,1,2,0.5547945205479452
+2026-11-11 09:08:12.492475,horse-colic-surgical,SVC,hier_kdn_sampling,0,1,3,0.7014925373134329
+2026-11-11 09:08:12.654193,horse-colic-surgical,SVC,hier_kdn_sampling,0,1,4,0.7073170731707317
+2026-11-11 09:08:12.682115,horse-colic-surgical,SVC,hier_kdn_sampling,0,2,0,0.0
+2026-11-11 09:08:15.557673,horse-colic-surgical,SVC,hier_kdn_sampling,0,2,1,0.27606177606177607
+2026-11-11 09:08:16.595518,horse-colic-surgical,SVC,hier_kdn_sampling,0,2,2,0.533678756476684
+2026-11-11 09:08:17.022709,horse-colic-surgical,SVC,hier_kdn_sampling,0,2,3,0.5935960591133005
+2026-11-11 09:08:17.537420,horse-colic-surgical,SVC,hier_kdn_sampling,0,2,4,0.6014492753623188
+2026-11-11 09:08:17.657653,horse-colic-surgical,SVC,hier_kdn_sampling,0,3,0,0.0
+2026-11-11 09:08:21.083297,horse-colic-surgical,SVC,hier_kdn_sampling,0,3,1,0.4258373205741627
+2026-11-11 09:08:21.768219,horse-colic-surgical,SVC,hier_kdn_sampling,0,3,2,0.4672131147540983
+2026-11-11 09:08:23.561648,horse-colic-surgical,SVC,hier_kdn_sampling,0,3,3,0.533678756476684
+2026-11-11 09:08:24.171500,horse-colic-surgical,SVC,hier_kdn_sampling,0,3,4,0.533678756476684
+2026-11-11 09:08:24.294470,horse-colic-surgical,SVC,hier_kdn_sampling,0,4,0,0.0
+2026-11-11 09:08:27.983604,horse-colic-surgical,SVC,hier_kdn_sampling,0,4,1,0.5180722891566265
+2026-11-11 09:08:30.477490,horse-colic-surgical,SVC,hier_kdn_sampling,0,4,2,0.5289855072463768
+2026-11-11 09:08:31.327093,horse-colic-surgical,SVC,hier_kdn_sampling,0,4,3,0.6511627906976745
+2026-11-11 09:08:31.943135,horse-colic-surgical,SVC,hier_kdn_sampling,0,4,4,0.6934865900383143

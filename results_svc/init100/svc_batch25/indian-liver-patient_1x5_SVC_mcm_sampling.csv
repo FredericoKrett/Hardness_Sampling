@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:39.142703,indian-liver-patient,SVC,mcm_sampling,0,0,0,0.1934306569343066
+2026-11-18 03:43:40.107614,indian-liver-patient,SVC,mcm_sampling,0,0,1,0.17639751552795035
+2026-11-18 03:43:41.442156,indian-liver-patient,SVC,mcm_sampling,0,0,2,0.1206896551724137
+2026-11-18 03:43:41.567556,indian-liver-patient,SVC,mcm_sampling,0,1,0,0.2137757244855102
+2026-11-18 03:43:41.998191,indian-liver-patient,SVC,mcm_sampling,0,1,1,0.0
+2026-11-18 03:43:43.243837,indian-liver-patient,SVC,mcm_sampling,0,1,2,0.0
+2026-11-18 03:43:43.864553,indian-liver-patient,SVC,mcm_sampling,0,2,0,0.030310206014681373
+2026-11-18 03:43:45.099802,indian-liver-patient,SVC,mcm_sampling,0,2,1,0.0
+2026-11-18 03:43:46.383422,indian-liver-patient,SVC,mcm_sampling,0,2,2,0.0
+2026-11-18 03:43:46.583458,indian-liver-patient,SVC,mcm_sampling,0,3,0,0.09221658206429784
+2026-11-18 03:43:47.684094,indian-liver-patient,SVC,mcm_sampling,0,3,1,0.061922365988909434
+2026-11-18 03:43:48.525151,indian-liver-patient,SVC,mcm_sampling,0,3,2,0.10335689045936403
+2026-11-18 03:43:48.801677,indian-liver-patient,SVC,mcm_sampling,0,4,0,0.016472868217054182
+2026-11-18 03:43:49.761275,indian-liver-patient,SVC,mcm_sampling,0,4,1,0.0
+2026-11-18 03:43:51.099671,indian-liver-patient,SVC,mcm_sampling,0,4,2,0.0

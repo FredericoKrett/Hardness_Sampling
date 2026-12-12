@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:14:48.532365,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 03:14:48.600541,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.27551020408163274
+2026-09-27 03:14:48.658636,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.710466696873584
+2026-09-27 03:14:48.718953,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.8470486859112452
+2026-09-27 03:14:48.773162,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.8208578637510513
+2026-09-27 03:14:48.780165,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.4466403162055337
+2026-09-27 03:14:48.849122,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.6514522821576764
+2026-09-27 03:14:48.911853,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.6723404255319149
+2026-09-27 03:14:48.968686,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.776255707762557
+2026-09-27 03:14:49.031209,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.8099547511312217
+2026-09-27 03:14:49.040070,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-09-27 03:14:49.101789,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.0
+2026-09-27 03:14:49.159538,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.6547085201793721
+2026-09-27 03:14:49.222431,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.6060606060606061
+2026-09-27 03:14:49.280405,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.772093023255814
+2026-09-27 03:14:49.293566,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.4536585365853658
+2026-09-27 03:14:49.354458,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.606425702811245
+2026-09-27 03:14:49.411326,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.7841409691629956
+2026-09-27 03:14:49.471952,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.7841409691629956
+2026-09-27 03:14:49.537999,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.905829596412556
+2026-09-27 03:14:49.543322,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.4466403162055337
+2026-09-27 03:14:49.606177,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.5097276264591439
+2026-09-27 03:14:49.663003,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.6255144032921811
+2026-09-27 03:14:49.719562,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.759656652360515
+2026-09-27 03:14:49.770416,ionosphere,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.9366515837104072

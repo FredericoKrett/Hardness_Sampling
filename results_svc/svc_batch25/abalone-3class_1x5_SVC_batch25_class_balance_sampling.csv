@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:45:20.171201,abalone-3class,SVC,class_balance_sampling,0,0,0,0.24012266499035861
+2026-09-27 01:45:20.289587,abalone-3class,SVC,class_balance_sampling,0,0,1,0.11642390673984482
+2026-09-27 01:45:20.529223,abalone-3class,SVC,class_balance_sampling,0,0,2,0.22103700955384475
+2026-09-27 01:45:20.607906,abalone-3class,SVC,class_balance_sampling,0,0,3,0.260423792512267
+2026-09-27 01:45:20.673444,abalone-3class,SVC,class_balance_sampling,0,0,4,0.1646782527007985
+2026-09-27 01:45:20.687345,abalone-3class,SVC,class_balance_sampling,0,1,0,0.0
+2026-09-27 01:45:20.724388,abalone-3class,SVC,class_balance_sampling,0,1,1,0.3674712638694375
+2026-09-27 01:45:20.781919,abalone-3class,SVC,class_balance_sampling,0,1,2,0.29864259248875313
+2026-09-27 01:45:20.839475,abalone-3class,SVC,class_balance_sampling,0,1,3,0.34104994925173293
+2026-09-27 01:45:21.060870,abalone-3class,SVC,class_balance_sampling,0,1,4,0.36169540870069283
+2026-09-27 01:45:21.078095,abalone-3class,SVC,class_balance_sampling,0,2,0,0.22059572545568074
+2026-09-27 01:45:21.145165,abalone-3class,SVC,class_balance_sampling,0,2,1,0.0924780029081802
+2026-09-27 01:45:21.251663,abalone-3class,SVC,class_balance_sampling,0,2,2,0.31302456695323855
+2026-09-27 01:45:21.300340,abalone-3class,SVC,class_balance_sampling,0,2,3,0.3886466144549253
+2026-09-27 01:45:21.406751,abalone-3class,SVC,class_balance_sampling,0,2,4,0.3903856776442277
+2026-09-27 01:45:21.416144,abalone-3class,SVC,class_balance_sampling,0,3,0,0.2178404391438964
+2026-09-27 01:45:21.484899,abalone-3class,SVC,class_balance_sampling,0,3,1,0.08693769284902297
+2026-09-27 01:45:21.948203,abalone-3class,SVC,class_balance_sampling,0,3,2,0.2156244571266801
+2026-09-27 01:45:22.098361,abalone-3class,SVC,class_balance_sampling,0,3,3,0.28774677163997453
+2026-09-27 01:45:22.606287,abalone-3class,SVC,class_balance_sampling,0,3,4,0.3263086555218486
+2026-09-27 01:45:22.659057,abalone-3class,SVC,class_balance_sampling,0,4,0,0.12068316263754553
+2026-09-27 01:45:22.952037,abalone-3class,SVC,class_balance_sampling,0,4,1,0.3089770856351781
+2026-09-27 01:45:23.025467,abalone-3class,SVC,class_balance_sampling,0,4,2,0.40864788768887306
+2026-09-27 01:45:23.202447,abalone-3class,SVC,class_balance_sampling,0,4,3,0.31069458487450885
+2026-09-27 01:45:23.273508,abalone-3class,SVC,class_balance_sampling,0,4,4,0.3863539665553565

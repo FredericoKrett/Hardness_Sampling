@@ -1,0 +1,12 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-01 19:41:18.232671,optdigits,SVC,expected_error_reduction,0,0,0,0.6165718013507977
+2026-10-01 21:11:17.084061,optdigits,SVC,expected_error_reduction,0,0,1,0.47154225051959064
+2026-10-01 22:56:59.780120,optdigits,SVC,expected_error_reduction,0,0,2,0.3044340466004296
+2026-10-02 00:53:25.604243,optdigits,SVC,expected_error_reduction,0,0,3,0.23357388080318575
+2026-10-02 02:54:44.173446,optdigits,SVC,expected_error_reduction,0,0,4,0.3712590492155954
+2026-10-02 05:06:23.758870,optdigits,SVC,expected_error_reduction,0,0,5,0.2593246896755592
+2026-10-02 07:25:08.307297,optdigits,SVC,expected_error_reduction,0,0,6,0.30192538273216607
+2026-10-02 09:52:48.198196,optdigits,SVC,expected_error_reduction,0,0,7,0.314834296812602
+2026-10-02 12:21:41.356565,optdigits,SVC,expected_error_reduction,0,0,8,0.3168140907907422
+2026-10-02 14:49:59.303678,optdigits,SVC,expected_error_reduction,0,0,9,0.3196688572760783
+2026-10-02 17:21:38.268028,optdigits,SVC,expected_error_reduction,0,0,10,0.32662282137088694

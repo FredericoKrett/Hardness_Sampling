@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:46:51.218130,twonorm,SVC,hier_kdn_sampling,0,0,0,0.95
+2026-11-20 12:49:20.858664,twonorm,SVC,hier_kdn_sampling,0,0,1,0.95
+2026-11-20 12:49:39.256613,twonorm,SVC,hier_kdn_sampling,0,0,2,0.9527027027027027
+2026-11-20 12:49:40.113666,twonorm,SVC,hier_kdn_sampling,0,1,0,0.9418918918918919
+2026-11-20 12:52:24.690547,twonorm,SVC,hier_kdn_sampling,0,1,1,0.9527027027027027
+2026-11-20 12:52:43.381919,twonorm,SVC,hier_kdn_sampling,0,1,2,0.9594594594594594
+2026-11-20 12:52:43.697844,twonorm,SVC,hier_kdn_sampling,0,2,0,0.9581079551057528
+2026-11-20 12:55:26.430288,twonorm,SVC,hier_kdn_sampling,0,2,1,0.9527016662162063
+2026-11-20 12:55:42.791830,twonorm,SVC,hier_kdn_sampling,0,2,2,0.951350729465132
+2026-11-20 12:55:43.515016,twonorm,SVC,hier_kdn_sampling,0,3,0,0.954053802340042
+2026-11-20 12:58:15.539067,twonorm,SVC,hier_kdn_sampling,0,3,1,0.9513501964071462
+2026-11-20 12:58:33.242972,twonorm,SVC,hier_kdn_sampling,0,3,2,0.9581074960919809
+2026-11-20 12:58:33.526438,twonorm,SVC,hier_kdn_sampling,0,4,0,0.9391891891891891
+2026-11-20 13:01:18.731769,twonorm,SVC,hier_kdn_sampling,0,4,1,0.9391900775737388
+2026-11-20 13:01:41.158624,twonorm,SVC,hier_kdn_sampling,0,4,2,0.9378384054199651

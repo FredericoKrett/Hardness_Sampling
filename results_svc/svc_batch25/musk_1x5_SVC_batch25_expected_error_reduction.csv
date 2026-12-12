@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 06:46:11.800100,musk,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 06:49:28.680107,musk,SVC,expected_error_reduction,0,0,1,0.0
+2026-09-27 06:56:24.270719,musk,SVC,expected_error_reduction,0,0,2,0.5416100753179405
+2026-09-27 07:08:32.388087,musk,SVC,expected_error_reduction,0,0,3,0.5143794147325933
+2026-09-27 07:22:00.615048,musk,SVC,expected_error_reduction,0,0,4,0.5284105451753263
+2026-09-27 07:22:00.646096,musk,SVC,expected_error_reduction,0,1,0,0.17235494880546065
+2026-09-27 07:25:03.004551,musk,SVC,expected_error_reduction,0,1,1,0.016466005665722316
+2026-09-27 07:32:30.334644,musk,SVC,expected_error_reduction,0,1,2,0.0
+2026-09-27 07:43:35.067179,musk,SVC,expected_error_reduction,0,1,3,0.6261593190191843
+2026-09-27 07:59:55.897757,musk,SVC,expected_error_reduction,0,1,4,0.6632933533233383
+2026-09-27 07:59:55.934277,musk,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 08:03:10.923136,musk,SVC,expected_error_reduction,0,2,1,0.0
+2026-09-27 08:11:00.365424,musk,SVC,expected_error_reduction,0,2,2,0.0
+2026-09-27 08:21:35.101047,musk,SVC,expected_error_reduction,0,2,3,0.03289938737040521
+2026-09-27 08:34:40.801838,musk,SVC,expected_error_reduction,0,2,4,0.23373406143897602
+2026-09-27 08:34:40.833065,musk,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 08:38:02.889983,musk,SVC,expected_error_reduction,0,3,1,0.0
+2026-09-27 08:46:39.114928,musk,SVC,expected_error_reduction,0,3,2,0.0
+2026-09-27 08:58:37.353537,musk,SVC,expected_error_reduction,0,3,3,0.0960988543770831
+2026-09-27 09:14:14.309616,musk,SVC,expected_error_reduction,0,3,4,0.4710749034423082
+2026-09-27 09:14:14.338289,musk,SVC,expected_error_reduction,0,4,0,0.04411285121062125
+2026-09-27 09:17:20.075972,musk,SVC,expected_error_reduction,0,4,1,0.37911486535268213
+2026-09-27 09:25:57.607476,musk,SVC,expected_error_reduction,0,4,2,0.27387592940193284
+2026-09-27 09:38:37.590918,musk,SVC,expected_error_reduction,0,4,3,0.3860717295862529
+2026-09-27 09:54:25.134503,musk,SVC,expected_error_reduction,0,4,4,0.36215321964876557

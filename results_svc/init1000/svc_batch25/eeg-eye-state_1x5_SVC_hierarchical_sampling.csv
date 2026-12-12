@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:31:45.671514,eeg-eye-state,SVC,hierarchical_sampling,0,0,0,0.3012443549173137
+2026-11-20 03:33:37.100553,eeg-eye-state,SVC,hierarchical_sampling,0,0,1,0.3207432920755011
+2026-11-20 03:33:45.215234,eeg-eye-state,SVC,hierarchical_sampling,0,0,2,0.31138441516186754
+2026-11-20 03:33:51.226612,eeg-eye-state,SVC,hierarchical_sampling,0,1,0,0.11064640796230596
+2026-11-20 03:35:43.962695,eeg-eye-state,SVC,hierarchical_sampling,0,1,1,0.10886838860277892
+2026-11-20 03:35:49.958901,eeg-eye-state,SVC,hierarchical_sampling,0,1,2,0.10352282509413258
+2026-11-20 03:35:55.579757,eeg-eye-state,SVC,hierarchical_sampling,0,2,0,0.07087692163502568
+2026-11-20 03:38:23.354520,eeg-eye-state,SVC,hierarchical_sampling,0,2,1,0.07664628375562088
+2026-11-20 03:38:30.967979,eeg-eye-state,SVC,hierarchical_sampling,0,2,2,0.07262555033664031
+2026-11-20 03:38:32.452452,eeg-eye-state,SVC,hierarchical_sampling,0,3,0,0.2742521360652681
+2026-11-20 03:41:27.237988,eeg-eye-state,SVC,hierarchical_sampling,0,3,1,0.27718846874753955
+2026-11-20 03:41:34.938989,eeg-eye-state,SVC,hierarchical_sampling,0,3,2,0.27196794599641416
+2026-11-20 03:41:40.813173,eeg-eye-state,SVC,hierarchical_sampling,0,4,0,0.32240182341157275
+2026-11-20 03:44:11.436212,eeg-eye-state,SVC,hierarchical_sampling,0,4,1,0.3252218683022864
+2026-11-20 03:44:16.418702,eeg-eye-state,SVC,hierarchical_sampling,0,4,2,0.32952764032910764

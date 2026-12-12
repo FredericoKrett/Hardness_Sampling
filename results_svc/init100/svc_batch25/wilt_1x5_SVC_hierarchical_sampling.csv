@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:24:04.480508,wilt,SVC,hierarchical_sampling,0,0,0,0.0
+2026-11-18 04:24:10.076625,wilt,SVC,hierarchical_sampling,0,0,1,0.0
+2026-11-18 04:24:10.278671,wilt,SVC,hierarchical_sampling,0,0,2,0.0
+2026-11-18 04:24:10.363162,wilt,SVC,hierarchical_sampling,0,1,0,0.0
+2026-11-18 04:24:16.603267,wilt,SVC,hierarchical_sampling,0,1,1,0.0
+2026-11-18 04:24:17.349410,wilt,SVC,hierarchical_sampling,0,1,2,0.0
+2026-11-18 04:24:17.500908,wilt,SVC,hierarchical_sampling,0,2,0,0.0
+2026-11-18 04:24:24.025033,wilt,SVC,hierarchical_sampling,0,2,1,0.0
+2026-11-18 04:24:24.384680,wilt,SVC,hierarchical_sampling,0,2,2,0.0
+2026-11-18 04:24:24.534220,wilt,SVC,hierarchical_sampling,0,3,0,0.0
+2026-11-18 04:24:28.877941,wilt,SVC,hierarchical_sampling,0,3,1,0.0
+2026-11-18 04:24:29.382652,wilt,SVC,hierarchical_sampling,0,3,2,0.0
+2026-11-18 04:24:29.480375,wilt,SVC,hierarchical_sampling,0,4,0,0.0
+2026-11-18 04:24:36.634713,wilt,SVC,hierarchical_sampling,0,4,1,0.0
+2026-11-18 04:24:37.087652,wilt,SVC,hierarchical_sampling,0,4,2,0.0

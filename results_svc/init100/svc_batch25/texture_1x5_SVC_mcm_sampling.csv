@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:10:18.036777,texture,SVC,mcm_sampling,0,0,0,0.6739999999999999
+2026-11-18 04:10:20.304216,texture,SVC,mcm_sampling,0,0,1,0.813
+2026-11-18 04:10:21.285807,texture,SVC,mcm_sampling,0,0,2,0.868
+2026-11-18 04:10:21.482024,texture,SVC,mcm_sampling,0,1,0,0.804
+2026-11-18 04:10:23.422557,texture,SVC,mcm_sampling,0,1,1,0.864
+2026-11-18 04:10:25.661635,texture,SVC,mcm_sampling,0,1,2,0.878
+2026-11-18 04:10:25.853895,texture,SVC,mcm_sampling,0,2,0,0.745
+2026-11-18 04:10:27.746593,texture,SVC,mcm_sampling,0,2,1,0.792
+2026-11-18 04:10:29.963712,texture,SVC,mcm_sampling,0,2,2,0.8160000000000001
+2026-11-18 04:10:30.217702,texture,SVC,mcm_sampling,0,3,0,0.737
+2026-11-18 04:10:32.034419,texture,SVC,mcm_sampling,0,3,1,0.852
+2026-11-18 04:10:34.437761,texture,SVC,mcm_sampling,0,3,2,0.831
+2026-11-18 04:10:34.587237,texture,SVC,mcm_sampling,0,4,0,0.775
+2026-11-18 04:10:36.625095,texture,SVC,mcm_sampling,0,4,1,0.842
+2026-11-18 04:10:38.632120,texture,SVC,mcm_sampling,0,4,2,0.864

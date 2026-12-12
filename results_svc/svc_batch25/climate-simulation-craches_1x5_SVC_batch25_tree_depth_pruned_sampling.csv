@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:10:04.412319,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-09-27 02:10:05.509593,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,0,1,0.0
+2026-09-27 02:10:06.616467,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,0,2,0.0
+2026-09-27 02:10:07.706324,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,0,3,0.0
+2026-09-27 02:10:08.912538,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,0,4,0.0
+2026-09-27 02:10:08.918544,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,1,0,0.0
+2026-09-27 02:10:10.203972,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,1,1,0.0
+2026-09-27 02:10:11.363715,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,1,2,0.0
+2026-09-27 02:10:12.455630,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,1,3,0.0
+2026-09-27 02:10:13.519179,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,1,4,0.0
+2026-09-27 02:10:13.525245,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,2,0,0.0
+2026-09-27 02:10:14.602681,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,2,1,0.0
+2026-09-27 02:10:15.674414,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,2,2,0.0
+2026-09-27 02:10:16.743303,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,2,3,0.0
+2026-09-27 02:10:17.796464,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,2,4,0.0
+2026-09-27 02:10:17.806850,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,3,0,0.0
+2026-09-27 02:10:18.882018,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,3,1,0.0
+2026-09-27 02:10:20.052325,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,3,2,0.0
+2026-09-27 02:10:21.946119,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,3,3,0.0
+2026-09-27 02:10:23.262716,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,3,4,0.0
+2026-09-27 02:10:23.277564,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,4,0,0.0
+2026-09-27 02:10:26.208810,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,4,1,0.0
+2026-09-27 02:10:27.321184,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,4,2,0.0
+2026-09-27 02:10:28.421980,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,4,3,0.0
+2026-09-27 02:10:29.525620,climate-simulation-craches,SVC,tree_depth_pruned_sampling,0,4,4,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:44.970593,parkinsons,SVC,hierarchical_sampling,0,0,0,0.0
+2026-10-22 02:03:45.741261,parkinsons,SVC,hierarchical_sampling,0,0,1,0.5517241379310345
+2026-10-22 02:03:46.445953,parkinsons,SVC,hierarchical_sampling,0,0,2,0.6578947368421053
+2026-10-22 02:03:46.829010,parkinsons,SVC,hierarchical_sampling,0,0,3,0.8433734939759037
+2026-10-22 02:03:47.213133,parkinsons,SVC,hierarchical_sampling,0,0,4,0.6578947368421053
+2026-10-22 02:03:47.361441,parkinsons,SVC,hierarchical_sampling,0,1,0,0.30534351145038163
+2026-10-22 02:03:47.678160,parkinsons,SVC,hierarchical_sampling,0,1,1,0.6242774566473989
+2026-10-22 02:03:48.000368,parkinsons,SVC,hierarchical_sampling,0,1,2,0.7547169811320754
+2026-10-22 02:03:48.267164,parkinsons,SVC,hierarchical_sampling,0,1,3,0.5517241379310345
+2026-10-22 02:03:48.530007,parkinsons,SVC,hierarchical_sampling,0,1,4,0.7547169811320754
+2026-10-22 02:03:48.681636,parkinsons,SVC,hierarchical_sampling,0,2,0,0.030592734225621254
+2026-10-22 02:03:48.871542,parkinsons,SVC,hierarchical_sampling,0,2,1,0.5504322766570605
+2026-10-22 02:03:49.031771,parkinsons,SVC,hierarchical_sampling,0,2,2,0.5442404006677797
+2026-10-22 02:03:49.203144,parkinsons,SVC,hierarchical_sampling,0,2,3,0.7121771217712177
+2026-10-22 02:03:49.454989,parkinsons,SVC,hierarchical_sampling,0,2,4,0.6904761904761905
+2026-10-22 02:03:49.597252,parkinsons,SVC,hierarchical_sampling,0,3,0,0.0
+2026-10-22 02:03:49.768845,parkinsons,SVC,hierarchical_sampling,0,3,1,0.0
+2026-10-22 02:03:49.942493,parkinsons,SVC,hierarchical_sampling,0,3,2,0.1418092909535451
+2026-10-22 02:03:50.111666,parkinsons,SVC,hierarchical_sampling,0,3,3,0.2710280373831776
+2026-10-22 02:03:50.293286,parkinsons,SVC,hierarchical_sampling,0,3,4,0.38926174496644284
+2026-10-22 02:03:50.426776,parkinsons,SVC,hierarchical_sampling,0,4,0,0.33047210300429186
+2026-10-22 02:03:50.631198,parkinsons,SVC,hierarchical_sampling,0,4,1,0.38926174496644284
+2026-10-22 02:03:50.835645,parkinsons,SVC,hierarchical_sampling,0,4,2,0.49785407725321884
+2026-10-22 02:03:51.047702,parkinsons,SVC,hierarchical_sampling,0,4,3,0.49785407725321884
+2026-10-22 02:03:51.263745,parkinsons,SVC,hierarchical_sampling,0,4,4,0.43711340206185556

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:54.874604,banknote-authentication,SVC,local_set_cardinality_sampling,0,0,0,0.9852917580360485
+2026-11-19 13:34:57.113703,banknote-authentication,SVC,local_set_cardinality_sampling,0,0,1,1.0
+2026-11-19 13:34:58.928987,banknote-authentication,SVC,local_set_cardinality_sampling,0,0,2,1.0
+2026-11-19 13:34:59.337123,banknote-authentication,SVC,local_set_cardinality_sampling,0,1,0,1.0
+2026-11-19 13:35:01.538826,banknote-authentication,SVC,local_set_cardinality_sampling,0,1,1,1.0
+2026-11-19 13:35:03.798898,banknote-authentication,SVC,local_set_cardinality_sampling,0,1,2,1.0
+2026-11-19 13:35:03.874837,banknote-authentication,SVC,local_set_cardinality_sampling,0,2,0,1.0
+2026-11-19 13:35:04.752332,banknote-authentication,SVC,local_set_cardinality_sampling,0,2,1,1.0
+2026-11-19 13:35:06.374222,banknote-authentication,SVC,local_set_cardinality_sampling,0,2,2,1.0
+2026-11-19 13:35:06.632190,banknote-authentication,SVC,local_set_cardinality_sampling,0,3,0,0.9926181367530578
+2026-11-19 13:35:08.591232,banknote-authentication,SVC,local_set_cardinality_sampling,0,3,1,1.0
+2026-11-19 13:35:10.579498,banknote-authentication,SVC,local_set_cardinality_sampling,0,3,2,1.0
+2026-11-19 13:35:10.841184,banknote-authentication,SVC,local_set_cardinality_sampling,0,4,0,1.0
+2026-11-19 13:35:12.678183,banknote-authentication,SVC,local_set_cardinality_sampling,0,4,1,1.0
+2026-11-19 13:35:14.338997,banknote-authentication,SVC,local_set_cardinality_sampling,0,4,2,1.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:35:17.494502,statlog-heart,SVC,random_sampling,0,0,0,0.4285714285714286
+2026-09-27 12:35:17.516411,statlog-heart,SVC,random_sampling,0,0,1,0.7319148936170212
+2026-09-27 12:35:17.525457,statlog-heart,SVC,random_sampling,0,0,2,0.6523605150214592
+2026-09-27 12:35:17.537088,statlog-heart,SVC,random_sampling,0,0,3,0.7341772151898733
+2026-09-27 12:35:17.551042,statlog-heart,SVC,random_sampling,0,0,4,0.771186440677966
+2026-09-27 12:35:17.562386,statlog-heart,SVC,random_sampling,0,1,0,0.23318385650224216
+2026-09-27 12:35:17.578845,statlog-heart,SVC,random_sampling,0,1,1,0.6949152542372881
+2026-09-27 12:35:17.587126,statlog-heart,SVC,random_sampling,0,1,2,0.7
+2026-09-27 12:35:17.595844,statlog-heart,SVC,random_sampling,0,1,3,0.6639004149377594
+2026-09-27 12:35:17.608321,statlog-heart,SVC,random_sampling,0,1,4,0.7
+2026-09-27 12:35:17.616814,statlog-heart,SVC,random_sampling,0,2,0,0.0
+2026-09-27 12:35:17.623664,statlog-heart,SVC,random_sampling,0,2,1,0.36514522821576767
+2026-09-27 12:35:17.631756,statlog-heart,SVC,random_sampling,0,2,2,0.3076923076923077
+2026-09-27 12:35:17.642720,statlog-heart,SVC,random_sampling,0,2,3,0.42553191489361697
+2026-09-27 12:35:17.653990,statlog-heart,SVC,random_sampling,0,2,4,0.35443037974683544
+2026-09-27 12:35:17.662596,statlog-heart,SVC,random_sampling,0,3,0,0.23318385650224216
+2026-09-27 12:35:17.674902,statlog-heart,SVC,random_sampling,0,3,1,0.368421052631579
+2026-09-27 12:35:17.685503,statlog-heart,SVC,random_sampling,0,3,2,0.5344827586206897
+2026-09-27 12:35:17.695809,statlog-heart,SVC,random_sampling,0,3,3,0.5063291139240507
+2026-09-27 12:35:17.708588,statlog-heart,SVC,random_sampling,0,3,4,0.4661016949152542
+2026-09-27 12:35:17.715668,statlog-heart,SVC,random_sampling,0,4,0,0.45783132530120474
+2026-09-27 12:35:17.751079,statlog-heart,SVC,random_sampling,0,4,1,0.6666666666666667
+2026-09-27 12:35:17.764123,statlog-heart,SVC,random_sampling,0,4,2,0.6666666666666667
+2026-09-27 12:35:17.773540,statlog-heart,SVC,random_sampling,0,4,3,0.6639004149377594
+2026-09-27 12:35:17.786663,statlog-heart,SVC,random_sampling,0,4,4,0.7385892116182573

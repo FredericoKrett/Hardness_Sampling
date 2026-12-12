@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:06:39.423366,cardiotocography-3class,SVC,density_weighted_sampling,0,0,0,0.0351193375547979
+2026-09-27 02:06:39.520230,cardiotocography-3class,SVC,density_weighted_sampling,0,0,1,0.5513388075687253
+2026-09-27 02:06:39.599674,cardiotocography-3class,SVC,density_weighted_sampling,0,0,2,0.7042765122774164
+2026-09-27 02:06:39.657406,cardiotocography-3class,SVC,density_weighted_sampling,0,0,3,0.7120502898085405
+2026-09-27 02:06:39.743841,cardiotocography-3class,SVC,density_weighted_sampling,0,0,4,0.7138773120242482
+2026-09-27 02:06:39.754308,cardiotocography-3class,SVC,density_weighted_sampling,0,1,0,0.4542178889359897
+2026-09-27 02:06:39.829352,cardiotocography-3class,SVC,density_weighted_sampling,0,1,1,0.47011813759555254
+2026-09-27 02:06:39.937733,cardiotocography-3class,SVC,density_weighted_sampling,0,1,2,0.3469462840323767
+2026-09-27 02:06:40.039572,cardiotocography-3class,SVC,density_weighted_sampling,0,1,3,0.3205510052122116
+2026-09-27 02:06:40.123590,cardiotocography-3class,SVC,density_weighted_sampling,0,1,4,0.30711610486891383
+2026-09-27 02:06:40.192847,cardiotocography-3class,SVC,density_weighted_sampling,0,2,0,0.5059513279927219
+2026-09-27 02:06:40.301616,cardiotocography-3class,SVC,density_weighted_sampling,0,2,1,0.13236481033091207
+2026-09-27 02:06:40.424041,cardiotocography-3class,SVC,density_weighted_sampling,0,2,2,0.034424853064651595
+2026-09-27 02:06:40.539483,cardiotocography-3class,SVC,density_weighted_sampling,0,2,3,0.017328825021132754
+2026-09-27 02:06:40.714397,cardiotocography-3class,SVC,density_weighted_sampling,0,2,4,0.017328825021132754
+2026-09-27 02:06:40.741404,cardiotocography-3class,SVC,density_weighted_sampling,0,3,0,0.0
+2026-09-27 02:06:40.871113,cardiotocography-3class,SVC,density_weighted_sampling,0,3,1,0.27561837455830385
+2026-09-27 02:06:40.977576,cardiotocography-3class,SVC,density_weighted_sampling,0,3,2,0.23254029163468914
+2026-09-27 02:06:41.114446,cardiotocography-3class,SVC,density_weighted_sampling,0,3,3,0.23254029163468914
+2026-09-27 02:06:41.271595,cardiotocography-3class,SVC,density_weighted_sampling,0,3,4,0.23254029163468914
+2026-09-27 02:06:41.294720,cardiotocography-3class,SVC,density_weighted_sampling,0,4,0,0.118089013977007
+2026-09-27 02:06:41.396227,cardiotocography-3class,SVC,density_weighted_sampling,0,4,1,0.6507936507936508
+2026-09-27 02:06:41.538037,cardiotocography-3class,SVC,density_weighted_sampling,0,4,2,0.6604548325963361
+2026-09-27 02:06:41.654887,cardiotocography-3class,SVC,density_weighted_sampling,0,4,3,0.6507936507936508
+2026-09-27 02:06:41.811323,cardiotocography-3class,SVC,density_weighted_sampling,0,4,4,0.6212121212121213

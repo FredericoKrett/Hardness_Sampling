@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:27:55.315091,monks3,SVC,class_likeliood_diff_sampling,0,0,0,0.25858778625954193
+2026-09-27 05:27:55.436838,monks3,SVC,class_likeliood_diff_sampling,0,0,1,0.5722543352601157
+2026-09-27 05:27:55.542500,monks3,SVC,class_likeliood_diff_sampling,0,0,2,0.6728880157170923
+2026-09-27 05:27:55.693307,monks3,SVC,class_likeliood_diff_sampling,0,0,3,0.8022031427182893
+2026-09-27 05:27:55.808411,monks3,SVC,class_likeliood_diff_sampling,0,0,4,0.9458800585080449
+2026-09-27 05:27:55.825602,monks3,SVC,class_likeliood_diff_sampling,0,1,0,0.11171574903969261
+2026-09-27 05:27:55.934499,monks3,SVC,class_likeliood_diff_sampling,0,1,1,0.19551660205629529
+2026-09-27 05:27:56.047827,monks3,SVC,class_likeliood_diff_sampling,0,1,2,0.403711541592056
+2026-09-27 05:27:56.163268,monks3,SVC,class_likeliood_diff_sampling,0,1,3,0.6015013054830287
+2026-09-27 05:27:56.249609,monks3,SVC,class_likeliood_diff_sampling,0,1,4,0.7120622568093384
+2026-09-27 05:27:56.294762,monks3,SVC,class_likeliood_diff_sampling,0,2,0,0.06606419445310052
+2026-09-27 05:27:56.358007,monks3,SVC,class_likeliood_diff_sampling,0,2,1,0.36145733461169693
+2026-09-27 05:27:56.515994,monks3,SVC,class_likeliood_diff_sampling,0,2,2,0.7101827676240209
+2026-09-27 05:27:56.625683,monks3,SVC,class_likeliood_diff_sampling,0,2,3,0.7847446670976083
+2026-09-27 05:27:56.740178,monks3,SVC,class_likeliood_diff_sampling,0,2,4,0.7815677271236471
+2026-09-27 05:27:56.754251,monks3,SVC,class_likeliood_diff_sampling,0,3,0,0.30188679245283023
+2026-09-27 05:27:56.866979,monks3,SVC,class_likeliood_diff_sampling,0,3,1,0.22030651340996177
+2026-09-27 05:27:57.001530,monks3,SVC,class_likeliood_diff_sampling,0,3,2,0.47735021919142717
+2026-09-27 05:27:57.171345,monks3,SVC,class_likeliood_diff_sampling,0,3,3,0.8557504873294347
+2026-09-27 05:27:57.333833,monks3,SVC,class_likeliood_diff_sampling,0,3,4,0.8563106796116505
+2026-09-27 05:27:57.372345,monks3,SVC,class_likeliood_diff_sampling,0,4,0,0.02764384442301504
+2026-09-27 05:27:57.520768,monks3,SVC,class_likeliood_diff_sampling,0,4,1,0.2383778437190901
+2026-09-27 05:27:57.658817,monks3,SVC,class_likeliood_diff_sampling,0,4,2,0.8184219214262133
+2026-09-27 05:27:57.775834,monks3,SVC,class_likeliood_diff_sampling,0,4,3,0.7256401729298304
+2026-09-27 05:27:57.868731,monks3,SVC,class_likeliood_diff_sampling,0,4,4,0.8726430697982137

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:36:03.664910,statlog-heart,SVC,local_set_cardinality_sampling,0,0,0,0.4285714285714286
+2026-09-27 12:36:03.791136,statlog-heart,SVC,local_set_cardinality_sampling,0,0,1,0.3571428571428571
+2026-09-27 12:36:03.890964,statlog-heart,SVC,local_set_cardinality_sampling,0,0,2,0.6949152542372881
+2026-09-27 12:36:03.975842,statlog-heart,SVC,local_set_cardinality_sampling,0,0,3,0.7341772151898733
+2026-09-27 12:36:04.056535,statlog-heart,SVC,local_set_cardinality_sampling,0,0,4,0.6974789915966386
+2026-09-27 12:36:04.063452,statlog-heart,SVC,local_set_cardinality_sampling,0,1,0,0.23318385650224216
+2026-09-27 12:36:04.164310,statlog-heart,SVC,local_set_cardinality_sampling,0,1,1,0.5680000000000001
+2026-09-27 12:36:04.275652,statlog-heart,SVC,local_set_cardinality_sampling,0,1,2,0.6370967741935485
+2026-09-27 12:36:04.361053,statlog-heart,SVC,local_set_cardinality_sampling,0,1,3,0.7731092436974789
+2026-09-27 12:36:04.453197,statlog-heart,SVC,local_set_cardinality_sampling,0,1,4,0.7385892116182573
+2026-09-27 12:36:04.467855,statlog-heart,SVC,local_set_cardinality_sampling,0,2,0,0.0
+2026-09-27 12:36:04.591761,statlog-heart,SVC,local_set_cardinality_sampling,0,2,1,0.37391304347826093
+2026-09-27 12:36:04.704474,statlog-heart,SVC,local_set_cardinality_sampling,0,2,2,0.32500000000000007
+2026-09-27 12:36:04.803358,statlog-heart,SVC,local_set_cardinality_sampling,0,2,3,0.47058823529411764
+2026-09-27 12:36:04.890020,statlog-heart,SVC,local_set_cardinality_sampling,0,2,4,0.43983402489626555
+2026-09-27 12:36:04.899816,statlog-heart,SVC,local_set_cardinality_sampling,0,3,0,0.23318385650224216
+2026-09-27 12:36:05.028739,statlog-heart,SVC,local_set_cardinality_sampling,0,3,1,0.5263157894736842
+2026-09-27 12:36:05.128250,statlog-heart,SVC,local_set_cardinality_sampling,0,3,2,0.5344827586206897
+2026-09-27 12:36:05.233977,statlog-heart,SVC,local_set_cardinality_sampling,0,3,3,0.5462184873949579
+2026-09-27 12:36:05.327662,statlog-heart,SVC,local_set_cardinality_sampling,0,3,4,0.4661016949152542
+2026-09-27 12:36:05.336264,statlog-heart,SVC,local_set_cardinality_sampling,0,4,0,0.45783132530120474
+2026-09-27 12:36:05.467406,statlog-heart,SVC,local_set_cardinality_sampling,0,4,1,0.4104803493449781
+2026-09-27 12:36:05.569789,statlog-heart,SVC,local_set_cardinality_sampling,0,4,2,0.7
+2026-09-27 12:36:05.660178,statlog-heart,SVC,local_set_cardinality_sampling,0,4,3,0.6666666666666667
+2026-09-27 12:36:05.740637,statlog-heart,SVC,local_set_cardinality_sampling,0,4,4,0.775

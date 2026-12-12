@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:18.787439,artificial-characters,SVC,random_sampling,0,0,0,0.20247515441421748
+2026-11-18 03:41:19.691931,artificial-characters,SVC,random_sampling,0,0,1,0.26693836418335126
+2026-11-18 03:41:20.283234,artificial-characters,SVC,random_sampling,0,0,2,0.2886269993519257
+2026-11-18 03:41:20.796468,artificial-characters,SVC,random_sampling,0,1,0,0.22936204478431754
+2026-11-18 03:41:21.140925,artificial-characters,SVC,random_sampling,0,1,1,0.25273492196355996
+2026-11-18 03:41:21.489624,artificial-characters,SVC,random_sampling,0,1,2,0.25777393055888564
+2026-11-18 03:41:21.918458,artificial-characters,SVC,random_sampling,0,2,0,0.26127766987356305
+2026-11-18 03:41:22.224781,artificial-characters,SVC,random_sampling,0,2,1,0.27632955549121074
+2026-11-18 03:41:22.600501,artificial-characters,SVC,random_sampling,0,2,2,0.2683561589640312
+2026-11-18 03:41:22.870178,artificial-characters,SVC,random_sampling,0,3,0,0.2334805039587271
+2026-11-18 03:41:23.230568,artificial-characters,SVC,random_sampling,0,3,1,0.24989133820184606
+2026-11-18 03:41:23.659861,artificial-characters,SVC,random_sampling,0,3,2,0.2669747628092657
+2026-11-18 03:41:24.053592,artificial-characters,SVC,random_sampling,0,4,0,0.27178442811802017
+2026-11-18 03:41:24.361244,artificial-characters,SVC,random_sampling,0,4,1,0.31279889350585377
+2026-11-18 03:41:24.843274,artificial-characters,SVC,random_sampling,0,4,2,0.29723611942290606

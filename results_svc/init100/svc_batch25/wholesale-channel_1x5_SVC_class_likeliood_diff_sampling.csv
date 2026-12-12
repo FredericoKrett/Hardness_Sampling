@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:23:54.219089,wholesale-channel,SVC,class_likeliood_diff_sampling,0,0,0,0.6370558375634519
+2026-11-18 04:23:54.500226,wholesale-channel,SVC,class_likeliood_diff_sampling,0,0,1,0.626892792247123
+2026-11-18 04:23:54.579058,wholesale-channel,SVC,class_likeliood_diff_sampling,0,0,2,0.589041095890411
+2026-11-18 04:23:54.619573,wholesale-channel,SVC,class_likeliood_diff_sampling,0,1,0,0.7534246575342466
+2026-11-18 04:23:54.735838,wholesale-channel,SVC,class_likeliood_diff_sampling,0,1,1,0.8183962264150944
+2026-11-18 04:23:54.790900,wholesale-channel,SVC,class_likeliood_diff_sampling,0,1,2,0.7942723553477499
+2026-11-18 04:23:54.844385,wholesale-channel,SVC,class_likeliood_diff_sampling,0,2,0,0.6857142857142857
+2026-11-18 04:23:54.930402,wholesale-channel,SVC,class_likeliood_diff_sampling,0,2,1,0.7522522522522523
+2026-11-18 04:23:55.015599,wholesale-channel,SVC,class_likeliood_diff_sampling,0,2,2,0.7477064220183486
+2026-11-18 04:23:55.066086,wholesale-channel,SVC,class_likeliood_diff_sampling,0,3,0,0.7573529411764706
+2026-11-18 04:23:55.217403,wholesale-channel,SVC,class_likeliood_diff_sampling,0,3,1,0.7573529411764706
+2026-11-18 04:23:55.367724,wholesale-channel,SVC,class_likeliood_diff_sampling,0,3,2,0.8428571428571429
+2026-11-18 04:23:55.400872,wholesale-channel,SVC,class_likeliood_diff_sampling,0,4,0,0.8112745098039216
+2026-11-18 04:23:55.633984,wholesale-channel,SVC,class_likeliood_diff_sampling,0,4,1,0.8149038461538461
+2026-11-18 04:23:55.821573,wholesale-channel,SVC,class_likeliood_diff_sampling,0,4,2,0.8677884615384616

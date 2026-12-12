@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:51:10.207275,yeast-4class,SVC,borderline_points_sampling,0,0,0,0.025508533168370873
+2026-09-27 22:51:10.543160,yeast-4class,SVC,borderline_points_sampling,0,0,1,0.27163734670689177
+2026-09-27 22:51:10.860535,yeast-4class,SVC,borderline_points_sampling,0,0,2,0.4424154917615084
+2026-09-27 22:51:11.163469,yeast-4class,SVC,borderline_points_sampling,0,0,3,0.4962814824073496
+2026-09-27 22:51:11.457311,yeast-4class,SVC,borderline_points_sampling,0,0,4,0.4785054072496433
+2026-09-27 22:51:11.464690,yeast-4class,SVC,borderline_points_sampling,0,1,0,0.010056110179989752
+2026-09-27 22:51:11.782496,yeast-4class,SVC,borderline_points_sampling,0,1,1,0.0575441776166743
+2026-09-27 22:51:12.095807,yeast-4class,SVC,borderline_points_sampling,0,1,2,0.3146013348118082
+2026-09-27 22:51:12.407192,yeast-4class,SVC,borderline_points_sampling,0,1,3,0.27827509037700116
+2026-09-27 22:51:12.686776,yeast-4class,SVC,borderline_points_sampling,0,1,4,0.39854051439507043
+2026-09-27 22:51:12.693161,yeast-4class,SVC,borderline_points_sampling,0,2,0,0.03049043905322757
+2026-09-27 22:51:13.059157,yeast-4class,SVC,borderline_points_sampling,0,2,1,0.26711709773206527
+2026-09-27 22:51:13.370242,yeast-4class,SVC,borderline_points_sampling,0,2,2,0.27197535916600246
+2026-09-27 22:51:13.736395,yeast-4class,SVC,borderline_points_sampling,0,2,3,0.27317821636505035
+2026-09-27 22:51:14.048580,yeast-4class,SVC,borderline_points_sampling,0,2,4,0.3734277560511573
+2026-09-27 22:51:14.057147,yeast-4class,SVC,borderline_points_sampling,0,3,0,0.07407407407407407
+2026-09-27 22:51:14.408877,yeast-4class,SVC,borderline_points_sampling,0,3,1,0.28683385579937304
+2026-09-27 22:51:14.755414,yeast-4class,SVC,borderline_points_sampling,0,3,2,0.3229166666666665
+2026-09-27 22:51:15.046656,yeast-4class,SVC,borderline_points_sampling,0,3,3,0.36961206896551735
+2026-09-27 22:51:15.357805,yeast-4class,SVC,borderline_points_sampling,0,3,4,0.3369565217391305
+2026-09-27 22:51:15.365072,yeast-4class,SVC,borderline_points_sampling,0,4,0,0.0
+2026-09-27 22:51:15.713105,yeast-4class,SVC,borderline_points_sampling,0,4,1,0.21371537885719039
+2026-09-27 22:51:16.030340,yeast-4class,SVC,borderline_points_sampling,0,4,2,0.29263438697520805
+2026-09-27 22:51:16.327806,yeast-4class,SVC,borderline_points_sampling,0,4,3,0.37014675052410906
+2026-09-27 22:51:16.614727,yeast-4class,SVC,borderline_points_sampling,0,4,4,0.4293598002392094

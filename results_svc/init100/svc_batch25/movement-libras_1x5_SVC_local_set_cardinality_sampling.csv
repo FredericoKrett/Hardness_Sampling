@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:45:53.401499,movement-libras,SVC,local_set_cardinality_sampling,0,0,0,0.5682382133995038
+2026-11-18 03:45:55.359461,movement-libras,SVC,local_set_cardinality_sampling,0,0,1,0.582608695652174
+2026-11-18 03:45:57.145073,movement-libras,SVC,local_set_cardinality_sampling,0,0,2,0.627637567232106
+2026-11-18 03:45:57.353204,movement-libras,SVC,local_set_cardinality_sampling,0,1,0,0.43389199255121036
+2026-11-18 03:45:59.280076,movement-libras,SVC,local_set_cardinality_sampling,0,1,1,0.5232774674115457
+2026-11-18 03:46:01.038095,movement-libras,SVC,local_set_cardinality_sampling,0,1,2,0.62756052141527
+2026-11-18 03:46:01.281448,movement-libras,SVC,local_set_cardinality_sampling,0,2,0,0.61282316442606
+2026-11-18 03:46:03.094615,movement-libras,SVC,local_set_cardinality_sampling,0,2,1,0.6575682382133994
+2026-11-18 03:46:04.788727,movement-libras,SVC,local_set_cardinality_sampling,0,2,2,0.6577097974369575
+2026-11-18 03:46:05.047033,movement-libras,SVC,local_set_cardinality_sampling,0,3,0,0.5239669421487604
+2026-11-18 03:46:06.376162,movement-libras,SVC,local_set_cardinality_sampling,0,3,1,0.6426059979317478
+2026-11-18 03:46:08.577119,movement-libras,SVC,local_set_cardinality_sampling,0,3,2,0.67279487709151
+2026-11-18 03:46:08.844712,movement-libras,SVC,local_set_cardinality_sampling,0,4,0,0.5826086956521739
+2026-11-18 03:46:11.260315,movement-libras,SVC,local_set_cardinality_sampling,0,4,1,0.7167115344791882
+2026-11-18 03:46:13.366705,movement-libras,SVC,local_set_cardinality_sampling,0,4,2,0.7614906832298136

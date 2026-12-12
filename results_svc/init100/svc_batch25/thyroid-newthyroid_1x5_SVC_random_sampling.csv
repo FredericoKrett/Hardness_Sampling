@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:13:46.152132,thyroid-newthyroid,SVC,random_sampling,0,0,0,1.0
+2026-11-18 04:13:46.220528,thyroid-newthyroid,SVC,random_sampling,0,0,1,1.0
+2026-11-18 04:13:46.365058,thyroid-newthyroid,SVC,random_sampling,0,0,2,1.0
+2026-11-18 04:13:46.421546,thyroid-newthyroid,SVC,random_sampling,0,1,0,0.7766233766233767
+2026-11-18 04:13:46.472943,thyroid-newthyroid,SVC,random_sampling,0,1,1,0.8946078431372548
+2026-11-18 04:13:46.518870,thyroid-newthyroid,SVC,random_sampling,0,1,2,0.8946078431372548
+2026-11-18 04:13:46.578918,thyroid-newthyroid,SVC,random_sampling,0,2,0,0.8373266078184112
+2026-11-18 04:13:46.669578,thyroid-newthyroid,SVC,random_sampling,0,2,1,0.8373266078184112
+2026-11-18 04:13:46.756868,thyroid-newthyroid,SVC,random_sampling,0,2,2,0.8373266078184112
+2026-11-18 04:13:46.858781,thyroid-newthyroid,SVC,random_sampling,0,3,0,0.8373266078184112
+2026-11-18 04:13:46.979267,thyroid-newthyroid,SVC,random_sampling,0,3,1,0.8373266078184112
+2026-11-18 04:13:47.131009,thyroid-newthyroid,SVC,random_sampling,0,3,2,0.8373266078184112
+2026-11-18 04:13:47.259202,thyroid-newthyroid,SVC,random_sampling,0,4,0,1.0
+2026-11-18 04:13:47.396179,thyroid-newthyroid,SVC,random_sampling,0,4,1,1.0
+2026-11-18 04:13:47.472997,thyroid-newthyroid,SVC,random_sampling,0,4,2,1.0

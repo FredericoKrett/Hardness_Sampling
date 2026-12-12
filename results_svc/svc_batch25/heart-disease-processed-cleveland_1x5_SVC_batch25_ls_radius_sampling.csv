@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:04:35.235225,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,0,0,0.332116788321168
+2026-09-27 03:04:35.451985,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,0,1,0.2723029045643153
+2026-09-27 03:04:35.608034,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,0,2,0.24204771371769385
+2026-09-27 03:04:35.742498,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,0,3,0.4063948100092679
+2026-09-27 03:04:35.878323,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,0,4,0.3184357541899441
+2026-09-27 03:04:35.904926,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,1,0,-0.044967880085653
+2026-09-27 03:04:36.129084,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,1,1,0.11641630901287547
+2026-09-27 03:04:36.236054,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,1,2,0.20779220779220775
+2026-09-27 03:04:36.380363,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,1,3,0.15570934256055358
+2026-09-27 03:04:36.492549,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,1,4,0.2150735294117646
+2026-09-27 03:04:36.502233,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,2,0,0.01984877126654061
+2026-09-27 03:04:36.621407,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,2,1,-0.005113636363636376
+2026-09-27 03:04:36.756467,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,2,2,0.22292993630573243
+2026-09-27 03:04:36.849142,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,2,3,0.18898385565052234
+2026-09-27 03:04:36.937425,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,2,4,0.2799811142587346
+2026-09-27 03:04:36.943423,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,3,0,0.2142857142857143
+2026-09-27 03:04:37.055062,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,3,1,0.2690355329949239
+2026-09-27 03:04:37.156281,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,3,2,0.20382165605095537
+2026-09-27 03:04:37.252263,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,3,3,0.15684496826835903
+2026-09-27 03:04:37.346931,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,3,4,0.21956295525494274
+2026-09-27 03:04:37.351833,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,4,0,0.1863618752421542
+2026-09-27 03:04:37.461626,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,4,1,0.21804511278195493
+2026-09-27 03:04:37.562176,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,4,2,0.13461538461538458
+2026-09-27 03:04:37.656877,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,4,3,0.3073593073593075
+2026-09-27 03:04:37.744539,heart-disease-processed-cleveland,SVC,ls_radius_sampling,0,4,4,0.30266343825665865

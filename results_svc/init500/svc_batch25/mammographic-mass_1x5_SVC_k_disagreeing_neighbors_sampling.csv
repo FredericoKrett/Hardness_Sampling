@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:36:58.652516,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.5592648977816441
+2026-11-19 13:36:59.145521,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.6342123788379271
+2026-11-19 13:36:59.542919,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.6126810218582199
+2026-11-19 13:36:59.923444,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.6891527253103076
+2026-11-19 13:37:00.478177,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.6891527253103076
+2026-11-19 13:37:01.113791,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.7196019039376893
+2026-11-19 13:37:01.485688,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.6038657834726897
+2026-11-19 13:37:01.986972,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.6020508345151085
+2026-11-19 13:37:02.636182,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.6020508345151085
+2026-11-19 13:37:03.029802,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.687262460636334
+2026-11-19 13:37:03.765979,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.687262460636334
+2026-11-19 13:37:04.519934,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.687262460636334
+2026-11-19 13:37:05.003905,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.5507183282542447
+2026-11-19 13:37:05.716371,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.5811061415948511
+2026-11-19 13:37:05.942219,mammographic-mass,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.5804654211733857

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:02.984491,first-order-theorem,SVC,hier_kdn_sampling,0,0,0,0.057226065995902964
+2026-11-20 04:03:23.969659,first-order-theorem,SVC,hier_kdn_sampling,0,0,1,0.045684998805003096
+2026-11-20 04:03:35.341630,first-order-theorem,SVC,hier_kdn_sampling,0,0,2,0.04400199388499593
+2026-11-20 04:03:35.794656,first-order-theorem,SVC,hier_kdn_sampling,0,1,0,0.02107187934526622
+2026-11-20 04:05:39.554982,first-order-theorem,SVC,hier_kdn_sampling,0,1,1,0.02322471720411956
+2026-11-20 04:05:52.984477,first-order-theorem,SVC,hier_kdn_sampling,0,1,2,0.023634750342824695
+2026-11-20 04:05:53.224506,first-order-theorem,SVC,hier_kdn_sampling,0,2,0,0.0572338777542879
+2026-11-20 04:07:26.006529,first-order-theorem,SVC,hier_kdn_sampling,0,2,1,0.01831112221158826
+2026-11-20 04:07:34.601791,first-order-theorem,SVC,hier_kdn_sampling,0,2,2,0.03759628083085853
+2026-11-20 04:07:34.869118,first-order-theorem,SVC,hier_kdn_sampling,0,3,0,0.06140809616373455
+2026-11-20 04:09:24.161048,first-order-theorem,SVC,hier_kdn_sampling,0,3,1,0.06986448631481279
+2026-11-20 04:09:32.190867,first-order-theorem,SVC,hier_kdn_sampling,0,3,2,0.06227406510460409
+2026-11-20 04:09:32.341373,first-order-theorem,SVC,hier_kdn_sampling,0,4,0,0.07891357564474477
+2026-11-20 04:11:06.758893,first-order-theorem,SVC,hier_kdn_sampling,0,4,1,0.12578070122055007
+2026-11-20 04:11:13.064879,first-order-theorem,SVC,hier_kdn_sampling,0,4,2,0.026597717554403322

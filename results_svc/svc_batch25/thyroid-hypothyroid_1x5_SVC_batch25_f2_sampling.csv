@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:06:14.554877,thyroid-hypothyroid,SVC,f2_sampling,0,0,0,0.0
+2026-09-27 14:06:14.581930,thyroid-hypothyroid,SVC,f2_sampling,0,0,1,0.0
+2026-09-27 14:06:14.598192,thyroid-hypothyroid,SVC,f2_sampling,0,0,2,0.0
+2026-09-27 14:06:14.612412,thyroid-hypothyroid,SVC,f2_sampling,0,0,3,0.0
+2026-09-27 14:06:14.628084,thyroid-hypothyroid,SVC,f2_sampling,0,0,4,0.0
+2026-09-27 14:06:14.636988,thyroid-hypothyroid,SVC,f2_sampling,0,1,0,0.36702752054258514
+2026-09-27 14:06:14.699097,thyroid-hypothyroid,SVC,f2_sampling,0,1,1,0.7900497512437811
+2026-09-27 14:06:14.768461,thyroid-hypothyroid,SVC,f2_sampling,0,1,2,0.691970802919708
+2026-09-27 14:06:14.844770,thyroid-hypothyroid,SVC,f2_sampling,0,1,3,0.6471571906354514
+2026-09-27 14:06:14.921480,thyroid-hypothyroid,SVC,f2_sampling,0,1,4,0.7979455036127796
+2026-09-27 14:06:14.935880,thyroid-hypothyroid,SVC,f2_sampling,0,2,0,0.06164698665848789
+2026-09-27 14:06:15.012896,thyroid-hypothyroid,SVC,f2_sampling,0,2,1,0.6465661641541038
+2026-09-27 14:06:15.095644,thyroid-hypothyroid,SVC,f2_sampling,0,2,2,0.6572982134030083
+2026-09-27 14:06:15.177279,thyroid-hypothyroid,SVC,f2_sampling,0,2,3,0.6471571906354514
+2026-09-27 14:06:15.253869,thyroid-hypothyroid,SVC,f2_sampling,0,2,4,0.7007539001268941
+2026-09-27 14:06:15.273081,thyroid-hypothyroid,SVC,f2_sampling,0,3,0,0.061642432930575586
+2026-09-27 14:06:15.341565,thyroid-hypothyroid,SVC,f2_sampling,0,3,1,0.7353433835845896
+2026-09-27 14:06:15.410127,thyroid-hypothyroid,SVC,f2_sampling,0,3,2,0.6952888235834328
+2026-09-27 14:06:15.498524,thyroid-hypothyroid,SVC,f2_sampling,0,3,3,0.6748098434004475
+2026-09-27 14:06:15.562377,thyroid-hypothyroid,SVC,f2_sampling,0,3,4,0.7243714725500257
+2026-09-27 14:06:15.572215,thyroid-hypothyroid,SVC,f2_sampling,0,4,0,0.0
+2026-09-27 14:06:15.584998,thyroid-hypothyroid,SVC,f2_sampling,0,4,1,0.0
+2026-09-27 14:06:15.599860,thyroid-hypothyroid,SVC,f2_sampling,0,4,2,0.0
+2026-09-27 14:06:15.613187,thyroid-hypothyroid,SVC,f2_sampling,0,4,3,0.0
+2026-09-27 14:06:15.628413,thyroid-hypothyroid,SVC,f2_sampling,0,4,4,0.0

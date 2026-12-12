@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:04:30.183967,spambase,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-09-27 12:04:30.206993,spambase,SVC,class_likeliood_diff_sampling,0,0,1,0.4326929881812678
+2026-09-27 12:04:30.332887,spambase,SVC,class_likeliood_diff_sampling,0,0,2,0.3280143029006818
+2026-09-27 12:04:30.492171,spambase,SVC,class_likeliood_diff_sampling,0,0,3,0.5647996471774193
+2026-09-27 12:04:30.653680,spambase,SVC,class_likeliood_diff_sampling,0,0,4,0.6306867891513561
+2026-09-27 12:04:30.679257,spambase,SVC,class_likeliood_diff_sampling,0,1,0,0.0033337922035948653
+2026-09-27 12:04:30.707532,spambase,SVC,class_likeliood_diff_sampling,0,1,1,0.502501013924564
+2026-09-27 12:04:30.873117,spambase,SVC,class_likeliood_diff_sampling,0,1,2,0.7021965317919074
+2026-09-27 12:04:31.044361,spambase,SVC,class_likeliood_diff_sampling,0,1,3,0.6268272515951887
+2026-09-27 12:04:31.283484,spambase,SVC,class_likeliood_diff_sampling,0,1,4,0.6944235410125335
+2026-09-27 12:04:31.334436,spambase,SVC,class_likeliood_diff_sampling,0,2,0,0.03428014083166819
+2026-09-27 12:04:31.463076,spambase,SVC,class_likeliood_diff_sampling,0,2,1,0.3744929086533014
+2026-09-27 12:04:31.634259,spambase,SVC,class_likeliood_diff_sampling,0,2,2,0.41489431693078294
+2026-09-27 12:04:31.796594,spambase,SVC,class_likeliood_diff_sampling,0,2,3,0.41635711817553556
+2026-09-27 12:04:31.981088,spambase,SVC,class_likeliood_diff_sampling,0,2,4,0.4671718782976594
+2026-09-27 12:04:32.006262,spambase,SVC,class_likeliood_diff_sampling,0,3,0,0.0
+2026-09-27 12:04:32.041928,spambase,SVC,class_likeliood_diff_sampling,0,3,1,0.6413255360623782
+2026-09-27 12:04:32.206140,spambase,SVC,class_likeliood_diff_sampling,0,3,2,0.7289994921279838
+2026-09-27 12:04:32.420748,spambase,SVC,class_likeliood_diff_sampling,0,3,3,0.7114297860868303
+2026-09-27 12:04:32.619668,spambase,SVC,class_likeliood_diff_sampling,0,3,4,0.7526045668274993
+2026-09-27 12:04:32.652006,spambase,SVC,class_likeliood_diff_sampling,0,4,0,0.02699181376511861
+2026-09-27 12:04:32.784638,spambase,SVC,class_likeliood_diff_sampling,0,4,1,0.019496699377664295
+2026-09-27 12:04:32.956626,spambase,SVC,class_likeliood_diff_sampling,0,4,2,0.2104074442135695
+2026-09-27 12:04:33.139210,spambase,SVC,class_likeliood_diff_sampling,0,4,3,0.5664213519644701
+2026-09-27 12:04:33.332688,spambase,SVC,class_likeliood_diff_sampling,0,4,4,0.7175129867515

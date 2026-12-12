@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:34:46.818618,statlog-german-credit,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 12:34:47.794869,statlog-german-credit,SVC,ls_radius_sampling,0,0,1,0.058441558441558406
+2026-09-27 12:34:48.713826,statlog-german-credit,SVC,ls_radius_sampling,0,0,2,0.15662650602409645
+2026-09-27 12:34:49.536308,statlog-german-credit,SVC,ls_radius_sampling,0,0,3,0.30487804878048785
+2026-09-27 12:34:50.297468,statlog-german-credit,SVC,ls_radius_sampling,0,0,4,0.35279187817258884
+2026-09-27 12:34:50.309016,statlog-german-credit,SVC,ls_radius_sampling,0,1,0,0.0
+2026-09-27 12:34:51.221234,statlog-german-credit,SVC,ls_radius_sampling,0,1,1,0.0
+2026-09-27 12:34:52.095430,statlog-german-credit,SVC,ls_radius_sampling,0,1,2,0.18639053254437865
+2026-09-27 12:34:52.929787,statlog-german-credit,SVC,ls_radius_sampling,0,1,3,0.2941176470588235
+2026-09-27 12:34:53.719860,statlog-german-credit,SVC,ls_radius_sampling,0,1,4,0.22619047619047628
+2026-09-27 12:34:53.732687,statlog-german-credit,SVC,ls_radius_sampling,0,2,0,0.0
+2026-09-27 12:34:54.645142,statlog-german-credit,SVC,ls_radius_sampling,0,2,1,0.26165803108808294
+2026-09-27 12:34:55.531551,statlog-german-credit,SVC,ls_radius_sampling,0,2,2,0.326923076923077
+2026-09-27 12:34:56.422284,statlog-german-credit,SVC,ls_radius_sampling,0,2,3,0.3134715025906736
+2026-09-27 12:34:57.175588,statlog-german-credit,SVC,ls_radius_sampling,0,2,4,0.2914438502673796
+2026-09-27 12:34:57.185983,statlog-german-credit,SVC,ls_radius_sampling,0,3,0,0.0
+2026-09-27 12:34:58.049790,statlog-german-credit,SVC,ls_radius_sampling,0,3,1,0.08227848101265822
+2026-09-27 12:34:58.841994,statlog-german-credit,SVC,ls_radius_sampling,0,3,2,0.06862745098039225
+2026-09-27 12:34:59.632846,statlog-german-credit,SVC,ls_radius_sampling,0,3,3,0.10256410256410264
+2026-09-27 12:35:00.379455,statlog-german-credit,SVC,ls_radius_sampling,0,3,4,0.08227848101265822
+2026-09-27 12:35:00.393766,statlog-german-credit,SVC,ls_radius_sampling,0,4,0,0.0
+2026-09-27 12:35:01.362581,statlog-german-credit,SVC,ls_radius_sampling,0,4,1,0.08064516129032262
+2026-09-27 12:35:02.381965,statlog-german-credit,SVC,ls_radius_sampling,0,4,2,0.3085106382978724
+2026-09-27 12:35:03.233993,statlog-german-credit,SVC,ls_radius_sampling,0,4,3,0.34615384615384615
+2026-09-27 12:35:03.945878,statlog-german-credit,SVC,ls_radius_sampling,0,4,4,0.3396226415094339

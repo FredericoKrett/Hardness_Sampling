@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:52:30.184526,saheart,SVC,class_likelihood_sampling,0,0,0,0.09410034920051458
+2026-09-27 11:52:30.254576,saheart,SVC,class_likelihood_sampling,0,0,1,0.14678899082568797
+2026-09-27 11:52:30.318942,saheart,SVC,class_likelihood_sampling,0,0,2,0.0
+2026-09-27 11:52:30.345935,saheart,SVC,class_likelihood_sampling,0,0,3,0.0960548885077186
+2026-09-27 11:52:30.433546,saheart,SVC,class_likelihood_sampling,0,0,4,0.17784711388455532
+2026-09-27 11:52:30.450481,saheart,SVC,class_likelihood_sampling,0,1,0,0.0
+2026-09-27 11:52:30.531320,saheart,SVC,class_likelihood_sampling,0,1,1,0.01911667765326308
+2026-09-27 11:52:30.604253,saheart,SVC,class_likelihood_sampling,0,1,2,0.10650562723030466
+2026-09-27 11:52:30.689428,saheart,SVC,class_likelihood_sampling,0,1,3,0.20214477211796245
+2026-09-27 11:52:30.822047,saheart,SVC,class_likelihood_sampling,0,1,4,0.37129485179407173
+2026-09-27 11:52:30.836097,saheart,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 11:52:30.893511,saheart,SVC,class_likelihood_sampling,0,2,1,0.03312101910828025
+2026-09-27 11:52:30.933035,saheart,SVC,class_likelihood_sampling,0,2,2,0.13488975356679633
+2026-09-27 11:52:30.987765,saheart,SVC,class_likelihood_sampling,0,2,3,0.24494949494949492
+2026-09-27 11:52:31.053371,saheart,SVC,class_likelihood_sampling,0,2,4,0.1795817958179582
+2026-09-27 11:52:31.063906,saheart,SVC,class_likelihood_sampling,0,3,0,0.05398457583547567
+2026-09-27 11:52:31.116819,saheart,SVC,class_likelihood_sampling,0,3,1,0.3055809698078682
+2026-09-27 11:52:31.168634,saheart,SVC,class_likelihood_sampling,0,3,2,0.28966986155484564
+2026-09-27 11:52:31.237228,saheart,SVC,class_likelihood_sampling,0,3,3,0.357807652533609
+2026-09-27 11:52:31.280781,saheart,SVC,class_likelihood_sampling,0,3,4,0.3770833333333333
+2026-09-27 11:52:31.289217,saheart,SVC,class_likelihood_sampling,0,4,0,0.30434782608695654
+2026-09-27 11:52:31.367547,saheart,SVC,class_likelihood_sampling,0,4,1,0.28035043804755944
+2026-09-27 11:52:31.465733,saheart,SVC,class_likelihood_sampling,0,4,2,0.1795817958179582
+2026-09-27 11:52:31.569300,saheart,SVC,class_likelihood_sampling,0,4,3,0.370986920332937
+2026-09-27 11:52:31.670168,saheart,SVC,class_likelihood_sampling,0,4,4,0.32748538011695905

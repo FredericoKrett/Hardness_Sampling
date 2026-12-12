@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:59:25.854087,qsar-biodegradation,SVC,kdn_adj,0,0,0,0.0
+2026-11-05 03:59:28.672582,qsar-biodegradation,SVC,kdn_adj,0,0,1,0.0
+2026-11-05 03:59:31.917275,qsar-biodegradation,SVC,kdn_adj,0,0,2,0.07825261158594476
+2026-11-05 03:59:35.683097,qsar-biodegradation,SVC,kdn_adj,0,0,3,0.06091047812817885
+2026-11-05 03:59:39.262281,qsar-biodegradation,SVC,kdn_adj,0,0,4,0.3767325607816405
+2026-11-05 03:59:41.448097,qsar-biodegradation,SVC,kdn_adj,0,1,0,0.350176799361241
+2026-11-05 03:59:44.398213,qsar-biodegradation,SVC,kdn_adj,0,1,1,0.0
+2026-11-05 03:59:47.110920,qsar-biodegradation,SVC,kdn_adj,0,1,2,0.33023604778669136
+2026-11-05 03:59:49.844010,qsar-biodegradation,SVC,kdn_adj,0,1,3,0.338792644711169
+2026-11-05 03:59:53.187456,qsar-biodegradation,SVC,kdn_adj,0,1,4,0.4925331394373288
+2026-11-05 03:59:54.772260,qsar-biodegradation,SVC,kdn_adj,0,2,0,0.0
+2026-11-05 03:59:57.320983,qsar-biodegradation,SVC,kdn_adj,0,2,1,0.0
+2026-11-05 04:00:00.239992,qsar-biodegradation,SVC,kdn_adj,0,2,2,0.44101234428724423
+2026-11-05 04:00:03.547152,qsar-biodegradation,SVC,kdn_adj,0,2,3,0.46060330625461565
+2026-11-05 04:00:07.701136,qsar-biodegradation,SVC,kdn_adj,0,2,4,0.4520113118254747
+2026-11-05 04:00:08.475746,qsar-biodegradation,SVC,kdn_adj,0,3,0,0.0
+2026-11-05 04:00:10.714146,qsar-biodegradation,SVC,kdn_adj,0,3,1,0.0
+2026-11-05 04:00:13.303867,qsar-biodegradation,SVC,kdn_adj,0,3,2,0.0
+2026-11-05 04:00:15.510184,qsar-biodegradation,SVC,kdn_adj,0,3,3,0.17867398379171706
+2026-11-05 04:00:18.338940,qsar-biodegradation,SVC,kdn_adj,0,3,4,0.6052279895226387
+2026-11-05 04:00:19.683745,qsar-biodegradation,SVC,kdn_adj,0,4,0,0.13213769592766889
+2026-11-05 04:00:22.733046,qsar-biodegradation,SVC,kdn_adj,0,4,1,0.0
+2026-11-05 04:00:25.529796,qsar-biodegradation,SVC,kdn_adj,0,4,2,0.018604651162790753
+2026-11-05 04:00:28.351083,qsar-biodegradation,SVC,kdn_adj,0,4,3,0.018604651162790753
+2026-11-05 04:00:30.453564,qsar-biodegradation,SVC,kdn_adj,0,4,4,0.5254955284765441

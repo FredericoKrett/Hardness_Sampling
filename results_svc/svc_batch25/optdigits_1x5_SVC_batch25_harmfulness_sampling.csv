@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:01:07.812504,optdigits,SVC,harmfulness_sampling,0,0,0,0.6165718013507977
+2026-09-27 09:01:21.127813,optdigits,SVC,harmfulness_sampling,0,0,1,0.45140595800813454
+2026-09-27 09:01:34.891592,optdigits,SVC,harmfulness_sampling,0,0,2,0.473089473082437
+2026-09-27 09:01:47.505477,optdigits,SVC,harmfulness_sampling,0,0,3,0.6133906304293323
+2026-09-27 09:02:01.219457,optdigits,SVC,harmfulness_sampling,0,0,4,0.6667918729124351
+2026-09-27 09:02:01.233598,optdigits,SVC,harmfulness_sampling,0,1,0,0.48785909246441295
+2026-09-27 09:02:15.044027,optdigits,SVC,harmfulness_sampling,0,1,1,0.4439806705454673
+2026-09-27 09:02:29.357191,optdigits,SVC,harmfulness_sampling,0,1,2,0.5716972315187441
+2026-09-27 09:02:42.605792,optdigits,SVC,harmfulness_sampling,0,1,3,0.6034010486830748
+2026-09-27 09:02:56.694275,optdigits,SVC,harmfulness_sampling,0,1,4,0.6122381268783801
+2026-09-27 09:02:56.706992,optdigits,SVC,harmfulness_sampling,0,2,0,0.5748252043534408
+2026-09-27 09:03:11.926215,optdigits,SVC,harmfulness_sampling,0,2,1,0.4915414741474148
+2026-09-27 09:03:26.649270,optdigits,SVC,harmfulness_sampling,0,2,2,0.5459597035232575
+2026-09-27 09:03:40.021908,optdigits,SVC,harmfulness_sampling,0,2,3,0.6973687915305777
+2026-09-27 09:03:53.914416,optdigits,SVC,harmfulness_sampling,0,2,4,0.725070212361599
+2026-09-27 09:03:53.928018,optdigits,SVC,harmfulness_sampling,0,3,0,0.6145540236353404
+2026-09-27 09:04:07.975518,optdigits,SVC,harmfulness_sampling,0,3,1,0.41209461621499976
+2026-09-27 09:04:22.458586,optdigits,SVC,harmfulness_sampling,0,3,2,0.5010083215095109
+2026-09-27 09:04:35.776547,optdigits,SVC,harmfulness_sampling,0,3,3,0.6678323400482687
+2026-09-27 09:04:50.216295,optdigits,SVC,harmfulness_sampling,0,3,4,0.6746927009154975
+2026-09-27 09:04:50.234374,optdigits,SVC,harmfulness_sampling,0,4,0,0.40594578337621856
+2026-09-27 09:05:05.374171,optdigits,SVC,harmfulness_sampling,0,4,1,0.39277830129330327
+2026-09-27 09:05:20.500538,optdigits,SVC,harmfulness_sampling,0,4,2,0.5056733221919254
+2026-09-27 09:05:34.126361,optdigits,SVC,harmfulness_sampling,0,4,3,0.5945775940866955
+2026-09-27 09:05:48.595548,optdigits,SVC,harmfulness_sampling,0,4,4,0.6281832690213136

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:34:40.456786,statlog-image-segmentation,SVC,borderline_points_sampling,0,0,0,0.8964646464646464
+2026-11-20 13:34:46.834863,statlog-image-segmentation,SVC,borderline_points_sampling,0,0,1,0.9116161616161617
+2026-11-20 13:34:53.647852,statlog-image-segmentation,SVC,borderline_points_sampling,0,0,2,0.9166666666666666
+2026-11-20 13:34:55.289667,statlog-image-segmentation,SVC,borderline_points_sampling,0,1,0,0.9217171717171717
+2026-11-20 13:35:01.810112,statlog-image-segmentation,SVC,borderline_points_sampling,0,1,1,0.9267676767676768
+2026-11-20 13:35:09.463735,statlog-image-segmentation,SVC,borderline_points_sampling,0,1,2,0.9292929292929293
+2026-11-20 13:35:11.159224,statlog-image-segmentation,SVC,borderline_points_sampling,0,2,0,0.9116161616161617
+2026-11-20 13:35:17.528675,statlog-image-segmentation,SVC,borderline_points_sampling,0,2,1,0.9141414141414141
+2026-11-20 13:35:24.394695,statlog-image-segmentation,SVC,borderline_points_sampling,0,2,2,0.9166666666666666
+2026-11-20 13:35:26.814932,statlog-image-segmentation,SVC,borderline_points_sampling,0,3,0,0.9166666666666666
+2026-11-20 13:35:31.466963,statlog-image-segmentation,SVC,borderline_points_sampling,0,3,1,0.9217171717171717
+2026-11-20 13:35:36.701900,statlog-image-segmentation,SVC,borderline_points_sampling,0,3,2,0.9292929292929293
+2026-11-20 13:35:38.427827,statlog-image-segmentation,SVC,borderline_points_sampling,0,4,0,0.9242424242424242
+2026-11-20 13:35:40.861390,statlog-image-segmentation,SVC,borderline_points_sampling,0,4,1,0.9267676767676768
+2026-11-20 13:35:45.515934,statlog-image-segmentation,SVC,borderline_points_sampling,0,4,2,0.9191919191919192

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:17:12.797780,kr-vs-kp,SVC,harmfulness_sampling,0,0,0,0.0
+2026-09-27 03:17:18.363630,kr-vs-kp,SVC,harmfulness_sampling,0,0,1,0.3296001879625641
+2026-09-27 03:17:23.398802,kr-vs-kp,SVC,harmfulness_sampling,0,0,2,0.5696982784005026
+2026-09-27 03:17:28.165972,kr-vs-kp,SVC,harmfulness_sampling,0,0,3,0.6080352768250857
+2026-09-27 03:17:32.674236,kr-vs-kp,SVC,harmfulness_sampling,0,0,4,0.787383725474869
+2026-09-27 03:17:32.690477,kr-vs-kp,SVC,harmfulness_sampling,0,1,0,0.013701791181010226
+2026-09-27 03:17:37.337671,kr-vs-kp,SVC,harmfulness_sampling,0,1,1,0.3482666050861646
+2026-09-27 03:17:42.272284,kr-vs-kp,SVC,harmfulness_sampling,0,1,2,0.5306126473444718
+2026-09-27 03:17:46.833187,kr-vs-kp,SVC,harmfulness_sampling,0,1,3,0.5909936879006608
+2026-09-27 03:17:51.870448,kr-vs-kp,SVC,harmfulness_sampling,0,1,4,0.6977919659483905
+2026-09-27 03:17:51.879102,kr-vs-kp,SVC,harmfulness_sampling,0,2,0,0.0362286608279524
+2026-09-27 03:17:56.277412,kr-vs-kp,SVC,harmfulness_sampling,0,2,1,0.358652483972435
+2026-09-27 03:18:01.136360,kr-vs-kp,SVC,harmfulness_sampling,0,2,2,0.3726051951844598
+2026-09-27 03:18:06.400696,kr-vs-kp,SVC,harmfulness_sampling,0,2,3,0.6135137660243014
+2026-09-27 03:18:11.779413,kr-vs-kp,SVC,harmfulness_sampling,0,2,4,0.6113138686131387
+2026-09-27 03:18:11.790168,kr-vs-kp,SVC,harmfulness_sampling,0,3,0,0.0
+2026-09-27 03:18:17.086428,kr-vs-kp,SVC,harmfulness_sampling,0,3,1,0.09351526779882424
+2026-09-27 03:18:22.192885,kr-vs-kp,SVC,harmfulness_sampling,0,3,2,0.4103973513201459
+2026-09-27 03:18:26.843640,kr-vs-kp,SVC,harmfulness_sampling,0,3,3,0.543697809644559
+2026-09-27 03:18:32.162890,kr-vs-kp,SVC,harmfulness_sampling,0,3,4,0.6990817047327526
+2026-09-27 03:18:32.177485,kr-vs-kp,SVC,harmfulness_sampling,0,4,0,0.0
+2026-09-27 03:18:36.811370,kr-vs-kp,SVC,harmfulness_sampling,0,4,1,0.17453152783476944
+2026-09-27 03:18:41.757494,kr-vs-kp,SVC,harmfulness_sampling,0,4,2,0.48193297505133914
+2026-09-27 03:18:46.988009,kr-vs-kp,SVC,harmfulness_sampling,0,4,3,0.6060766182298547
+2026-09-27 03:18:52.280819,kr-vs-kp,SVC,harmfulness_sampling,0,4,4,0.6567309824794855

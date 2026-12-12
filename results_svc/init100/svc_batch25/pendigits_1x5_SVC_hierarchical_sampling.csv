@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:57:05.680150,pendigits,SVC,hierarchical_sampling,0,0,0,0.7952991164208909
+2026-11-18 03:57:50.799326,pendigits,SVC,hierarchical_sampling,0,0,1,0.8948766042572732
+2026-11-18 03:57:52.235264,pendigits,SVC,hierarchical_sampling,0,0,2,0.9004352365807416
+2026-11-18 03:57:52.566320,pendigits,SVC,hierarchical_sampling,0,1,0,0.8731550338089157
+2026-11-18 03:58:34.291677,pendigits,SVC,hierarchical_sampling,0,1,1,0.9039802210424446
+2026-11-18 03:58:35.502396,pendigits,SVC,hierarchical_sampling,0,1,2,0.9156006809254684
+2026-11-18 03:58:35.770223,pendigits,SVC,hierarchical_sampling,0,2,0,0.8923237917377725
+2026-11-18 03:59:20.844277,pendigits,SVC,hierarchical_sampling,0,2,1,0.8908125241048519
+2026-11-18 03:59:22.337848,pendigits,SVC,hierarchical_sampling,0,2,2,0.9095125006152217
+2026-11-18 03:59:22.659293,pendigits,SVC,hierarchical_sampling,0,3,0,0.9034234882501698
+2026-11-18 04:00:11.243561,pendigits,SVC,hierarchical_sampling,0,3,1,0.9150576344016765
+2026-11-18 04:00:12.728724,pendigits,SVC,hierarchical_sampling,0,3,2,0.9201123125871116
+2026-11-18 04:00:13.036377,pendigits,SVC,hierarchical_sampling,0,4,0,0.8645202629447288
+2026-11-18 04:01:02.501260,pendigits,SVC,hierarchical_sampling,0,4,1,0.8983867150493452
+2026-11-18 04:01:03.956711,pendigits,SVC,hierarchical_sampling,0,4,2,0.9150655666665747

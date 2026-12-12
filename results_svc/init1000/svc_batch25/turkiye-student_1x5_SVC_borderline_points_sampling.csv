@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:50:01.577051,turkiye-student,SVC,borderline_points_sampling,0,0,0,0.25901969878563147
+2026-11-20 13:51:47.000097,turkiye-student,SVC,borderline_points_sampling,0,0,1,0.25184589896599485
+2026-11-20 13:53:41.071100,turkiye-student,SVC,borderline_points_sampling,0,0,2,0.26701235280109736
+2026-11-20 13:53:48.496638,turkiye-student,SVC,borderline_points_sampling,0,1,0,0.2666086742892382
+2026-11-20 13:55:34.168723,turkiye-student,SVC,borderline_points_sampling,0,1,1,0.2613391903856943
+2026-11-20 13:57:27.512872,turkiye-student,SVC,borderline_points_sampling,0,1,2,0.26079305313927303
+2026-11-20 13:57:32.260863,turkiye-student,SVC,borderline_points_sampling,0,2,0,0.2887947941705975
+2026-11-20 13:59:02.504572,turkiye-student,SVC,borderline_points_sampling,0,2,1,0.28247503498828697
+2026-11-20 14:01:01.096951,turkiye-student,SVC,borderline_points_sampling,0,2,2,0.29543726872394227
+2026-11-20 14:01:07.803333,turkiye-student,SVC,borderline_points_sampling,0,3,0,0.2525093515041117
+2026-11-20 14:02:52.503394,turkiye-student,SVC,borderline_points_sampling,0,3,1,0.26318771281725806
+2026-11-20 14:04:42.548134,turkiye-student,SVC,borderline_points_sampling,0,3,2,0.2643140358830882
+2026-11-20 14:04:50.772068,turkiye-student,SVC,borderline_points_sampling,0,4,0,0.28378368238198504
+2026-11-20 14:06:36.432232,turkiye-student,SVC,borderline_points_sampling,0,4,1,0.28717946578674025
+2026-11-20 14:08:28.868739,turkiye-student,SVC,borderline_points_sampling,0,4,2,0.29185601660652594

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 20:48:25.185102,voting,SVC,usefulness_sampling,0,0,0,0.7706905640484977
+2026-09-27 20:48:25.272472,voting,SVC,usefulness_sampling,0,0,1,0.9522240527182867
+2026-09-27 20:48:25.380179,voting,SVC,usefulness_sampling,0,0,2,0.9271966527196652
+2026-09-27 20:48:25.480175,voting,SVC,usefulness_sampling,0,0,3,0.9287080032777929
+2026-09-27 20:48:25.620259,voting,SVC,usefulness_sampling,0,0,4,0.9522240527182867
+2026-09-27 20:48:25.629508,voting,SVC,usefulness_sampling,0,1,0,0.10547263681592056
+2026-09-27 20:48:25.715591,voting,SVC,usefulness_sampling,0,1,1,0.7635869565217391
+2026-09-27 20:48:25.879133,voting,SVC,usefulness_sampling,0,1,2,0.9512058328659563
+2026-09-27 20:48:25.960649,voting,SVC,usefulness_sampling,0,1,3,0.9512058328659563
+2026-09-27 20:48:26.033375,voting,SVC,usefulness_sampling,0,1,4,0.9512058328659563
+2026-09-27 20:48:26.040089,voting,SVC,usefulness_sampling,0,2,0,0.10547263681592056
+2026-09-27 20:48:26.123446,voting,SVC,usefulness_sampling,0,2,1,0.7220447284345048
+2026-09-27 20:48:26.208183,voting,SVC,usefulness_sampling,0,2,2,0.8128025820333513
+2026-09-27 20:48:26.276458,voting,SVC,usefulness_sampling,0,2,3,0.8811800054629882
+2026-09-27 20:48:26.346132,voting,SVC,usefulness_sampling,0,2,4,0.8824006488240065
+2026-09-27 20:48:26.353900,voting,SVC,usefulness_sampling,0,3,0,0.8742411101474414
+2026-09-27 20:48:26.429987,voting,SVC,usefulness_sampling,0,3,1,1.0
+2026-09-27 20:48:26.503541,voting,SVC,usefulness_sampling,0,3,2,0.9271966527196652
+2026-09-27 20:48:26.600363,voting,SVC,usefulness_sampling,0,3,3,1.0
+2026-09-27 20:48:26.679981,voting,SVC,usefulness_sampling,0,3,4,1.0
+2026-09-27 20:48:26.689374,voting,SVC,usefulness_sampling,0,4,0,0.5055596738324686
+2026-09-27 20:48:26.770460,voting,SVC,usefulness_sampling,0,4,1,0.6925795053003534
+2026-09-27 20:48:26.846046,voting,SVC,usefulness_sampling,0,4,2,0.9011925042589438
+2026-09-27 20:48:26.910155,voting,SVC,usefulness_sampling,0,4,3,0.9
+2026-09-27 20:48:26.971546,voting,SVC,usefulness_sampling,0,4,4,0.8772226926333615

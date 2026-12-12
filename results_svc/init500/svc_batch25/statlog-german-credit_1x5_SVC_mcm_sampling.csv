@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:59:27.313588,statlog-german-credit,SVC,mcm_sampling,0,0,0,0.26136363636363646
+2026-11-19 13:59:29.894542,statlog-german-credit,SVC,mcm_sampling,0,0,1,0.31818181818181823
+2026-11-19 13:59:32.148637,statlog-german-credit,SVC,mcm_sampling,0,0,2,0.3156424581005586
+2026-11-19 13:59:32.830905,statlog-german-credit,SVC,mcm_sampling,0,1,0,0.32795698924731187
+2026-11-19 13:59:34.433968,statlog-german-credit,SVC,mcm_sampling,0,1,1,0.3421052631578947
+2026-11-19 13:59:36.233267,statlog-german-credit,SVC,mcm_sampling,0,1,2,0.2914438502673796
+2026-11-19 13:59:36.856868,statlog-german-credit,SVC,mcm_sampling,0,2,0,0.2582417582417582
+2026-11-19 13:59:38.880391,statlog-german-credit,SVC,mcm_sampling,0,2,1,0.30107526881720437
+2026-11-19 13:59:40.694573,statlog-german-credit,SVC,mcm_sampling,0,2,2,0.2934782608695652
+2026-11-19 13:59:41.420713,statlog-german-credit,SVC,mcm_sampling,0,3,0,0.1964285714285715
+2026-11-19 13:59:41.677515,statlog-german-credit,SVC,mcm_sampling,0,3,1,0.20588235294117652
+2026-11-19 13:59:43.257416,statlog-german-credit,SVC,mcm_sampling,0,3,2,0.24285714285714288
+2026-11-19 13:59:43.917626,statlog-german-credit,SVC,mcm_sampling,0,4,0,0.21511627906976738
+2026-11-19 13:59:45.977325,statlog-german-credit,SVC,mcm_sampling,0,4,1,0.2543859649122807
+2026-11-19 13:59:46.310570,statlog-german-credit,SVC,mcm_sampling,0,4,2,0.2528735632183907

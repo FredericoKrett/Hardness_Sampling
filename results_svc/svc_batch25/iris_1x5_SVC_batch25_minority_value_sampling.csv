@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:15:29.714274,iris,SVC,minority_value_sampling,0,0,0,0.8
+2026-09-27 03:15:29.728919,iris,SVC,minority_value_sampling,0,0,1,0.30000000000000004
+2026-09-27 03:15:29.739126,iris,SVC,minority_value_sampling,0,0,2,0.5
+2026-09-27 03:15:29.749553,iris,SVC,minority_value_sampling,0,0,3,0.95
+2026-09-27 03:15:29.762544,iris,SVC,minority_value_sampling,0,0,4,1.0
+2026-09-27 03:15:29.769158,iris,SVC,minority_value_sampling,0,1,0,0.5
+2026-09-27 03:15:29.779459,iris,SVC,minority_value_sampling,0,1,1,0.44999999999999996
+2026-09-27 03:15:29.790062,iris,SVC,minority_value_sampling,0,1,2,0.5
+2026-09-27 03:15:29.801357,iris,SVC,minority_value_sampling,0,1,3,0.5
+2026-09-27 03:15:29.812936,iris,SVC,minority_value_sampling,0,1,4,0.9
+2026-09-27 03:15:29.820121,iris,SVC,minority_value_sampling,0,2,0,0.5
+2026-09-27 03:15:29.829918,iris,SVC,minority_value_sampling,0,2,1,0.5
+2026-09-27 03:15:29.839759,iris,SVC,minority_value_sampling,0,2,2,0.75
+2026-09-27 03:15:29.851070,iris,SVC,minority_value_sampling,0,2,3,0.8
+2026-09-27 03:15:29.861817,iris,SVC,minority_value_sampling,0,2,4,0.9
+2026-09-27 03:15:29.868226,iris,SVC,minority_value_sampling,0,3,0,0.5
+2026-09-27 03:15:29.878804,iris,SVC,minority_value_sampling,0,3,1,0.9
+2026-09-27 03:15:29.889307,iris,SVC,minority_value_sampling,0,3,2,0.9
+2026-09-27 03:15:29.899674,iris,SVC,minority_value_sampling,0,3,3,0.95
+2026-09-27 03:15:29.913481,iris,SVC,minority_value_sampling,0,3,4,1.0
+2026-09-27 03:15:29.921114,iris,SVC,minority_value_sampling,0,4,0,0.5
+2026-09-27 03:15:29.945909,iris,SVC,minority_value_sampling,0,4,1,0.6
+2026-09-27 03:15:29.956535,iris,SVC,minority_value_sampling,0,4,2,0.65
+2026-09-27 03:15:29.969812,iris,SVC,minority_value_sampling,0,4,3,0.75
+2026-09-27 03:15:29.983641,iris,SVC,minority_value_sampling,0,4,4,0.85

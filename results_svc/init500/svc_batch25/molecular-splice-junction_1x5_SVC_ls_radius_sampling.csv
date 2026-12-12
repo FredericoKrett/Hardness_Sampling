@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:38:07.801908,molecular-splice-junction,SVC,ls_radius_sampling,0,0,0,0.912985226101223
+2026-11-19 13:39:48.534689,molecular-splice-junction,SVC,ls_radius_sampling,0,0,1,0.9082586396970713
+2026-11-19 13:41:26.879159,molecular-splice-junction,SVC,ls_radius_sampling,0,0,2,0.9232225663077837
+2026-11-19 13:41:28.061565,molecular-splice-junction,SVC,ls_radius_sampling,0,1,0,0.8919768763756863
+2026-11-19 13:43:10.982917,molecular-splice-junction,SVC,ls_radius_sampling,0,1,1,0.9105565680639283
+2026-11-19 13:44:51.535377,molecular-splice-junction,SVC,ls_radius_sampling,0,1,2,0.9026126357735073
+2026-11-19 13:44:53.359532,molecular-splice-junction,SVC,ls_radius_sampling,0,2,0,0.9285962675321664
+2026-11-19 13:46:35.237225,molecular-splice-junction,SVC,ls_radius_sampling,0,2,1,0.9234953893381193
+2026-11-19 13:48:14.919612,molecular-splice-junction,SVC,ls_radius_sampling,0,2,2,0.9235497825123123
+2026-11-19 13:48:17.600042,molecular-splice-junction,SVC,ls_radius_sampling,0,3,0,0.9104913156934819
+2026-11-19 13:50:05.258456,molecular-splice-junction,SVC,ls_radius_sampling,0,3,1,0.9158452646473367
+2026-11-19 13:51:43.054546,molecular-splice-junction,SVC,ls_radius_sampling,0,3,2,0.9212809654206203
+2026-11-19 13:51:44.283591,molecular-splice-junction,SVC,ls_radius_sampling,0,4,0,0.9030945471696605
+2026-11-19 13:53:27.671667,molecular-splice-junction,SVC,ls_radius_sampling,0,4,1,0.9190849497055257
+2026-11-19 13:55:03.199261,molecular-splice-junction,SVC,ls_radius_sampling,0,4,2,0.9238745242157763

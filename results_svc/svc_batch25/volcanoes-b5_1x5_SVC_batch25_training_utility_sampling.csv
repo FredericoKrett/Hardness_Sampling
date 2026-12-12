@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:17:53.948795,volcanoes-b5,SVC,training_utility_sampling,0,0,0,0.017402551590334436
+2026-09-27 16:17:54.957802,volcanoes-b5,SVC,training_utility_sampling,0,0,1,0.10715964790600885
+2026-09-27 16:17:56.015209,volcanoes-b5,SVC,training_utility_sampling,0,0,2,0.05516837793264884
+2026-09-27 16:17:57.098567,volcanoes-b5,SVC,training_utility_sampling,0,0,3,0.056081808396124866
+2026-09-27 16:17:58.152769,volcanoes-b5,SVC,training_utility_sampling,0,0,4,0.05490022172948994
+2026-09-27 16:17:58.170882,volcanoes-b5,SVC,training_utility_sampling,0,1,0,0.029943162787474664
+2026-09-27 16:17:59.168798,volcanoes-b5,SVC,training_utility_sampling,0,1,1,0.022409237694490658
+2026-09-27 16:18:00.195165,volcanoes-b5,SVC,training_utility_sampling,0,1,2,0.01082375656758805
+2026-09-27 16:18:01.282671,volcanoes-b5,SVC,training_utility_sampling,0,1,3,0.01082375656758805
+2026-09-27 16:18:02.410300,volcanoes-b5,SVC,training_utility_sampling,0,1,4,0.01082375656758805
+2026-09-27 16:18:02.442441,volcanoes-b5,SVC,training_utility_sampling,0,2,0,0.05497128744615409
+2026-09-27 16:18:03.489488,volcanoes-b5,SVC,training_utility_sampling,0,2,1,0.07544184380224506
+2026-09-27 16:18:04.565982,volcanoes-b5,SVC,training_utility_sampling,0,2,2,0.07307866684942488
+2026-09-27 16:18:05.651272,volcanoes-b5,SVC,training_utility_sampling,0,2,3,0.06911328762985292
+2026-09-27 16:18:06.724967,volcanoes-b5,SVC,training_utility_sampling,0,2,4,0.07294182159466
+2026-09-27 16:18:06.753737,volcanoes-b5,SVC,training_utility_sampling,0,3,0,0.05618193714613795
+2026-09-27 16:18:07.746160,volcanoes-b5,SVC,training_utility_sampling,0,3,1,0.16259076953067886
+2026-09-27 16:18:08.729812,volcanoes-b5,SVC,training_utility_sampling,0,3,2,0.10766580534022385
+2026-09-27 16:18:09.743975,volcanoes-b5,SVC,training_utility_sampling,0,3,3,0.058615985580215524
+2026-09-27 16:18:10.775033,volcanoes-b5,SVC,training_utility_sampling,0,3,4,0.059946861507804594
+2026-09-27 16:18:10.792258,volcanoes-b5,SVC,training_utility_sampling,0,4,0,0.010820362441775644
+2026-09-27 16:18:11.814311,volcanoes-b5,SVC,training_utility_sampling,0,4,1,-0.02573598983536529
+2026-09-27 16:18:12.800663,volcanoes-b5,SVC,training_utility_sampling,0,4,2,0.0
+2026-09-27 16:18:13.976198,volcanoes-b5,SVC,training_utility_sampling,0,4,3,0.0
+2026-09-27 16:18:15.183912,volcanoes-b5,SVC,training_utility_sampling,0,4,4,0.0

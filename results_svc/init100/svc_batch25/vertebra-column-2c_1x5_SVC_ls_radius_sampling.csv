@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:18:20.008705,vertebra-column-2c,SVC,ls_radius_sampling,0,0,0,0.5774473358116481
+2026-11-18 04:18:20.723005,vertebra-column-2c,SVC,ls_radius_sampling,0,0,1,0.5656050955414014
+2026-11-18 04:18:21.198345,vertebra-column-2c,SVC,ls_radius_sampling,0,0,2,0.5530799475753605
+2026-11-18 04:18:21.275936,vertebra-column-2c,SVC,ls_radius_sampling,0,1,0,0.5894039735099338
+2026-11-18 04:18:21.833690,vertebra-column-2c,SVC,ls_radius_sampling,0,1,1,0.6093928980526919
+2026-11-18 04:18:22.577634,vertebra-column-2c,SVC,ls_radius_sampling,0,1,2,0.6093928980526919
+2026-11-18 04:18:22.684628,vertebra-column-2c,SVC,ls_radius_sampling,0,2,0,0.5571428571428572
+2026-11-18 04:18:23.341992,vertebra-column-2c,SVC,ls_radius_sampling,0,2,1,0.6105527638190955
+2026-11-18 04:18:24.081945,vertebra-column-2c,SVC,ls_radius_sampling,0,2,2,0.5774473358116481
+2026-11-18 04:18:24.254870,vertebra-column-2c,SVC,ls_radius_sampling,0,3,0,0.6093928980526919
+2026-11-18 04:18:24.748428,vertebra-column-2c,SVC,ls_radius_sampling,0,3,1,0.6403712296983759
+2026-11-18 04:18:25.345524,vertebra-column-2c,SVC,ls_radius_sampling,0,3,2,0.6721504112808461
+2026-11-18 04:18:25.518212,vertebra-column-2c,SVC,ls_radius_sampling,0,4,0,0.654275092936803
+2026-11-18 04:18:26.273674,vertebra-column-2c,SVC,ls_radius_sampling,0,4,1,0.7235668789808918
+2026-11-18 04:18:26.824395,vertebra-column-2c,SVC,ls_radius_sampling,0,4,2,0.654275092936803

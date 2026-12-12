@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:58:47.668793,connectionist-mines-vs-rocks,SVC,kdn_adj,0,0,0,0.0
+2026-11-05 03:58:52.625896,connectionist-mines-vs-rocks,SVC,kdn_adj,0,0,1,0.0
+2026-11-05 03:58:54.371542,connectionist-mines-vs-rocks,SVC,kdn_adj,0,0,2,0.0
+2026-11-05 03:58:55.566534,connectionist-mines-vs-rocks,SVC,kdn_adj,0,0,3,0.0
+2026-11-05 03:58:57.686674,connectionist-mines-vs-rocks,SVC,kdn_adj,0,0,4,0.0
+2026-11-05 03:59:00.078730,connectionist-mines-vs-rocks,SVC,kdn_adj,0,1,0,0.0
+2026-11-05 03:59:01.675976,connectionist-mines-vs-rocks,SVC,kdn_adj,0,1,1,0.0
+2026-11-05 03:59:02.992717,connectionist-mines-vs-rocks,SVC,kdn_adj,0,1,2,0.0
+2026-11-05 03:59:05.513851,connectionist-mines-vs-rocks,SVC,kdn_adj,0,1,3,0.05225653206650849
+2026-11-05 03:59:07.848021,connectionist-mines-vs-rocks,SVC,kdn_adj,0,1,4,0.46153846153846145
+2026-11-05 03:59:08.673852,connectionist-mines-vs-rocks,SVC,kdn_adj,0,2,0,0.17037037037037028
+2026-11-05 03:59:10.458565,connectionist-mines-vs-rocks,SVC,kdn_adj,0,2,1,0.0
+2026-11-05 03:59:13.629471,connectionist-mines-vs-rocks,SVC,kdn_adj,0,2,2,0.33576642335766416
+2026-11-05 03:59:15.531506,connectionist-mines-vs-rocks,SVC,kdn_adj,0,2,3,0.6524822695035462
+2026-11-05 03:59:18.215558,connectionist-mines-vs-rocks,SVC,kdn_adj,0,2,4,0.7540983606557377
+2026-11-05 03:59:19.205098,connectionist-mines-vs-rocks,SVC,kdn_adj,0,3,0,0.0
+2026-11-05 03:59:21.379377,connectionist-mines-vs-rocks,SVC,kdn_adj,0,3,1,0.0
+2026-11-05 03:59:22.723840,connectionist-mines-vs-rocks,SVC,kdn_adj,0,3,2,0.1675126903553299
+2026-11-05 03:59:25.137451,connectionist-mines-vs-rocks,SVC,kdn_adj,0,3,3,0.44252163164400493
+2026-11-05 03:59:27.724824,connectionist-mines-vs-rocks,SVC,kdn_adj,0,3,4,0.6478527607361964
+2026-11-05 03:59:28.866464,connectionist-mines-vs-rocks,SVC,kdn_adj,0,4,0,0.02931228861330326
+2026-11-05 03:59:32.116577,connectionist-mines-vs-rocks,SVC,kdn_adj,0,4,1,0.0
+2026-11-05 03:59:35.495949,connectionist-mines-vs-rocks,SVC,kdn_adj,0,4,2,0.11210191082802556
+2026-11-05 03:59:37.805744,connectionist-mines-vs-rocks,SVC,kdn_adj,0,4,3,0.3312421580928482
+2026-11-05 03:59:41.633591,connectionist-mines-vs-rocks,SVC,kdn_adj,0,4,4,0.49507389162561577

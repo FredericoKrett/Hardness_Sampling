@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:12:43.587621,vertebra-column-3c,SVC,expected_error_reduction,0,0,0,0.05320197044334973
+2026-09-27 16:12:45.208391,vertebra-column-3c,SVC,expected_error_reduction,0,0,1,0.0
+2026-09-27 16:12:47.063591,vertebra-column-3c,SVC,expected_error_reduction,0,0,2,0.3186813186813189
+2026-09-27 16:12:49.289323,vertebra-column-3c,SVC,expected_error_reduction,0,0,3,0.6032423208191127
+2026-09-27 16:12:51.932269,vertebra-column-3c,SVC,expected_error_reduction,0,0,4,0.7124789207419899
+2026-09-27 16:12:51.942075,vertebra-column-3c,SVC,expected_error_reduction,0,1,0,0.3975708502024292
+2026-09-27 16:12:53.668177,vertebra-column-3c,SVC,expected_error_reduction,0,1,1,0.2887189292543021
+2026-09-27 16:12:56.971831,vertebra-column-3c,SVC,expected_error_reduction,0,1,2,0.7134453781512605
+2026-09-27 16:13:01.759477,vertebra-column-3c,SVC,expected_error_reduction,0,1,3,0.6590524534686972
+2026-09-27 16:13:04.712149,vertebra-column-3c,SVC,expected_error_reduction,0,1,4,0.659915611814346
+2026-09-27 16:13:04.727654,vertebra-column-3c,SVC,expected_error_reduction,0,2,0,0.25
+2026-09-27 16:13:06.386276,vertebra-column-3c,SVC,expected_error_reduction,0,2,1,0.0
+2026-09-27 16:13:08.172075,vertebra-column-3c,SVC,expected_error_reduction,0,2,2,0.49048442906574397
+2026-09-27 16:13:10.330271,vertebra-column-3c,SVC,expected_error_reduction,0,2,3,0.691029900332226
+2026-09-27 16:13:12.694325,vertebra-column-3c,SVC,expected_error_reduction,0,2,4,0.6884422110552764
+2026-09-27 16:13:12.703555,vertebra-column-3c,SVC,expected_error_reduction,0,3,0,0.04851485148514845
+2026-09-27 16:13:14.494036,vertebra-column-3c,SVC,expected_error_reduction,0,3,1,0.22624798711755245
+2026-09-27 16:13:17.171550,vertebra-column-3c,SVC,expected_error_reduction,0,3,2,0.629059829059829
+2026-09-27 16:13:19.552479,vertebra-column-3c,SVC,expected_error_reduction,0,3,3,0.5757057313943541
+2026-09-27 16:13:22.119005,vertebra-column-3c,SVC,expected_error_reduction,0,3,4,0.6079258010118044
+2026-09-27 16:13:22.130853,vertebra-column-3c,SVC,expected_error_reduction,0,4,0,0.38332058148431514
+2026-09-27 16:13:23.936306,vertebra-column-3c,SVC,expected_error_reduction,0,4,1,0.40292758089368264
+2026-09-27 16:13:26.052187,vertebra-column-3c,SVC,expected_error_reduction,0,4,2,0.4524810765349033
+2026-09-27 16:13:28.677301,vertebra-column-3c,SVC,expected_error_reduction,0,4,3,0.6621961441743504
+2026-09-27 16:13:31.419182,vertebra-column-3c,SVC,expected_error_reduction,0,4,4,0.6621961441743504

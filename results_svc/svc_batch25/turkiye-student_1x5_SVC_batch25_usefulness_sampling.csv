@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:40:47.149153,turkiye-student,SVC,usefulness_sampling,0,0,0,0.04283790567405843
+2026-09-27 14:40:55.885567,turkiye-student,SVC,usefulness_sampling,0,0,1,0.042428640460954736
+2026-09-27 14:41:04.296682,turkiye-student,SVC,usefulness_sampling,0,0,2,0.10054402782833816
+2026-09-27 14:41:12.891001,turkiye-student,SVC,usefulness_sampling,0,0,3,0.10766040654222964
+2026-09-27 14:41:21.245539,turkiye-student,SVC,usefulness_sampling,0,0,4,0.09170546553172454
+2026-09-27 14:41:21.261313,turkiye-student,SVC,usefulness_sampling,0,1,0,0.06799343799020496
+2026-09-27 14:41:30.666132,turkiye-student,SVC,usefulness_sampling,0,1,1,0.015499259833217316
+2026-09-27 14:41:39.099562,turkiye-student,SVC,usefulness_sampling,0,1,2,0.027175395226490928
+2026-09-27 14:41:48.067677,turkiye-student,SVC,usefulness_sampling,0,1,3,0.052761355267387455
+2026-09-27 14:41:56.196842,turkiye-student,SVC,usefulness_sampling,0,1,4,0.06331673429893159
+2026-09-27 14:41:56.217553,turkiye-student,SVC,usefulness_sampling,0,2,0,-0.0018097795033507058
+2026-09-27 14:42:05.132489,turkiye-student,SVC,usefulness_sampling,0,2,1,0.028180192074791388
+2026-09-27 14:42:13.926251,turkiye-student,SVC,usefulness_sampling,0,2,2,0.023209045307668763
+2026-09-27 14:42:22.340790,turkiye-student,SVC,usefulness_sampling,0,2,3,0.03007954119070766
+2026-09-27 14:42:30.089411,turkiye-student,SVC,usefulness_sampling,0,2,4,0.09858327003731715
+2026-09-27 14:42:30.105191,turkiye-student,SVC,usefulness_sampling,0,3,0,0.02640115572774726
+2026-09-27 14:42:39.257390,turkiye-student,SVC,usefulness_sampling,0,3,1,0.03356671216683105
+2026-09-27 14:42:47.826062,turkiye-student,SVC,usefulness_sampling,0,3,2,0.020049206417901866
+2026-09-27 14:42:57.027089,turkiye-student,SVC,usefulness_sampling,0,3,3,0.0403678005021354
+2026-09-27 14:43:04.912364,turkiye-student,SVC,usefulness_sampling,0,3,4,0.0735519026060183
+2026-09-27 14:43:04.927768,turkiye-student,SVC,usefulness_sampling,0,4,0,0.0486340995068153
+2026-09-27 14:43:13.849307,turkiye-student,SVC,usefulness_sampling,0,4,1,0.04744200138147814
+2026-09-27 14:43:22.499834,turkiye-student,SVC,usefulness_sampling,0,4,2,0.05921384350466863
+2026-09-27 14:43:31.568363,turkiye-student,SVC,usefulness_sampling,0,4,3,0.07844834604667861
+2026-09-27 14:43:42.181868,turkiye-student,SVC,usefulness_sampling,0,4,4,0.07931569183291753

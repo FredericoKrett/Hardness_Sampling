@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:15:50.358893,ecoli,SVC,tree_depth_unpruned_sampling,0,0,0,0.6407396536542413
+2026-09-27 02:15:50.438939,ecoli,SVC,tree_depth_unpruned_sampling,0,0,1,0.41029810298102987
+2026-09-27 02:15:50.508823,ecoli,SVC,tree_depth_unpruned_sampling,0,0,2,0.5464037122969838
+2026-09-27 02:15:50.574353,ecoli,SVC,tree_depth_unpruned_sampling,0,0,3,0.5145746579417013
+2026-09-27 02:15:50.635793,ecoli,SVC,tree_depth_unpruned_sampling,0,0,4,0.6545128511655708
+2026-09-27 02:15:50.642391,ecoli,SVC,tree_depth_unpruned_sampling,0,1,0,0.5813689292814541
+2026-09-27 02:15:50.721500,ecoli,SVC,tree_depth_unpruned_sampling,0,1,1,0.1005479452054796
+2026-09-27 02:15:50.797258,ecoli,SVC,tree_depth_unpruned_sampling,0,1,2,0.7747555012224939
+2026-09-27 02:15:50.877162,ecoli,SVC,tree_depth_unpruned_sampling,0,1,3,0.8361357383063284
+2026-09-27 02:15:50.940745,ecoli,SVC,tree_depth_unpruned_sampling,0,1,4,0.7942892232115444
+2026-09-27 02:15:50.948409,ecoli,SVC,tree_depth_unpruned_sampling,0,2,0,0.5872689938398358
+2026-09-27 02:15:51.024175,ecoli,SVC,tree_depth_unpruned_sampling,0,2,1,0.41645161290322574
+2026-09-27 02:15:51.100185,ecoli,SVC,tree_depth_unpruned_sampling,0,2,2,0.6316432498472816
+2026-09-27 02:15:51.166230,ecoli,SVC,tree_depth_unpruned_sampling,0,2,3,0.7436224489795917
+2026-09-27 02:15:51.228279,ecoli,SVC,tree_depth_unpruned_sampling,0,2,4,0.7220804084237396
+2026-09-27 02:15:51.237306,ecoli,SVC,tree_depth_unpruned_sampling,0,3,0,0.5557797636206399
+2026-09-27 02:15:51.313046,ecoli,SVC,tree_depth_unpruned_sampling,0,3,1,0.43037232483142784
+2026-09-27 02:15:51.385138,ecoli,SVC,tree_depth_unpruned_sampling,0,3,2,0.575815131370687
+2026-09-27 02:15:51.450018,ecoli,SVC,tree_depth_unpruned_sampling,0,3,3,0.7055869428750785
+2026-09-27 02:15:51.512031,ecoli,SVC,tree_depth_unpruned_sampling,0,3,4,0.7271303258145363
+2026-09-27 02:15:51.518946,ecoli,SVC,tree_depth_unpruned_sampling,0,4,0,0.5156159629843841
+2026-09-27 02:15:51.611957,ecoli,SVC,tree_depth_unpruned_sampling,0,4,1,0.3431372549019608
+2026-09-27 02:15:51.684787,ecoli,SVC,tree_depth_unpruned_sampling,0,4,2,0.811503594873398
+2026-09-27 02:15:51.750139,ecoli,SVC,tree_depth_unpruned_sampling,0,4,3,0.7916666666666666
+2026-09-27 02:15:51.810629,ecoli,SVC,tree_depth_unpruned_sampling,0,4,4,0.7678740157480315

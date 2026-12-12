@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:47:17.839614,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,0,0,0.017402551590334436
+2026-09-27 16:47:35.500838,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,0,1,0.03350445335316632
+2026-09-27 16:47:51.787683,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,0,2,0.0
+2026-09-27 16:48:08.051729,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,0,3,0.0
+2026-09-27 16:48:08.085296,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,0,4,0.0
+2026-09-27 16:48:08.097377,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,1,0,0.029943162787474664
+2026-09-27 16:48:24.896924,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,1,1,0.012138768628097152
+2026-09-27 16:48:41.846886,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,1,2,0.0
+2026-09-27 16:48:41.882269,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,1,3,0.0
+2026-09-27 16:48:41.919473,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,1,4,0.0
+2026-09-27 16:48:41.931280,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,2,0,0.05497128744615409
+2026-09-27 16:48:59.224009,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,2,1,0.0
+2026-09-27 16:48:59.265168,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,2,2,0.0
+2026-09-27 16:48:59.289349,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,2,3,0.0
+2026-09-27 16:48:59.321584,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,2,4,0.0
+2026-09-27 16:48:59.330113,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,3,0,0.05618193714613795
+2026-09-27 16:49:13.892446,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,3,1,0.0
+2026-09-27 16:49:26.741517,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,3,2,0.011918921287544015
+2026-09-27 16:49:39.507411,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,3,3,0.0
+2026-09-27 16:49:39.535158,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,3,4,0.0
+2026-09-27 16:49:39.542970,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,4,0,0.010820362441775644
+2026-09-27 16:49:53.032744,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,4,1,0.0
+2026-09-27 16:49:53.053359,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,4,2,0.0
+2026-09-27 16:49:53.078514,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,4,3,0.0
+2026-09-27 16:49:53.105025,volcanoes-b5,SVC,intra_extra_ratio_sampling,0,4,4,0.0

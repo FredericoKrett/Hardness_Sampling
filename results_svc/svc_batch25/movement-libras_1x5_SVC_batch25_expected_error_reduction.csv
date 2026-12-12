@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:28:46.492980,movement-libras,SVC,expected_error_reduction,0,0,0,0.22500517491202654
+2026-09-27 05:29:19.551909,movement-libras,SVC,expected_error_reduction,0,0,1,0.16590815059991737
+2026-09-27 05:30:01.456179,movement-libras,SVC,expected_error_reduction,0,0,2,0.25542916235780755
+2026-09-27 05:30:53.998345,movement-libras,SVC,expected_error_reduction,0,0,3,0.38894638791140557
+2026-09-27 05:31:53.729279,movement-libras,SVC,expected_error_reduction,0,0,4,0.4779366065879428
+2026-09-27 05:31:53.740489,movement-libras,SVC,expected_error_reduction,0,1,0,0.19636213311285666
+2026-09-27 05:32:24.610215,movement-libras,SVC,expected_error_reduction,0,1,1,0.12158808933002474
+2026-09-27 05:33:08.003361,movement-libras,SVC,expected_error_reduction,0,1,2,0.210754912099276
+2026-09-27 05:34:00.341921,movement-libras,SVC,expected_error_reduction,0,1,3,0.35980148883374696
+2026-09-27 05:35:03.293648,movement-libras,SVC,expected_error_reduction,0,1,4,0.4193548387096774
+2026-09-27 05:35:03.304400,movement-libras,SVC,expected_error_reduction,0,2,0,0.3152780649162704
+2026-09-27 05:35:34.375409,movement-libras,SVC,expected_error_reduction,0,2,1,0.16797358646306237
+2026-09-27 05:36:16.024509,movement-libras,SVC,expected_error_reduction,0,2,2,0.3468041237113403
+2026-09-27 05:37:05.491820,movement-libras,SVC,expected_error_reduction,0,2,3,0.41995455484404054
+2026-09-27 05:38:07.195891,movement-libras,SVC,expected_error_reduction,0,2,4,0.5684167011161637
+2026-09-27 05:38:07.208122,movement-libras,SVC,expected_error_reduction,0,3,0,0.41995455484404054
+2026-09-27 05:38:37.971506,movement-libras,SVC,expected_error_reduction,0,3,1,0.37352392790553135
+2026-09-27 05:39:21.316013,movement-libras,SVC,expected_error_reduction,0,3,2,0.45094806265457543
+2026-09-27 05:40:15.323179,movement-libras,SVC,expected_error_reduction,0,3,3,0.5837290935370638
+2026-09-27 05:41:16.840486,movement-libras,SVC,expected_error_reduction,0,3,4,0.5984300764304895
+2026-09-27 05:41:16.852173,movement-libras,SVC,expected_error_reduction,0,4,0,0.27001862197392923
+2026-09-27 05:41:47.516898,movement-libras,SVC,expected_error_reduction,0,4,1,0.24257425742574268
+2026-09-27 05:42:35.101945,movement-libras,SVC,expected_error_reduction,0,4,2,0.3293314013661769
+2026-09-27 05:43:25.239087,movement-libras,SVC,expected_error_reduction,0,4,3,0.49306274591012633
+2026-09-27 05:44:25.150127,movement-libras,SVC,expected_error_reduction,0,4,4,0.47901591895803197

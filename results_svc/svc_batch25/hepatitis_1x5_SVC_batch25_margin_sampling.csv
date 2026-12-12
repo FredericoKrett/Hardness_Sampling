@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:06:43.650294,hepatitis,SVC,margin_sampling,0,0,0,-0.05156037991858886
+2026-09-27 03:06:43.688596,hepatitis,SVC,margin_sampling,0,0,1,0.24390243902439024
+2026-09-27 03:06:43.703511,hepatitis,SVC,margin_sampling,0,0,2,0.6690391459074734
+2026-09-27 03:06:43.712837,hepatitis,SVC,margin_sampling,0,0,3,0.6690391459074734
+2026-09-27 03:06:43.723036,hepatitis,SVC,margin_sampling,0,0,4,0.7633587786259541
+2026-09-27 03:06:43.731490,hepatitis,SVC,margin_sampling,0,1,0,0.36734693877551017
+2026-09-27 03:06:43.745078,hepatitis,SVC,margin_sampling,0,1,1,0.24390243902439024
+2026-09-27 03:06:43.751678,hepatitis,SVC,margin_sampling,0,1,2,0.24390243902439024
+2026-09-27 03:06:43.762715,hepatitis,SVC,margin_sampling,0,1,3,0.36213991769547316
+2026-09-27 03:06:43.770753,hepatitis,SVC,margin_sampling,0,1,4,0.2900763358778625
+2026-09-27 03:06:43.784950,hepatitis,SVC,margin_sampling,0,2,0,0.0
+2026-09-27 03:06:43.791748,hepatitis,SVC,margin_sampling,0,2,1,0.0
+2026-09-27 03:06:43.799477,hepatitis,SVC,margin_sampling,0,2,2,0.6690391459074734
+2026-09-27 03:06:43.810294,hepatitis,SVC,margin_sampling,0,2,3,0.7633587786259541
+2026-09-27 03:06:43.819641,hepatitis,SVC,margin_sampling,0,2,4,0.6690391459074734
+2026-09-27 03:06:43.826854,hepatitis,SVC,margin_sampling,0,3,0,0.0
+2026-09-27 03:06:43.832654,hepatitis,SVC,margin_sampling,0,3,1,0.0
+2026-09-27 03:06:43.839942,hepatitis,SVC,margin_sampling,0,3,2,0.3841059602649006
+2026-09-27 03:06:43.847255,hepatitis,SVC,margin_sampling,0,3,3,0.23859649122807014
+2026-09-27 03:06:43.855248,hepatitis,SVC,margin_sampling,0,3,4,0.23859649122807014
+2026-09-27 03:06:43.860364,hepatitis,SVC,margin_sampling,0,4,0,0.021052631578947323
+2026-09-27 03:06:43.867473,hepatitis,SVC,margin_sampling,0,4,1,0.0
+2026-09-27 03:06:43.875022,hepatitis,SVC,margin_sampling,0,4,2,0.0
+2026-09-27 03:06:43.882692,hepatitis,SVC,margin_sampling,0,4,3,0.0
+2026-09-27 03:06:43.891060,hepatitis,SVC,margin_sampling,0,4,4,0.4464285714285714

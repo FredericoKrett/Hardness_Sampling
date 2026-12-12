@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:05:01.796398,ringnorm,SVC,intra_extra_ratio_sampling,0,0,0,0.0
+2026-09-27 11:05:01.816625,ringnorm,SVC,intra_extra_ratio_sampling,0,0,1,0.9120924911270072
+2026-09-27 11:05:15.333485,ringnorm,SVC,intra_extra_ratio_sampling,0,0,2,0.9175042947476151
+2026-09-27 11:05:29.069655,ringnorm,SVC,intra_extra_ratio_sampling,0,0,3,0.9161594140661405
+2026-09-27 11:05:42.084680,ringnorm,SVC,intra_extra_ratio_sampling,0,0,4,0.9215644708251629
+2026-09-27 11:05:42.093690,ringnorm,SVC,intra_extra_ratio_sampling,0,1,0,0.015146627538954238
+2026-09-27 11:05:55.949018,ringnorm,SVC,intra_extra_ratio_sampling,0,1,1,0.9026143157686943
+2026-09-27 11:06:09.418818,ringnorm,SVC,intra_extra_ratio_sampling,0,1,2,0.9175021839807298
+2026-09-27 11:06:23.260802,ringnorm,SVC,intra_extra_ratio_sampling,0,1,3,0.9215624640205268
+2026-09-27 11:06:36.351463,ringnorm,SVC,intra_extra_ratio_sampling,0,1,4,0.9215664775271146
+2026-09-27 11:06:36.360618,ringnorm,SVC,intra_extra_ratio_sampling,0,2,0,0.10087496921672867
+2026-09-27 11:06:50.390454,ringnorm,SVC,intra_extra_ratio_sampling,0,2,1,0.9066732466962768
+2026-09-27 11:07:04.054417,ringnorm,SVC,intra_extra_ratio_sampling,0,2,2,0.9364491172676409
+2026-09-27 11:07:18.009634,ringnorm,SVC,intra_extra_ratio_sampling,0,2,3,0.9526797165898702
+2026-09-27 11:07:30.791297,ringnorm,SVC,intra_extra_ratio_sampling,0,2,4,0.944564832104892
+2026-09-27 11:07:30.801457,ringnorm,SVC,intra_extra_ratio_sampling,0,3,0,0.18730393462765937
+2026-09-27 11:07:44.716113,ringnorm,SVC,intra_extra_ratio_sampling,0,3,1,0.8742053293656161
+2026-09-27 11:07:58.208509,ringnorm,SVC,intra_extra_ratio_sampling,0,3,2,0.9066732466962768
+2026-09-27 11:08:12.128860,ringnorm,SVC,intra_extra_ratio_sampling,0,3,3,0.9269756859735204
+2026-09-27 11:08:25.168732,ringnorm,SVC,intra_extra_ratio_sampling,0,3,4,0.9296784910846289
+2026-09-27 11:08:25.194825,ringnorm,SVC,intra_extra_ratio_sampling,0,4,0,0.6658898922225459
+2026-09-27 11:08:39.257310,ringnorm,SVC,intra_extra_ratio_sampling,0,4,1,0.8958257155811674
+2026-09-27 11:08:52.954676,ringnorm,SVC,intra_extra_ratio_sampling,0,4,2,0.886333713683841
+2026-09-27 11:09:06.687366,ringnorm,SVC,intra_extra_ratio_sampling,0,4,3,0.9215574465596398
+2026-09-27 11:09:19.579282,ringnorm,SVC,intra_extra_ratio_sampling,0,4,4,0.9256180826644443

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:31.357492,hill-valley-without-noise,SVC,kdn_adj,0,0,0,0.003629764065335883
+2026-11-18 03:43:31.792458,hill-valley-without-noise,SVC,kdn_adj,0,0,1,0.003629764065335883
+2026-11-18 03:43:32.134675,hill-valley-without-noise,SVC,kdn_adj,0,0,2,-0.013317191283292784
+2026-11-18 03:43:32.369936,hill-valley-without-noise,SVC,kdn_adj,0,1,0,0.025501285347043656
+2026-11-18 03:43:32.790295,hill-valley-without-noise,SVC,kdn_adj,0,1,1,0.07030129124820661
+2026-11-18 03:43:33.142387,hill-valley-without-noise,SVC,kdn_adj,0,1,2,0.027301652468438853
+2026-11-18 03:43:33.390564,hill-valley-without-noise,SVC,kdn_adj,0,2,0,0.0679504814305365
+2026-11-18 03:43:33.625603,hill-valley-without-noise,SVC,kdn_adj,0,2,1,0.043182287010933074
+2026-11-18 03:43:33.876099,hill-valley-without-noise,SVC,kdn_adj,0,2,2,0.0679504814305365
+2026-11-18 03:43:34.241987,hill-valley-without-noise,SVC,kdn_adj,0,3,0,-0.03887629644893198
+2026-11-18 03:43:34.750725,hill-valley-without-noise,SVC,kdn_adj,0,3,1,-0.039161800068704844
+2026-11-18 03:43:34.957585,hill-valley-without-noise,SVC,kdn_adj,0,3,2,-0.030636076384118693
+2026-11-18 03:43:35.091919,hill-valley-without-noise,SVC,kdn_adj,0,4,0,0.027210884353741527
+2026-11-18 03:43:35.313623,hill-valley-without-noise,SVC,kdn_adj,0,4,1,0.03545904343045625
+2026-11-18 03:43:35.721750,hill-valley-without-noise,SVC,kdn_adj,0,4,2,0.0

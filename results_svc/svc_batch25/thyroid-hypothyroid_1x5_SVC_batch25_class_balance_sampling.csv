@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:05:53.221076,thyroid-hypothyroid,SVC,class_balance_sampling,0,0,0,0.0
+2026-09-27 14:05:53.253144,thyroid-hypothyroid,SVC,class_balance_sampling,0,0,1,0.8105460778711941
+2026-09-27 14:05:53.282318,thyroid-hypothyroid,SVC,class_balance_sampling,0,0,2,0.8105460778711941
+2026-09-27 14:05:53.317357,thyroid-hypothyroid,SVC,class_balance_sampling,0,0,3,0.7379110462202271
+2026-09-27 14:05:53.351518,thyroid-hypothyroid,SVC,class_balance_sampling,0,0,4,0.8488971641363506
+2026-09-27 14:05:53.361639,thyroid-hypothyroid,SVC,class_balance_sampling,0,1,0,0.36702752054258514
+2026-09-27 14:05:53.383984,thyroid-hypothyroid,SVC,class_balance_sampling,0,1,1,0.41737093130281977
+2026-09-27 14:05:53.414809,thyroid-hypothyroid,SVC,class_balance_sampling,0,1,2,0.6765607580824972
+2026-09-27 14:05:53.447261,thyroid-hypothyroid,SVC,class_balance_sampling,0,1,3,0.22564967268399128
+2026-09-27 14:05:53.486961,thyroid-hypothyroid,SVC,class_balance_sampling,0,1,4,0.5403050108932462
+2026-09-27 14:05:53.497060,thyroid-hypothyroid,SVC,class_balance_sampling,0,2,0,0.06164698665848789
+2026-09-27 14:05:53.521581,thyroid-hypothyroid,SVC,class_balance_sampling,0,2,1,0.6784236882212062
+2026-09-27 14:05:53.549011,thyroid-hypothyroid,SVC,class_balance_sampling,0,2,2,0.7059643255295429
+2026-09-27 14:05:53.579498,thyroid-hypothyroid,SVC,class_balance_sampling,0,2,3,0.5906004096151773
+2026-09-27 14:05:53.612391,thyroid-hypothyroid,SVC,class_balance_sampling,0,2,4,0.35493020000736675
+2026-09-27 14:05:53.621683,thyroid-hypothyroid,SVC,class_balance_sampling,0,3,0,0.061642432930575586
+2026-09-27 14:05:53.646722,thyroid-hypothyroid,SVC,class_balance_sampling,0,3,1,0.7007277439936197
+2026-09-27 14:05:53.675839,thyroid-hypothyroid,SVC,class_balance_sampling,0,3,2,0.4958155217050997
+2026-09-27 14:05:53.711965,thyroid-hypothyroid,SVC,class_balance_sampling,0,3,3,0.6605800214822771
+2026-09-27 14:05:53.746019,thyroid-hypothyroid,SVC,class_balance_sampling,0,3,4,0.48564664101805277
+2026-09-27 14:05:53.755744,thyroid-hypothyroid,SVC,class_balance_sampling,0,4,0,0.0
+2026-09-27 14:05:53.778973,thyroid-hypothyroid,SVC,class_balance_sampling,0,4,1,0.7422044960116025
+2026-09-27 14:05:53.811540,thyroid-hypothyroid,SVC,class_balance_sampling,0,4,2,0.6281769689363037
+2026-09-27 14:05:53.841775,thyroid-hypothyroid,SVC,class_balance_sampling,0,4,3,0.5166267624368184
+2026-09-27 14:05:53.874561,thyroid-hypothyroid,SVC,class_balance_sampling,0,4,4,0.40252100840336125

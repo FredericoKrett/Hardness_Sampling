@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:24:36.640053,yeast-4class,SVC,disjunct_size_sampling,0,0,0,0.47895791583166336
+2026-11-19 14:24:37.213085,yeast-4class,SVC,disjunct_size_sampling,0,0,1,0.450926274411408
+2026-11-19 14:24:37.945299,yeast-4class,SVC,disjunct_size_sampling,0,0,2,0.4627650692937051
+2026-11-19 14:24:38.407362,yeast-4class,SVC,disjunct_size_sampling,0,1,0,0.42940344805756614
+2026-11-19 14:24:39.340210,yeast-4class,SVC,disjunct_size_sampling,0,1,1,0.4328794392325448
+2026-11-19 14:24:39.690063,yeast-4class,SVC,disjunct_size_sampling,0,1,2,0.42828146143437085
+2026-11-19 14:24:39.961818,yeast-4class,SVC,disjunct_size_sampling,0,2,0,0.41636136464708495
+2026-11-19 14:24:40.895853,yeast-4class,SVC,disjunct_size_sampling,0,2,1,0.39490108960118486
+2026-11-19 14:24:41.791977,yeast-4class,SVC,disjunct_size_sampling,0,2,2,0.44141373717800203
+2026-11-19 14:24:42.601425,yeast-4class,SVC,disjunct_size_sampling,0,3,0,0.42992072862202724
+2026-11-19 14:24:43.829616,yeast-4class,SVC,disjunct_size_sampling,0,3,1,0.4302090357383682
+2026-11-19 14:24:44.871166,yeast-4class,SVC,disjunct_size_sampling,0,3,2,0.4302090357383682
+2026-11-19 14:24:45.414468,yeast-4class,SVC,disjunct_size_sampling,0,4,0,0.5435740360005035
+2026-11-19 14:24:46.957576,yeast-4class,SVC,disjunct_size_sampling,0,4,1,0.5535233770602086
+2026-11-19 14:24:47.729876,yeast-4class,SVC,disjunct_size_sampling,0,4,2,0.5533731493943472

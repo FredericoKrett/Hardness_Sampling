@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:55:48.954352,seeds,SVC,minority_value_sampling,0,0,0,0.6785714285714286
+2026-09-27 11:55:48.977984,seeds,SVC,minority_value_sampling,0,0,1,0.8928571428571429
+2026-09-27 11:55:48.995255,seeds,SVC,minority_value_sampling,0,0,2,0.75
+2026-09-27 11:55:49.010413,seeds,SVC,minority_value_sampling,0,0,3,0.8928571428571429
+2026-09-27 11:55:49.029423,seeds,SVC,minority_value_sampling,0,0,4,0.9642857142857143
+2026-09-27 11:55:49.043901,seeds,SVC,minority_value_sampling,0,1,0,0.6071428571428572
+2026-09-27 11:55:49.060870,seeds,SVC,minority_value_sampling,0,1,1,0.7857142857142857
+2026-09-27 11:55:49.073624,seeds,SVC,minority_value_sampling,0,1,2,0.6071428571428572
+2026-09-27 11:55:49.088428,seeds,SVC,minority_value_sampling,0,1,3,0.75
+2026-09-27 11:55:49.105506,seeds,SVC,minority_value_sampling,0,1,4,0.75
+2026-09-27 11:55:49.137476,seeds,SVC,minority_value_sampling,0,2,0,0.5357142857142857
+2026-09-27 11:55:49.161527,seeds,SVC,minority_value_sampling,0,2,1,0.9285714285714286
+2026-09-27 11:55:49.177295,seeds,SVC,minority_value_sampling,0,2,2,0.9285714285714286
+2026-09-27 11:55:49.190625,seeds,SVC,minority_value_sampling,0,2,3,0.9642857142857143
+2026-09-27 11:55:49.206073,seeds,SVC,minority_value_sampling,0,2,4,0.8928571428571429
+2026-09-27 11:55:49.213374,seeds,SVC,minority_value_sampling,0,3,0,0.6071428571428572
+2026-09-27 11:55:49.225466,seeds,SVC,minority_value_sampling,0,3,1,0.6785714285714286
+2026-09-27 11:55:49.236589,seeds,SVC,minority_value_sampling,0,3,2,0.7857142857142857
+2026-09-27 11:55:49.250240,seeds,SVC,minority_value_sampling,0,3,3,0.75
+2026-09-27 11:55:49.263756,seeds,SVC,minority_value_sampling,0,3,4,0.75
+2026-09-27 11:55:49.271794,seeds,SVC,minority_value_sampling,0,4,0,0.4642857142857143
+2026-09-27 11:55:49.286530,seeds,SVC,minority_value_sampling,0,4,1,0.8214285714285714
+2026-09-27 11:55:49.299298,seeds,SVC,minority_value_sampling,0,4,2,0.7857142857142857
+2026-09-27 11:55:49.314032,seeds,SVC,minority_value_sampling,0,4,3,0.7857142857142857
+2026-09-27 11:55:49.330496,seeds,SVC,minority_value_sampling,0,4,4,0.7857142857142857

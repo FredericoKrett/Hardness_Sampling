@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:08:28.963292,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 14:08:32.742352,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.8105460778711941
+2026-09-27 14:08:36.158605,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.6691555290076905
+2026-09-27 14:08:39.894196,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.8105460778711941
+2026-09-27 14:08:43.638639,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.8506106554958994
+2026-09-27 14:08:43.652520,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.36702752054258514
+2026-09-27 14:08:47.383242,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.12239192690576839
+2026-09-27 14:08:50.903579,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.8289959477712742
+2026-09-27 14:08:54.777822,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.7494656851104251
+2026-09-27 14:08:58.203827,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.6695207267411507
+2026-09-27 14:08:58.215917,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.06164698665848789
+2026-09-27 14:09:02.028212,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.6266745302889881
+2026-09-27 14:09:05.560130,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.8132082152974505
+2026-09-27 14:09:09.606228,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.8082689686506134
+2026-09-27 14:09:13.079768,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.7443586248674845
+2026-09-27 14:09:13.090810,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.061642432930575586
+2026-09-27 14:09:16.774034,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.5490009514747859
+2026-09-27 14:09:20.454808,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.6263892173090565
+2026-09-27 14:09:24.097553,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.6024027924344508
+2026-09-27 14:09:27.645677,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.7149729404690319
+2026-09-27 14:09:27.656210,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 14:09:31.226004,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.7422044960116025
+2026-09-27 14:09:35.066295,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.6450008024394158
+2026-09-27 14:09:38.551686,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.7384724521163395
+2026-09-27 14:09:42.062864,thyroid-hypothyroid,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.7825830548456851

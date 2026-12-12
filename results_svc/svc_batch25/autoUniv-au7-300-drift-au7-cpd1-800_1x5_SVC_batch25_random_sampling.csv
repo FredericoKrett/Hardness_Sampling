@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:56:09.819883,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,0,0,0.0598050003838575
+2026-09-27 01:56:09.833988,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,0,1,0.020149714255050855
+2026-09-27 01:56:09.842030,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,0,2,0.03135112195639489
+2026-09-27 01:56:09.855121,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,0,3,0.09804240992642077
+2026-09-27 01:56:09.868811,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,0,4,0.13512364863070103
+2026-09-27 01:56:09.879474,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,1,0,0.06273119212224787
+2026-09-27 01:56:09.888975,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,1,1,-0.020824598183088794
+2026-09-27 01:56:09.903262,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,1,2,0.04443091905051744
+2026-09-27 01:56:09.915074,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,1,3,0.06997172582283351
+2026-09-27 01:56:09.937854,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,1,4,0.03198111182657215
+2026-09-27 01:56:09.954655,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,2,0,0.03322797008711742
+2026-09-27 01:56:09.970041,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,2,1,0.0011151824119802756
+2026-09-27 01:56:09.994552,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,2,2,0.01214230677259076
+2026-09-27 01:56:10.006037,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,2,3,0.06563025883484264
+2026-09-27 01:56:10.027159,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,2,4,0.11737598265112503
+2026-09-27 01:56:10.036054,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,3,0,0.02612027233425651
+2026-09-27 01:56:10.051526,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,3,1,0.00832177531206657
+2026-09-27 01:56:10.063884,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,3,2,0.025808987292021635
+2026-09-27 01:56:10.078403,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,3,3,0.030654737916767427
+2026-09-27 01:56:10.094366,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,3,4,0.02588759405644736
+2026-09-27 01:56:10.101736,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,4,0,-0.006282694986987858
+2026-09-27 01:56:10.115606,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,4,1,0.03483270785982351
+2026-09-27 01:56:10.127972,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,4,2,0.014516798009124754
+2026-09-27 01:56:10.147282,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,4,3,0.030676873932918403
+2026-09-27 01:56:10.169623,autoUniv-au7-300-drift-au7-cpd1-800,SVC,random_sampling,0,4,4,0.027973379725512837

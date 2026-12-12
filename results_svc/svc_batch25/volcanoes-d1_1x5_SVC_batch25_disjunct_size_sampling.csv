@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 20:22:26.101285,volcanoes-d1,SVC,disjunct_size_sampling,0,0,0,0.010456977703420023
+2026-09-27 20:22:26.166803,volcanoes-d1,SVC,disjunct_size_sampling,0,0,1,0.0
+2026-09-27 20:22:26.192359,volcanoes-d1,SVC,disjunct_size_sampling,0,0,2,0.0
+2026-09-27 20:22:26.215805,volcanoes-d1,SVC,disjunct_size_sampling,0,0,3,0.0
+2026-09-27 20:22:26.240938,volcanoes-d1,SVC,disjunct_size_sampling,0,0,4,0.0
+2026-09-27 20:22:26.249558,volcanoes-d1,SVC,disjunct_size_sampling,0,1,0,-0.003077717995664031
+2026-09-27 20:22:26.292646,volcanoes-d1,SVC,disjunct_size_sampling,0,1,1,0.0
+2026-09-27 20:22:26.319796,volcanoes-d1,SVC,disjunct_size_sampling,0,1,2,0.0
+2026-09-27 20:22:26.350751,volcanoes-d1,SVC,disjunct_size_sampling,0,1,3,0.0
+2026-09-27 20:22:26.380605,volcanoes-d1,SVC,disjunct_size_sampling,0,1,4,0.0
+2026-09-27 20:22:26.388753,volcanoes-d1,SVC,disjunct_size_sampling,0,2,0,0.043871399657286814
+2026-09-27 20:22:26.433487,volcanoes-d1,SVC,disjunct_size_sampling,0,2,1,0.0
+2026-09-27 20:22:26.465519,volcanoes-d1,SVC,disjunct_size_sampling,0,2,2,0.0
+2026-09-27 20:22:26.492076,volcanoes-d1,SVC,disjunct_size_sampling,0,2,3,0.0
+2026-09-27 20:22:26.518331,volcanoes-d1,SVC,disjunct_size_sampling,0,2,4,0.0
+2026-09-27 20:22:26.526326,volcanoes-d1,SVC,disjunct_size_sampling,0,3,0,0.0009574954089589527
+2026-09-27 20:22:26.567853,volcanoes-d1,SVC,disjunct_size_sampling,0,3,1,0.0
+2026-09-27 20:22:26.597002,volcanoes-d1,SVC,disjunct_size_sampling,0,3,2,0.0
+2026-09-27 20:22:26.629474,volcanoes-d1,SVC,disjunct_size_sampling,0,3,3,0.0
+2026-09-27 20:22:26.662479,volcanoes-d1,SVC,disjunct_size_sampling,0,3,4,0.0
+2026-09-27 20:22:26.670292,volcanoes-d1,SVC,disjunct_size_sampling,0,4,0,0.013005215326527542
+2026-09-27 20:22:26.714803,volcanoes-d1,SVC,disjunct_size_sampling,0,4,1,0.11188777708622588
+2026-09-27 20:22:26.752035,volcanoes-d1,SVC,disjunct_size_sampling,0,4,2,0.0
+2026-09-27 20:22:26.791004,volcanoes-d1,SVC,disjunct_size_sampling,0,4,3,0.0
+2026-09-27 20:22:26.830720,volcanoes-d1,SVC,disjunct_size_sampling,0,4,4,0.0

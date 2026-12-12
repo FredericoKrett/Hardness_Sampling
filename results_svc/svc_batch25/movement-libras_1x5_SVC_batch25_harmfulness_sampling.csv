@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:38:37.818507,movement-libras,SVC,harmfulness_sampling,0,0,0,0.22500517491202654
+2026-09-27 05:38:37.977135,movement-libras,SVC,harmfulness_sampling,0,0,1,0.23912142561127225
+2026-09-27 05:38:38.127843,movement-libras,SVC,harmfulness_sampling,0,0,2,0.3886933112445641
+2026-09-27 05:38:38.272380,movement-libras,SVC,harmfulness_sampling,0,0,3,0.44856137445663424
+2026-09-27 05:38:38.411297,movement-libras,SVC,harmfulness_sampling,0,0,4,0.5228825843860012
+2026-09-27 05:38:38.421458,movement-libras,SVC,harmfulness_sampling,0,1,0,0.19636213311285666
+2026-09-27 05:38:38.570058,movement-libras,SVC,harmfulness_sampling,0,1,1,0.22644628099173547
+2026-09-27 05:38:38.720790,movement-libras,SVC,harmfulness_sampling,0,1,2,0.31697257166426074
+2026-09-27 05:38:38.867933,movement-libras,SVC,harmfulness_sampling,0,1,3,0.4352941176470587
+2026-09-27 05:38:39.008792,movement-libras,SVC,harmfulness_sampling,0,1,4,0.4200743494423792
+2026-09-27 05:38:39.018132,movement-libras,SVC,harmfulness_sampling,0,2,0,0.3152780649162704
+2026-09-27 05:38:39.158986,movement-libras,SVC,harmfulness_sampling,0,2,1,0.3600661430343117
+2026-09-27 05:38:39.317899,movement-libras,SVC,harmfulness_sampling,0,2,2,0.43424317617865993
+2026-09-27 05:38:39.478749,movement-libras,SVC,harmfulness_sampling,0,2,3,0.5536267823930565
+2026-09-27 05:38:39.643001,movement-libras,SVC,harmfulness_sampling,0,2,4,0.5536267823930564
+2026-09-27 05:38:39.652614,movement-libras,SVC,harmfulness_sampling,0,3,0,0.41995455484404054
+2026-09-27 05:38:39.851552,movement-libras,SVC,harmfulness_sampling,0,3,1,0.35940409683426444
+2026-09-27 05:38:40.095892,movement-libras,SVC,harmfulness_sampling,0,3,2,0.4206725809779246
+2026-09-27 05:38:40.302526,movement-libras,SVC,harmfulness_sampling,0,3,3,0.5093950030972537
+2026-09-27 05:38:40.481965,movement-libras,SVC,harmfulness_sampling,0,3,4,0.6430489568271018
+2026-09-27 05:38:40.493769,movement-libras,SVC,harmfulness_sampling,0,4,0,0.27001862197392923
+2026-09-27 05:38:40.663569,movement-libras,SVC,harmfulness_sampling,0,4,1,0.4626865671641791
+2026-09-27 05:38:40.868254,movement-libras,SVC,harmfulness_sampling,0,4,2,0.5084815887463798
+2026-09-27 05:38:41.230639,movement-libras,SVC,harmfulness_sampling,0,4,3,0.6124223602484471
+2026-09-27 05:38:41.477670,movement-libras,SVC,harmfulness_sampling,0,4,4,0.6574974146845916

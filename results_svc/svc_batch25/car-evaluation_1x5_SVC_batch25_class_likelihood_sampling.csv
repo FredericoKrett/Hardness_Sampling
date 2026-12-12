@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:34.281004,car-evaluation,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 02:05:34.311848,car-evaluation,SVC,class_likelihood_sampling,0,0,1,0.13260563012482374
+2026-09-27 02:05:34.384570,car-evaluation,SVC,class_likelihood_sampling,0,0,2,0.3593197921587151
+2026-09-27 02:05:34.472316,car-evaluation,SVC,class_likelihood_sampling,0,0,3,0.5167972689890605
+2026-09-27 02:05:34.568771,car-evaluation,SVC,class_likelihood_sampling,0,0,4,0.603688219460512
+2026-09-27 02:05:34.574916,car-evaluation,SVC,class_likelihood_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:05:34.618023,car-evaluation,SVC,class_likelihood_sampling,0,1,1,0.37382956959634905
+2026-09-27 02:05:34.719630,car-evaluation,SVC,class_likelihood_sampling,0,1,2,0.44717112540456394
+2026-09-27 02:05:34.792464,car-evaluation,SVC,class_likelihood_sampling,0,1,3,0.6126649958228906
+2026-09-27 02:05:34.914067,car-evaluation,SVC,class_likelihood_sampling,0,1,4,0.635564175012121
+2026-09-27 02:05:34.923769,car-evaluation,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 02:05:34.958856,car-evaluation,SVC,class_likelihood_sampling,0,2,1,0.11977759710456604
+2026-09-27 02:05:35.057526,car-evaluation,SVC,class_likelihood_sampling,0,2,2,0.4534183846907557
+2026-09-27 02:05:35.167372,car-evaluation,SVC,class_likelihood_sampling,0,2,3,0.6152612198767728
+2026-09-27 02:05:35.392541,car-evaluation,SVC,class_likelihood_sampling,0,2,4,0.6400320638548258
+2026-09-27 02:05:35.413479,car-evaluation,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 02:05:35.477869,car-evaluation,SVC,class_likelihood_sampling,0,3,1,0.01882057716436636
+2026-09-27 02:05:35.502030,car-evaluation,SVC,class_likelihood_sampling,0,3,2,0.23234468633846617
+2026-09-27 02:05:35.648876,car-evaluation,SVC,class_likelihood_sampling,0,3,3,0.5419616993884776
+2026-09-27 02:05:35.839780,car-evaluation,SVC,class_likelihood_sampling,0,3,4,0.6176554886787045
+2026-09-27 02:05:35.845697,car-evaluation,SVC,class_likelihood_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:05:35.978910,car-evaluation,SVC,class_likelihood_sampling,0,4,1,0.018875289263110995
+2026-09-27 02:05:36.060399,car-evaluation,SVC,class_likelihood_sampling,0,4,2,0.16192211341380092
+2026-09-27 02:05:36.160262,car-evaluation,SVC,class_likelihood_sampling,0,4,3,0.28076718167288217
+2026-09-27 02:05:36.196292,car-evaluation,SVC,class_likelihood_sampling,0,4,4,0.4391997499218505

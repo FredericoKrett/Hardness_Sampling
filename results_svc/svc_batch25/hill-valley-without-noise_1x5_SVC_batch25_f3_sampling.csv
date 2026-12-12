@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:10:33.704500,hill-valley-without-noise,SVC,f3_sampling,0,0,0,0.0
+2026-09-27 03:10:33.737734,hill-valley-without-noise,SVC,f3_sampling,0,0,1,0.053893442622950816
+2026-09-27 03:10:33.858837,hill-valley-without-noise,SVC,f3_sampling,0,0,2,0.03847728203029066
+2026-09-27 03:10:33.974309,hill-valley-without-noise,SVC,f3_sampling,0,0,3,0.03828045035823957
+2026-09-27 03:10:34.086569,hill-valley-without-noise,SVC,f3_sampling,0,0,4,0.0
+2026-09-27 03:10:34.093231,hill-valley-without-noise,SVC,f3_sampling,0,1,0,0.0012330456226881115
+2026-09-27 03:10:34.178021,hill-valley-without-noise,SVC,f3_sampling,0,1,1,0.0012330456226881115
+2026-09-27 03:10:34.265749,hill-valley-without-noise,SVC,f3_sampling,0,1,2,0.017475328947368363
+2026-09-27 03:10:34.285783,hill-valley-without-noise,SVC,f3_sampling,0,1,3,0.009454321241393449
+2026-09-27 03:10:34.307801,hill-valley-without-noise,SVC,f3_sampling,0,1,4,0.02590194264569845
+2026-09-27 03:10:34.314655,hill-valley-without-noise,SVC,f3_sampling,0,2,0,0.0
+2026-09-27 03:10:34.325298,hill-valley-without-noise,SVC,f3_sampling,0,2,1,-0.02688573562359986
+2026-09-27 03:10:34.413419,hill-valley-without-noise,SVC,f3_sampling,0,2,2,0.0
+2026-09-27 03:10:34.431803,hill-valley-without-noise,SVC,f3_sampling,0,2,3,0.01612684645615936
+2026-09-27 03:10:34.530794,hill-valley-without-noise,SVC,f3_sampling,0,2,4,0.0
+2026-09-27 03:10:34.538099,hill-valley-without-noise,SVC,f3_sampling,0,3,0,0.017613870923352093
+2026-09-27 03:10:34.620638,hill-valley-without-noise,SVC,f3_sampling,0,3,1,0.04239212717638152
+2026-09-27 03:10:34.711030,hill-valley-without-noise,SVC,f3_sampling,0,3,2,0.03359955935004133
+2026-09-27 03:10:34.729092,hill-valley-without-noise,SVC,f3_sampling,0,3,3,0.0
+2026-09-27 03:10:34.766306,hill-valley-without-noise,SVC,f3_sampling,0,3,4,0.0
+2026-09-27 03:10:34.774090,hill-valley-without-noise,SVC,f3_sampling,0,4,0,0.0
+2026-09-27 03:10:34.786502,hill-valley-without-noise,SVC,f3_sampling,0,4,1,0.0
+2026-09-27 03:10:34.804103,hill-valley-without-noise,SVC,f3_sampling,0,4,2,-0.0267463172900686
+2026-09-27 03:10:34.900949,hill-valley-without-noise,SVC,f3_sampling,0,4,3,-0.01749627017496258
+2026-09-27 03:10:35.003280,hill-valley-without-noise,SVC,f3_sampling,0,4,4,0.007591676269233405

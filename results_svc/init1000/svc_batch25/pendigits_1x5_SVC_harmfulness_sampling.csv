@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:17:26.913759,pendigits,SVC,harmfulness_sampling,0,0,0,0.9691721509422168
+2026-11-20 13:20:39.453030,pendigits,SVC,harmfulness_sampling,0,0,1,0.9727096537996681
+2026-11-20 13:23:34.918547,pendigits,SVC,harmfulness_sampling,0,0,2,0.9767526733942972
+2026-11-20 13:23:37.610359,pendigits,SVC,harmfulness_sampling,0,1,0,0.974226423862017
+2026-11-20 13:26:35.174595,pendigits,SVC,harmfulness_sampling,0,1,1,0.977763886654563
+2026-11-20 13:29:36.111679,pendigits,SVC,harmfulness_sampling,0,1,2,0.9807964634716387
+2026-11-20 13:29:38.937149,pendigits,SVC,harmfulness_sampling,0,2,0,0.9757326115803268
+2026-11-20 13:32:58.003650,pendigits,SVC,harmfulness_sampling,0,2,1,0.9772492343956798
+2026-11-20 13:36:17.443727,pendigits,SVC,harmfulness_sampling,0,2,2,0.9802824339723069
+2026-11-20 13:36:21.583046,pendigits,SVC,harmfulness_sampling,0,3,0,0.9762366407876556
+2026-11-20 13:39:56.497771,pendigits,SVC,harmfulness_sampling,0,3,1,0.9797758831086528
+2026-11-20 13:43:39.435961,pendigits,SVC,harmfulness_sampling,0,3,2,0.9823039832024707
+2026-11-20 13:43:42.087119,pendigits,SVC,harmfulness_sampling,0,4,0,0.9807875087984027
+2026-11-20 13:47:12.133090,pendigits,SVC,harmfulness_sampling,0,4,1,0.9823042111514984
+2026-11-20 13:50:27.895643,pendigits,SVC,harmfulness_sampling,0,4,2,0.9833153261658902

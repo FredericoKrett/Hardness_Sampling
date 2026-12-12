@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:28:58.868465,texture,SVC,ls_radius_sampling,0,0,0,0.5820000000000001
+2026-09-27 13:29:11.473954,texture,SVC,ls_radius_sampling,0,0,1,0.377
+2026-09-27 13:29:23.160584,texture,SVC,ls_radius_sampling,0,0,2,0.497
+2026-09-27 13:29:35.383102,texture,SVC,ls_radius_sampling,0,0,3,0.725
+2026-09-27 13:29:47.227035,texture,SVC,ls_radius_sampling,0,0,4,0.844
+2026-09-27 13:29:47.242875,texture,SVC,ls_radius_sampling,0,1,0,0.5569999999999999
+2026-09-27 13:29:59.387807,texture,SVC,ls_radius_sampling,0,1,1,0.40700000000000003
+2026-09-27 13:30:11.703636,texture,SVC,ls_radius_sampling,0,1,2,0.5329999999999999
+2026-09-27 13:30:24.001799,texture,SVC,ls_radius_sampling,0,1,3,0.583
+2026-09-27 13:30:36.007424,texture,SVC,ls_radius_sampling,0,1,4,0.63
+2026-09-27 13:30:36.021923,texture,SVC,ls_radius_sampling,0,2,0,0.562
+2026-09-27 13:30:48.344865,texture,SVC,ls_radius_sampling,0,2,1,0.249
+2026-09-27 13:31:00.228917,texture,SVC,ls_radius_sampling,0,2,2,0.387
+2026-09-27 13:31:12.667638,texture,SVC,ls_radius_sampling,0,2,3,0.6000000000000001
+2026-09-27 13:31:24.636853,texture,SVC,ls_radius_sampling,0,2,4,0.6990000000000001
+2026-09-27 13:31:24.653434,texture,SVC,ls_radius_sampling,0,3,0,0.5359999999999999
+2026-09-27 13:31:37.320357,texture,SVC,ls_radius_sampling,0,3,1,0.19299999999999995
+2026-09-27 13:31:49.046558,texture,SVC,ls_radius_sampling,0,3,2,0.563
+2026-09-27 13:32:01.263831,texture,SVC,ls_radius_sampling,0,3,3,0.669
+2026-09-27 13:32:13.143551,texture,SVC,ls_radius_sampling,0,3,4,0.733
+2026-09-27 13:32:13.157945,texture,SVC,ls_radius_sampling,0,4,0,0.546
+2026-09-27 13:32:25.538285,texture,SVC,ls_radius_sampling,0,4,1,0.42700000000000005
+2026-09-27 13:32:37.427057,texture,SVC,ls_radius_sampling,0,4,2,0.605
+2026-09-27 13:32:49.655985,texture,SVC,ls_radius_sampling,0,4,3,0.595
+2026-09-27 13:33:01.968502,texture,SVC,ls_radius_sampling,0,4,4,0.692

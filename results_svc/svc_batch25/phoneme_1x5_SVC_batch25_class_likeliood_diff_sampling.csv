@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:31:04.560862,phoneme,SVC,class_likeliood_diff_sampling,0,0,0,0.03705822711471607
+2026-09-27 10:31:04.685824,phoneme,SVC,class_likeliood_diff_sampling,0,0,1,0.12574057106929737
+2026-09-27 10:31:04.830742,phoneme,SVC,class_likeliood_diff_sampling,0,0,2,0.30255921840916766
+2026-09-27 10:31:04.973141,phoneme,SVC,class_likeliood_diff_sampling,0,0,3,0.3091259360389603
+2026-09-27 10:31:05.072796,phoneme,SVC,class_likeliood_diff_sampling,0,0,4,0.3212032413360044
+2026-09-27 10:31:05.095619,phoneme,SVC,class_likeliood_diff_sampling,0,1,0,0.0
+2026-09-27 10:31:05.122139,phoneme,SVC,class_likeliood_diff_sampling,0,1,1,0.4562490142334039
+2026-09-27 10:31:05.210000,phoneme,SVC,class_likeliood_diff_sampling,0,1,2,0.4413868589378428
+2026-09-27 10:31:05.270202,phoneme,SVC,class_likeliood_diff_sampling,0,1,3,0.4046077080419903
+2026-09-27 10:31:05.325075,phoneme,SVC,class_likeliood_diff_sampling,0,1,4,0.43117406767948496
+2026-09-27 10:31:05.332949,phoneme,SVC,class_likeliood_diff_sampling,0,2,0,0.07929712369660868
+2026-09-27 10:31:05.408148,phoneme,SVC,class_likeliood_diff_sampling,0,2,1,0.20790860196294436
+2026-09-27 10:31:05.463185,phoneme,SVC,class_likeliood_diff_sampling,0,2,2,0.17088423692387433
+2026-09-27 10:31:05.565444,phoneme,SVC,class_likeliood_diff_sampling,0,2,3,0.19727931923053865
+2026-09-27 10:31:05.677749,phoneme,SVC,class_likeliood_diff_sampling,0,2,4,0.23795180722891573
+2026-09-27 10:31:05.685240,phoneme,SVC,class_likeliood_diff_sampling,0,3,0,0.062336720256354505
+2026-09-27 10:31:05.760468,phoneme,SVC,class_likeliood_diff_sampling,0,3,1,0.27616913296254464
+2026-09-27 10:31:05.903072,phoneme,SVC,class_likeliood_diff_sampling,0,3,2,0.23430540466281669
+2026-09-27 10:31:06.041006,phoneme,SVC,class_likeliood_diff_sampling,0,3,3,0.2662371043976063
+2026-09-27 10:31:06.195680,phoneme,SVC,class_likeliood_diff_sampling,0,3,4,0.2904504693731904
+2026-09-27 10:31:06.212665,phoneme,SVC,class_likeliood_diff_sampling,0,4,0,0.21223880739324663
+2026-09-27 10:31:06.342002,phoneme,SVC,class_likeliood_diff_sampling,0,4,1,0.16882205953268148
+2026-09-27 10:31:06.534255,phoneme,SVC,class_likeliood_diff_sampling,0,4,2,0.1484732500636251
+2026-09-27 10:31:06.645026,phoneme,SVC,class_likeliood_diff_sampling,0,4,3,0.2220959444909677
+2026-09-27 10:31:06.781285,phoneme,SVC,class_likeliood_diff_sampling,0,4,4,0.17698765532117422

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:18:15.232026,volcanoes-b5,SVC,expected_error_reduction,0,0,0,0.017402551590334436
+2026-09-27 16:30:08.049545,volcanoes-b5,SVC,expected_error_reduction,0,0,1,0.056930059934298116
+2026-09-27 16:49:31.885638,volcanoes-b5,SVC,expected_error_reduction,0,0,2,0.3661490257514932
+2026-09-27 17:11:59.917966,volcanoes-b5,SVC,expected_error_reduction,0,0,3,0.3087197603590972
+2026-09-27 17:36:33.573346,volcanoes-b5,SVC,expected_error_reduction,0,0,4,0.26836506132387283
+2026-09-27 17:36:33.588928,volcanoes-b5,SVC,expected_error_reduction,0,1,0,0.029943162787474664
+2026-09-27 17:47:26.429987,volcanoes-b5,SVC,expected_error_reduction,0,1,1,0.0
+2026-09-27 18:05:45.241913,volcanoes-b5,SVC,expected_error_reduction,0,1,2,0.3451029308665131
+2026-09-27 18:27:30.179384,volcanoes-b5,SVC,expected_error_reduction,0,1,3,0.350651578277414
+2026-09-27 18:50:30.109133,volcanoes-b5,SVC,expected_error_reduction,0,1,4,0.33720816143455856
+2026-09-27 18:50:30.119590,volcanoes-b5,SVC,expected_error_reduction,0,2,0,0.05497128744615409
+2026-09-27 19:01:25.117765,volcanoes-b5,SVC,expected_error_reduction,0,2,1,0.1034023226087194
+2026-09-27 19:17:03.879601,volcanoes-b5,SVC,expected_error_reduction,0,2,2,0.09191530317613084
+2026-09-27 19:34:23.984064,volcanoes-b5,SVC,expected_error_reduction,0,2,3,0.19888147719994376
+2026-09-27 19:54:59.900432,volcanoes-b5,SVC,expected_error_reduction,0,2,4,0.1570728820802787
+2026-09-27 19:54:59.909181,volcanoes-b5,SVC,expected_error_reduction,0,3,0,0.05618193714613795
+2026-09-27 20:06:28.357689,volcanoes-b5,SVC,expected_error_reduction,0,3,1,0.01687566209258229
+2026-09-27 20:25:51.790985,volcanoes-b5,SVC,expected_error_reduction,0,3,2,0.40977183503712056
+2026-09-27 20:47:59.628339,volcanoes-b5,SVC,expected_error_reduction,0,3,3,0.4005172544942823
+2026-09-27 21:10:31.716738,volcanoes-b5,SVC,expected_error_reduction,0,3,4,0.3971727497803691
+2026-09-27 21:10:31.726940,volcanoes-b5,SVC,expected_error_reduction,0,4,0,0.010820362441775644
+2026-09-27 21:21:30.154399,volcanoes-b5,SVC,expected_error_reduction,0,4,1,0.11163872142434106
+2026-09-27 21:34:45.537524,volcanoes-b5,SVC,expected_error_reduction,0,4,2,0.10075156210150482
+2026-09-27 21:51:24.406735,volcanoes-b5,SVC,expected_error_reduction,0,4,3,0.10582364725758664
+2026-09-27 22:08:34.308263,volcanoes-b5,SVC,expected_error_reduction,0,4,4,0.0200473956338566

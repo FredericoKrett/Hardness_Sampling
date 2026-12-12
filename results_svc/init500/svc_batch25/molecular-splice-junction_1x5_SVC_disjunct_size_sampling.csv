@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:37:54.901725,molecular-splice-junction,SVC,disjunct_size_sampling,0,0,0,0.912985226101223
+2026-11-19 13:38:00.197550,molecular-splice-junction,SVC,disjunct_size_sampling,0,0,1,0.9154841377206329
+2026-11-19 13:38:04.662944,molecular-splice-junction,SVC,disjunct_size_sampling,0,0,2,0.9308512132950646
+2026-11-19 13:38:07.174464,molecular-splice-junction,SVC,disjunct_size_sampling,0,1,0,0.8919768763756863
+2026-11-19 13:38:12.122270,molecular-splice-junction,SVC,disjunct_size_sampling,0,1,1,0.9078696665449921
+2026-11-19 13:38:16.570265,molecular-splice-junction,SVC,disjunct_size_sampling,0,1,2,0.908199237391784
+2026-11-19 13:38:18.922249,molecular-splice-junction,SVC,disjunct_size_sampling,0,2,0,0.9285962675321664
+2026-11-19 13:38:24.224914,molecular-splice-junction,SVC,disjunct_size_sampling,0,2,1,0.9259404545563712
+2026-11-19 13:38:30.053606,molecular-splice-junction,SVC,disjunct_size_sampling,0,2,2,0.9285959821250129
+2026-11-19 13:38:32.772275,molecular-splice-junction,SVC,disjunct_size_sampling,0,3,0,0.9104913156934819
+2026-11-19 13:38:38.139565,molecular-splice-junction,SVC,disjunct_size_sampling,0,3,1,0.9108718038780544
+2026-11-19 13:38:43.283436,molecular-splice-junction,SVC,disjunct_size_sampling,0,3,2,0.910682500889975
+2026-11-19 13:38:45.935197,molecular-splice-junction,SVC,disjunct_size_sampling,0,4,0,0.9030945471696605
+2026-11-19 13:38:51.620525,molecular-splice-junction,SVC,disjunct_size_sampling,0,4,1,0.9031638314274189
+2026-11-19 13:38:55.535672,molecular-splice-junction,SVC,disjunct_size_sampling,0,4,2,0.9088426734402286

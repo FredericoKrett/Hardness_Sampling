@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:46:24.015487,abalone-3class,SVC,usefulness_sampling,0,0,0,0.24012266499035861
+2026-09-27 01:46:25.623797,abalone-3class,SVC,usefulness_sampling,0,0,1,0.3334001437877171
+2026-09-27 01:46:27.048440,abalone-3class,SVC,usefulness_sampling,0,0,2,0.35665746396817455
+2026-09-27 01:46:28.747652,abalone-3class,SVC,usefulness_sampling,0,0,3,0.3600477460119754
+2026-09-27 01:46:30.332919,abalone-3class,SVC,usefulness_sampling,0,0,4,0.40482945045746666
+2026-09-27 01:46:30.340091,abalone-3class,SVC,usefulness_sampling,0,1,0,0.0
+2026-09-27 01:46:31.851025,abalone-3class,SVC,usefulness_sampling,0,1,1,0.3674712638694375
+2026-09-27 01:46:33.422620,abalone-3class,SVC,usefulness_sampling,0,1,2,0.3549816105954179
+2026-09-27 01:46:34.927936,abalone-3class,SVC,usefulness_sampling,0,1,3,0.3401279780633748
+2026-09-27 01:46:36.569334,abalone-3class,SVC,usefulness_sampling,0,1,4,0.3858961802154751
+2026-09-27 01:46:36.578517,abalone-3class,SVC,usefulness_sampling,0,2,0,0.22059572545568074
+2026-09-27 01:46:38.290874,abalone-3class,SVC,usefulness_sampling,0,2,1,0.0
+2026-09-27 01:46:39.897099,abalone-3class,SVC,usefulness_sampling,0,2,2,0.34624886909318675
+2026-09-27 01:46:41.832842,abalone-3class,SVC,usefulness_sampling,0,2,3,0.41147092271569596
+2026-09-27 01:46:43.549306,abalone-3class,SVC,usefulness_sampling,0,2,4,0.40541523157579973
+2026-09-27 01:46:43.556267,abalone-3class,SVC,usefulness_sampling,0,3,0,0.2178404391438964
+2026-09-27 01:46:45.377170,abalone-3class,SVC,usefulness_sampling,0,3,1,0.25141746350017813
+2026-09-27 01:46:47.272927,abalone-3class,SVC,usefulness_sampling,0,3,2,0.3152558194313282
+2026-09-27 01:46:49.302469,abalone-3class,SVC,usefulness_sampling,0,3,3,0.3363798927081264
+2026-09-27 01:46:51.273512,abalone-3class,SVC,usefulness_sampling,0,3,4,0.3385222074793114
+2026-09-27 01:46:51.280768,abalone-3class,SVC,usefulness_sampling,0,4,0,0.12068316263754553
+2026-09-27 01:46:53.444276,abalone-3class,SVC,usefulness_sampling,0,4,1,0.29656582103782914
+2026-09-27 01:46:55.289082,abalone-3class,SVC,usefulness_sampling,0,4,2,0.35535339758354023
+2026-09-27 01:46:57.312181,abalone-3class,SVC,usefulness_sampling,0,4,3,0.42109524035086965
+2026-09-27 01:46:59.299775,abalone-3class,SVC,usefulness_sampling,0,4,4,0.4107332077786692

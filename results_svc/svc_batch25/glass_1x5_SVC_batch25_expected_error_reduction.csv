@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:01:45.170904,glass,SVC,expected_error_reduction,0,0,0,0.13072776280323462
+2026-09-27 03:01:47.326674,glass,SVC,expected_error_reduction,0,0,1,0.21069433359936163
+2026-09-27 03:01:50.068184,glass,SVC,expected_error_reduction,0,0,2,0.21069433359936163
+2026-09-27 03:01:53.206238,glass,SVC,expected_error_reduction,0,0,3,0.4637568199532346
+2026-09-27 03:01:56.577267,glass,SVC,expected_error_reduction,0,0,4,0.5311526479750779
+2026-09-27 03:01:56.583874,glass,SVC,expected_error_reduction,0,1,0,0.3435114503816795
+2026-09-27 03:01:58.989480,glass,SVC,expected_error_reduction,0,1,1,0.31498913830557584
+2026-09-27 03:02:02.938602,glass,SVC,expected_error_reduction,0,1,2,0.29191616766467077
+2026-09-27 03:02:05.994997,glass,SVC,expected_error_reduction,0,1,3,0.27174749807544263
+2026-09-27 03:02:09.027078,glass,SVC,expected_error_reduction,0,1,4,0.319517709118312
+2026-09-27 03:02:09.034010,glass,SVC,expected_error_reduction,0,2,0,0.2548138639281129
+2026-09-27 03:02:11.494779,glass,SVC,expected_error_reduction,0,2,1,0.03910614525139666
+2026-09-27 03:02:13.996907,glass,SVC,expected_error_reduction,0,2,2,0.2081665332265813
+2026-09-27 03:02:16.918160,glass,SVC,expected_error_reduction,0,2,3,0.5248618784530386
+2026-09-27 03:02:19.972777,glass,SVC,expected_error_reduction,0,2,4,0.5952941176470589
+2026-09-27 03:02:19.979368,glass,SVC,expected_error_reduction,0,3,0,0.3959866220735786
+2026-09-27 03:02:22.151862,glass,SVC,expected_error_reduction,0,3,1,0.25158227848101267
+2026-09-27 03:02:25.021511,glass,SVC,expected_error_reduction,0,3,2,0.2557041699449253
+2026-09-27 03:02:28.139736,glass,SVC,expected_error_reduction,0,3,3,0.4280125195618153
+2026-09-27 03:02:31.256187,glass,SVC,expected_error_reduction,0,3,4,0.4956997654417514
+2026-09-27 03:02:31.262470,glass,SVC,expected_error_reduction,0,4,0,0.24096385542168675
+2026-09-27 03:02:33.682822,glass,SVC,expected_error_reduction,0,4,1,0.33333333333333326
+2026-09-27 03:02:36.447960,glass,SVC,expected_error_reduction,0,4,2,0.37157107231920194
+2026-09-27 03:02:39.812587,glass,SVC,expected_error_reduction,0,4,3,0.3383084577114427
+2026-09-27 03:02:43.049738,glass,SVC,expected_error_reduction,0,4,4,0.44782251437962195

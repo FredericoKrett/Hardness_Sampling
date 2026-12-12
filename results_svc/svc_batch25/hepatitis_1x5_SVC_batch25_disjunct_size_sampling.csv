@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:07:09.049556,hepatitis,SVC,disjunct_size_sampling,0,0,0,-0.05156037991858886
+2026-09-27 03:07:09.070849,hepatitis,SVC,disjunct_size_sampling,0,0,1,0.7633587786259541
+2026-09-27 03:07:09.083977,hepatitis,SVC,disjunct_size_sampling,0,0,2,0.36213991769547316
+2026-09-27 03:07:09.099650,hepatitis,SVC,disjunct_size_sampling,0,0,3,0.7633587786259541
+2026-09-27 03:07:09.113935,hepatitis,SVC,disjunct_size_sampling,0,0,4,0.7633587786259541
+2026-09-27 03:07:09.121418,hepatitis,SVC,disjunct_size_sampling,0,1,0,0.36734693877551017
+2026-09-27 03:07:09.133285,hepatitis,SVC,disjunct_size_sampling,0,1,1,0.6690391459074734
+2026-09-27 03:07:09.147184,hepatitis,SVC,disjunct_size_sampling,0,1,2,0.10699588477366251
+2026-09-27 03:07:09.160131,hepatitis,SVC,disjunct_size_sampling,0,1,3,0.10699588477366251
+2026-09-27 03:07:09.174721,hepatitis,SVC,disjunct_size_sampling,0,1,4,-0.10714285714285698
+2026-09-27 03:07:09.180848,hepatitis,SVC,disjunct_size_sampling,0,2,0,0.0
+2026-09-27 03:07:09.191180,hepatitis,SVC,disjunct_size_sampling,0,2,1,0.0
+2026-09-27 03:07:09.203391,hepatitis,SVC,disjunct_size_sampling,0,2,2,0.0
+2026-09-27 03:07:09.214934,hepatitis,SVC,disjunct_size_sampling,0,2,3,0.0
+2026-09-27 03:07:09.227641,hepatitis,SVC,disjunct_size_sampling,0,2,4,0.4464285714285715
+2026-09-27 03:07:09.233504,hepatitis,SVC,disjunct_size_sampling,0,3,0,0.0
+2026-09-27 03:07:09.244122,hepatitis,SVC,disjunct_size_sampling,0,3,1,0.0
+2026-09-27 03:07:09.255391,hepatitis,SVC,disjunct_size_sampling,0,3,2,0.0
+2026-09-27 03:07:09.268213,hepatitis,SVC,disjunct_size_sampling,0,3,3,0.1354581673306774
+2026-09-27 03:07:09.296133,hepatitis,SVC,disjunct_size_sampling,0,3,4,0.30597014925373134
+2026-09-27 03:07:09.302306,hepatitis,SVC,disjunct_size_sampling,0,4,0,0.021052631578947323
+2026-09-27 03:07:09.314250,hepatitis,SVC,disjunct_size_sampling,0,4,1,0.23267326732673266
+2026-09-27 03:07:09.326986,hepatitis,SVC,disjunct_size_sampling,0,4,2,0.26190476190476186
+2026-09-27 03:07:09.339536,hepatitis,SVC,disjunct_size_sampling,0,4,3,0.26190476190476186
+2026-09-27 03:07:09.352882,hepatitis,SVC,disjunct_size_sampling,0,4,4,0.31974921630094044

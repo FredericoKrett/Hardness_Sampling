@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:52.986093,thyroid-ann,SVC,hierarchical_sampling,0,0,0,0.15442601766099506
+2026-10-22 02:03:56.362069,thyroid-ann,SVC,hierarchical_sampling,0,0,1,0.0
+2026-10-22 02:03:57.009634,thyroid-ann,SVC,hierarchical_sampling,0,0,2,0.0
+2026-10-22 02:03:57.637926,thyroid-ann,SVC,hierarchical_sampling,0,0,3,0.0
+2026-10-22 02:03:58.332924,thyroid-ann,SVC,hierarchical_sampling,0,0,4,0.0
+2026-10-22 02:03:58.527369,thyroid-ann,SVC,hierarchical_sampling,0,1,0,0.12128637059724379
+2026-10-22 02:04:02.304402,thyroid-ann,SVC,hierarchical_sampling,0,1,1,0.0
+2026-10-22 02:04:02.973004,thyroid-ann,SVC,hierarchical_sampling,0,1,2,0.0
+2026-10-22 02:04:03.697253,thyroid-ann,SVC,hierarchical_sampling,0,1,3,0.0
+2026-10-22 02:04:04.318408,thyroid-ann,SVC,hierarchical_sampling,0,1,4,0.23669713413250248
+2026-10-22 02:04:04.809386,thyroid-ann,SVC,hierarchical_sampling,0,2,0,0.0
+2026-10-22 02:04:08.883357,thyroid-ann,SVC,hierarchical_sampling,0,2,1,0.0
+2026-10-22 02:04:09.412260,thyroid-ann,SVC,hierarchical_sampling,0,2,2,0.0
+2026-10-22 02:04:09.908485,thyroid-ann,SVC,hierarchical_sampling,0,2,3,0.0
+2026-10-22 02:04:10.284039,thyroid-ann,SVC,hierarchical_sampling,0,2,4,0.0
+2026-10-22 02:04:10.345123,thyroid-ann,SVC,hierarchical_sampling,0,3,0,0.006923150948843326
+2026-10-22 02:04:13.244215,thyroid-ann,SVC,hierarchical_sampling,0,3,1,0.14966740576496673
+2026-10-22 02:04:13.662948,thyroid-ann,SVC,hierarchical_sampling,0,3,2,0.20387653901992941
+2026-10-22 02:04:14.009978,thyroid-ann,SVC,hierarchical_sampling,0,3,3,0.21707613338035348
+2026-10-22 02:04:14.307451,thyroid-ann,SVC,hierarchical_sampling,0,3,4,0.2627268838232597
+2026-10-22 02:04:14.346002,thyroid-ann,SVC,hierarchical_sampling,0,4,0,0.0
+2026-10-22 02:04:17.319992,thyroid-ann,SVC,hierarchical_sampling,0,4,1,0.0
+2026-10-22 02:04:17.467842,thyroid-ann,SVC,hierarchical_sampling,0,4,2,0.15441683919944793
+2026-10-22 02:04:17.690636,thyroid-ann,SVC,hierarchical_sampling,0,4,3,0.21004106948285972
+2026-10-22 02:04:17.882965,thyroid-ann,SVC,hierarchical_sampling,0,4,4,0.23668443452749888

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:31:20.455500,page-blocks,SVC,intra_extra_ratio_sampling,0,0,0,0.23499876712130063
+2026-09-27 09:31:27.493099,page-blocks,SVC,intra_extra_ratio_sampling,0,0,1,0.4163927769247364
+2026-09-27 09:31:27.515970,page-blocks,SVC,intra_extra_ratio_sampling,0,0,2,0.3582417582417582
+2026-09-27 09:31:33.781619,page-blocks,SVC,intra_extra_ratio_sampling,0,0,3,0.5432001483266895
+2026-09-27 09:31:40.214783,page-blocks,SVC,intra_extra_ratio_sampling,0,0,4,0.5573141704946862
+2026-09-27 09:31:40.226721,page-blocks,SVC,intra_extra_ratio_sampling,0,1,0,0.32768671252340675
+2026-09-27 09:31:46.616379,page-blocks,SVC,intra_extra_ratio_sampling,0,1,1,0.4436787918781133
+2026-09-27 09:31:46.636023,page-blocks,SVC,intra_extra_ratio_sampling,0,1,2,0.4186039495833811
+2026-09-27 09:31:46.658787,page-blocks,SVC,intra_extra_ratio_sampling,0,1,3,0.4388212684176809
+2026-09-27 09:31:46.686948,page-blocks,SVC,intra_extra_ratio_sampling,0,1,4,0.4055643519565709
+2026-09-27 09:31:46.696587,page-blocks,SVC,intra_extra_ratio_sampling,0,2,0,0.4259765279443276
+2026-09-27 09:31:53.347017,page-blocks,SVC,intra_extra_ratio_sampling,0,2,1,0.4778420651068158
+2026-09-27 09:31:59.541639,page-blocks,SVC,intra_extra_ratio_sampling,0,2,2,0.5407900321348451
+2026-09-27 09:32:05.993583,page-blocks,SVC,intra_extra_ratio_sampling,0,2,3,0.5539916727009414
+2026-09-27 09:32:12.209798,page-blocks,SVC,intra_extra_ratio_sampling,0,2,4,0.5053188768986856
+2026-09-27 09:32:12.218719,page-blocks,SVC,intra_extra_ratio_sampling,0,3,0,0.17800751364247125
+2026-09-27 09:32:18.707359,page-blocks,SVC,intra_extra_ratio_sampling,0,3,1,0.29147051449901107
+2026-09-27 09:32:25.082008,page-blocks,SVC,intra_extra_ratio_sampling,0,3,2,0.5228932009562165
+2026-09-27 09:32:25.105374,page-blocks,SVC,intra_extra_ratio_sampling,0,3,3,0.4699875776397515
+2026-09-27 09:32:31.292554,page-blocks,SVC,intra_extra_ratio_sampling,0,3,4,0.5558116056535861
+2026-09-27 09:32:31.300808,page-blocks,SVC,intra_extra_ratio_sampling,0,4,0,0.18465829342885243
+2026-09-27 09:32:38.098228,page-blocks,SVC,intra_extra_ratio_sampling,0,4,1,0.5018759334134704
+2026-09-27 09:32:38.118634,page-blocks,SVC,intra_extra_ratio_sampling,0,4,2,0.5750025898684347
+2026-09-27 09:32:44.481120,page-blocks,SVC,intra_extra_ratio_sampling,0,4,3,0.5662349281226491
+2026-09-27 09:32:51.232532,page-blocks,SVC,intra_extra_ratio_sampling,0,4,4,0.57678916827853

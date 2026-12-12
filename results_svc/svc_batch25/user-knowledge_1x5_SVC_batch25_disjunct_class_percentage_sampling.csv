@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:10:36.366287,user-knowledge,SVC,disjunct_class_percentage_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:10:38.591651,user-knowledge,SVC,disjunct_class_percentage_sampling,0,0,1,0.361646234676007
+2026-09-27 16:10:40.631903,user-knowledge,SVC,disjunct_class_percentage_sampling,0,0,2,0.5601650738488272
+2026-09-27 16:10:42.619207,user-knowledge,SVC,disjunct_class_percentage_sampling,0,0,3,0.666015625
+2026-09-27 16:10:44.507509,user-knowledge,SVC,disjunct_class_percentage_sampling,0,0,4,0.7192374350086655
+2026-09-27 16:10:44.515283,user-knowledge,SVC,disjunct_class_percentage_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:10:47.125914,user-knowledge,SVC,disjunct_class_percentage_sampling,0,1,1,0.3289731850882931
+2026-09-27 16:10:49.326523,user-knowledge,SVC,disjunct_class_percentage_sampling,0,1,2,0.5596868884540117
+2026-09-27 16:10:51.127328,user-knowledge,SVC,disjunct_class_percentage_sampling,0,1,3,0.5786736020806242
+2026-09-27 16:10:52.873428,user-knowledge,SVC,disjunct_class_percentage_sampling,0,1,4,0.6137004118794711
+2026-09-27 16:10:52.883978,user-knowledge,SVC,disjunct_class_percentage_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:10:54.947187,user-knowledge,SVC,disjunct_class_percentage_sampling,0,2,1,0.3856988082340195
+2026-09-27 16:10:56.902775,user-knowledge,SVC,disjunct_class_percentage_sampling,0,2,2,0.5311897106109325
+2026-09-27 16:10:58.756096,user-knowledge,SVC,disjunct_class_percentage_sampling,0,2,3,0.7190548450032517
+2026-09-27 16:11:00.837036,user-knowledge,SVC,disjunct_class_percentage_sampling,0,2,4,0.7018835245724183
+2026-09-27 16:11:00.871929,user-knowledge,SVC,disjunct_class_percentage_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:11:03.143046,user-knowledge,SVC,disjunct_class_percentage_sampling,0,3,1,0.1782698014152021
+2026-09-27 16:11:05.138063,user-knowledge,SVC,disjunct_class_percentage_sampling,0,3,2,0.6505787289801266
+2026-09-27 16:11:07.186608,user-knowledge,SVC,disjunct_class_percentage_sampling,0,3,3,0.7701149425287356
+2026-09-27 16:11:09.007002,user-knowledge,SVC,disjunct_class_percentage_sampling,0,3,4,0.8079860353480253
+2026-09-27 16:11:09.015165,user-knowledge,SVC,disjunct_class_percentage_sampling,0,4,0,0.30835734870317
+2026-09-27 16:11:11.254435,user-knowledge,SVC,disjunct_class_percentage_sampling,0,4,1,0.3318284424379232
+2026-09-27 16:11:13.340360,user-knowledge,SVC,disjunct_class_percentage_sampling,0,4,2,0.5858654062570335
+2026-09-27 16:11:15.543281,user-knowledge,SVC,disjunct_class_percentage_sampling,0,4,3,0.7674418604651163
+2026-09-27 16:11:17.343564,user-knowledge,SVC,disjunct_class_percentage_sampling,0,4,4,0.8390342052313883

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:25:42.402780,monks1,SVC,training_utility_sampling,0,0,0,-0.017857142857142794
+2026-09-27 05:25:42.448192,monks1,SVC,training_utility_sampling,0,0,1,0.0
+2026-09-27 05:25:42.483041,monks1,SVC,training_utility_sampling,0,0,2,0.0
+2026-09-27 05:25:42.533119,monks1,SVC,training_utility_sampling,0,0,3,0.3035714285714286
+2026-09-27 05:25:42.580967,monks1,SVC,training_utility_sampling,0,0,4,0.5714285714285714
+2026-09-27 05:25:42.615666,monks1,SVC,training_utility_sampling,0,1,0,0.05531914893617018
+2026-09-27 05:25:42.672384,monks1,SVC,training_utility_sampling,0,1,1,0.0
+2026-09-27 05:25:42.718237,monks1,SVC,training_utility_sampling,0,1,2,0.16677545691906004
+2026-09-27 05:25:42.762596,monks1,SVC,training_utility_sampling,0,1,3,0.298492950899368
+2026-09-27 05:25:42.832750,monks1,SVC,training_utility_sampling,0,1,4,0.29894736842105263
+2026-09-27 05:25:42.863668,monks1,SVC,training_utility_sampling,0,2,0,0.017699115044247815
+2026-09-27 05:25:42.919251,monks1,SVC,training_utility_sampling,0,2,1,0.07083065035415326
+2026-09-27 05:25:42.961522,monks1,SVC,training_utility_sampling,0,2,2,0.5313413445924001
+2026-09-27 05:25:42.999239,monks1,SVC,training_utility_sampling,0,2,3,0.44076060458313016
+2026-09-27 05:25:43.042552,monks1,SVC,training_utility_sampling,0,2,4,0.349609375
+2026-09-27 05:25:43.063337,monks1,SVC,training_utility_sampling,0,3,0,0.0
+2026-09-27 05:25:43.101258,monks1,SVC,training_utility_sampling,0,3,1,0.0
+2026-09-27 05:25:43.139065,monks1,SVC,training_utility_sampling,0,3,2,0.18395686979251769
+2026-09-27 05:25:43.178232,monks1,SVC,training_utility_sampling,0,3,3,0.11141970266296364
+2026-09-27 05:25:43.214890,monks1,SVC,training_utility_sampling,0,3,4,0.18502202643171795
+2026-09-27 05:25:43.220347,monks1,SVC,training_utility_sampling,0,4,0,-0.016683022571148287
+2026-09-27 05:25:43.256130,monks1,SVC,training_utility_sampling,0,4,1,0.22428083861530967
+2026-09-27 05:25:43.294054,monks1,SVC,training_utility_sampling,0,4,2,0.5130787977254265
+2026-09-27 05:25:43.327054,monks1,SVC,training_utility_sampling,0,4,3,0.5676728334956183
+2026-09-27 05:25:43.355516,monks1,SVC,training_utility_sampling,0,4,4,0.5497322732435502

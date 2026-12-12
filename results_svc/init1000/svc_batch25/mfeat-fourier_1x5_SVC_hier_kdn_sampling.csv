@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:52:55.518952,mfeat-fourier,SVC,hier_kdn_sampling,0,0,0,0.8055555555555555
+2026-11-20 12:53:21.351331,mfeat-fourier,SVC,hier_kdn_sampling,0,0,1,0.8111111111111111
+2026-11-20 12:53:28.434105,mfeat-fourier,SVC,hier_kdn_sampling,0,0,2,0.8166666666666667
+2026-11-20 12:53:37.239567,mfeat-fourier,SVC,hier_kdn_sampling,0,1,0,0.7694444444444444
+2026-11-20 12:53:59.470088,mfeat-fourier,SVC,hier_kdn_sampling,0,1,1,0.7777777777777778
+2026-11-20 12:54:09.543400,mfeat-fourier,SVC,hier_kdn_sampling,0,1,2,0.7833333333333333
+2026-11-20 12:54:18.135596,mfeat-fourier,SVC,hier_kdn_sampling,0,2,0,0.8138888888888889
+2026-11-20 12:54:49.608617,mfeat-fourier,SVC,hier_kdn_sampling,0,2,1,0.8055555555555556
+2026-11-20 12:54:59.146308,mfeat-fourier,SVC,hier_kdn_sampling,0,2,2,0.8055555555555556
+2026-11-20 12:55:07.050746,mfeat-fourier,SVC,hier_kdn_sampling,0,3,0,0.8
+2026-11-20 12:55:35.102157,mfeat-fourier,SVC,hier_kdn_sampling,0,3,1,0.7916666666666666
+2026-11-20 12:55:40.759581,mfeat-fourier,SVC,hier_kdn_sampling,0,3,2,0.7916666666666667
+2026-11-20 12:55:47.991106,mfeat-fourier,SVC,hier_kdn_sampling,0,4,0,0.8111111111111111
+2026-11-20 12:56:15.334725,mfeat-fourier,SVC,hier_kdn_sampling,0,4,1,0.8222222222222222
+2026-11-20 12:56:22.617442,mfeat-fourier,SVC,hier_kdn_sampling,0,4,2,0.8222222222222222

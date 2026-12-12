@@ -1,0 +1,2 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-21 03:36:27.999010,magic,SVC,local_set_cardinality_sampling,0,0,0,0.579575868945666

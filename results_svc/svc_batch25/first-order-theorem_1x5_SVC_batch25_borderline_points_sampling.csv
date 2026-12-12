@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:46:44.904257,first-order-theorem,SVC,borderline_points_sampling,0,0,0,0.07060658739234171
+2026-09-27 02:47:04.039885,first-order-theorem,SVC,borderline_points_sampling,0,0,1,0.05113574063271653
+2026-09-27 02:47:27.524502,first-order-theorem,SVC,borderline_points_sampling,0,0,2,0.0649034290148418
+2026-09-27 02:47:48.282548,first-order-theorem,SVC,borderline_points_sampling,0,0,3,0.08098604658859143
+2026-09-27 02:48:06.659851,first-order-theorem,SVC,borderline_points_sampling,0,0,4,0.06406678026789736
+2026-09-27 02:48:06.669012,first-order-theorem,SVC,borderline_points_sampling,0,1,0,0.017711362400134045
+2026-09-27 02:48:25.148032,first-order-theorem,SVC,borderline_points_sampling,0,1,1,0.00167586198218439
+2026-09-27 02:48:44.768811,first-order-theorem,SVC,borderline_points_sampling,0,1,2,0.06873478324809223
+2026-09-27 02:49:03.947867,first-order-theorem,SVC,borderline_points_sampling,0,1,3,0.04944796869860968
+2026-09-27 02:49:23.590077,first-order-theorem,SVC,borderline_points_sampling,0,1,4,0.023563397182347567
+2026-09-27 02:49:23.600493,first-order-theorem,SVC,borderline_points_sampling,0,2,0,0.05858832289084115
+2026-09-27 02:49:42.899579,first-order-theorem,SVC,borderline_points_sampling,0,2,1,-0.02029940692713006
+2026-09-27 02:50:03.205548,first-order-theorem,SVC,borderline_points_sampling,0,2,2,0.04946694479638869
+2026-09-27 02:50:23.129861,first-order-theorem,SVC,borderline_points_sampling,0,2,3,0.03991585917061802
+2026-09-27 02:50:45.105003,first-order-theorem,SVC,borderline_points_sampling,0,2,4,0.059771128030877474
+2026-09-27 02:50:45.116320,first-order-theorem,SVC,borderline_points_sampling,0,3,0,0.045451339266546875
+2026-09-27 02:51:05.175683,first-order-theorem,SVC,borderline_points_sampling,0,3,1,-0.005469107762475778
+2026-09-27 02:51:24.302618,first-order-theorem,SVC,borderline_points_sampling,0,3,2,0.07843793922271047
+2026-09-27 02:51:44.736206,first-order-theorem,SVC,borderline_points_sampling,0,3,3,0.060691816787102226
+2026-09-27 02:52:04.795967,first-order-theorem,SVC,borderline_points_sampling,0,3,4,0.0
+2026-09-27 02:52:04.806454,first-order-theorem,SVC,borderline_points_sampling,0,4,0,0.046431697032381036
+2026-09-27 02:52:25.146676,first-order-theorem,SVC,borderline_points_sampling,0,4,1,0.003608169414420548
+2026-09-27 02:52:45.487859,first-order-theorem,SVC,borderline_points_sampling,0,4,2,0.014137950231030483
+2026-09-27 02:53:05.492906,first-order-theorem,SVC,borderline_points_sampling,0,4,3,0.020763798299671565
+2026-09-27 02:53:25.477207,first-order-theorem,SVC,borderline_points_sampling,0,4,4,0.018129897053891786

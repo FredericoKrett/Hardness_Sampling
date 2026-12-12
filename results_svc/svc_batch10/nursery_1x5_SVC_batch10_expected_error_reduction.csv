@@ -1,0 +1,22 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-01 19:41:00.653114,nursery,SVC,expected_error_reduction,0,0,0,0.17749824153264027
+2026-10-01 19:59:28.744000,nursery,SVC,expected_error_reduction,0,0,1,0.11172689224679877
+2026-10-01 20:25:04.906040,nursery,SVC,expected_error_reduction,0,0,2,0.23246458961384464
+2026-10-01 20:56:36.986139,nursery,SVC,expected_error_reduction,0,0,3,0.33476134711129935
+2026-10-01 21:37:23.751788,nursery,SVC,expected_error_reduction,0,0,4,0.3429836182537488
+2026-10-01 22:25:41.049413,nursery,SVC,expected_error_reduction,0,0,5,0.3188939152153687
+2026-10-01 23:21:59.785312,nursery,SVC,expected_error_reduction,0,0,6,0.3582789976315377
+2026-10-02 00:23:24.479145,nursery,SVC,expected_error_reduction,0,0,7,0.3930245044310272
+2026-10-02 01:30:59.273482,nursery,SVC,expected_error_reduction,0,0,8,0.4226597297800666
+2026-10-02 02:46:58.945557,nursery,SVC,expected_error_reduction,0,0,9,0.4354093322834638
+2026-10-02 04:09:26.632469,nursery,SVC,expected_error_reduction,0,0,10,0.46674175341343327
+2026-10-02 04:09:26.643803,nursery,SVC,expected_error_reduction,0,1,0,0.12438673475477802
+2026-10-02 04:28:08.843194,nursery,SVC,expected_error_reduction,0,1,1,0.0038511965118410707
+2026-10-02 04:53:31.575736,nursery,SVC,expected_error_reduction,0,1,2,0.24422918050313447
+2026-10-02 05:27:21.505194,nursery,SVC,expected_error_reduction,0,1,3,0.31405316150266593
+2026-10-02 06:08:51.122917,nursery,SVC,expected_error_reduction,0,1,4,0.5193501689059858
+2026-10-02 06:54:49.932022,nursery,SVC,expected_error_reduction,0,1,5,0.5429344079467449
+2026-10-02 07:45:40.767039,nursery,SVC,expected_error_reduction,0,1,6,0.5712108481734942
+2026-10-02 08:41:28.123056,nursery,SVC,expected_error_reduction,0,1,7,0.5659199373364074
+2026-10-02 09:42:09.211279,nursery,SVC,expected_error_reduction,0,1,8,0.5531823671778564
+2026-10-02 10:44:24.263810,nursery,SVC,expected_error_reduction,0,1,9,0.5462485532750441

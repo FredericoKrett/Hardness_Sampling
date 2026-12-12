@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:09:53.278951,climate-simulation-craches,SVC,f4_sampling,0,0,0,0.0
+2026-09-27 02:09:53.294336,climate-simulation-craches,SVC,f4_sampling,0,0,1,0.0
+2026-09-27 02:09:53.305357,climate-simulation-craches,SVC,f4_sampling,0,0,2,0.0
+2026-09-27 02:09:53.314107,climate-simulation-craches,SVC,f4_sampling,0,0,3,0.0
+2026-09-27 02:09:53.324850,climate-simulation-craches,SVC,f4_sampling,0,0,4,0.0
+2026-09-27 02:09:53.329884,climate-simulation-craches,SVC,f4_sampling,0,1,0,0.0
+2026-09-27 02:09:53.336816,climate-simulation-craches,SVC,f4_sampling,0,1,1,0.0
+2026-09-27 02:09:53.345033,climate-simulation-craches,SVC,f4_sampling,0,1,2,0.0
+2026-09-27 02:09:53.354264,climate-simulation-craches,SVC,f4_sampling,0,1,3,0.0
+2026-09-27 02:09:53.364648,climate-simulation-craches,SVC,f4_sampling,0,1,4,0.0
+2026-09-27 02:09:53.370160,climate-simulation-craches,SVC,f4_sampling,0,2,0,0.0
+2026-09-27 02:09:53.392466,climate-simulation-craches,SVC,f4_sampling,0,2,1,0.0
+2026-09-27 02:09:53.400983,climate-simulation-craches,SVC,f4_sampling,0,2,2,0.0
+2026-09-27 02:09:53.410044,climate-simulation-craches,SVC,f4_sampling,0,2,3,0.0
+2026-09-27 02:09:53.421527,climate-simulation-craches,SVC,f4_sampling,0,2,4,0.0
+2026-09-27 02:09:53.427535,climate-simulation-craches,SVC,f4_sampling,0,3,0,0.0
+2026-09-27 02:09:53.438948,climate-simulation-craches,SVC,f4_sampling,0,3,1,0.0
+2026-09-27 02:09:53.449039,climate-simulation-craches,SVC,f4_sampling,0,3,2,0.0
+2026-09-27 02:09:53.459261,climate-simulation-craches,SVC,f4_sampling,0,3,3,0.0
+2026-09-27 02:09:53.478011,climate-simulation-craches,SVC,f4_sampling,0,3,4,0.0
+2026-09-27 02:09:53.488680,climate-simulation-craches,SVC,f4_sampling,0,4,0,0.0
+2026-09-27 02:09:53.515734,climate-simulation-craches,SVC,f4_sampling,0,4,1,0.0
+2026-09-27 02:09:53.525142,climate-simulation-craches,SVC,f4_sampling,0,4,2,0.0
+2026-09-27 02:09:53.534874,climate-simulation-craches,SVC,f4_sampling,0,4,3,0.0
+2026-09-27 02:09:53.546082,climate-simulation-craches,SVC,f4_sampling,0,4,4,0.0

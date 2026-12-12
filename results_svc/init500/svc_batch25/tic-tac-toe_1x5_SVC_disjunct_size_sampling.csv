@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:09:55.713430,tic-tac-toe,SVC,disjunct_size_sampling,0,0,0,0.942070963070239
+2026-11-19 14:09:56.594944,tic-tac-toe,SVC,disjunct_size_sampling,0,0,1,0.9534883720930233
+2026-11-19 14:09:57.755915,tic-tac-toe,SVC,disjunct_size_sampling,0,0,2,0.9652425778421434
+2026-11-19 14:09:58.534884,tic-tac-toe,SVC,disjunct_size_sampling,0,1,0,0.9535052669814748
+2026-11-19 14:09:59.459920,tic-tac-toe,SVC,disjunct_size_sampling,0,1,1,0.9770746268656716
+2026-11-19 14:10:00.353754,tic-tac-toe,SVC,disjunct_size_sampling,0,1,2,0.9654924514737598
+2026-11-19 14:10:01.045879,tic-tac-toe,SVC,disjunct_size_sampling,0,2,0,0.7290570878768441
+2026-11-19 14:10:01.611451,tic-tac-toe,SVC,disjunct_size_sampling,0,2,1,0.8199549887471869
+2026-11-19 14:10:02.237848,tic-tac-toe,SVC,disjunct_size_sampling,0,2,2,0.871688942891859
+2026-11-19 14:10:02.643909,tic-tac-toe,SVC,disjunct_size_sampling,0,3,0,0.8684325881395203
+2026-11-19 14:10:03.097747,tic-tac-toe,SVC,disjunct_size_sampling,0,3,1,0.9174946004319654
+2026-11-19 14:10:03.676133,tic-tac-toe,SVC,disjunct_size_sampling,0,3,2,0.9419135089106502
+2026-11-19 14:10:04.161319,tic-tac-toe,SVC,disjunct_size_sampling,0,4,0,0.7789920287991772
+2026-11-19 14:10:05.060797,tic-tac-toe,SVC,disjunct_size_sampling,0,4,1,0.8684325881395203
+2026-11-19 14:10:06.011425,tic-tac-toe,SVC,disjunct_size_sampling,0,4,2,0.8808335413027202

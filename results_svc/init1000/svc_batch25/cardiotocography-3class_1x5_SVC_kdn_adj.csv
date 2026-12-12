@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:31:41.261120,cardiotocography-3class,SVC,kdn_adj,0,0,0,0.9872060545995135
+2026-11-20 03:31:43.308449,cardiotocography-3class,SVC,kdn_adj,0,0,1,0.9872060545995135
+2026-11-20 03:31:44.904654,cardiotocography-3class,SVC,kdn_adj,0,0,2,0.9872060545995135
+2026-11-20 03:31:46.338741,cardiotocography-3class,SVC,kdn_adj,0,1,0,0.9673066863595803
+2026-11-20 03:31:47.549415,cardiotocography-3class,SVC,kdn_adj,0,1,1,0.9739543434962463
+2026-11-20 03:31:49.234097,cardiotocography-3class,SVC,kdn_adj,0,1,2,0.9739543434962463
+2026-11-20 03:31:49.641055,cardiotocography-3class,SVC,kdn_adj,0,2,0,0.9742572458281595
+2026-11-20 03:31:51.398633,cardiotocography-3class,SVC,kdn_adj,0,2,1,0.9676884712465408
+2026-11-20 03:31:53.037735,cardiotocography-3class,SVC,kdn_adj,0,2,2,0.9676884712465408
+2026-11-20 03:31:54.069262,cardiotocography-3class,SVC,kdn_adj,0,3,0,0.9337820572746253
+2026-11-20 03:31:55.673172,cardiotocography-3class,SVC,kdn_adj,0,3,1,0.9406553511031123
+2026-11-20 03:31:57.343231,cardiotocography-3class,SVC,kdn_adj,0,3,2,0.9474708772363502
+2026-11-20 03:31:58.707784,cardiotocography-3class,SVC,kdn_adj,0,4,0,0.9742852821055816
+2026-11-20 03:32:00.579888,cardiotocography-3class,SVC,kdn_adj,0,4,1,0.9744951540792751
+2026-11-20 03:32:02.272693,cardiotocography-3class,SVC,kdn_adj,0,4,2,0.9744951540792751

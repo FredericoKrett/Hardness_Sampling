@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:03.643428,climate-simulation-craches,SVC,borderline_points_sampling,0,0,0,0.0
+2026-11-18 03:42:04.599110,climate-simulation-craches,SVC,borderline_points_sampling,0,0,1,0.0
+2026-11-18 03:42:05.290615,climate-simulation-craches,SVC,borderline_points_sampling,0,0,2,0.0
+2026-11-18 03:42:05.519587,climate-simulation-craches,SVC,borderline_points_sampling,0,1,0,0.0
+2026-11-18 03:42:06.306884,climate-simulation-craches,SVC,borderline_points_sampling,0,1,1,0.0
+2026-11-18 03:42:07.088723,climate-simulation-craches,SVC,borderline_points_sampling,0,1,2,0.0
+2026-11-18 03:42:07.366024,climate-simulation-craches,SVC,borderline_points_sampling,0,2,0,0.0
+2026-11-18 03:42:08.598248,climate-simulation-craches,SVC,borderline_points_sampling,0,2,1,0.0
+2026-11-18 03:42:09.298219,climate-simulation-craches,SVC,borderline_points_sampling,0,2,2,0.0
+2026-11-18 03:42:09.441716,climate-simulation-craches,SVC,borderline_points_sampling,0,3,0,0.0
+2026-11-18 03:42:10.243733,climate-simulation-craches,SVC,borderline_points_sampling,0,3,1,0.0
+2026-11-18 03:42:10.665372,climate-simulation-craches,SVC,borderline_points_sampling,0,3,2,0.0
+2026-11-18 03:42:10.934558,climate-simulation-craches,SVC,borderline_points_sampling,0,4,0,0.0
+2026-11-18 03:42:11.739864,climate-simulation-craches,SVC,borderline_points_sampling,0,4,1,0.0
+2026-11-18 03:42:12.409981,climate-simulation-craches,SVC,borderline_points_sampling,0,4,2,0.0

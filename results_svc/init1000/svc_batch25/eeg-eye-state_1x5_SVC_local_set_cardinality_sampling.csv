@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-21 02:53:39.252722,eeg-eye-state,SVC,local_set_cardinality_sampling,0,0,0,0.3012443549173137
+2026-11-21 02:57:12.037593,eeg-eye-state,SVC,local_set_cardinality_sampling,0,0,1,0.33548087526844284
+2026-11-21 02:59:28.410084,eeg-eye-state,SVC,local_set_cardinality_sampling,0,0,2,0.326324869959314
+2026-11-21 02:59:29.715504,eeg-eye-state,SVC,local_set_cardinality_sampling,0,1,0,0.11064640796230596
+2026-11-21 03:01:39.151778,eeg-eye-state,SVC,local_set_cardinality_sampling,0,1,1,0.1056746246156105
+2026-11-21 03:03:43.735863,eeg-eye-state,SVC,local_set_cardinality_sampling,0,1,2,0.11333448794980094
+2026-11-21 03:03:44.764105,eeg-eye-state,SVC,local_set_cardinality_sampling,0,2,0,0.07087692163502568
+2026-11-21 03:05:51.423706,eeg-eye-state,SVC,local_set_cardinality_sampling,0,2,1,0.08884434818607001
+2026-11-21 03:07:52.434113,eeg-eye-state,SVC,local_set_cardinality_sampling,0,2,2,0.1089820868096677
+2026-11-21 03:07:53.490441,eeg-eye-state,SVC,local_set_cardinality_sampling,0,3,0,0.2742521360652681
+2026-11-21 03:09:46.896912,eeg-eye-state,SVC,local_set_cardinality_sampling,0,3,1,0.2791052378053329
+2026-11-21 03:11:14.746778,eeg-eye-state,SVC,local_set_cardinality_sampling,0,3,2,0.2929596734163623
+2026-11-21 03:11:15.604798,eeg-eye-state,SVC,local_set_cardinality_sampling,0,4,0,0.32240182341157275
+2026-11-21 03:12:30.418223,eeg-eye-state,SVC,local_set_cardinality_sampling,0,4,1,0.32056504414633946
+2026-11-21 03:13:36.870328,eeg-eye-state,SVC,local_set_cardinality_sampling,0,4,2,0.33288739803953415

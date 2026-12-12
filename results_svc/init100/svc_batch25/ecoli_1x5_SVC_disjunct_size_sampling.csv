@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:19.742132,ecoli,SVC,disjunct_size_sampling,0,0,0,0.6700030330603579
+2026-11-18 03:42:19.908828,ecoli,SVC,disjunct_size_sampling,0,0,1,0.6686967113276492
+2026-11-18 03:42:20.066594,ecoli,SVC,disjunct_size_sampling,0,0,2,0.7115151515151514
+2026-11-18 03:42:20.269408,ecoli,SVC,disjunct_size_sampling,0,1,0,0.8103177099716892
+2026-11-18 03:42:20.572423,ecoli,SVC,disjunct_size_sampling,0,1,1,0.8131391385187481
+2026-11-18 03:42:20.866243,ecoli,SVC,disjunct_size_sampling,0,1,2,0.8343122102009274
+2026-11-18 03:42:21.154557,ecoli,SVC,disjunct_size_sampling,0,2,0,0.8119151590767312
+2026-11-18 03:42:21.601357,ecoli,SVC,disjunct_size_sampling,0,2,1,0.8140037014188772
+2026-11-18 03:42:22.003595,ecoli,SVC,disjunct_size_sampling,0,2,2,0.8546187228766273
+2026-11-18 03:42:22.107266,ecoli,SVC,disjunct_size_sampling,0,3,0,0.7723200494284832
+2026-11-18 03:42:22.344099,ecoli,SVC,disjunct_size_sampling,0,3,1,0.7934011717545483
+2026-11-18 03:42:22.566263,ecoli,SVC,disjunct_size_sampling,0,3,2,0.7935921133703019
+2026-11-18 03:42:22.685108,ecoli,SVC,disjunct_size_sampling,0,4,0,0.7916666666666666
+2026-11-18 03:42:22.825620,ecoli,SVC,disjunct_size_sampling,0,4,1,0.811503594873398
+2026-11-18 03:42:22.966718,ecoli,SVC,disjunct_size_sampling,0,4,2,0.8150873965041399

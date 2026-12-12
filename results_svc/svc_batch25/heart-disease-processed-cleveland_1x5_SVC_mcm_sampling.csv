@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 01:17:37.998373,heart-disease-processed-cleveland,SVC,mcm_sampling,0,0,0,0.332116788321168
+2026-10-22 01:17:39.237942,heart-disease-processed-cleveland,SVC,mcm_sampling,0,0,1,0.2858536585365853
+2026-10-22 01:17:40.714044,heart-disease-processed-cleveland,SVC,mcm_sampling,0,0,2,0.3734827264239029
+2026-10-22 01:17:41.585070,heart-disease-processed-cleveland,SVC,mcm_sampling,0,0,3,0.28604868913857684
+2026-10-22 01:17:43.083169,heart-disease-processed-cleveland,SVC,mcm_sampling,0,0,4,0.3369565217391305
+2026-10-22 01:17:43.398737,heart-disease-processed-cleveland,SVC,mcm_sampling,0,1,0,-0.044967880085653
+2026-10-22 01:17:44.931989,heart-disease-processed-cleveland,SVC,mcm_sampling,0,1,1,0.24504950495049527
+2026-10-22 01:17:46.651418,heart-disease-processed-cleveland,SVC,mcm_sampling,0,1,2,0.2595704948646125
+2026-10-22 01:17:48.792898,heart-disease-processed-cleveland,SVC,mcm_sampling,0,1,3,0.3222222222222222
+2026-10-22 01:17:50.209058,heart-disease-processed-cleveland,SVC,mcm_sampling,0,1,4,0.23890942698706097
+2026-10-22 01:17:50.338350,heart-disease-processed-cleveland,SVC,mcm_sampling,0,2,0,0.01984877126654061
+2026-10-22 01:17:51.772376,heart-disease-processed-cleveland,SVC,mcm_sampling,0,2,1,0.3832720588235293
+2026-10-22 01:17:53.180191,heart-disease-processed-cleveland,SVC,mcm_sampling,0,2,2,0.2532956685499058
+2026-10-22 01:17:54.511653,heart-disease-processed-cleveland,SVC,mcm_sampling,0,2,3,0.32999044890162377
+2026-10-22 01:17:56.132366,heart-disease-processed-cleveland,SVC,mcm_sampling,0,2,4,0.22676056338028172
+2026-10-22 01:17:56.503767,heart-disease-processed-cleveland,SVC,mcm_sampling,0,3,0,0.2142857142857143
+2026-10-22 01:17:58.167845,heart-disease-processed-cleveland,SVC,mcm_sampling,0,3,1,0.3421052631578947
+2026-10-22 01:17:59.632303,heart-disease-processed-cleveland,SVC,mcm_sampling,0,3,2,0.19999999999999996
+2026-10-22 01:18:00.747070,heart-disease-processed-cleveland,SVC,mcm_sampling,0,3,3,0.37952430196483977
+2026-10-22 01:18:02.344153,heart-disease-processed-cleveland,SVC,mcm_sampling,0,3,4,0.2930327868852458
+2026-10-22 01:18:02.424027,heart-disease-processed-cleveland,SVC,mcm_sampling,0,4,0,0.1863618752421542
+2026-10-22 01:18:03.719762,heart-disease-processed-cleveland,SVC,mcm_sampling,0,4,1,0.19137466307277629
+2026-10-22 01:18:05.521186,heart-disease-processed-cleveland,SVC,mcm_sampling,0,4,2,0.08988764044943809
+2026-10-22 01:18:07.287600,heart-disease-processed-cleveland,SVC,mcm_sampling,0,4,3,0.12310286677908944
+2026-10-22 01:18:08.475733,heart-disease-processed-cleveland,SVC,mcm_sampling,0,4,4,0.19786096256684482

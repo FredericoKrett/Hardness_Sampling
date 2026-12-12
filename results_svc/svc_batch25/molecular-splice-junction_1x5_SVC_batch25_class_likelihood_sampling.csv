@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:58:42.118850,molecular-splice-junction,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 04:58:42.190548,molecular-splice-junction,SVC,class_likelihood_sampling,0,0,1,0.004162330905306932
+2026-09-27 04:58:42.295607,molecular-splice-junction,SVC,class_likelihood_sampling,0,0,2,0.012454301978635285
+2026-09-27 04:58:42.488796,molecular-splice-junction,SVC,class_likelihood_sampling,0,0,3,0.053465006787204894
+2026-09-27 04:58:42.723264,molecular-splice-junction,SVC,class_likelihood_sampling,0,0,4,0.4647554440976419
+2026-09-27 04:58:42.755722,molecular-splice-junction,SVC,class_likelihood_sampling,0,1,0,0.22387714955555638
+2026-09-27 04:58:42.949047,molecular-splice-junction,SVC,class_likelihood_sampling,0,1,1,0.0
+2026-09-27 04:58:43.027036,molecular-splice-junction,SVC,class_likelihood_sampling,0,1,2,0.47237749867327083
+2026-09-27 04:58:43.253964,molecular-splice-junction,SVC,class_likelihood_sampling,0,1,3,0.5802631578947368
+2026-09-27 04:58:43.540788,molecular-splice-junction,SVC,class_likelihood_sampling,0,1,4,0.529861843469666
+2026-09-27 04:58:43.576028,molecular-splice-junction,SVC,class_likelihood_sampling,0,2,0,0.225986770120282
+2026-09-27 04:58:43.643435,molecular-splice-junction,SVC,class_likelihood_sampling,0,2,1,0.004157251215294533
+2026-09-27 04:58:43.779117,molecular-splice-junction,SVC,class_likelihood_sampling,0,2,2,0.004157251215294533
+2026-09-27 04:58:43.912512,molecular-splice-junction,SVC,class_likelihood_sampling,0,2,3,0.004157251215294533
+2026-09-27 04:58:44.281928,molecular-splice-junction,SVC,class_likelihood_sampling,0,2,4,0.012459330240988997
+2026-09-27 04:58:44.316915,molecular-splice-junction,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 04:58:44.336572,molecular-splice-junction,SVC,class_likelihood_sampling,0,3,1,0.008307002344307368
+2026-09-27 04:58:44.575466,molecular-splice-junction,SVC,class_likelihood_sampling,0,3,2,0.008307002344307368
+2026-09-27 04:58:44.792588,molecular-splice-junction,SVC,class_likelihood_sampling,0,3,3,0.024851217679198956
+2026-09-27 04:58:45.040651,molecular-splice-junction,SVC,class_likelihood_sampling,0,3,4,0.03718596018575249
+2026-09-27 04:58:45.069434,molecular-splice-junction,SVC,class_likelihood_sampling,0,4,0,0.11387616819075785
+2026-09-27 04:58:45.183767,molecular-splice-junction,SVC,class_likelihood_sampling,0,4,1,0.004269182872545629
+2026-09-27 04:58:45.405040,molecular-splice-junction,SVC,class_likelihood_sampling,0,4,2,0.36647905230774935
+2026-09-27 04:58:45.671073,molecular-splice-junction,SVC,class_likelihood_sampling,0,4,3,0.44549680651444323
+2026-09-27 04:58:45.908841,molecular-splice-junction,SVC,class_likelihood_sampling,0,4,4,0.4936485855947391

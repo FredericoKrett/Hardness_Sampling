@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:35:21.604961,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,0,0,0.18012422360248437
+2026-09-27 11:35:25.751983,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,0,1,0.1992337164750958
+2026-09-27 11:35:28.478269,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,0,2,0.18618988902589395
+2026-09-27 11:35:29.911394,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,0,3,0.18518518518518523
+2026-09-27 11:35:31.674844,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,0,4,0.22496909765142148
+2026-09-27 11:35:31.683958,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,1,0,0.2240099009900991
+2026-09-27 11:35:36.083688,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,1,1,0.03883495145631066
+2026-09-27 11:35:39.516728,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,1,2,0.03188775510204078
+2026-09-27 11:35:42.376401,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,1,3,0.23067484662576687
+2026-09-27 11:35:44.193770,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,1,4,0.2278325123152709
+2026-09-27 11:35:44.208341,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,2,0,0.12740384615384615
+2026-09-27 11:35:49.023086,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,2,1,0.19117647058823528
+2026-09-27 11:35:51.774553,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,2,2,0.1785714285714286
+2026-09-27 11:35:53.644748,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,2,3,0.2756097560975611
+2026-09-27 11:35:55.242095,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,2,4,0.3158536585365853
+2026-09-27 11:35:55.249798,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,3,0,0.1901840490797545
+2026-09-27 11:35:58.836164,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,3,1,0.11003236245954706
+2026-09-27 11:36:00.979076,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,3,2,0.32328106151990343
+2026-09-27 11:36:03.415400,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,3,3,0.3166869671132765
+2026-09-27 11:36:05.294970,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,3,4,0.3166869671132765
+2026-09-27 11:36:05.310966,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,4,0,0.22349936143039595
+2026-09-27 11:36:08.887039,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,4,1,0.07621247113163976
+2026-09-27 11:36:11.000452,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,4,2,0.1805377720870679
+2026-09-27 11:36:12.877601,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,4,3,0.09395109395109391
+2026-09-27 11:36:14.421402,robot-failure-lp5,SVC,disjunct_class_percentage_sampling,0,4,4,0.0916129032258064

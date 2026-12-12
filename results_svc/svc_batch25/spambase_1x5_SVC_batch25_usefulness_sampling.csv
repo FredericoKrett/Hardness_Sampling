@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:21:30.813944,spambase,SVC,usefulness_sampling,0,0,0,0.0
+2026-09-27 12:21:40.584303,spambase,SVC,usefulness_sampling,0,0,1,0.24766507291827322
+2026-09-27 12:21:49.942746,spambase,SVC,usefulness_sampling,0,0,2,0.6859902638601565
+2026-09-27 12:21:59.684928,spambase,SVC,usefulness_sampling,0,0,3,0.6627166031474228
+2026-09-27 12:22:08.235996,spambase,SVC,usefulness_sampling,0,0,4,0.6942802016555674
+2026-09-27 12:22:08.249952,spambase,SVC,usefulness_sampling,0,1,0,0.0033337922035948653
+2026-09-27 12:22:17.449045,spambase,SVC,usefulness_sampling,0,1,1,0.5080001534801628
+2026-09-27 12:22:26.711285,spambase,SVC,usefulness_sampling,0,1,2,0.37959283351464146
+2026-09-27 12:22:36.029194,spambase,SVC,usefulness_sampling,0,1,3,0.1071658200990162
+2026-09-27 12:22:45.564785,spambase,SVC,usefulness_sampling,0,1,4,0.686270742777551
+2026-09-27 12:22:45.575937,spambase,SVC,usefulness_sampling,0,2,0,0.03428014083166819
+2026-09-27 12:22:54.767384,spambase,SVC,usefulness_sampling,0,2,1,0.00492102113144377
+2026-09-27 12:23:04.624084,spambase,SVC,usefulness_sampling,0,2,2,0.04951502219255277
+2026-09-27 12:23:14.285222,spambase,SVC,usefulness_sampling,0,2,3,0.5949978384419912
+2026-09-27 12:23:23.791024,spambase,SVC,usefulness_sampling,0,2,4,0.2209294583707846
+2026-09-27 12:23:23.809625,spambase,SVC,usefulness_sampling,0,3,0,0.0
+2026-09-27 12:23:32.794287,spambase,SVC,usefulness_sampling,0,3,1,0.3437399384929667
+2026-09-27 12:23:43.111921,spambase,SVC,usefulness_sampling,0,3,2,0.6394984326018809
+2026-09-27 12:23:52.665942,spambase,SVC,usefulness_sampling,0,3,3,0.5114656031904288
+2026-09-27 12:24:01.819869,spambase,SVC,usefulness_sampling,0,3,4,0.6616694313167037
+2026-09-27 12:24:01.832944,spambase,SVC,usefulness_sampling,0,4,0,0.02699181376511861
+2026-09-27 12:24:10.972949,spambase,SVC,usefulness_sampling,0,4,1,-0.006695530792343973
+2026-09-27 12:24:20.659694,spambase,SVC,usefulness_sampling,0,4,2,0.06405343520506812
+2026-09-27 12:24:29.999929,spambase,SVC,usefulness_sampling,0,4,3,0.4216047946647169
+2026-09-27 12:24:39.395179,spambase,SVC,usefulness_sampling,0,4,4,0.6707498678964308

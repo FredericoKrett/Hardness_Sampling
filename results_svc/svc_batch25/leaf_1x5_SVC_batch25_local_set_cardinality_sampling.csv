@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:22:09.109408,leaf,SVC,local_set_cardinality_sampling,0,0,0,0.40697674418604657
+2026-09-27 03:22:09.242422,leaf,SVC,local_set_cardinality_sampling,0,0,1,0.17852348993288591
+2026-09-27 03:22:09.367690,leaf,SVC,local_set_cardinality_sampling,0,0,2,0.25308226854965266
+2026-09-27 03:22:09.491181,leaf,SVC,local_set_cardinality_sampling,0,0,3,0.3603583426651735
+2026-09-27 03:22:09.609277,leaf,SVC,local_set_cardinality_sampling,0,0,4,0.39095387371249446
+2026-09-27 03:22:09.631036,leaf,SVC,local_set_cardinality_sampling,0,1,0,0.28340807174887894
+2026-09-27 03:22:09.757502,leaf,SVC,local_set_cardinality_sampling,0,1,1,0.2673400673400672
+2026-09-27 03:22:09.884898,leaf,SVC,local_set_cardinality_sampling,0,1,2,0.28340807174887894
+2026-09-27 03:22:10.006563,leaf,SVC,local_set_cardinality_sampling,0,1,3,0.34321653189577717
+2026-09-27 03:22:10.148483,leaf,SVC,local_set_cardinality_sampling,0,1,4,0.35949764521193084
+2026-09-27 03:22:10.169546,leaf,SVC,local_set_cardinality_sampling,0,2,0,0.42153570629057535
+2026-09-27 03:22:10.320658,leaf,SVC,local_set_cardinality_sampling,0,2,1,0.22224714061448747
+2026-09-27 03:22:10.461773,leaf,SVC,local_set_cardinality_sampling,0,2,2,0.32929836359560627
+2026-09-27 03:22:10.605720,leaf,SVC,local_set_cardinality_sampling,0,2,3,0.3891758365147092
+2026-09-27 03:22:10.741947,leaf,SVC,local_set_cardinality_sampling,0,2,4,0.43511450381679384
+2026-09-27 03:22:10.762020,leaf,SVC,local_set_cardinality_sampling,0,3,0,0.420757677650751
+2026-09-27 03:22:10.909862,leaf,SVC,local_set_cardinality_sampling,0,3,1,0.30022371364653244
+2026-09-27 03:22:11.072106,leaf,SVC,local_set_cardinality_sampling,0,3,2,0.3017857142857142
+2026-09-27 03:22:11.209377,leaf,SVC,local_set_cardinality_sampling,0,3,3,0.3000671291116581
+2026-09-27 03:22:11.341208,leaf,SVC,local_set_cardinality_sampling,0,3,4,0.3612167300380228
+2026-09-27 03:22:11.360674,leaf,SVC,local_set_cardinality_sampling,0,4,0,0.29959695476936854
+2026-09-27 03:22:11.507656,leaf,SVC,local_set_cardinality_sampling,0,4,1,0.17723504369258358
+2026-09-27 03:22:11.649662,leaf,SVC,local_set_cardinality_sampling,0,4,2,0.28372926938592546
+2026-09-27 03:22:11.786475,leaf,SVC,local_set_cardinality_sampling,0,4,3,0.3754480286738351
+2026-09-27 03:22:11.919102,leaf,SVC,local_set_cardinality_sampling,0,4,4,0.4524714828897338

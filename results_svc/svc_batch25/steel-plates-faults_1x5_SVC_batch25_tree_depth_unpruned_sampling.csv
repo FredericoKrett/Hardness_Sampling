@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:58:36.475431,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,0,0,0.24841003622702273
+2026-09-27 12:58:36.961875,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,0,1,0.5483496433902804
+2026-09-27 12:58:37.403426,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,0,2,0.7637500185160497
+2026-09-27 12:58:37.840853,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,0,3,0.6022752274580352
+2026-09-27 12:58:38.263670,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,0,4,0.898604031510658
+2026-09-27 12:58:38.273029,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,1,0,0.0
+2026-09-27 12:58:38.286522,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,1,1,0.5188363051347364
+2026-09-27 12:58:38.729049,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,1,2,0.7935919260700389
+2026-09-27 12:58:39.173996,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,1,3,0.8800918295267247
+2026-09-27 12:58:39.587598,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,1,4,0.9367441308987432
+2026-09-27 12:58:39.601218,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,2,0,0.18980908608803249
+2026-09-27 12:58:40.032946,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,2,1,0.31495614534685046
+2026-09-27 12:58:40.474205,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,2,2,0.5467793970408277
+2026-09-27 12:58:40.914135,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,2,3,0.5332147714196045
+2026-09-27 12:58:41.378066,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,2,4,0.632261853908586
+2026-09-27 12:58:41.387994,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,3,0,0.4221616654520105
+2026-09-27 12:58:41.847009,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,3,1,0.1847578347578347
+2026-09-27 12:58:42.328679,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,3,2,0.5042505819249065
+2026-09-27 12:58:42.854007,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,3,3,0.8436609584112822
+2026-09-27 12:58:43.378016,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,3,4,0.8016866854076157
+2026-09-27 12:58:43.396162,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,4,0,0.0
+2026-09-27 12:58:43.418554,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,4,1,0.8290096071921732
+2026-09-27 12:58:44.006972,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,4,2,0.7131042037518828
+2026-09-27 12:58:44.568182,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,4,3,0.6613862957184038
+2026-09-27 12:58:45.051437,steel-plates-faults,SVC,tree_depth_unpruned_sampling,0,4,4,0.7647123680366053

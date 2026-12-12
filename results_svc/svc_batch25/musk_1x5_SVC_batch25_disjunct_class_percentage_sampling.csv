@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 07:02:46.169214,musk,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 07:03:10.872269,musk,SVC,disjunct_class_percentage_sampling,0,0,1,0.4116674018526687
+2026-09-27 07:04:57.231094,musk,SVC,disjunct_class_percentage_sampling,0,0,2,0.42874692874692877
+2026-09-27 07:06:57.908434,musk,SVC,disjunct_class_percentage_sampling,0,0,3,0.5077243746934772
+2026-09-27 07:10:54.664318,musk,SVC,disjunct_class_percentage_sampling,0,0,4,0.4810057226348472
+2026-09-27 07:10:54.695895,musk,SVC,disjunct_class_percentage_sampling,0,1,0,0.17235494880546065
+2026-09-27 07:13:27.615435,musk,SVC,disjunct_class_percentage_sampling,0,1,1,0.42472009428403057
+2026-09-27 07:17:30.600106,musk,SVC,disjunct_class_percentage_sampling,0,1,2,0.6106907493287772
+2026-09-27 07:22:49.827952,musk,SVC,disjunct_class_percentage_sampling,0,1,3,0.44252990066896414
+2026-09-27 07:25:39.446552,musk,SVC,disjunct_class_percentage_sampling,0,1,4,0.38789963577498987
+2026-09-27 07:25:39.469736,musk,SVC,disjunct_class_percentage_sampling,0,2,0,0.0
+2026-09-27 07:26:02.710014,musk,SVC,disjunct_class_percentage_sampling,0,2,1,0.45932991420217606
+2026-09-27 07:27:35.240207,musk,SVC,disjunct_class_percentage_sampling,0,2,2,0.5208530738661273
+2026-09-27 07:29:32.509767,musk,SVC,disjunct_class_percentage_sampling,0,2,3,0.5147785598562307
+2026-09-27 07:31:18.444221,musk,SVC,disjunct_class_percentage_sampling,0,2,4,0.5187707319707806
+2026-09-27 07:31:18.472786,musk,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 07:31:42.183384,musk,SVC,disjunct_class_percentage_sampling,0,3,1,0.34602478263628866
+2026-09-27 07:32:57.876113,musk,SVC,disjunct_class_percentage_sampling,0,3,2,0.42047893211699783
+2026-09-27 07:35:35.356397,musk,SVC,disjunct_class_percentage_sampling,0,3,3,0.5430211189106138
+2026-09-27 07:37:40.979884,musk,SVC,disjunct_class_percentage_sampling,0,3,4,0.4999691982542519
+2026-09-27 07:37:41.004856,musk,SVC,disjunct_class_percentage_sampling,0,4,0,0.04411285121062125
+2026-09-27 07:42:09.000314,musk,SVC,disjunct_class_percentage_sampling,0,4,1,0.0
+2026-09-27 07:42:34.983398,musk,SVC,disjunct_class_percentage_sampling,0,4,2,0.40511120126374855
+2026-09-27 07:44:54.523251,musk,SVC,disjunct_class_percentage_sampling,0,4,3,0.41778342779455124
+2026-09-27 07:46:12.099522,musk,SVC,disjunct_class_percentage_sampling,0,4,4,0.521163551797271

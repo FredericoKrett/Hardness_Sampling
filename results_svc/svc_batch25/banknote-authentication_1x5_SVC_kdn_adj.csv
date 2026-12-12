@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:58:47.634522,banknote-authentication,SVC,kdn_adj,0,0,0,0.3856332703213611
+2026-11-05 03:58:51.383797,banknote-authentication,SVC,kdn_adj,0,0,1,0.0
+2026-11-05 03:58:53.402411,banknote-authentication,SVC,kdn_adj,0,0,2,0.8836840435656128
+2026-11-05 03:58:54.650195,banknote-authentication,SVC,kdn_adj,0,0,3,0.8693586698337292
+2026-11-05 03:58:55.643416,banknote-authentication,SVC,kdn_adj,0,0,4,0.9560211098672637
+2026-11-05 03:58:56.398543,banknote-authentication,SVC,kdn_adj,0,1,0,0.5243276420042406
+2026-11-05 03:59:00.242718,banknote-authentication,SVC,kdn_adj,0,1,1,0.029103053435114545
+2026-11-05 03:59:01.004799,banknote-authentication,SVC,kdn_adj,0,1,2,0.5258620689655171
+2026-11-05 03:59:02.071664,banknote-authentication,SVC,kdn_adj,0,1,3,0.8908643543138344
+2026-11-05 03:59:03.182282,banknote-authentication,SVC,kdn_adj,0,1,4,0.8693586698337292
+2026-11-05 03:59:04.577113,banknote-authentication,SVC,kdn_adj,0,2,0,0.35907238794707985
+2026-11-05 03:59:07.685228,banknote-authentication,SVC,kdn_adj,0,2,1,0.0
+2026-11-05 03:59:08.389753,banknote-authentication,SVC,kdn_adj,0,2,2,0.4710424710424711
+2026-11-05 03:59:08.979185,banknote-authentication,SVC,kdn_adj,0,2,3,0.8617558022199798
+2026-11-05 03:59:10.153858,banknote-authentication,SVC,kdn_adj,0,2,4,0.9485763311705722
+2026-11-05 03:59:10.775112,banknote-authentication,SVC,kdn_adj,0,3,0,0.5218419274938078
+2026-11-05 03:59:14.507459,banknote-authentication,SVC,kdn_adj,0,3,1,0.10083134814526717
+2026-11-05 03:59:15.321631,banknote-authentication,SVC,kdn_adj,0,3,2,0.5571347939863514
+2026-11-05 03:59:16.252980,banknote-authentication,SVC,kdn_adj,0,3,3,0.5907077366848665
+2026-11-05 03:59:17.357531,banknote-authentication,SVC,kdn_adj,0,3,4,0.8403094203666419
+2026-11-05 03:59:18.168669,banknote-authentication,SVC,kdn_adj,0,4,0,0.3110006358749061
+2026-11-05 03:59:20.615672,banknote-authentication,SVC,kdn_adj,0,4,1,0.31650369187786864
+2026-11-05 03:59:21.478485,banknote-authentication,SVC,kdn_adj,0,4,2,0.8047918095941738
+2026-11-05 03:59:22.700825,banknote-authentication,SVC,kdn_adj,0,4,3,0.9412773253321903
+2026-11-05 03:59:24.147601,banknote-authentication,SVC,kdn_adj,0,4,4,0.9339900422934847

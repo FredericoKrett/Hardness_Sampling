@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:52:10.336433,twonorm,SVC,disjunct_class_percentage_sampling,0,0,0,0.6581081081081082
+2026-09-27 14:53:50.707532,twonorm,SVC,disjunct_class_percentage_sampling,0,0,1,0.04729729729729726
+2026-09-27 14:54:51.825286,twonorm,SVC,disjunct_class_percentage_sampling,0,0,2,0.8567567567567568
+2026-09-27 14:56:38.844470,twonorm,SVC,disjunct_class_percentage_sampling,0,0,3,0.9445945945945946
+2026-09-27 14:58:23.131855,twonorm,SVC,disjunct_class_percentage_sampling,0,0,4,0.9391891891891891
+2026-09-27 14:58:23.144847,twonorm,SVC,disjunct_class_percentage_sampling,0,1,0,0.0
+2026-09-27 14:58:30.020724,twonorm,SVC,disjunct_class_percentage_sampling,0,1,1,0.8986486486486487
+2026-09-27 15:00:16.456797,twonorm,SVC,disjunct_class_percentage_sampling,0,1,2,0.9162162162162162
+2026-09-27 15:02:03.156932,twonorm,SVC,disjunct_class_percentage_sampling,0,1,3,0.9094594594594595
+2026-09-27 15:03:46.960230,twonorm,SVC,disjunct_class_percentage_sampling,0,1,4,0.922972972972973
+2026-09-27 15:03:46.971272,twonorm,SVC,disjunct_class_percentage_sampling,0,2,0,0.09483846196039714
+2026-09-27 15:05:02.233367,twonorm,SVC,disjunct_class_percentage_sampling,0,2,1,0.08221908918634502
+2026-09-27 15:06:04.551487,twonorm,SVC,disjunct_class_percentage_sampling,0,2,2,0.8864904249122109
+2026-09-27 15:07:55.524877,twonorm,SVC,disjunct_class_percentage_sampling,0,2,3,0.9121576705894384
+2026-09-27 15:09:42.496739,twonorm,SVC,disjunct_class_percentage_sampling,0,2,4,0.9445968204345333
+2026-09-27 15:09:42.505942,twonorm,SVC,disjunct_class_percentage_sampling,0,3,0,0.38056865887960645
+2026-09-27 15:11:16.224040,twonorm,SVC,disjunct_class_percentage_sampling,0,3,1,0.012129534897716843
+2026-09-27 15:12:11.756803,twonorm,SVC,disjunct_class_percentage_sampling,0,3,2,0.7851955439850736
+2026-09-27 15:13:51.575604,twonorm,SVC,disjunct_class_percentage_sampling,0,3,3,0.9364850946331914
+2026-09-27 15:15:36.718810,twonorm,SVC,disjunct_class_percentage_sampling,0,3,4,0.9256800186986882
+2026-09-27 15:15:36.728968,twonorm,SVC,disjunct_class_percentage_sampling,0,4,0,0.0
+2026-09-27 15:15:43.393608,twonorm,SVC,disjunct_class_percentage_sampling,0,4,1,0.8851472999572726
+2026-09-27 15:17:29.675373,twonorm,SVC,disjunct_class_percentage_sampling,0,4,2,0.9175666643535174
+2026-09-27 15:19:14.294303,twonorm,SVC,disjunct_class_percentage_sampling,0,4,3,0.9189187708523938
+2026-09-27 15:20:59.389399,twonorm,SVC,disjunct_class_percentage_sampling,0,4,4,0.9229752235142874

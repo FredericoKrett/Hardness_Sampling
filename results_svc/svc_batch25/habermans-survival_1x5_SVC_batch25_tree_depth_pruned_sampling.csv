@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:03:18.689681,habermans-survival,SVC,tree_depth_pruned_sampling,0,0,0,-0.010291595197255754
+2026-09-27 03:03:19.822323,habermans-survival,SVC,tree_depth_pruned_sampling,0,0,1,0.0
+2026-09-27 03:03:20.951034,habermans-survival,SVC,tree_depth_pruned_sampling,0,0,2,-0.031423290203327126
+2026-09-27 03:03:22.141392,habermans-survival,SVC,tree_depth_pruned_sampling,0,0,3,0.12829525483304027
+2026-09-27 03:03:23.264643,habermans-survival,SVC,tree_depth_pruned_sampling,0,0,4,0.0504504504504506
+2026-09-27 03:03:23.272383,habermans-survival,SVC,tree_depth_pruned_sampling,0,1,0,0.1392285983066791
+2026-09-27 03:03:24.377304,habermans-survival,SVC,tree_depth_pruned_sampling,0,1,1,0.0
+2026-09-27 03:03:25.442526,habermans-survival,SVC,tree_depth_pruned_sampling,0,1,2,0.0
+2026-09-27 03:03:26.583758,habermans-survival,SVC,tree_depth_pruned_sampling,0,1,3,0.18376449598572708
+2026-09-27 03:03:27.724797,habermans-survival,SVC,tree_depth_pruned_sampling,0,1,4,0.12044105173876163
+2026-09-27 03:03:27.735604,habermans-survival,SVC,tree_depth_pruned_sampling,0,2,0,0.17069486404833834
+2026-09-27 03:03:29.030025,habermans-survival,SVC,tree_depth_pruned_sampling,0,2,1,-0.03184079601990053
+2026-09-27 03:03:30.454332,habermans-survival,SVC,tree_depth_pruned_sampling,0,2,2,0.29304635761589404
+2026-09-27 03:03:31.720810,habermans-survival,SVC,tree_depth_pruned_sampling,0,2,3,0.26030719482619236
+2026-09-27 03:03:32.900322,habermans-survival,SVC,tree_depth_pruned_sampling,0,2,4,0.32739609838846473
+2026-09-27 03:03:32.906959,habermans-survival,SVC,tree_depth_pruned_sampling,0,3,0,0.0
+2026-09-27 03:03:34.034133,habermans-survival,SVC,tree_depth_pruned_sampling,0,3,1,0.0
+2026-09-27 03:03:35.240288,habermans-survival,SVC,tree_depth_pruned_sampling,0,3,2,0.0
+2026-09-27 03:03:36.298289,habermans-survival,SVC,tree_depth_pruned_sampling,0,3,3,0.12044105173876163
+2026-09-27 03:03:37.899594,habermans-survival,SVC,tree_depth_pruned_sampling,0,3,4,0.15130434782608693
+2026-09-27 03:03:37.933286,habermans-survival,SVC,tree_depth_pruned_sampling,0,4,0,0.1062271062271063
+2026-09-27 03:03:39.422783,habermans-survival,SVC,tree_depth_pruned_sampling,0,4,1,0.16852540272614625
+2026-09-27 03:03:40.647519,habermans-survival,SVC,tree_depth_pruned_sampling,0,4,2,-0.009933774834437248
+2026-09-27 03:03:41.986992,habermans-survival,SVC,tree_depth_pruned_sampling,0,4,3,0.07493309545049065
+2026-09-27 03:03:43.260695,habermans-survival,SVC,tree_depth_pruned_sampling,0,4,4,0.07493309545049065

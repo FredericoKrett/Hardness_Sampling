@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:12:43.237077,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 14:12:43.273351,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,0,1,0.0
+2026-09-27 14:12:43.315829,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,0,2,0.0
+2026-09-27 14:12:43.346533,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,0,3,0.0
+2026-09-27 14:12:43.385300,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,0,4,0.0
+2026-09-27 14:12:43.394896,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,1,0,0.069668984578937
+2026-09-27 14:12:43.467322,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,1,1,0.0
+2026-09-27 14:12:43.504684,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,1,2,0.11206853364059921
+2026-09-27 14:12:43.560856,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,1,3,0.45241112921721294
+2026-09-27 14:12:43.630813,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,1,4,0.6252611784371083
+2026-09-27 14:12:43.642107,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 14:12:43.673447,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,2,1,0.0
+2026-09-27 14:12:43.706749,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,2,2,0.0
+2026-09-27 14:12:43.739816,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,2,3,0.0
+2026-09-27 14:12:43.778953,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,2,4,0.0
+2026-09-27 14:12:43.788518,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 14:12:43.819630,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,3,1,0.0
+2026-09-27 14:12:43.848216,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,3,2,0.06092124814264488
+2026-09-27 14:12:43.931021,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,3,3,0.2119700748129676
+2026-09-27 14:12:44.081640,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,3,4,0.23300970873786409
+2026-09-27 14:12:44.101292,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,4,0,0.0
+2026-09-27 14:12:44.171394,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,4,1,0.0
+2026-09-27 14:12:44.212740,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,4,2,0.0
+2026-09-27 14:12:44.251661,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,4,3,0.0
+2026-09-27 14:12:44.290554,thyroid-sick-euthyroid,SVC,class_likelihood_sampling,0,4,4,0.0

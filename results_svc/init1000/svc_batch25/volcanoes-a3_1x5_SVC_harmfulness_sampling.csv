@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:52:43.163003,volcanoes-a3,SVC,harmfulness_sampling,0,0,0,0.1643097047905251
+2026-11-20 13:52:45.470520,volcanoes-a3,SVC,harmfulness_sampling,0,0,1,0.16453123619333743
+2026-11-20 13:52:47.204070,volcanoes-a3,SVC,harmfulness_sampling,0,0,2,0.16453123619333743
+2026-11-20 13:52:48.519290,volcanoes-a3,SVC,harmfulness_sampling,0,1,0,0.299984119421947
+2026-11-20 13:52:50.668872,volcanoes-a3,SVC,harmfulness_sampling,0,1,1,0.3868220528910803
+2026-11-20 13:52:52.580412,volcanoes-a3,SVC,harmfulness_sampling,0,1,2,0.3869594443199642
+2026-11-20 13:52:54.334223,volcanoes-a3,SVC,harmfulness_sampling,0,2,0,0.3848548525177057
+2026-11-20 13:52:56.083045,volcanoes-a3,SVC,harmfulness_sampling,0,2,1,0.43186065635045234
+2026-11-20 13:52:58.213393,volcanoes-a3,SVC,harmfulness_sampling,0,2,2,0.43186065635045234
+2026-11-20 13:52:59.949519,volcanoes-a3,SVC,harmfulness_sampling,0,3,0,0.23368499673233123
+2026-11-20 13:53:02.620746,volcanoes-a3,SVC,harmfulness_sampling,0,3,1,0.09826810831499366
+2026-11-20 13:53:04.461635,volcanoes-a3,SVC,harmfulness_sampling,0,3,2,0.09826810831499366
+2026-11-20 13:53:06.090974,volcanoes-a3,SVC,harmfulness_sampling,0,4,0,0.26014776184267707
+2026-11-20 13:53:07.324543,volcanoes-a3,SVC,harmfulness_sampling,0,4,1,0.2428393524283936
+2026-11-20 13:53:08.404172,volcanoes-a3,SVC,harmfulness_sampling,0,4,2,0.21565836298932384

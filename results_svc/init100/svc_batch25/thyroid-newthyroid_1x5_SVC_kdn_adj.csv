@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:14:17.954607,thyroid-newthyroid,SVC,kdn_adj,0,0,0,1.0
+2026-11-18 04:14:18.126982,thyroid-newthyroid,SVC,kdn_adj,0,0,1,0.9488703923900119
+2026-11-18 04:14:18.268316,thyroid-newthyroid,SVC,kdn_adj,0,0,2,0.9488703923900119
+2026-11-18 04:14:18.311411,thyroid-newthyroid,SVC,kdn_adj,0,1,0,0.7766233766233767
+2026-11-18 04:14:18.369319,thyroid-newthyroid,SVC,kdn_adj,0,1,1,0.8946078431372548
+2026-11-18 04:14:18.447849,thyroid-newthyroid,SVC,kdn_adj,0,1,2,0.8946078431372548
+2026-11-18 04:14:18.472996,thyroid-newthyroid,SVC,kdn_adj,0,2,0,0.8373266078184112
+2026-11-18 04:14:18.561998,thyroid-newthyroid,SVC,kdn_adj,0,2,1,0.8373266078184112
+2026-11-18 04:14:18.661588,thyroid-newthyroid,SVC,kdn_adj,0,2,2,0.8373266078184112
+2026-11-18 04:14:18.842036,thyroid-newthyroid,SVC,kdn_adj,0,3,0,0.8373266078184112
+2026-11-18 04:14:18.986576,thyroid-newthyroid,SVC,kdn_adj,0,3,1,0.8373266078184112
+2026-11-18 04:14:19.547041,thyroid-newthyroid,SVC,kdn_adj,0,3,2,0.8373266078184112
+2026-11-18 04:14:19.689839,thyroid-newthyroid,SVC,kdn_adj,0,4,0,1.0
+2026-11-18 04:14:19.816564,thyroid-newthyroid,SVC,kdn_adj,0,4,1,1.0
+2026-11-18 04:14:20.013682,thyroid-newthyroid,SVC,kdn_adj,0,4,2,1.0

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.822416,cardiotocography-3class,SVC,hier_kdn_sampling,0,0,0,0.9056209646790733
+2026-11-20 04:00:16.614654,cardiotocography-3class,SVC,hier_kdn_sampling,0,0,1,0.9337511469138299
+2026-11-20 04:00:19.421581,cardiotocography-3class,SVC,hier_kdn_sampling,0,0,2,0.9542553844265815
+2026-11-20 04:00:19.897011,cardiotocography-3class,SVC,hier_kdn_sampling,0,1,0,0.9118510482146845
+2026-11-20 04:00:40.083901,cardiotocography-3class,SVC,hier_kdn_sampling,0,1,1,0.9403592478248667
+2026-11-20 04:00:44.036354,cardiotocography-3class,SVC,hier_kdn_sampling,0,1,2,0.9540370175818064
+2026-11-20 04:00:44.218044,cardiotocography-3class,SVC,hier_kdn_sampling,0,2,0,0.9270238206737224
+2026-11-20 04:01:08.025856,cardiotocography-3class,SVC,hier_kdn_sampling,0,2,1,0.9610793980280229
+2026-11-20 04:01:09.798679,cardiotocography-3class,SVC,hier_kdn_sampling,0,2,2,0.9543865566833277
+2026-11-20 04:01:10.052132,cardiotocography-3class,SVC,hier_kdn_sampling,0,3,0,0.8494024417743131
+2026-11-20 04:01:27.909493,cardiotocography-3class,SVC,hier_kdn_sampling,0,3,1,0.9002128791910591
+2026-11-20 04:01:30.219915,cardiotocography-3class,SVC,hier_kdn_sampling,0,3,2,0.9198592036204783
+2026-11-20 04:01:30.548615,cardiotocography-3class,SVC,hier_kdn_sampling,0,4,0,0.9200501646026022
+2026-11-20 04:01:46.312686,cardiotocography-3class,SVC,hier_kdn_sampling,0,4,1,0.9548133296880221
+2026-11-20 04:01:48.131777,cardiotocography-3class,SVC,hier_kdn_sampling,0,4,2,0.9614419209483775

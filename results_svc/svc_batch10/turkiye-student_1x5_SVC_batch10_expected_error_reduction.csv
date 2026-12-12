@@ -1,0 +1,20 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-01 19:41:00.699689,turkiye-student,SVC,expected_error_reduction,0,0,0,0.04283790567405843
+2026-10-01 20:17:39.921910,turkiye-student,SVC,expected_error_reduction,0,0,1,0.009672889237384297
+2026-10-01 20:59:46.371156,turkiye-student,SVC,expected_error_reduction,0,0,2,0.0696483449741877
+2026-10-01 21:46:49.301050,turkiye-student,SVC,expected_error_reduction,0,0,3,0.054815857400522194
+2026-10-01 22:38:51.929239,turkiye-student,SVC,expected_error_reduction,0,0,4,0.08903230483559232
+2026-10-01 23:36:22.439469,turkiye-student,SVC,expected_error_reduction,0,0,5,0.07445403625030433
+2026-10-02 00:38:18.766320,turkiye-student,SVC,expected_error_reduction,0,0,6,0.09318152277607972
+2026-10-02 01:45:32.441620,turkiye-student,SVC,expected_error_reduction,0,0,7,0.12134437382980412
+2026-10-02 02:57:36.846201,turkiye-student,SVC,expected_error_reduction,0,0,8,0.12293650034486059
+2026-10-02 04:13:41.400942,turkiye-student,SVC,expected_error_reduction,0,0,9,0.10848204937103112
+2026-10-02 05:34:46.948356,turkiye-student,SVC,expected_error_reduction,0,0,10,0.10629609909964033
+2026-10-02 05:34:46.964268,turkiye-student,SVC,expected_error_reduction,0,1,0,0.06799343799020496
+2026-10-02 06:12:36.532940,turkiye-student,SVC,expected_error_reduction,0,1,1,0.00012532024080513793
+2026-10-02 06:53:25.956982,turkiye-student,SVC,expected_error_reduction,0,1,2,0.014985682395681876
+2026-10-02 07:37:21.481958,turkiye-student,SVC,expected_error_reduction,0,1,3,0.016043401878747754
+2026-10-02 08:25:24.561267,turkiye-student,SVC,expected_error_reduction,0,1,4,0.027009935154751363
+2026-10-02 09:16:40.829865,turkiye-student,SVC,expected_error_reduction,0,1,5,0.037462194339813126
+2026-10-02 10:11:39.728696,turkiye-student,SVC,expected_error_reduction,0,1,6,0.05698832400635623
+2026-10-02 11:07:49.232897,turkiye-student,SVC,expected_error_reduction,0,1,7,0.09512075888864069

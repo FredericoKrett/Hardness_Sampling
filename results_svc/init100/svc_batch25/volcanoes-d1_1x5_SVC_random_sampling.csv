@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:19:55.490277,volcanoes-d1,SVC,random_sampling,0,0,0,-0.0006291849457400467
+2026-11-18 04:19:55.660405,volcanoes-d1,SVC,random_sampling,0,0,1,0.0
+2026-11-18 04:19:55.842230,volcanoes-d1,SVC,random_sampling,0,0,2,0.0
+2026-11-18 04:19:55.966139,volcanoes-d1,SVC,random_sampling,0,1,0,0.0
+2026-11-18 04:19:56.082725,volcanoes-d1,SVC,random_sampling,0,1,1,0.0
+2026-11-18 04:19:56.152082,volcanoes-d1,SVC,random_sampling,0,1,2,0.0
+2026-11-18 04:19:56.200528,volcanoes-d1,SVC,random_sampling,0,2,0,0.0
+2026-11-18 04:19:56.262258,volcanoes-d1,SVC,random_sampling,0,2,1,-0.0008371631140158264
+2026-11-18 04:19:56.327293,volcanoes-d1,SVC,random_sampling,0,2,2,-0.0008371631140158264
+2026-11-18 04:19:56.470638,volcanoes-d1,SVC,random_sampling,0,3,0,0.008727819201202136
+2026-11-18 04:19:56.558301,volcanoes-d1,SVC,random_sampling,0,3,1,0.009511028124635335
+2026-11-18 04:19:56.650710,volcanoes-d1,SVC,random_sampling,0,3,2,0.009511028124635335
+2026-11-18 04:19:56.738379,volcanoes-d1,SVC,random_sampling,0,4,0,0.0
+2026-11-18 04:19:57.007029,volcanoes-d1,SVC,random_sampling,0,4,1,0.03907288596034908
+2026-11-18 04:19:57.138738,volcanoes-d1,SVC,random_sampling,0,4,2,0.0

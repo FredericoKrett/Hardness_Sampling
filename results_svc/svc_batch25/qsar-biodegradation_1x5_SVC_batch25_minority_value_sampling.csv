@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:44:13.796973,qsar-biodegradation,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 10:44:13.841312,qsar-biodegradation,SVC,minority_value_sampling,0,0,1,0.06091047812817885
+2026-09-27 10:44:13.863856,qsar-biodegradation,SVC,minority_value_sampling,0,0,2,0.1696999508116085
+2026-09-27 10:44:13.881802,qsar-biodegradation,SVC,minority_value_sampling,0,0,3,0.33316094926162154
+2026-09-27 10:44:13.901351,qsar-biodegradation,SVC,minority_value_sampling,0,0,4,0.48052820053715306
+2026-09-27 10:44:13.908945,qsar-biodegradation,SVC,minority_value_sampling,0,1,0,0.350176799361241
+2026-09-27 10:44:13.921580,qsar-biodegradation,SVC,minority_value_sampling,0,1,1,0.0656771405292429
+2026-09-27 10:44:13.936560,qsar-biodegradation,SVC,minority_value_sampling,0,1,2,0.4570148684712162
+2026-09-27 10:44:13.953152,qsar-biodegradation,SVC,minority_value_sampling,0,1,3,0.5069837478581443
+2026-09-27 10:44:13.971158,qsar-biodegradation,SVC,minority_value_sampling,0,1,4,0.5362174043360974
+2026-09-27 10:44:13.979043,qsar-biodegradation,SVC,minority_value_sampling,0,2,0,0.0
+2026-09-27 10:44:13.992170,qsar-biodegradation,SVC,minority_value_sampling,0,2,1,0.08987317324406086
+2026-09-27 10:44:14.007481,qsar-biodegradation,SVC,minority_value_sampling,0,2,2,0.2985039183091902
+2026-09-27 10:44:14.026139,qsar-biodegradation,SVC,minority_value_sampling,0,2,3,0.5062402496099844
+2026-09-27 10:44:14.047736,qsar-biodegradation,SVC,minority_value_sampling,0,2,4,0.6052279895226387
+2026-09-27 10:44:14.055311,qsar-biodegradation,SVC,minority_value_sampling,0,3,0,0.0
+2026-09-27 10:44:14.068078,qsar-biodegradation,SVC,minority_value_sampling,0,3,1,0.17609270689003653
+2026-09-27 10:44:14.083864,qsar-biodegradation,SVC,minority_value_sampling,0,3,2,0.1615177541340853
+2026-09-27 10:44:14.102102,qsar-biodegradation,SVC,minority_value_sampling,0,3,3,0.23910518916936607
+2026-09-27 10:44:14.122584,qsar-biodegradation,SVC,minority_value_sampling,0,3,4,0.42377107575397766
+2026-09-27 10:44:14.131352,qsar-biodegradation,SVC,minority_value_sampling,0,4,0,0.13213769592766889
+2026-09-27 10:44:14.143760,qsar-biodegradation,SVC,minority_value_sampling,0,4,1,0.42913248385407576
+2026-09-27 10:44:14.159030,qsar-biodegradation,SVC,minority_value_sampling,0,4,2,0.10742212536854234
+2026-09-27 10:44:14.175481,qsar-biodegradation,SVC,minority_value_sampling,0,4,3,0.4580293845679646
+2026-09-27 10:44:14.195884,qsar-biodegradation,SVC,minority_value_sampling,0,4,4,0.5297335629622126

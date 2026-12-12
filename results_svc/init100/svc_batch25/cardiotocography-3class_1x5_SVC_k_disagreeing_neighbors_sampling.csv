@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:54.800132,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.9056209646790733
+2026-11-18 03:42:00.291255,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.9677629288816915
+2026-11-18 03:42:06.074878,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.9613020439061317
+2026-11-18 03:42:06.445605,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.9118510482146845
+2026-11-18 03:42:13.756924,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.9544535962521816
+2026-11-18 03:42:17.932542,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.9742852821055816
+2026-11-18 03:42:18.202577,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.9270238206737224
+2026-11-18 03:42:25.714978,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.9612544443431489
+2026-11-18 03:42:30.389324,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.9543865566833277
+2026-11-18 03:42:30.586616,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.8494024417743131
+2026-11-18 03:42:37.760625,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.9198592036204783
+2026-11-18 03:42:43.932225,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.9198592036204783
+2026-11-18 03:42:44.064382,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.9200501646026022
+2026-11-18 03:42:49.411475,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.9552160168598525
+2026-11-18 03:42:53.719546,cardiotocography-3class,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.9614419209483775

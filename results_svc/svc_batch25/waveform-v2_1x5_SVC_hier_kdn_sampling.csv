@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:09:16.240164,waveform-v2,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-11 09:11:10.933217,waveform-v2,SVC,hier_kdn_sampling,0,0,1,0.5540864683199385
+2026-11-11 09:11:39.174205,waveform-v2,SVC,hier_kdn_sampling,0,0,2,0.683676192360855
+2026-11-11 09:11:48.788654,waveform-v2,SVC,hier_kdn_sampling,0,0,3,0.6408277125364596
+2026-11-11 09:11:57.363061,waveform-v2,SVC,hier_kdn_sampling,0,0,4,0.7120739969827754
+2026-11-11 09:11:57.457605,waveform-v2,SVC,hier_kdn_sampling,0,1,0,0.0
+2026-11-11 09:13:10.524026,waveform-v2,SVC,hier_kdn_sampling,0,1,1,0.564807752703127
+2026-11-11 09:13:24.661619,waveform-v2,SVC,hier_kdn_sampling,0,1,2,0.6490291305821616
+2026-11-11 09:13:34.234957,waveform-v2,SVC,hier_kdn_sampling,0,1,3,0.7059807417385839
+2026-11-11 09:13:41.084917,waveform-v2,SVC,hier_kdn_sampling,0,1,4,0.711963419354258
+2026-11-11 09:13:41.223356,waveform-v2,SVC,hier_kdn_sampling,0,2,0,0.0
+2026-11-11 09:14:53.695992,waveform-v2,SVC,hier_kdn_sampling,0,2,1,0.5309526171941946
+2026-11-11 09:15:04.190772,waveform-v2,SVC,hier_kdn_sampling,0,2,2,0.5821420387574492
+2026-11-11 09:15:11.280121,waveform-v2,SVC,hier_kdn_sampling,0,2,3,0.6718732441847398
+2026-11-11 09:15:18.304389,waveform-v2,SVC,hier_kdn_sampling,0,2,4,0.7017390561464987
+2026-11-11 09:15:18.413171,waveform-v2,SVC,hier_kdn_sampling,0,3,0,0.32137518684603883
+2026-11-11 09:16:11.615822,waveform-v2,SVC,hier_kdn_sampling,0,3,1,0.4788944753803921
+2026-11-11 09:16:19.899902,waveform-v2,SVC,hier_kdn_sampling,0,3,2,0.6062497005701145
+2026-11-11 09:16:24.419509,waveform-v2,SVC,hier_kdn_sampling,0,3,3,0.6727709396577605
+2026-11-11 09:16:30.322304,waveform-v2,SVC,hier_kdn_sampling,0,3,4,0.7044731070527418
+2026-11-11 09:16:30.405347,waveform-v2,SVC,hier_kdn_sampling,0,4,0,0.0
+2026-11-11 09:17:20.767432,waveform-v2,SVC,hier_kdn_sampling,0,4,1,0.5436898287714784
+2026-11-11 09:17:26.384793,waveform-v2,SVC,hier_kdn_sampling,0,4,2,0.7344953536686891
+2026-11-11 09:17:30.524163,waveform-v2,SVC,hier_kdn_sampling,0,4,3,0.7212965404809284
+2026-11-11 09:17:33.503692,waveform-v2,SVC,hier_kdn_sampling,0,4,4,0.7300349604726188

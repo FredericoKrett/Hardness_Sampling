@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:53:25.764619,autoUniv-au1-1000,SVC,density_weighted_sampling,0,0,0,-0.009904835890464314
+2026-09-27 01:53:25.797884,autoUniv-au1-1000,SVC,density_weighted_sampling,0,0,1,0.0
+2026-09-27 01:53:25.824871,autoUniv-au1-1000,SVC,density_weighted_sampling,0,0,2,0.0
+2026-09-27 01:53:25.852007,autoUniv-au1-1000,SVC,density_weighted_sampling,0,0,3,0.0
+2026-09-27 01:53:25.892054,autoUniv-au1-1000,SVC,density_weighted_sampling,0,0,4,0.0
+2026-09-27 01:53:25.905341,autoUniv-au1-1000,SVC,density_weighted_sampling,0,1,0,0.007072905331882651
+2026-09-27 01:53:25.930280,autoUniv-au1-1000,SVC,density_weighted_sampling,0,1,1,0.2566747572815534
+2026-09-27 01:53:25.954903,autoUniv-au1-1000,SVC,density_weighted_sampling,0,1,2,0.28616751269035545
+2026-09-27 01:53:25.985181,autoUniv-au1-1000,SVC,density_weighted_sampling,0,1,3,0.21875
+2026-09-27 01:53:26.014907,autoUniv-au1-1000,SVC,density_weighted_sampling,0,1,4,0.2505656108597285
+2026-09-27 01:53:26.021068,autoUniv-au1-1000,SVC,density_weighted_sampling,0,2,0,0.0
+2026-09-27 01:53:26.047598,autoUniv-au1-1000,SVC,density_weighted_sampling,0,2,1,-0.0014836795252224366
+2026-09-27 01:53:26.089308,autoUniv-au1-1000,SVC,density_weighted_sampling,0,2,2,0.0
+2026-09-27 01:53:26.120729,autoUniv-au1-1000,SVC,density_weighted_sampling,0,2,3,0.07270029673590506
+2026-09-27 01:53:26.168807,autoUniv-au1-1000,SVC,density_weighted_sampling,0,2,4,0.052478134110787056
+2026-09-27 01:53:26.178104,autoUniv-au1-1000,SVC,density_weighted_sampling,0,3,0,0.0
+2026-09-27 01:53:26.201163,autoUniv-au1-1000,SVC,density_weighted_sampling,0,3,1,0.0
+2026-09-27 01:53:26.237685,autoUniv-au1-1000,SVC,density_weighted_sampling,0,3,2,0.0
+2026-09-27 01:53:26.269016,autoUniv-au1-1000,SVC,density_weighted_sampling,0,3,3,0.1275380710659899
+2026-09-27 01:53:26.293645,autoUniv-au1-1000,SVC,density_weighted_sampling,0,3,4,0.1275380710659899
+2026-09-27 01:53:26.311926,autoUniv-au1-1000,SVC,density_weighted_sampling,0,4,0,0.0
+2026-09-27 01:53:26.350848,autoUniv-au1-1000,SVC,density_weighted_sampling,0,4,1,0.15492957746478864
+2026-09-27 01:53:26.386212,autoUniv-au1-1000,SVC,density_weighted_sampling,0,4,2,0.10458452722063039
+2026-09-27 01:53:26.425884,autoUniv-au1-1000,SVC,density_weighted_sampling,0,4,3,0.17229729729729737
+2026-09-27 01:53:26.471480,autoUniv-au1-1000,SVC,density_weighted_sampling,0,4,4,0.15492957746478864

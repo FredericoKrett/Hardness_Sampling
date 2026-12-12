@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:44:10.388565,connectionist-vowel,SVC,hier_kdn_sampling,0,0,0,0.8611111111111112
+2026-11-20 12:44:12.807946,connectionist-vowel,SVC,hier_kdn_sampling,0,0,1,0.8722222222222222
+2026-11-20 12:44:16.230534,connectionist-vowel,SVC,hier_kdn_sampling,0,0,2,0.8666666666666667
+2026-11-20 12:44:17.168520,connectionist-vowel,SVC,hier_kdn_sampling,0,1,0,0.8722222222222222
+2026-11-20 12:44:18.492066,connectionist-vowel,SVC,hier_kdn_sampling,0,1,1,0.9
+2026-11-20 12:44:20.446681,connectionist-vowel,SVC,hier_kdn_sampling,0,1,2,0.9055555555555556
+2026-11-20 12:44:23.023063,connectionist-vowel,SVC,hier_kdn_sampling,0,2,0,0.8666666666666667
+2026-11-20 12:44:26.197325,connectionist-vowel,SVC,hier_kdn_sampling,0,2,1,0.8888888888888888
+2026-11-20 12:44:28.005064,connectionist-vowel,SVC,hier_kdn_sampling,0,2,2,0.9333333333333333
+2026-11-20 12:44:29.483858,connectionist-vowel,SVC,hier_kdn_sampling,0,3,0,0.861111111111111
+2026-11-20 12:44:34.836290,connectionist-vowel,SVC,hier_kdn_sampling,0,3,1,0.8722222222222222
+2026-11-20 12:44:39.170849,connectionist-vowel,SVC,hier_kdn_sampling,0,3,2,0.8722222222222222
+2026-11-20 12:44:42.201078,connectionist-vowel,SVC,hier_kdn_sampling,0,4,0,0.8277777777777777
+2026-11-20 12:44:51.726454,connectionist-vowel,SVC,hier_kdn_sampling,0,4,1,0.8388888888888889
+2026-11-20 12:45:01.231005,connectionist-vowel,SVC,hier_kdn_sampling,0,4,2,0.85

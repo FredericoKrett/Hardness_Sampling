@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:17.197122,connectionist-vowel,SVC,ls_radius_sampling,0,0,0,0.3666666666666667
+2026-11-18 03:42:20.379695,connectionist-vowel,SVC,ls_radius_sampling,0,0,1,0.4666666666666667
+2026-11-18 03:42:23.314573,connectionist-vowel,SVC,ls_radius_sampling,0,0,2,0.5611111111111111
+2026-11-18 03:42:23.667476,connectionist-vowel,SVC,ls_radius_sampling,0,1,0,0.40555555555555556
+2026-11-18 03:42:26.648468,connectionist-vowel,SVC,ls_radius_sampling,0,1,1,0.47777777777777775
+2026-11-18 03:42:28.782316,connectionist-vowel,SVC,ls_radius_sampling,0,1,2,0.5166666666666666
+2026-11-18 03:42:28.910305,connectionist-vowel,SVC,ls_radius_sampling,0,2,0,0.4833333333333333
+2026-11-18 03:42:29.388120,connectionist-vowel,SVC,ls_radius_sampling,0,2,1,0.4833333333333333
+2026-11-18 03:42:30.008441,connectionist-vowel,SVC,ls_radius_sampling,0,2,2,0.4722222222222222
+2026-11-18 03:42:30.120645,connectionist-vowel,SVC,ls_radius_sampling,0,3,0,0.4388888888888889
+2026-11-18 03:42:32.102637,connectionist-vowel,SVC,ls_radius_sampling,0,3,1,0.49444444444444446
+2026-11-18 03:42:34.147856,connectionist-vowel,SVC,ls_radius_sampling,0,3,2,0.5333333333333333
+2026-11-18 03:42:34.497007,connectionist-vowel,SVC,ls_radius_sampling,0,4,0,0.3944444444444445
+2026-11-18 03:42:36.919178,connectionist-vowel,SVC,ls_radius_sampling,0,4,1,0.5111111111111111
+2026-11-18 03:42:40.142740,connectionist-vowel,SVC,ls_radius_sampling,0,4,2,0.48888888888888893

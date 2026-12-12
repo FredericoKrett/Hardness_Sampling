@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:57:00.586535,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,0,0,0.8847887488655055
+2026-11-19 13:57:01.252415,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,0,1,0.8821015943339667
+2026-11-19 13:57:02.101872,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,0,2,0.9028711708826982
+2026-11-19 13:57:02.386571,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,1,0,0.8870734422769605
+2026-11-19 13:57:03.054180,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,1,1,0.8912399096999378
+2026-11-19 13:57:03.806209,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,1,2,0.8993168366147257
+2026-11-19 13:57:04.153311,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,2,0,0.9008190584174129
+2026-11-19 13:57:04.957533,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,2,1,0.9022598798768485
+2026-11-19 13:57:05.758924,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,2,2,0.9049781123615929
+2026-11-19 13:57:06.122891,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,3,0,0.8782640891235491
+2026-11-19 13:57:06.962132,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,3,1,0.8842397915295621
+2026-11-19 13:57:07.864945,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,3,2,0.8872771991542829
+2026-11-19 13:57:08.165968,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,4,0,0.8607598935522269
+2026-11-19 13:57:08.960780,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,4,1,0.8765333357069016
+2026-11-19 13:57:09.720212,robot-nav-sensor-readings-2,SVC,disjunct_size_sampling,0,4,2,0.9017741544836996

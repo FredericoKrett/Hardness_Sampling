@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:42.875507,first-order-theorem,SVC,ls_radius_sampling,0,0,0,0.057226065995902964
+2026-11-18 03:44:19.359601,first-order-theorem,SVC,ls_radius_sampling,0,0,1,0.06368820723949953
+2026-11-18 03:46:17.307163,first-order-theorem,SVC,ls_radius_sampling,0,0,2,0.10979113308025024
+2026-11-18 03:46:17.382232,first-order-theorem,SVC,ls_radius_sampling,0,1,0,0.02107187934526622
+2026-11-18 03:48:09.095701,first-order-theorem,SVC,ls_radius_sampling,0,1,1,0.025131399188421555
+2026-11-18 03:49:58.389260,first-order-theorem,SVC,ls_radius_sampling,0,1,2,0.030610990082143075
+2026-11-18 03:49:58.495217,first-order-theorem,SVC,ls_radius_sampling,0,2,0,0.0572338777542879
+2026-11-18 03:51:55.828937,first-order-theorem,SVC,ls_radius_sampling,0,2,1,0.04787694550946142
+2026-11-18 03:53:54.434718,first-order-theorem,SVC,ls_radius_sampling,0,2,2,0.0515645509590551
+2026-11-18 03:53:54.514558,first-order-theorem,SVC,ls_radius_sampling,0,3,0,0.06140809616373455
+2026-11-18 03:55:55.035148,first-order-theorem,SVC,ls_radius_sampling,0,3,1,0.07464396264190942
+2026-11-18 03:57:38.186168,first-order-theorem,SVC,ls_radius_sampling,0,3,2,0.053251303780964876
+2026-11-18 03:57:38.311018,first-order-theorem,SVC,ls_radius_sampling,0,4,0,0.07891357564474477
+2026-11-18 03:59:31.134548,first-order-theorem,SVC,ls_radius_sampling,0,4,1,0.09414579183037408
+2026-11-18 04:01:21.018042,first-order-theorem,SVC,ls_radius_sampling,0,4,2,0.16923067592196694

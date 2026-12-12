@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:11:26.764131,optdigits,SVC,minority_value_sampling,0,0,0,0.6165718013507977
+2026-09-27 09:11:26.861646,optdigits,SVC,minority_value_sampling,0,0,1,0.0
+2026-09-27 09:11:26.983655,optdigits,SVC,minority_value_sampling,0,0,2,0.5875984243308376
+2026-09-27 09:11:27.114155,optdigits,SVC,minority_value_sampling,0,0,3,0.6301606922126082
+2026-09-27 09:11:27.264037,optdigits,SVC,minority_value_sampling,0,0,4,0.7103291530259878
+2026-09-27 09:11:27.287853,optdigits,SVC,minority_value_sampling,0,1,0,0.48785909246441295
+2026-09-27 09:11:27.340298,optdigits,SVC,minority_value_sampling,0,1,1,0.13816049516394702
+2026-09-27 09:11:27.395856,optdigits,SVC,minority_value_sampling,0,1,2,0.21010903192228536
+2026-09-27 09:11:27.463216,optdigits,SVC,minority_value_sampling,0,1,3,0.20593814113730502
+2026-09-27 09:11:27.544818,optdigits,SVC,minority_value_sampling,0,1,4,0.22516472332468196
+2026-09-27 09:11:27.558169,optdigits,SVC,minority_value_sampling,0,2,0,0.5748252043534408
+2026-09-27 09:11:27.599182,optdigits,SVC,minority_value_sampling,0,2,1,0.09071084379726346
+2026-09-27 09:11:27.659467,optdigits,SVC,minority_value_sampling,0,2,2,0.1161487921924339
+2026-09-27 09:11:27.737411,optdigits,SVC,minority_value_sampling,0,2,3,0.40495891025330977
+2026-09-27 09:11:27.829047,optdigits,SVC,minority_value_sampling,0,2,4,0.45443418192561735
+2026-09-27 09:11:27.843135,optdigits,SVC,minority_value_sampling,0,3,0,0.6145540236353404
+2026-09-27 09:11:27.887798,optdigits,SVC,minority_value_sampling,0,3,1,0.04773306720925896
+2026-09-27 09:11:27.944510,optdigits,SVC,minority_value_sampling,0,3,2,0.15989435689761422
+2026-09-27 09:11:28.013765,optdigits,SVC,minority_value_sampling,0,3,3,0.21334110384728477
+2026-09-27 09:11:28.097232,optdigits,SVC,minority_value_sampling,0,3,4,0.2894719233681393
+2026-09-27 09:11:28.111485,optdigits,SVC,minority_value_sampling,0,4,0,0.40594578337621856
+2026-09-27 09:11:28.152116,optdigits,SVC,minority_value_sampling,0,4,1,0.0346642121685965
+2026-09-27 09:11:28.209095,optdigits,SVC,minority_value_sampling,0,4,2,0.01282502127539864
+2026-09-27 09:11:28.275280,optdigits,SVC,minority_value_sampling,0,4,3,0.12495788583829381
+2026-09-27 09:11:28.350030,optdigits,SVC,minority_value_sampling,0,4,4,0.2561753810865085

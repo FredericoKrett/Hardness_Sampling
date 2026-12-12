@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:47:18.197466,artificial-characters,SVC,f1_sampling,0,0,0,0.09257016875044066
+2026-09-27 01:47:18.456077,artificial-characters,SVC,f1_sampling,0,0,1,0.03705028883841566
+2026-09-27 01:47:18.576729,artificial-characters,SVC,f1_sampling,0,0,2,0.046689376346117584
+2026-09-27 01:47:18.769141,artificial-characters,SVC,f1_sampling,0,0,3,0.05392346507978474
+2026-09-27 01:47:19.016225,artificial-characters,SVC,f1_sampling,0,0,4,0.08997241040371351
+2026-09-27 01:47:19.026416,artificial-characters,SVC,f1_sampling,0,1,0,0.147976297402156
+2026-09-27 01:47:19.279253,artificial-characters,SVC,f1_sampling,0,1,1,0.07255886127070077
+2026-09-27 01:47:19.531974,artificial-characters,SVC,f1_sampling,0,1,2,0.029557113768353127
+2026-09-27 01:47:19.693756,artificial-characters,SVC,f1_sampling,0,1,3,0.1059172970515544
+2026-09-27 01:47:19.872827,artificial-characters,SVC,f1_sampling,0,1,4,0.14127222400863515
+2026-09-27 01:47:19.883410,artificial-characters,SVC,f1_sampling,0,2,0,0.14996104355164364
+2026-09-27 01:47:20.135693,artificial-characters,SVC,f1_sampling,0,2,1,0.015575140556146394
+2026-09-27 01:47:20.294312,artificial-characters,SVC,f1_sampling,0,2,2,0.0720839798479016
+2026-09-27 01:47:20.458106,artificial-characters,SVC,f1_sampling,0,2,3,0.08733235754691204
+2026-09-27 01:47:20.671615,artificial-characters,SVC,f1_sampling,0,2,4,0.09357897479572064
+2026-09-27 01:47:20.681413,artificial-characters,SVC,f1_sampling,0,3,0,0.09675183125230424
+2026-09-27 01:47:20.940068,artificial-characters,SVC,f1_sampling,0,3,1,0.019988509694646384
+2026-09-27 01:47:21.091235,artificial-characters,SVC,f1_sampling,0,3,2,0.07906815131957301
+2026-09-27 01:47:21.222408,artificial-characters,SVC,f1_sampling,0,3,3,0.06038150924827057
+2026-09-27 01:47:21.424913,artificial-characters,SVC,f1_sampling,0,3,4,0.08646363780496646
+2026-09-27 01:47:21.436278,artificial-characters,SVC,f1_sampling,0,4,0,0.1523614400437897
+2026-09-27 01:47:21.678452,artificial-characters,SVC,f1_sampling,0,4,1,0.05946727558930809
+2026-09-27 01:47:21.853989,artificial-characters,SVC,f1_sampling,0,4,2,0.06571071992691635
+2026-09-27 01:47:22.013376,artificial-characters,SVC,f1_sampling,0,4,3,0.07935288181830658
+2026-09-27 01:47:22.193777,artificial-characters,SVC,f1_sampling,0,4,4,0.07009208478435447

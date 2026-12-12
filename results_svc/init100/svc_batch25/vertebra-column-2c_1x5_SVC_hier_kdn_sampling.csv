@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:44:09.706317,vertebra-column-2c,SVC,hier_kdn_sampling,0,0,0,0.5774473358116481
+2026-11-20 12:44:10.433916,vertebra-column-2c,SVC,hier_kdn_sampling,0,0,1,0.6105527638190955
+2026-11-20 12:44:12.000228,vertebra-column-2c,SVC,hier_kdn_sampling,0,0,2,0.6445859872611466
+2026-11-20 12:44:12.869136,vertebra-column-2c,SVC,hier_kdn_sampling,0,1,0,0.5894039735099338
+2026-11-20 12:44:14.127804,vertebra-column-2c,SVC,hier_kdn_sampling,0,1,1,0.6189944134078211
+2026-11-20 12:44:14.662105,vertebra-column-2c,SVC,hier_kdn_sampling,0,1,2,0.688268156424581
+2026-11-20 12:44:14.907521,vertebra-column-2c,SVC,hier_kdn_sampling,0,2,0,0.5571428571428572
+2026-11-20 12:44:16.009052,vertebra-column-2c,SVC,hier_kdn_sampling,0,2,1,0.6105527638190955
+2026-11-20 12:44:16.825340,vertebra-column-2c,SVC,hier_kdn_sampling,0,2,2,0.6105527638190955
+2026-11-20 12:44:17.024918,vertebra-column-2c,SVC,hier_kdn_sampling,0,3,0,0.6093928980526919
+2026-11-20 12:44:17.764969,vertebra-column-2c,SVC,hier_kdn_sampling,0,3,1,0.6403712296983759
+2026-11-20 12:44:19.182485,vertebra-column-2c,SVC,hier_kdn_sampling,0,3,2,0.7047619047619047
+2026-11-20 12:44:20.164525,vertebra-column-2c,SVC,hier_kdn_sampling,0,4,0,0.654275092936803
+2026-11-20 12:44:21.235956,vertebra-column-2c,SVC,hier_kdn_sampling,0,4,1,0.6445859872611466
+2026-11-20 12:44:21.899963,vertebra-column-2c,SVC,hier_kdn_sampling,0,4,2,0.6105527638190955

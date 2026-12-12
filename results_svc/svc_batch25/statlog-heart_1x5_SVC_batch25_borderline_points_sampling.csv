@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:35:44.753749,statlog-heart,SVC,borderline_points_sampling,0,0,0,0.4285714285714286
+2026-09-27 12:35:44.810524,statlog-heart,SVC,borderline_points_sampling,0,0,1,0.18181818181818177
+2026-09-27 12:35:44.861568,statlog-heart,SVC,borderline_points_sampling,0,0,2,0.6949152542372881
+2026-09-27 12:35:44.905190,statlog-heart,SVC,borderline_points_sampling,0,0,3,0.5822784810126582
+2026-09-27 12:35:44.944424,statlog-heart,SVC,borderline_points_sampling,0,0,4,0.6639004149377594
+2026-09-27 12:35:44.951697,statlog-heart,SVC,borderline_points_sampling,0,1,0,0.23318385650224216
+2026-09-27 12:35:45.000483,statlog-heart,SVC,borderline_points_sampling,0,1,1,0.4621513944223107
+2026-09-27 12:35:45.056998,statlog-heart,SVC,borderline_points_sampling,0,1,2,0.7319148936170212
+2026-09-27 12:35:45.097576,statlog-heart,SVC,borderline_points_sampling,0,1,3,0.775
+2026-09-27 12:35:45.142489,statlog-heart,SVC,borderline_points_sampling,0,1,4,0.7407407407407407
+2026-09-27 12:35:45.149946,statlog-heart,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 12:35:45.196974,statlog-heart,SVC,borderline_points_sampling,0,2,1,0.37391304347826093
+2026-09-27 12:35:45.247227,statlog-heart,SVC,borderline_points_sampling,0,2,2,0.42553191489361697
+2026-09-27 12:35:45.294002,statlog-heart,SVC,borderline_points_sampling,0,2,3,0.5462184873949579
+2026-09-27 12:35:45.334180,statlog-heart,SVC,borderline_points_sampling,0,2,4,0.5063291139240507
+2026-09-27 12:35:45.342648,statlog-heart,SVC,borderline_points_sampling,0,3,0,0.23318385650224216
+2026-09-27 12:35:45.387287,statlog-heart,SVC,borderline_points_sampling,0,3,1,0.5185185185185186
+2026-09-27 12:35:45.440856,statlog-heart,SVC,borderline_points_sampling,0,3,2,0.4661016949152542
+2026-09-27 12:35:45.488158,statlog-heart,SVC,borderline_points_sampling,0,3,3,0.5384615384615384
+2026-09-27 12:35:45.529557,statlog-heart,SVC,borderline_points_sampling,0,3,4,0.5021276595744681
+2026-09-27 12:35:45.541676,statlog-heart,SVC,borderline_points_sampling,0,4,0,0.45783132530120474
+2026-09-27 12:35:45.583657,statlog-heart,SVC,borderline_points_sampling,0,4,1,0.44736842105263164
+2026-09-27 12:35:45.621803,statlog-heart,SVC,borderline_points_sampling,0,4,2,0.6974789915966386
+2026-09-27 12:35:45.667085,statlog-heart,SVC,borderline_points_sampling,0,4,3,0.7731092436974789
+2026-09-27 12:35:45.705505,statlog-heart,SVC,borderline_points_sampling,0,4,4,0.775

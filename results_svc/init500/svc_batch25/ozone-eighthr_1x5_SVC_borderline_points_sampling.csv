@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:46:52.100842,ozone-eighthr,SVC,borderline_points_sampling,0,0,0,0.0
+2026-11-19 13:47:08.801496,ozone-eighthr,SVC,borderline_points_sampling,0,0,1,0.0
+2026-11-19 13:47:22.606301,ozone-eighthr,SVC,borderline_points_sampling,0,0,2,0.0
+2026-11-19 13:47:22.910259,ozone-eighthr,SVC,borderline_points_sampling,0,1,0,0.0
+2026-11-19 13:47:39.753644,ozone-eighthr,SVC,borderline_points_sampling,0,1,1,0.0
+2026-11-19 13:47:52.862622,ozone-eighthr,SVC,borderline_points_sampling,0,1,2,0.0
+2026-11-19 13:47:52.901164,ozone-eighthr,SVC,borderline_points_sampling,0,2,0,0.0
+2026-11-19 13:48:06.461192,ozone-eighthr,SVC,borderline_points_sampling,0,2,1,0.0
+2026-11-19 13:48:23.492425,ozone-eighthr,SVC,borderline_points_sampling,0,2,2,0.0
+2026-11-19 13:48:23.828946,ozone-eighthr,SVC,borderline_points_sampling,0,3,0,0.0
+2026-11-19 13:48:41.521232,ozone-eighthr,SVC,borderline_points_sampling,0,3,1,0.0
+2026-11-19 13:48:56.726951,ozone-eighthr,SVC,borderline_points_sampling,0,3,2,0.0
+2026-11-19 13:48:56.892302,ozone-eighthr,SVC,borderline_points_sampling,0,4,0,0.0
+2026-11-19 13:49:13.874366,ozone-eighthr,SVC,borderline_points_sampling,0,4,1,0.0
+2026-11-19 13:49:31.514974,ozone-eighthr,SVC,borderline_points_sampling,0,4,2,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:22:37.619242,mammographic-mass,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-09-27 04:22:37.645536,mammographic-mass,SVC,class_likeliood_diff_sampling,0,0,1,0.4652577823654045
+2026-09-27 04:22:37.737149,mammographic-mass,SVC,class_likeliood_diff_sampling,0,0,2,0.508000216955036
+2026-09-27 04:22:37.807208,mammographic-mass,SVC,class_likeliood_diff_sampling,0,0,3,0.5329446705532945
+2026-09-27 04:22:37.918166,mammographic-mass,SVC,class_likeliood_diff_sampling,0,0,4,0.5461803466943731
+2026-09-27 04:22:37.927367,mammographic-mass,SVC,class_likeliood_diff_sampling,0,1,0,0.0
+2026-09-27 04:22:37.939281,mammographic-mass,SVC,class_likeliood_diff_sampling,0,1,1,0.5886448848419925
+2026-09-27 04:22:38.025200,mammographic-mass,SVC,class_likeliood_diff_sampling,0,1,2,0.5729166666666667
+2026-09-27 04:22:38.119537,mammographic-mass,SVC,class_likeliood_diff_sampling,0,1,3,0.5980244792785054
+2026-09-27 04:22:38.238177,mammographic-mass,SVC,class_likeliood_diff_sampling,0,1,4,0.6557270158661161
+2026-09-27 04:22:38.257271,mammographic-mass,SVC,class_likeliood_diff_sampling,0,2,0,0.0
+2026-09-27 04:22:38.273305,mammographic-mass,SVC,class_likeliood_diff_sampling,0,2,1,0.5182720628340787
+2026-09-27 04:22:38.340391,mammographic-mass,SVC,class_likeliood_diff_sampling,0,2,2,0.5283842794759825
+2026-09-27 04:22:38.445518,mammographic-mass,SVC,class_likeliood_diff_sampling,0,2,3,0.5520833333333333
+2026-09-27 04:22:38.533397,mammographic-mass,SVC,class_likeliood_diff_sampling,0,2,4,0.59375
+2026-09-27 04:22:38.547237,mammographic-mass,SVC,class_likeliood_diff_sampling,0,3,0,0.4979722518676628
+2026-09-27 04:22:38.640136,mammographic-mass,SVC,class_likeliood_diff_sampling,0,3,1,0.2744761250429406
+2026-09-27 04:22:38.715384,mammographic-mass,SVC,class_likeliood_diff_sampling,0,3,2,0.5451740855002204
+2026-09-27 04:22:38.804185,mammographic-mass,SVC,class_likeliood_diff_sampling,0,3,3,0.6541484716157205
+2026-09-27 04:22:38.895258,mammographic-mass,SVC,class_likeliood_diff_sampling,0,3,4,0.6623062548092777
+2026-09-27 04:22:38.910727,mammographic-mass,SVC,class_likeliood_diff_sampling,0,4,0,0.0
+2026-09-27 04:22:38.932914,mammographic-mass,SVC,class_likeliood_diff_sampling,0,4,1,0.5269382391590013
+2026-09-27 04:22:38.998430,mammographic-mass,SVC,class_likeliood_diff_sampling,0,4,2,0.5868461708232178
+2026-09-27 04:22:39.081243,mammographic-mass,SVC,class_likeliood_diff_sampling,0,4,3,0.6008316008316008
+2026-09-27 04:22:39.171223,mammographic-mass,SVC,class_likeliood_diff_sampling,0,4,4,0.5507183282542447

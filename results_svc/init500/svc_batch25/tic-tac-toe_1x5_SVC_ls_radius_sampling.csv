@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:10:36.497064,tic-tac-toe,SVC,ls_radius_sampling,0,0,0,0.942070963070239
+2026-11-19 14:10:38.930614,tic-tac-toe,SVC,ls_radius_sampling,0,0,1,0.9654924514737598
+2026-11-19 14:10:41.760100,tic-tac-toe,SVC,ls_radius_sampling,0,0,2,0.976911976911977
+2026-11-19 14:10:42.367447,tic-tac-toe,SVC,ls_radius_sampling,0,1,0,0.9535052669814748
+2026-11-19 14:10:45.141340,tic-tac-toe,SVC,ls_radius_sampling,0,1,1,0.9652509652509652
+2026-11-19 14:10:47.607673,tic-tac-toe,SVC,ls_radius_sampling,0,1,2,0.9652509652509652
+2026-11-19 14:10:47.912425,tic-tac-toe,SVC,ls_radius_sampling,0,2,0,0.7290570878768441
+2026-11-19 14:10:48.670217,tic-tac-toe,SVC,ls_radius_sampling,0,2,1,0.8072531057849166
+2026-11-19 14:10:49.337923,tic-tac-toe,SVC,ls_radius_sampling,0,2,2,0.818639798488665
+2026-11-19 14:10:49.925738,tic-tac-toe,SVC,ls_radius_sampling,0,3,0,0.8684325881395203
+2026-11-19 14:10:53.002422,tic-tac-toe,SVC,ls_radius_sampling,0,3,1,0.9180910371867916
+2026-11-19 14:10:55.730182,tic-tac-toe,SVC,ls_radius_sampling,0,3,2,0.9295376291195278
+2026-11-19 14:10:56.703400,tic-tac-toe,SVC,ls_radius_sampling,0,4,0,0.7789920287991772
+2026-11-19 14:10:59.485146,tic-tac-toe,SVC,ls_radius_sampling,0,4,1,0.8433537316257649
+2026-11-19 14:11:01.730417,tic-tac-toe,SVC,ls_radius_sampling,0,4,2,0.8433537316257649

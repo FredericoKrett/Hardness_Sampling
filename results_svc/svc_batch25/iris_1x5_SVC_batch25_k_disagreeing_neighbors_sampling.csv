@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:15:27.653219,iris,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.8
+2026-09-27 03:15:27.673983,iris,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.55
+2026-09-27 03:15:27.689506,iris,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.5
+2026-09-27 03:15:27.705124,iris,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.95
+2026-09-27 03:15:27.720663,iris,SVC,k_disagreeing_neighbors_sampling,0,0,4,1.0
+2026-09-27 03:15:27.728259,iris,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.5
+2026-09-27 03:15:27.744061,iris,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.44999999999999996
+2026-09-27 03:15:27.758724,iris,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.5
+2026-09-27 03:15:27.775482,iris,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.5
+2026-09-27 03:15:27.792039,iris,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.9
+2026-09-27 03:15:27.799211,iris,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.5
+2026-09-27 03:15:27.824904,iris,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.75
+2026-09-27 03:15:27.840476,iris,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.8
+2026-09-27 03:15:27.858924,iris,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.9
+2026-09-27 03:15:27.874849,iris,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.9
+2026-09-27 03:15:27.882783,iris,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.5
+2026-09-27 03:15:27.899989,iris,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.9
+2026-09-27 03:15:27.918609,iris,SVC,k_disagreeing_neighbors_sampling,0,3,2,1.0
+2026-09-27 03:15:27.946321,iris,SVC,k_disagreeing_neighbors_sampling,0,3,3,1.0
+2026-09-27 03:15:27.961100,iris,SVC,k_disagreeing_neighbors_sampling,0,3,4,1.0
+2026-09-27 03:15:27.967534,iris,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.5
+2026-09-27 03:15:27.983481,iris,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.75
+2026-09-27 03:15:27.999608,iris,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.85
+2026-09-27 03:15:28.017890,iris,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.9
+2026-09-27 03:15:28.037572,iris,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.9

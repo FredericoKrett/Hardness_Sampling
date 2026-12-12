@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:06:42.765228,cardiotocography-3class,SVC,borderline_points_sampling,0,0,0,0.0351193375547979
+2026-09-27 02:06:44.380657,cardiotocography-3class,SVC,borderline_points_sampling,0,0,1,0.7182019568026583
+2026-09-27 02:06:45.769805,cardiotocography-3class,SVC,borderline_points_sampling,0,0,2,0.9197941508723484
+2026-09-27 02:06:47.177610,cardiotocography-3class,SVC,borderline_points_sampling,0,0,3,0.9676183526407005
+2026-09-27 02:06:48.663019,cardiotocography-3class,SVC,borderline_points_sampling,0,0,4,0.9676183526407005
+2026-09-27 02:06:48.670193,cardiotocography-3class,SVC,borderline_points_sampling,0,1,0,0.4542178889359897
+2026-09-27 02:06:50.303341,cardiotocography-3class,SVC,borderline_points_sampling,0,1,1,0.2670116023831923
+2026-09-27 02:06:51.692547,cardiotocography-3class,SVC,borderline_points_sampling,0,1,2,0.6224150315678045
+2026-09-27 02:06:53.071606,cardiotocography-3class,SVC,borderline_points_sampling,0,1,3,0.7526891200846412
+2026-09-27 02:06:54.503530,cardiotocography-3class,SVC,borderline_points_sampling,0,1,4,0.9336331553140322
+2026-09-27 02:06:54.513580,cardiotocography-3class,SVC,borderline_points_sampling,0,2,0,0.5059513279927219
+2026-09-27 02:06:56.142362,cardiotocography-3class,SVC,borderline_points_sampling,0,2,1,0.27248677248677255
+2026-09-27 02:06:57.650624,cardiotocography-3class,SVC,borderline_points_sampling,0,2,2,0.3005880545925308
+2026-09-27 02:06:59.027148,cardiotocography-3class,SVC,borderline_points_sampling,0,2,3,0.3005880545925308
+2026-09-27 02:07:00.464752,cardiotocography-3class,SVC,borderline_points_sampling,0,2,4,0.6109367410230542
+2026-09-27 02:07:00.473219,cardiotocography-3class,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 02:07:02.306075,cardiotocography-3class,SVC,borderline_points_sampling,0,3,1,0.3443325476751661
+2026-09-27 02:07:03.750337,cardiotocography-3class,SVC,borderline_points_sampling,0,3,2,0.46907112633487813
+2026-09-27 02:07:06.018961,cardiotocography-3class,SVC,borderline_points_sampling,0,3,3,0.6501225714390253
+2026-09-27 02:07:08.461889,cardiotocography-3class,SVC,borderline_points_sampling,0,3,4,0.9406553511031123
+2026-09-27 02:07:08.471448,cardiotocography-3class,SVC,borderline_points_sampling,0,4,0,0.118089013977007
+2026-09-27 02:07:10.824782,cardiotocography-3class,SVC,borderline_points_sampling,0,4,1,0.4228765951114253
+2026-09-27 02:07:12.268782,cardiotocography-3class,SVC,borderline_points_sampling,0,4,2,0.9432879637042968
+2026-09-27 02:07:13.729139,cardiotocography-3class,SVC,borderline_points_sampling,0,4,3,0.9494574104355582
+2026-09-27 02:07:15.109716,cardiotocography-3class,SVC,borderline_points_sampling,0,4,4,0.9617565013947629

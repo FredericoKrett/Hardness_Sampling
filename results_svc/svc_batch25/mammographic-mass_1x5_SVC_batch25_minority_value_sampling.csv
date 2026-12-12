@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:23:40.688683,mammographic-mass,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 04:23:40.706937,mammographic-mass,SVC,minority_value_sampling,0,0,1,0.0
+2026-09-27 04:23:40.721346,mammographic-mass,SVC,minority_value_sampling,0,0,2,0.44802551974480254
+2026-09-27 04:23:40.736035,mammographic-mass,SVC,minority_value_sampling,0,0,3,0.5157102334715251
+2026-09-27 04:23:40.752456,mammographic-mass,SVC,minority_value_sampling,0,0,4,0.49465415666593937
+2026-09-27 04:23:40.762576,mammographic-mass,SVC,minority_value_sampling,0,1,0,0.0
+2026-09-27 04:23:40.794681,mammographic-mass,SVC,minority_value_sampling,0,1,1,0.0
+2026-09-27 04:23:40.813781,mammographic-mass,SVC,minority_value_sampling,0,1,2,0.6775731310942579
+2026-09-27 04:23:40.836438,mammographic-mass,SVC,minority_value_sampling,0,1,3,0.6286665950359944
+2026-09-27 04:23:40.857569,mammographic-mass,SVC,minority_value_sampling,0,1,4,0.6381649795390911
+2026-09-27 04:23:40.865608,mammographic-mass,SVC,minority_value_sampling,0,2,0,0.0
+2026-09-27 04:23:40.881953,mammographic-mass,SVC,minority_value_sampling,0,2,1,0.009735744089012566
+2026-09-27 04:23:40.902011,mammographic-mass,SVC,minority_value_sampling,0,2,2,0.6050665800584605
+2026-09-27 04:23:40.923307,mammographic-mass,SVC,minority_value_sampling,0,2,3,0.5974193548387097
+2026-09-27 04:23:40.939967,mammographic-mass,SVC,minority_value_sampling,0,2,4,0.6174886926556107
+2026-09-27 04:23:40.945193,mammographic-mass,SVC,minority_value_sampling,0,3,0,0.4979722518676628
+2026-09-27 04:23:40.956768,mammographic-mass,SVC,minority_value_sampling,0,3,1,0.5765795567317235
+2026-09-27 04:23:40.968713,mammographic-mass,SVC,minority_value_sampling,0,3,2,0.6988316745997404
+2026-09-27 04:23:40.982293,mammographic-mass,SVC,minority_value_sampling,0,3,3,0.68773717879215
+2026-09-27 04:23:40.999358,mammographic-mass,SVC,minority_value_sampling,0,3,4,0.6674244884702826
+2026-09-27 04:23:41.008669,mammographic-mass,SVC,minority_value_sampling,0,4,0,0.0
+2026-09-27 04:23:41.022495,mammographic-mass,SVC,minority_value_sampling,0,4,1,0.5378050114892221
+2026-09-27 04:23:41.039350,mammographic-mass,SVC,minority_value_sampling,0,4,2,0.5326698398961489
+2026-09-27 04:23:41.057265,mammographic-mass,SVC,minority_value_sampling,0,4,3,0.5276623660616663
+2026-09-27 04:23:41.076904,mammographic-mass,SVC,minority_value_sampling,0,4,4,0.5500327011118378

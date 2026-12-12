@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:49:45.443747,yeast-4class,SVC,expected_error_reduction,0,0,0,0.025508533168370873
+2026-09-27 22:49:58.947136,yeast-4class,SVC,expected_error_reduction,0,0,1,0.3729607036459073
+2026-09-27 22:50:20.691669,yeast-4class,SVC,expected_error_reduction,0,0,2,0.2052668704443923
+2026-09-27 22:50:51.909213,yeast-4class,SVC,expected_error_reduction,0,0,3,0.4021334128217685
+2026-09-27 22:51:34.357110,yeast-4class,SVC,expected_error_reduction,0,0,4,0.5146475467215375
+2026-09-27 22:51:34.365557,yeast-4class,SVC,expected_error_reduction,0,1,0,0.010056110179989752
+2026-09-27 22:51:47.866134,yeast-4class,SVC,expected_error_reduction,0,1,1,0.1658041813289175
+2026-09-27 22:52:08.649844,yeast-4class,SVC,expected_error_reduction,0,1,2,0.23122739842586693
+2026-09-27 22:52:38.393454,yeast-4class,SVC,expected_error_reduction,0,1,3,0.32971579450716226
+2026-09-27 22:53:16.180748,yeast-4class,SVC,expected_error_reduction,0,1,4,0.2917027432264059
+2026-09-27 22:53:16.187242,yeast-4class,SVC,expected_error_reduction,0,2,0,0.03049043905322757
+2026-09-27 22:53:29.739394,yeast-4class,SVC,expected_error_reduction,0,2,1,0.03806432575981111
+2026-09-27 22:53:50.922409,yeast-4class,SVC,expected_error_reduction,0,2,2,0.30598010935549136
+2026-09-27 22:54:18.694057,yeast-4class,SVC,expected_error_reduction,0,2,3,0.3140425531914893
+2026-09-27 22:54:50.936263,yeast-4class,SVC,expected_error_reduction,0,2,4,0.406939270916168
+2026-09-27 22:54:50.943588,yeast-4class,SVC,expected_error_reduction,0,3,0,0.07407407407407407
+2026-09-27 22:55:03.503487,yeast-4class,SVC,expected_error_reduction,0,3,1,0.2590783260055365
+2026-09-27 22:55:22.256765,yeast-4class,SVC,expected_error_reduction,0,3,2,0.3317953699206735
+2026-09-27 22:55:48.017016,yeast-4class,SVC,expected_error_reduction,0,3,3,0.36914323962516726
+2026-09-27 22:56:22.362355,yeast-4class,SVC,expected_error_reduction,0,3,4,0.35588587049376386
+2026-09-27 22:56:22.368795,yeast-4class,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 22:56:34.322231,yeast-4class,SVC,expected_error_reduction,0,4,1,0.4200147838942516
+2026-09-27 22:56:54.324377,yeast-4class,SVC,expected_error_reduction,0,4,2,0.33979097629365285
+2026-09-27 22:57:23.757780,yeast-4class,SVC,expected_error_reduction,0,4,3,0.3849823510535886
+2026-09-27 22:57:59.970871,yeast-4class,SVC,expected_error_reduction,0,4,4,0.4066052824968659

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:16:48.299180,pendigits,SVC,minority_value_sampling,0,0,0,0.4466050477218556
+2026-09-27 10:16:48.368352,pendigits,SVC,minority_value_sampling,0,0,1,0.14298513467403595
+2026-09-27 10:16:48.454327,pendigits,SVC,minority_value_sampling,0,0,2,0.24302284088114579
+2026-09-27 10:16:48.544388,pendigits,SVC,minority_value_sampling,0,0,3,0.32563418273316447
+2026-09-27 10:16:48.641627,pendigits,SVC,minority_value_sampling,0,0,4,0.35882868969152615
+2026-09-27 10:16:48.654251,pendigits,SVC,minority_value_sampling,0,1,0,0.664871883811716
+2026-09-27 10:16:48.708765,pendigits,SVC,minority_value_sampling,0,1,1,0.13281062248778142
+2026-09-27 10:16:48.777841,pendigits,SVC,minority_value_sampling,0,1,2,0.19707634013477116
+2026-09-27 10:16:48.865160,pendigits,SVC,minority_value_sampling,0,1,3,0.25498113469468353
+2026-09-27 10:16:48.959979,pendigits,SVC,minority_value_sampling,0,1,4,0.36501252143334273
+2026-09-27 10:16:48.972226,pendigits,SVC,minority_value_sampling,0,2,0,0.6894812346920345
+2026-09-27 10:16:49.026463,pendigits,SVC,minority_value_sampling,0,2,1,0.12050438475943381
+2026-09-27 10:16:49.093659,pendigits,SVC,minority_value_sampling,0,2,2,0.17730672773371148
+2026-09-27 10:16:49.172776,pendigits,SVC,minority_value_sampling,0,2,3,0.2925887064473698
+2026-09-27 10:16:49.270047,pendigits,SVC,minority_value_sampling,0,2,4,0.3850258063760925
+2026-09-27 10:16:49.282845,pendigits,SVC,minority_value_sampling,0,3,0,0.5564209390277437
+2026-09-27 10:16:49.339721,pendigits,SVC,minority_value_sampling,0,3,1,0.3065227075459134
+2026-09-27 10:16:49.411919,pendigits,SVC,minority_value_sampling,0,3,2,0.3414099900122838
+2026-09-27 10:16:49.493175,pendigits,SVC,minority_value_sampling,0,3,3,0.4022234769679759
+2026-09-27 10:16:49.588248,pendigits,SVC,minority_value_sampling,0,3,4,0.44244094426564007
+2026-09-27 10:16:49.600478,pendigits,SVC,minority_value_sampling,0,4,0,0.6123954120155017
+2026-09-27 10:16:49.659131,pendigits,SVC,minority_value_sampling,0,4,1,0.27418118782887657
+2026-09-27 10:16:49.735366,pendigits,SVC,minority_value_sampling,0,4,2,0.3191142551648203
+2026-09-27 10:16:49.819687,pendigits,SVC,minority_value_sampling,0,4,3,0.32153763607431995
+2026-09-27 10:16:49.917594,pendigits,SVC,minority_value_sampling,0,4,4,0.4509561462403817

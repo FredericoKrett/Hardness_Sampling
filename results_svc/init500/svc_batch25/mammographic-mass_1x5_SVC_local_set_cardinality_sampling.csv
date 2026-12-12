@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:37:06.153676,mammographic-mass,SVC,local_set_cardinality_sampling,0,0,0,0.5592648977816441
+2026-11-19 13:37:10.736164,mammographic-mass,SVC,local_set_cardinality_sampling,0,0,1,0.6018890457062209
+2026-11-19 13:37:11.742396,mammographic-mass,SVC,local_set_cardinality_sampling,0,0,2,0.5910794806323681
+2026-11-19 13:37:12.223374,mammographic-mass,SVC,local_set_cardinality_sampling,0,1,0,0.6891527253103076
+2026-11-19 13:37:13.184863,mammographic-mass,SVC,local_set_cardinality_sampling,0,1,1,0.6886823046157172
+2026-11-19 13:37:14.632810,mammographic-mass,SVC,local_set_cardinality_sampling,0,1,2,0.7196019039376893
+2026-11-19 13:37:14.974411,mammographic-mass,SVC,local_set_cardinality_sampling,0,2,0,0.6038657834726897
+2026-11-19 13:37:16.466112,mammographic-mass,SVC,local_set_cardinality_sampling,0,2,1,0.6026576625639909
+2026-11-19 13:37:17.261122,mammographic-mass,SVC,local_set_cardinality_sampling,0,2,2,0.6128188358404185
+2026-11-19 13:37:17.618301,mammographic-mass,SVC,local_set_cardinality_sampling,0,3,0,0.687262460636334
+2026-11-19 13:37:19.087400,mammographic-mass,SVC,local_set_cardinality_sampling,0,3,1,0.6974570745490112
+2026-11-19 13:37:19.393363,mammographic-mass,SVC,local_set_cardinality_sampling,0,3,2,0.687262460636334
+2026-11-19 13:37:19.697465,mammographic-mass,SVC,local_set_cardinality_sampling,0,4,0,0.5507183282542447
+2026-11-19 13:37:20.627758,mammographic-mass,SVC,local_set_cardinality_sampling,0,4,1,0.5912663755458516
+2026-11-19 13:37:20.978629,mammographic-mass,SVC,local_set_cardinality_sampling,0,4,2,0.5900131406044677

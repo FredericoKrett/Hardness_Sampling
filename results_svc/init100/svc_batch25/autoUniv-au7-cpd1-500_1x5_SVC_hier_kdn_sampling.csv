@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.587360,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,0,0,0.1809273072985228
+2026-11-20 04:00:03.018179,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,0,1,0.11769339845596338
+2026-11-20 04:00:06.339331,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,0,2,0.1357088703563306
+2026-11-20 04:00:08.044451,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,1,0,0.12267875420383079
+2026-11-20 04:00:10.065980,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,1,1,0.13030874039715912
+2026-11-20 04:00:11.713164,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,1,2,0.13222532725400804
+2026-11-20 04:00:13.183598,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,2,0,0.023687580025608113
+2026-11-20 04:00:14.056367,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,2,1,0.023687580025608113
+2026-11-20 04:00:14.330266,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,2,2,0.03125
+2026-11-20 04:00:14.690174,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,3,0,0.12415488629379223
+2026-11-20 04:00:16.730907,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,3,1,0.07450980392156858
+2026-11-20 04:00:18.281499,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,3,2,0.09578544061302696
+2026-11-20 04:00:18.984747,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,4,0,0.07785336356764916
+2026-11-20 04:00:20.260198,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,4,1,0.06319702602230481
+2026-11-20 04:00:21.318805,autoUniv-au7-cpd1-500,SVC,hier_kdn_sampling,0,4,2,0.12371899598990066

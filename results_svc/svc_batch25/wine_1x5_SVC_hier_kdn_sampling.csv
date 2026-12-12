@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:09:37.813981,wine,SVC,hier_kdn_sampling,0,0,0,0.5285714285714287
+2026-11-11 09:09:38.657393,wine,SVC,hier_kdn_sampling,0,0,1,0.7410071942446044
+2026-11-11 09:09:39.252676,wine,SVC,hier_kdn_sampling,0,0,2,0.916083916083916
+2026-11-11 09:09:39.541332,wine,SVC,hier_kdn_sampling,0,0,3,0.916083916083916
+2026-11-11 09:09:39.869084,wine,SVC,hier_kdn_sampling,0,0,4,0.916083916083916
+2026-11-11 09:09:39.943827,wine,SVC,hier_kdn_sampling,0,1,0,0.704225352112676
+2026-11-11 09:09:41.285109,wine,SVC,hier_kdn_sampling,0,1,1,0.7440758293838863
+2026-11-11 09:09:41.675142,wine,SVC,hier_kdn_sampling,0,1,2,1.0
+2026-11-11 09:09:41.935886,wine,SVC,hier_kdn_sampling,0,1,3,1.0
+2026-11-11 09:09:42.342721,wine,SVC,hier_kdn_sampling,0,1,4,1.0
+2026-11-11 09:09:42.411488,wine,SVC,hier_kdn_sampling,0,2,0,0.6651162790697673
+2026-11-11 09:09:43.128808,wine,SVC,hier_kdn_sampling,0,2,1,0.4347826086956522
+2026-11-11 09:09:43.730044,wine,SVC,hier_kdn_sampling,0,2,2,0.9150943396226415
+2026-11-11 09:09:44.115745,wine,SVC,hier_kdn_sampling,0,2,3,0.9577464788732395
+2026-11-11 09:09:44.273756,wine,SVC,hier_kdn_sampling,0,2,4,0.9577464788732395
+2026-11-11 09:09:44.325514,wine,SVC,hier_kdn_sampling,0,3,0,0.15999999999999992
+2026-11-11 09:09:45.795834,wine,SVC,hier_kdn_sampling,0,3,1,0.9132589838909542
+2026-11-11 09:09:46.269034,wine,SVC,hier_kdn_sampling,0,3,2,0.868421052631579
+2026-11-11 09:09:46.535163,wine,SVC,hier_kdn_sampling,0,3,3,1.0
+2026-11-11 09:09:46.848272,wine,SVC,hier_kdn_sampling,0,3,4,1.0
+2026-11-11 09:09:46.932166,wine,SVC,hier_kdn_sampling,0,4,0,0.5777479892761395
+2026-11-11 09:09:48.125252,wine,SVC,hier_kdn_sampling,0,4,1,0.9125
+2026-11-11 09:09:48.671343,wine,SVC,hier_kdn_sampling,0,4,2,1.0
+2026-11-11 09:09:48.974003,wine,SVC,hier_kdn_sampling,0,4,3,1.0
+2026-11-11 09:09:49.328195,wine,SVC,hier_kdn_sampling,0,4,4,1.0

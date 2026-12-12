@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:54:52.934504,pima-indians-diabetes,SVC,harmfulness_sampling,0,0,0,0.4185214626391097
+2026-11-19 13:54:53.609233,pima-indians-diabetes,SVC,harmfulness_sampling,0,0,1,0.3989071038251366
+2026-11-19 13:54:53.995507,pima-indians-diabetes,SVC,harmfulness_sampling,0,0,2,0.42172154823801267
+2026-11-19 13:54:54.185596,pima-indians-diabetes,SVC,harmfulness_sampling,0,1,0,0.5103338632750397
+2026-11-19 13:54:54.613097,pima-indians-diabetes,SVC,harmfulness_sampling,0,1,1,0.5234577760031942
+2026-11-19 13:54:55.001163,pima-indians-diabetes,SVC,harmfulness_sampling,0,1,2,0.47167222113311114
+2026-11-19 13:54:55.312595,pima-indians-diabetes,SVC,harmfulness_sampling,0,2,0,0.4732041049030786
+2026-11-19 13:54:55.868681,pima-indians-diabetes,SVC,harmfulness_sampling,0,2,1,0.4464736739848456
+2026-11-19 13:54:56.643876,pima-indians-diabetes,SVC,harmfulness_sampling,0,2,2,0.3934619929105948
+2026-11-19 13:54:56.767380,pima-indians-diabetes,SVC,harmfulness_sampling,0,3,0,0.37786373103243087
+2026-11-19 13:54:56.848738,pima-indians-diabetes,SVC,harmfulness_sampling,0,3,1,0.3475156203510861
+2026-11-19 13:54:57.065567,pima-indians-diabetes,SVC,harmfulness_sampling,0,3,2,0.45362718089990817
+2026-11-19 13:54:57.528577,pima-indians-diabetes,SVC,harmfulness_sampling,0,4,0,0.3947901591895804
+2026-11-19 13:54:57.986559,pima-indians-diabetes,SVC,harmfulness_sampling,0,4,1,0.39910230035533945
+2026-11-19 13:54:58.431565,pima-indians-diabetes,SVC,harmfulness_sampling,0,4,2,0.3937735849056604

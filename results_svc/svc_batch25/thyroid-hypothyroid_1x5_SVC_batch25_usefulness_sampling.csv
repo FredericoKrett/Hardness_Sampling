@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:11:04.102107,thyroid-hypothyroid,SVC,usefulness_sampling,0,0,0,0.0
+2026-09-27 14:11:07.747378,thyroid-hypothyroid,SVC,usefulness_sampling,0,0,1,0.8105460778711941
+2026-09-27 14:11:11.381922,thyroid-hypothyroid,SVC,usefulness_sampling,0,0,2,0.6919076773317622
+2026-09-27 14:11:14.984466,thyroid-hypothyroid,SVC,usefulness_sampling,0,0,3,0.7979923989671879
+2026-09-27 14:11:18.229306,thyroid-hypothyroid,SVC,usefulness_sampling,0,0,4,0.7759159832438491
+2026-09-27 14:11:18.238299,thyroid-hypothyroid,SVC,usefulness_sampling,0,1,0,0.36702752054258514
+2026-09-27 14:11:21.748329,thyroid-hypothyroid,SVC,usefulness_sampling,0,1,1,0.0449271618388688
+2026-09-27 14:11:25.278295,thyroid-hypothyroid,SVC,usefulness_sampling,0,1,2,0.7281317108088762
+2026-09-27 14:11:28.948072,thyroid-hypothyroid,SVC,usefulness_sampling,0,1,3,0.6557911908646004
+2026-09-27 14:11:32.125360,thyroid-hypothyroid,SVC,usefulness_sampling,0,1,4,0.6557911908646004
+2026-09-27 14:11:32.134496,thyroid-hypothyroid,SVC,usefulness_sampling,0,2,0,0.06164698665848789
+2026-09-27 14:11:35.623286,thyroid-hypothyroid,SVC,usefulness_sampling,0,2,1,0.4014523998638375
+2026-09-27 14:11:39.179521,thyroid-hypothyroid,SVC,usefulness_sampling,0,2,2,0.7089655172413794
+2026-09-27 14:11:42.724235,thyroid-hypothyroid,SVC,usefulness_sampling,0,2,3,0.7441947216264104
+2026-09-27 14:11:45.979218,thyroid-hypothyroid,SVC,usefulness_sampling,0,2,4,0.7909950472760018
+2026-09-27 14:11:45.990098,thyroid-hypothyroid,SVC,usefulness_sampling,0,3,0,0.061642432930575586
+2026-09-27 14:11:49.388022,thyroid-hypothyroid,SVC,usefulness_sampling,0,3,1,0.3855437843636851
+2026-09-27 14:11:54.817049,thyroid-hypothyroid,SVC,usefulness_sampling,0,3,2,0.5974252380313799
+2026-09-27 14:11:57.975333,thyroid-hypothyroid,SVC,usefulness_sampling,0,3,3,0.6393608927212782
+2026-09-27 14:12:01.332874,thyroid-hypothyroid,SVC,usefulness_sampling,0,3,4,0.5867480383609416
+2026-09-27 14:12:01.343399,thyroid-hypothyroid,SVC,usefulness_sampling,0,4,0,0.0
+2026-09-27 14:12:05.041959,thyroid-hypothyroid,SVC,usefulness_sampling,0,4,1,0.7422044960116025
+2026-09-27 14:12:08.919194,thyroid-hypothyroid,SVC,usefulness_sampling,0,4,2,0.7396529999030725
+2026-09-27 14:12:12.153946,thyroid-hypothyroid,SVC,usefulness_sampling,0,4,3,0.7758335303854339
+2026-09-27 14:12:15.398329,thyroid-hypothyroid,SVC,usefulness_sampling,0,4,4,0.7909801563439567

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:08:36.027231,cardiotocography-3class,SVC,usefulness_sampling,0,0,0,0.0351193375547979
+2026-09-27 02:08:37.222472,cardiotocography-3class,SVC,usefulness_sampling,0,0,1,0.7006503700381251
+2026-09-27 02:08:38.000915,cardiotocography-3class,SVC,usefulness_sampling,0,0,2,0.8225837798817226
+2026-09-27 02:08:38.758507,cardiotocography-3class,SVC,usefulness_sampling,0,0,3,0.9407327253053022
+2026-09-27 02:08:39.497580,cardiotocography-3class,SVC,usefulness_sampling,0,0,4,0.9676183526407005
+2026-09-27 02:08:39.505368,cardiotocography-3class,SVC,usefulness_sampling,0,1,0,0.4542178889359897
+2026-09-27 02:08:40.443925,cardiotocography-3class,SVC,usefulness_sampling,0,1,1,0.8385631709331132
+2026-09-27 02:08:41.245763,cardiotocography-3class,SVC,usefulness_sampling,0,1,2,0.9416404748100454
+2026-09-27 02:08:42.003172,cardiotocography-3class,SVC,usefulness_sampling,0,1,3,0.9606031579272626
+2026-09-27 02:08:42.774404,cardiotocography-3class,SVC,usefulness_sampling,0,1,4,0.9479086869924928
+2026-09-27 02:08:42.782220,cardiotocography-3class,SVC,usefulness_sampling,0,2,0,0.5059513279927219
+2026-09-27 02:08:43.729631,cardiotocography-3class,SVC,usefulness_sampling,0,2,1,0.29985063480209107
+2026-09-27 02:08:44.518828,cardiotocography-3class,SVC,usefulness_sampling,0,2,2,0.42214989081620047
+2026-09-27 02:08:45.266563,cardiotocography-3class,SVC,usefulness_sampling,0,2,3,0.6404002501563477
+2026-09-27 02:08:46.042786,cardiotocography-3class,SVC,usefulness_sampling,0,2,4,0.9543865566833277
+2026-09-27 02:08:46.051167,cardiotocography-3class,SVC,usefulness_sampling,0,3,0,0.0
+2026-09-27 02:08:47.006516,cardiotocography-3class,SVC,usefulness_sampling,0,3,1,0.3051013734466972
+2026-09-27 02:08:47.857957,cardiotocography-3class,SVC,usefulness_sampling,0,3,2,0.2661479428693243
+2026-09-27 02:08:48.649181,cardiotocography-3class,SVC,usefulness_sampling,0,3,3,0.4777065171473559
+2026-09-27 02:08:49.505639,cardiotocography-3class,SVC,usefulness_sampling,0,3,4,0.8754359740906826
+2026-09-27 02:08:49.522777,cardiotocography-3class,SVC,usefulness_sampling,0,4,0,0.118089013977007
+2026-09-27 02:08:50.514986,cardiotocography-3class,SVC,usefulness_sampling,0,4,1,0.710646315589474
+2026-09-27 02:08:51.333413,cardiotocography-3class,SVC,usefulness_sampling,0,4,2,0.7985483632054511
+2026-09-27 02:08:52.095630,cardiotocography-3class,SVC,usefulness_sampling,0,4,3,0.9407949726031638
+2026-09-27 02:08:52.862715,cardiotocography-3class,SVC,usefulness_sampling,0,4,4,0.9498805978949851

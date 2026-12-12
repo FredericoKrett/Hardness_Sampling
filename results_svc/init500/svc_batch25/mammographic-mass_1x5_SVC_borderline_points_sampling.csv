@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:37:10.562782,mammographic-mass,SVC,borderline_points_sampling,0,0,0,0.5592648977816441
+2026-11-19 13:37:11.493534,mammographic-mass,SVC,borderline_points_sampling,0,0,1,0.622842253826946
+2026-11-19 13:37:12.169128,mammographic-mass,SVC,borderline_points_sampling,0,0,2,0.59041192795342
+2026-11-19 13:37:12.584899,mammographic-mass,SVC,borderline_points_sampling,0,1,0,0.6891527253103076
+2026-11-19 13:37:13.165382,mammographic-mass,SVC,borderline_points_sampling,0,1,1,0.7191765980498375
+2026-11-19 13:37:13.919337,mammographic-mass,SVC,borderline_points_sampling,0,1,2,0.6891527253103076
+2026-11-19 13:37:14.296350,mammographic-mass,SVC,borderline_points_sampling,0,2,0,0.6038657834726897
+2026-11-19 13:37:14.853856,mammographic-mass,SVC,borderline_points_sampling,0,2,1,0.6128188358404185
+2026-11-19 13:37:16.395664,mammographic-mass,SVC,borderline_points_sampling,0,2,2,0.6026576625639909
+2026-11-19 13:37:16.709248,mammographic-mass,SVC,borderline_points_sampling,0,3,0,0.687262460636334
+2026-11-19 13:37:17.302890,mammographic-mass,SVC,borderline_points_sampling,0,3,1,0.6770833333333333
+2026-11-19 13:37:17.958690,mammographic-mass,SVC,borderline_points_sampling,0,3,2,0.6770833333333333
+2026-11-19 13:37:18.311465,mammographic-mass,SVC,borderline_points_sampling,0,4,0,0.5507183282542447
+2026-11-19 13:37:18.941127,mammographic-mass,SVC,borderline_points_sampling,0,4,1,0.5811061415948511
+2026-11-19 13:37:19.392389,mammographic-mass,SVC,borderline_points_sampling,0,4,2,0.5703056768558952

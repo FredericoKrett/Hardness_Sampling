@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:50:47.747482,steel-plates-faults,SVC,density_weighted_sampling,0,0,0,0.24841003622702273
+2026-09-27 12:50:47.842495,steel-plates-faults,SVC,density_weighted_sampling,0,0,1,0.1956143322780004
+2026-09-27 12:50:47.944360,steel-plates-faults,SVC,density_weighted_sampling,0,0,2,0.289679351398729
+2026-09-27 12:50:48.045934,steel-plates-faults,SVC,density_weighted_sampling,0,0,3,0.2054300927200955
+2026-09-27 12:50:48.174692,steel-plates-faults,SVC,density_weighted_sampling,0,0,4,0.12473749624994634
+2026-09-27 12:50:48.193360,steel-plates-faults,SVC,density_weighted_sampling,0,1,0,0.0
+2026-09-27 12:50:48.290037,steel-plates-faults,SVC,density_weighted_sampling,0,1,1,0.3478208668507624
+2026-09-27 12:50:48.356942,steel-plates-faults,SVC,density_weighted_sampling,0,1,2,0.3455337950800096
+2026-09-27 12:50:48.445008,steel-plates-faults,SVC,density_weighted_sampling,0,1,3,0.33174961396840486
+2026-09-27 12:50:48.571621,steel-plates-faults,SVC,density_weighted_sampling,0,1,4,0.340696686491079
+2026-09-27 12:50:48.594659,steel-plates-faults,SVC,density_weighted_sampling,0,2,0,0.18980908608803249
+2026-09-27 12:50:48.661118,steel-plates-faults,SVC,density_weighted_sampling,0,2,1,0.19852808379989162
+2026-09-27 12:50:48.709341,steel-plates-faults,SVC,density_weighted_sampling,0,2,2,0.19852808379989162
+2026-09-27 12:50:48.789719,steel-plates-faults,SVC,density_weighted_sampling,0,2,3,0.1974724974997727
+2026-09-27 12:50:48.837734,steel-plates-faults,SVC,density_weighted_sampling,0,2,4,0.19527760051052967
+2026-09-27 12:50:48.846544,steel-plates-faults,SVC,density_weighted_sampling,0,3,0,0.4221616654520105
+2026-09-27 12:50:48.907000,steel-plates-faults,SVC,density_weighted_sampling,0,3,1,0.05137566827487294
+2026-09-27 12:50:48.987347,steel-plates-faults,SVC,density_weighted_sampling,0,3,2,0.07764768612117046
+2026-09-27 12:50:49.036667,steel-plates-faults,SVC,density_weighted_sampling,0,3,3,0.063489944830041
+2026-09-27 12:50:49.105844,steel-plates-faults,SVC,density_weighted_sampling,0,3,4,0.07937138568842983
+2026-09-27 12:50:49.121914,steel-plates-faults,SVC,density_weighted_sampling,0,4,0,0.0
+2026-09-27 12:50:49.195358,steel-plates-faults,SVC,density_weighted_sampling,0,4,1,0.3769955226184962
+2026-09-27 12:50:49.242099,steel-plates-faults,SVC,density_weighted_sampling,0,4,2,0.3867418725013171
+2026-09-27 12:50:49.289318,steel-plates-faults,SVC,density_weighted_sampling,0,4,3,0.37242215932066314
+2026-09-27 12:50:49.340991,steel-plates-faults,SVC,density_weighted_sampling,0,4,4,0.3898411699952823

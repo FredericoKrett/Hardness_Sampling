@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:00:17.127275,balance-scale,SVC,tree_depth_pruned_sampling,0,0,0,0.14581885568681963
+2026-09-27 02:00:18.671281,balance-scale,SVC,tree_depth_pruned_sampling,0,0,1,0.6890547263681592
+2026-09-27 02:00:20.021314,balance-scale,SVC,tree_depth_pruned_sampling,0,0,2,0.7777119146413752
+2026-09-27 02:00:21.376750,balance-scale,SVC,tree_depth_pruned_sampling,0,0,3,0.7202920739606642
+2026-09-27 02:00:22.719398,balance-scale,SVC,tree_depth_pruned_sampling,0,0,4,0.7510251903925015
+2026-09-27 02:00:22.725690,balance-scale,SVC,tree_depth_pruned_sampling,0,1,0,0.021289698249318145
+2026-09-27 02:00:24.067003,balance-scale,SVC,tree_depth_pruned_sampling,0,1,1,0.24492819694552093
+2026-09-27 02:00:25.354136,balance-scale,SVC,tree_depth_pruned_sampling,0,1,2,0.6149897330595482
+2026-09-27 02:00:26.676539,balance-scale,SVC,tree_depth_pruned_sampling,0,1,3,0.6294759307564619
+2026-09-27 02:00:28.035570,balance-scale,SVC,tree_depth_pruned_sampling,0,1,4,0.7778436018957346
+2026-09-27 02:00:28.045086,balance-scale,SVC,tree_depth_pruned_sampling,0,2,0,0.04272092499436886
+2026-09-27 02:00:29.483165,balance-scale,SVC,tree_depth_pruned_sampling,0,2,1,0.4600431965442765
+2026-09-27 02:00:31.373835,balance-scale,SVC,tree_depth_pruned_sampling,0,2,2,0.36920549231310884
+2026-09-27 02:00:33.212976,balance-scale,SVC,tree_depth_pruned_sampling,0,2,3,0.7036861443641105
+2026-09-27 02:00:35.380358,balance-scale,SVC,tree_depth_pruned_sampling,0,2,4,0.6590370018975332
+2026-09-27 02:00:35.388366,balance-scale,SVC,tree_depth_pruned_sampling,0,3,0,0.06015037593984962
+2026-09-27 02:00:37.115185,balance-scale,SVC,tree_depth_pruned_sampling,0,3,1,0.5262347506810375
+2026-09-27 02:00:38.526227,balance-scale,SVC,tree_depth_pruned_sampling,0,3,2,0.6301775147928994
+2026-09-27 02:00:39.917860,balance-scale,SVC,tree_depth_pruned_sampling,0,3,3,0.7335070472580836
+2026-09-27 02:00:41.302875,balance-scale,SVC,tree_depth_pruned_sampling,0,3,4,0.7482823975361289
+2026-09-27 02:00:41.309097,balance-scale,SVC,tree_depth_pruned_sampling,0,4,0,0.42795118516780095
+2026-09-27 02:00:42.890473,balance-scale,SVC,tree_depth_pruned_sampling,0,4,1,0.3880597014925373
+2026-09-27 02:00:44.700375,balance-scale,SVC,tree_depth_pruned_sampling,0,4,2,0.4776119402985075
+2026-09-27 02:00:46.077190,balance-scale,SVC,tree_depth_pruned_sampling,0,4,3,0.5522388059701493
+2026-09-27 02:00:47.326489,balance-scale,SVC,tree_depth_pruned_sampling,0,4,4,0.7014925373134329

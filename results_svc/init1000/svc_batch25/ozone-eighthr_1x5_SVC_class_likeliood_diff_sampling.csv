@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:12:03.027043,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-11-20 13:12:04.737636,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,0,1,0.0
+2026-11-20 13:12:06.751425,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,0,2,0.0
+2026-11-20 13:12:08.750511,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,1,0,0.0
+2026-11-20 13:12:10.748753,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,1,1,0.0
+2026-11-20 13:12:12.843625,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,1,2,0.0
+2026-11-20 13:12:14.362450,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,2,0,0.11104617182933951
+2026-11-20 13:12:20.812657,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,2,1,0.09846632585018888
+2026-11-20 13:12:23.100418,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,2,2,0.09846632585018888
+2026-11-20 13:12:25.045068,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,3,0,0.0
+2026-11-20 13:12:27.541972,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,3,1,0.0
+2026-11-20 13:12:29.619952,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,3,2,0.0
+2026-11-20 13:12:31.547005,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,4,0,0.11103302881236832
+2026-11-20 13:12:32.588967,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,4,1,0.11103302881236832
+2026-11-20 13:12:34.617792,ozone-eighthr,SVC,class_likeliood_diff_sampling,0,4,2,0.11103302881236832

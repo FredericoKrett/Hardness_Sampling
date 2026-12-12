@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:50:51.219644,ozone-eighthr,SVC,hierarchical_sampling,0,0,0,0.0
+2026-11-18 03:50:52.996954,ozone-eighthr,SVC,hierarchical_sampling,0,0,1,0.0
+2026-11-18 03:50:53.084770,ozone-eighthr,SVC,hierarchical_sampling,0,0,2,0.0
+2026-11-18 03:50:53.107384,ozone-eighthr,SVC,hierarchical_sampling,0,1,0,0.0
+2026-11-18 03:50:54.882398,ozone-eighthr,SVC,hierarchical_sampling,0,1,1,0.17927964386887907
+2026-11-18 03:50:55.166605,ozone-eighthr,SVC,hierarchical_sampling,0,1,2,0.2305746661270741
+2026-11-18 03:50:55.289346,ozone-eighthr,SVC,hierarchical_sampling,0,2,0,0.0
+2026-11-18 03:50:58.528544,ozone-eighthr,SVC,hierarchical_sampling,0,2,1,0.0
+2026-11-18 03:50:58.812190,ozone-eighthr,SVC,hierarchical_sampling,0,2,2,0.0
+2026-11-18 03:50:58.950915,ozone-eighthr,SVC,hierarchical_sampling,0,3,0,0.0
+2026-11-18 03:51:00.907353,ozone-eighthr,SVC,hierarchical_sampling,0,3,1,0.0
+2026-11-18 03:51:01.309067,ozone-eighthr,SVC,hierarchical_sampling,0,3,2,0.0
+2026-11-18 03:51:01.451459,ozone-eighthr,SVC,hierarchical_sampling,0,4,0,0.0
+2026-11-18 03:51:04.005810,ozone-eighthr,SVC,hierarchical_sampling,0,4,1,0.0
+2026-11-18 03:51:04.504924,ozone-eighthr,SVC,hierarchical_sampling,0,4,2,0.0

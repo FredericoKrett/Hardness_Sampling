@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:06:39.823106,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,0,0,0.016897081413210335
+2026-09-27 03:06:39.915659,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,0,1,0.14353687549563832
+2026-09-27 03:06:39.991609,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,0,2,0.15102040816326534
+2026-09-27 03:06:40.064354,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,0,3,0.18566775244299683
+2026-09-27 03:06:40.126693,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,0,4,0.048400328137817805
+2026-09-27 03:06:40.137249,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,1,0,0.055597867479055485
+2026-09-27 03:06:40.219102,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,1,1,0.16805324459234605
+2026-09-27 03:06:40.304422,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,1,2,0.1125718981101067
+2026-09-27 03:06:40.371638,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,1,3,0.21696574225122356
+2026-09-27 03:06:40.430113,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,1,4,0.24217462932454703
+2026-09-27 03:06:40.438238,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,2,0,0.05198776758409773
+2026-09-27 03:06:40.511834,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,2,1,-0.05802047781569941
+2026-09-27 03:06:40.612909,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,2,2,-0.03678929765886285
+2026-09-27 03:06:40.671240,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,2,3,-0.06312292358803973
+2026-09-27 03:06:40.725776,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,2,4,-0.0033444816053511683
+2026-09-27 03:06:40.735309,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,3,0,0.010819165378670781
+2026-09-27 03:06:40.812947,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,3,1,0.06821963394342767
+2026-09-27 03:06:40.882534,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,3,2,0.12162162162162171
+2026-09-27 03:06:40.944400,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,3,3,0.05882352941176472
+2026-09-27 03:06:41.001079,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,3,4,0.09471919530595141
+2026-09-27 03:06:41.009462,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,4,0,-0.06302201974183763
+2026-09-27 03:06:41.082400,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,4,1,0.08045977011494265
+2026-09-27 03:06:41.144172,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,4,2,-0.056977704376548255
+2026-09-27 03:06:41.208011,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,4,3,-0.015561015561015523
+2026-09-27 03:06:41.263045,heart-disease-processed-va,SVC,local_set_cardinality_sampling,0,4,4,0.08121410992616906

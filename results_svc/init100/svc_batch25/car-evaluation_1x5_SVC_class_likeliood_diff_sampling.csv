@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:52.511327,car-evaluation,SVC,class_likeliood_diff_sampling,0,0,0,0.4934938191281718
+2026-11-18 03:41:52.793000,car-evaluation,SVC,class_likeliood_diff_sampling,0,0,1,0.5825273834436212
+2026-11-18 03:41:55.544391,car-evaluation,SVC,class_likeliood_diff_sampling,0,0,2,0.6066332131096126
+2026-11-18 03:41:55.991632,car-evaluation,SVC,class_likeliood_diff_sampling,0,1,0,0.4019150726681374
+2026-11-18 03:41:56.458623,car-evaluation,SVC,class_likeliood_diff_sampling,0,1,1,0.6088511647732537
+2026-11-18 03:41:57.003925,car-evaluation,SVC,class_likeliood_diff_sampling,0,1,2,0.6450109553785692
+2026-11-18 03:41:57.223867,car-evaluation,SVC,class_likeliood_diff_sampling,0,2,0,0.5357026675341574
+2026-11-18 03:41:57.557720,car-evaluation,SVC,class_likeliood_diff_sampling,0,2,1,0.6073400142337801
+2026-11-18 03:41:57.908668,car-evaluation,SVC,class_likeliood_diff_sampling,0,2,2,0.6464862254091508
+2026-11-18 03:41:58.075740,car-evaluation,SVC,class_likeliood_diff_sampling,0,3,0,0.38073869520193304
+2026-11-18 03:41:58.520458,car-evaluation,SVC,class_likeliood_diff_sampling,0,3,1,0.6341816078658185
+2026-11-18 03:41:59.060294,car-evaluation,SVC,class_likeliood_diff_sampling,0,3,2,0.6583520179372198
+2026-11-18 03:41:59.246074,car-evaluation,SVC,class_likeliood_diff_sampling,0,4,0,0.6161047035342742
+2026-11-18 03:41:59.513061,car-evaluation,SVC,class_likeliood_diff_sampling,0,4,1,0.6607484293908769
+2026-11-18 03:41:59.750036,car-evaluation,SVC,class_likeliood_diff_sampling,0,4,2,0.7067521382656585

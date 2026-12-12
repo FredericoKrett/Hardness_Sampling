@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:02:42.804431,glass,SVC,minority_value_sampling,0,0,0,0.13072776280323462
+2026-09-27 03:02:42.823552,glass,SVC,minority_value_sampling,0,0,1,0.26836813611755617
+2026-09-27 03:02:42.832964,glass,SVC,minority_value_sampling,0,0,2,0.30377794911333855
+2026-09-27 03:02:42.843810,glass,SVC,minority_value_sampling,0,0,3,0.2655279503105591
+2026-09-27 03:02:42.856603,glass,SVC,minority_value_sampling,0,0,4,0.4009287925696595
+2026-09-27 03:02:42.863459,glass,SVC,minority_value_sampling,0,1,0,0.3435114503816795
+2026-09-27 03:02:42.873804,glass,SVC,minority_value_sampling,0,1,1,0.23923076923076936
+2026-09-27 03:02:42.884508,glass,SVC,minority_value_sampling,0,1,2,0.1993793638479442
+2026-09-27 03:02:42.896217,glass,SVC,minority_value_sampling,0,1,3,0.3435114503816793
+2026-09-27 03:02:42.910870,glass,SVC,minority_value_sampling,0,1,4,0.44452887537993924
+2026-09-27 03:02:42.917280,glass,SVC,minority_value_sampling,0,2,0,0.2548138639281129
+2026-09-27 03:02:42.926794,glass,SVC,minority_value_sampling,0,2,1,0.08108108108108103
+2026-09-27 03:02:42.937523,glass,SVC,minority_value_sampling,0,2,2,0.3667157584683358
+2026-09-27 03:02:42.949121,glass,SVC,minority_value_sampling,0,2,3,0.46995377503852087
+2026-09-27 03:02:42.961432,glass,SVC,minority_value_sampling,0,2,4,0.5
+2026-09-27 03:02:42.970010,glass,SVC,minority_value_sampling,0,3,0,0.3959866220735786
+2026-09-27 03:02:42.978773,glass,SVC,minority_value_sampling,0,3,1,0.25158227848101267
+2026-09-27 03:02:42.990945,glass,SVC,minority_value_sampling,0,3,2,0.2206461780929867
+2026-09-27 03:02:43.008899,glass,SVC,minority_value_sampling,0,3,3,0.3676470588235293
+2026-09-27 03:02:43.021781,glass,SVC,minority_value_sampling,0,3,4,0.3705701078582435
+2026-09-27 03:02:43.027484,glass,SVC,minority_value_sampling,0,4,0,0.24096385542168675
+2026-09-27 03:02:43.036658,glass,SVC,minority_value_sampling,0,4,1,0.2429704397981255
+2026-09-27 03:02:43.046514,glass,SVC,minority_value_sampling,0,4,2,0.453213995117982
+2026-09-27 03:02:43.058375,glass,SVC,minority_value_sampling,0,4,3,0.42092457420924567
+2026-09-27 03:02:43.073059,glass,SVC,minority_value_sampling,0,4,4,0.41571194762684116

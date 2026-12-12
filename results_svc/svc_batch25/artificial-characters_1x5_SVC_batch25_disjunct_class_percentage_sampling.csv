@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:47:15.214405,artificial-characters,SVC,disjunct_class_percentage_sampling,0,0,0,0.09257016875044066
+2026-09-27 01:47:34.748378,artificial-characters,SVC,disjunct_class_percentage_sampling,0,0,1,0.07192347586680492
+2026-09-27 01:47:54.466396,artificial-characters,SVC,disjunct_class_percentage_sampling,0,0,2,0.10295216647492045
+2026-09-27 01:48:14.121043,artificial-characters,SVC,disjunct_class_percentage_sampling,0,0,3,0.1293110164563347
+2026-09-27 01:48:32.810185,artificial-characters,SVC,disjunct_class_percentage_sampling,0,0,4,0.21473394460093298
+2026-09-27 01:48:32.821498,artificial-characters,SVC,disjunct_class_percentage_sampling,0,1,0,0.147976297402156
+2026-09-27 01:48:52.036262,artificial-characters,SVC,disjunct_class_percentage_sampling,0,1,1,0.17389277488120958
+2026-09-27 01:49:12.148885,artificial-characters,SVC,disjunct_class_percentage_sampling,0,1,2,0.23736932927357401
+2026-09-27 01:49:32.206990,artificial-characters,SVC,disjunct_class_percentage_sampling,0,1,3,0.23151073923790055
+2026-09-27 01:49:50.417941,artificial-characters,SVC,disjunct_class_percentage_sampling,0,1,4,0.26316918508673814
+2026-09-27 01:49:50.429154,artificial-characters,SVC,disjunct_class_percentage_sampling,0,2,0,0.14996104355164364
+2026-09-27 01:50:09.753618,artificial-characters,SVC,disjunct_class_percentage_sampling,0,2,1,0.08524804056620128
+2026-09-27 01:50:29.146676,artificial-characters,SVC,disjunct_class_percentage_sampling,0,2,2,0.12340086933865013
+2026-09-27 01:50:50.133765,artificial-characters,SVC,disjunct_class_percentage_sampling,0,2,3,0.11746137003672297
+2026-09-27 01:51:10.372444,artificial-characters,SVC,disjunct_class_percentage_sampling,0,2,4,0.23377879357555442
+2026-09-27 01:51:10.383134,artificial-characters,SVC,disjunct_class_percentage_sampling,0,3,0,0.09675183125230424
+2026-09-27 01:51:30.883926,artificial-characters,SVC,disjunct_class_percentage_sampling,0,3,1,0.05595068881094312
+2026-09-27 01:51:49.905369,artificial-characters,SVC,disjunct_class_percentage_sampling,0,3,2,0.0971447469313933
+2026-09-27 01:52:09.061120,artificial-characters,SVC,disjunct_class_percentage_sampling,0,3,3,0.1713317968222342
+2026-09-27 01:52:30.159576,artificial-characters,SVC,disjunct_class_percentage_sampling,0,3,4,0.18701119482701012
+2026-09-27 01:52:30.171256,artificial-characters,SVC,disjunct_class_percentage_sampling,0,4,0,0.1523614400437897
+2026-09-27 01:52:49.555960,artificial-characters,SVC,disjunct_class_percentage_sampling,0,4,1,0.1122519324264295
+2026-09-27 01:53:10.330731,artificial-characters,SVC,disjunct_class_percentage_sampling,0,4,2,0.14890684325899728
+2026-09-27 01:53:29.249726,artificial-characters,SVC,disjunct_class_percentage_sampling,0,4,3,0.18074939424706638
+2026-09-27 01:53:47.475238,artificial-characters,SVC,disjunct_class_percentage_sampling,0,4,4,0.23203415283355278

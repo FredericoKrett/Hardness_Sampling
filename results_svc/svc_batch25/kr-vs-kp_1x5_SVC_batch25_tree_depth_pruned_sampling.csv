@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:19:11.821650,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-09-27 03:19:13.410298,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,0,1,0.47532742945785145
+2026-09-27 03:19:20.257639,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,0,2,0.5023673210642049
+2026-09-27 03:19:26.318999,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,0,3,0.311675779993567
+2026-09-27 03:19:31.805494,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,0,4,0.4080355178689279
+2026-09-27 03:19:31.815185,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,1,0,0.013701791181010226
+2026-09-27 03:19:34.192607,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,1,1,0.06834633584857386
+2026-09-27 03:19:38.291959,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,1,2,0.3672790329471489
+2026-09-27 03:19:43.557539,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,1,3,0.4370940689902303
+2026-09-27 03:19:49.687881,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,1,4,0.5459094542978118
+2026-09-27 03:19:49.698273,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,2,0,0.0362286608279524
+2026-09-27 03:19:54.507073,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,2,1,0.28101083618006906
+2026-09-27 03:19:59.253608,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,2,2,0.6057047313839845
+2026-09-27 03:20:05.240391,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,2,3,0.4416196356930089
+2026-09-27 03:20:11.391737,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,2,4,0.544082526532756
+2026-09-27 03:20:11.402100,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,3,0,0.0
+2026-09-27 03:20:12.991776,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,3,1,0.010277871803550997
+2026-09-27 03:20:17.410301,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,3,2,0.4084285944292385
+2026-09-27 03:20:23.089797,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,3,3,0.6129579982126898
+2026-09-27 03:20:29.261686,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,3,4,0.5635485270142937
+2026-09-27 03:20:29.274361,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,4,0,0.0
+2026-09-27 03:20:30.907573,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,4,1,0.22717128933825204
+2026-09-27 03:20:36.330919,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,4,2,0.5233619763694952
+2026-09-27 03:20:41.997387,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,4,3,0.550652524987997
+2026-09-27 03:20:47.638507,kr-vs-kp,SVC,tree_depth_pruned_sampling,0,4,4,0.6138745191669983

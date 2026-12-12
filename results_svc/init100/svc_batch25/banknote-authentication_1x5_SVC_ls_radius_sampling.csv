@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:41:44.082654,banknote-authentication,SVC,ls_radius_sampling,0,0,0,0.9633206178141756
+2026-11-18 03:41:46.776934,banknote-authentication,SVC,ls_radius_sampling,0,0,1,0.9779559118236473
+2026-11-18 03:41:49.959099,banknote-authentication,SVC,ls_radius_sampling,0,0,2,1.0
+2026-11-18 03:41:50.582913,banknote-authentication,SVC,ls_radius_sampling,0,1,0,0.9926397773198083
+2026-11-18 03:41:53.099535,banknote-authentication,SVC,ls_radius_sampling,0,1,1,0.9926397773198083
+2026-11-18 03:41:55.980408,banknote-authentication,SVC,ls_radius_sampling,0,1,2,1.0
+2026-11-18 03:41:56.254603,banknote-authentication,SVC,ls_radius_sampling,0,2,0,0.9558870881184931
+2026-11-18 03:41:59.994859,banknote-authentication,SVC,ls_radius_sampling,0,2,1,0.9778901500887621
+2026-11-18 03:42:04.271657,banknote-authentication,SVC,ls_radius_sampling,0,2,2,1.0
+2026-11-18 03:42:04.612288,banknote-authentication,SVC,ls_radius_sampling,0,3,0,0.9558870881184931
+2026-11-18 03:42:08.274580,banknote-authentication,SVC,ls_radius_sampling,0,3,1,0.9705439690389164
+2026-11-18 03:42:12.232904,banknote-authentication,SVC,ls_radius_sampling,0,3,2,0.9852481964035749
+2026-11-18 03:42:12.560955,banknote-authentication,SVC,ls_radius_sampling,0,4,0,0.9926181367530578
+2026-11-18 03:42:16.139783,banknote-authentication,SVC,ls_radius_sampling,0,4,1,1.0
+2026-11-18 03:42:18.558912,banknote-authentication,SVC,ls_radius_sampling,0,4,2,0.9926181367530578

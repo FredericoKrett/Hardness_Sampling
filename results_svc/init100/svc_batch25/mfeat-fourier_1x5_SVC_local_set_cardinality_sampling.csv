@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:44:42.074726,mfeat-fourier,SVC,local_set_cardinality_sampling,0,0,0,0.5388888888888888
+2026-11-18 03:44:57.771546,mfeat-fourier,SVC,local_set_cardinality_sampling,0,0,1,0.55
+2026-11-18 03:45:13.914240,mfeat-fourier,SVC,local_set_cardinality_sampling,0,0,2,0.5777777777777777
+2026-11-18 03:45:14.188712,mfeat-fourier,SVC,local_set_cardinality_sampling,0,1,0,0.5999999999999999
+2026-11-18 03:45:34.329442,mfeat-fourier,SVC,local_set_cardinality_sampling,0,1,1,0.6499999999999999
+2026-11-18 03:45:48.440997,mfeat-fourier,SVC,local_set_cardinality_sampling,0,1,2,0.6638888888888889
+2026-11-18 03:45:48.809879,mfeat-fourier,SVC,local_set_cardinality_sampling,0,2,0,0.6444444444444444
+2026-11-18 03:46:04.276533,mfeat-fourier,SVC,local_set_cardinality_sampling,0,2,1,0.6666666666666667
+2026-11-18 03:46:19.774606,mfeat-fourier,SVC,local_set_cardinality_sampling,0,2,2,0.6583333333333334
+2026-11-18 03:46:19.947310,mfeat-fourier,SVC,local_set_cardinality_sampling,0,3,0,0.575
+2026-11-18 03:46:37.854141,mfeat-fourier,SVC,local_set_cardinality_sampling,0,3,1,0.6305555555555555
+2026-11-18 03:46:56.736671,mfeat-fourier,SVC,local_set_cardinality_sampling,0,3,2,0.6111111111111112
+2026-11-18 03:46:56.886345,mfeat-fourier,SVC,local_set_cardinality_sampling,0,4,0,0.6138888888888887
+2026-11-18 03:47:14.034919,mfeat-fourier,SVC,local_set_cardinality_sampling,0,4,1,0.6333333333333333
+2026-11-18 03:47:30.627878,mfeat-fourier,SVC,local_set_cardinality_sampling,0,4,2,0.672222222222222

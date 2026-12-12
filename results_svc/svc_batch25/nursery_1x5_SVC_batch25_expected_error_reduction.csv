@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 08:14:20.158430,nursery,SVC,expected_error_reduction,0,0,0,0.17749824153264027
+2026-09-27 08:34:11.141543,nursery,SVC,expected_error_reduction,0,0,1,0.3289859175666452
+2026-09-27 09:12:13.995294,nursery,SVC,expected_error_reduction,0,0,2,0.5915560653086809
+2026-09-27 10:08:49.416963,nursery,SVC,expected_error_reduction,0,0,3,0.6579098487465378
+2026-09-27 11:22:30.826365,nursery,SVC,expected_error_reduction,0,0,4,0.7024203158203575
+2026-09-27 11:22:30.871453,nursery,SVC,expected_error_reduction,0,1,0,0.12438673475477802
+2026-09-27 11:43:13.598795,nursery,SVC,expected_error_reduction,0,1,1,0.3465337810324225
+2026-09-27 12:24:53.927854,nursery,SVC,expected_error_reduction,0,1,2,0.16349267024160963
+2026-09-27 13:24:31.693746,nursery,SVC,expected_error_reduction,0,1,3,0.49639739070959465
+2026-09-27 14:44:04.962927,nursery,SVC,expected_error_reduction,0,1,4,0.5970904140381981
+2026-09-27 14:44:04.977544,nursery,SVC,expected_error_reduction,0,2,0,0.13201954925514303
+2026-09-27 15:04:27.627142,nursery,SVC,expected_error_reduction,0,2,1,0.1079298703520607
+2026-09-27 15:45:38.034486,nursery,SVC,expected_error_reduction,0,2,2,0.1450690298024906
+2026-09-27 16:47:25.700155,nursery,SVC,expected_error_reduction,0,2,3,0.3016309865763477
+2026-09-27 18:02:32.852778,nursery,SVC,expected_error_reduction,0,2,4,0.30334728860356686
+2026-09-27 18:02:32.866051,nursery,SVC,expected_error_reduction,0,3,0,0.16434854598848658
+2026-09-27 18:20:57.600156,nursery,SVC,expected_error_reduction,0,3,1,0.10005346640527546
+2026-09-27 18:58:03.836683,nursery,SVC,expected_error_reduction,0,3,2,0.17018839171694533
+2026-09-27 19:53:01.691130,nursery,SVC,expected_error_reduction,0,3,3,0.6192863913463273
+2026-09-27 21:04:42.974185,nursery,SVC,expected_error_reduction,0,3,4,0.6992034461629872
+2026-09-27 21:04:42.992108,nursery,SVC,expected_error_reduction,0,4,0,0.15584945792346205
+2026-09-27 21:23:06.993647,nursery,SVC,expected_error_reduction,0,4,1,0.3453721051057197
+2026-09-27 22:00:15.437684,nursery,SVC,expected_error_reduction,0,4,2,0.3350984293919189
+2026-09-27 22:53:52.465333,nursery,SVC,expected_error_reduction,0,4,3,0.36343959909034207
+2026-09-27 23:54:47.270585,nursery,SVC,expected_error_reduction,0,4,4,0.713492338380014

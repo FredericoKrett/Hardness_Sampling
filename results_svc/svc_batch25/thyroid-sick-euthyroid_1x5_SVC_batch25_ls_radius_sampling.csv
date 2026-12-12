@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:16:49.574505,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 14:16:54.623575,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,0,1,0.5458851930719564
+2026-09-27 14:16:59.322983,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,0,2,0.5963010204081632
+2026-09-27 14:17:04.267081,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,0,3,0.5563952497300984
+2026-09-27 14:17:09.336570,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,0,4,0.7611771363893605
+2026-09-27 14:17:09.371291,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,1,0,0.069668984578937
+2026-09-27 14:17:14.574025,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,1,1,0.4706304010194735
+2026-09-27 14:17:19.286655,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,1,2,0.5434108340746797
+2026-09-27 14:17:24.921741,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,1,3,0.5582693649685974
+2026-09-27 14:17:29.387520,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,1,4,0.7014714204867006
+2026-09-27 14:17:29.397615,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,2,0,0.0
+2026-09-27 14:17:34.313367,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,2,1,0.6420448119431494
+2026-09-27 14:17:39.102971,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,2,2,0.24161341853035145
+2026-09-27 14:17:43.939118,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,2,3,0.638237073892288
+2026-09-27 14:17:48.769760,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,2,4,0.6729881513823387
+2026-09-27 14:17:48.790865,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,3,0,0.0
+2026-09-27 14:17:53.903234,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,3,1,0.45637608199630575
+2026-09-27 14:17:58.870316,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,3,2,0.6284339925173704
+2026-09-27 14:18:03.679138,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,3,3,0.10968001609981892
+2026-09-27 14:18:08.266229,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,3,4,0.13678355021356914
+2026-09-27 14:18:08.275523,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,4,0,0.0
+2026-09-27 14:18:12.880364,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,4,1,0.43873120671714083
+2026-09-27 14:18:18.126000,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,4,2,0.473805559113616
+2026-09-27 14:18:22.545818,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,4,3,0.46599620806198994
+2026-09-27 14:18:27.167778,thyroid-sick-euthyroid,SVC,ls_radius_sampling,0,4,4,0.6094595497361213

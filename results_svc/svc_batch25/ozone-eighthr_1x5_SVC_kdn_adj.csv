@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:59:45.115450,ozone-eighthr,SVC,kdn_adj,0,0,0,0.0
+2026-11-05 03:59:48.188806,ozone-eighthr,SVC,kdn_adj,0,0,1,0.0
+2026-11-05 03:59:51.271658,ozone-eighthr,SVC,kdn_adj,0,0,2,0.0
+2026-11-05 03:59:54.857647,ozone-eighthr,SVC,kdn_adj,0,0,3,0.0
+2026-11-05 03:59:57.974489,ozone-eighthr,SVC,kdn_adj,0,0,4,0.0
+2026-11-05 03:59:59.169195,ozone-eighthr,SVC,kdn_adj,0,1,0,0.0
+2026-11-05 04:00:03.035423,ozone-eighthr,SVC,kdn_adj,0,1,1,0.0
+2026-11-05 04:00:06.849031,ozone-eighthr,SVC,kdn_adj,0,1,2,0.0
+2026-11-05 04:00:09.604570,ozone-eighthr,SVC,kdn_adj,0,1,3,0.0
+2026-11-05 04:00:12.824085,ozone-eighthr,SVC,kdn_adj,0,1,4,0.0
+2026-11-05 04:00:13.614252,ozone-eighthr,SVC,kdn_adj,0,2,0,0.0
+2026-11-05 04:00:16.593550,ozone-eighthr,SVC,kdn_adj,0,2,1,0.0
+2026-11-05 04:00:19.875221,ozone-eighthr,SVC,kdn_adj,0,2,2,0.0
+2026-11-05 04:00:22.918075,ozone-eighthr,SVC,kdn_adj,0,2,3,0.0
+2026-11-05 04:00:25.788089,ozone-eighthr,SVC,kdn_adj,0,2,4,0.0
+2026-11-05 04:00:26.569913,ozone-eighthr,SVC,kdn_adj,0,3,0,0.0
+2026-11-05 04:00:29.688328,ozone-eighthr,SVC,kdn_adj,0,3,1,0.0
+2026-11-05 04:00:31.995412,ozone-eighthr,SVC,kdn_adj,0,3,2,0.0
+2026-11-05 04:00:34.435607,ozone-eighthr,SVC,kdn_adj,0,3,3,0.0
+2026-11-05 04:00:36.669436,ozone-eighthr,SVC,kdn_adj,0,3,4,0.0
+2026-11-05 04:00:37.109254,ozone-eighthr,SVC,kdn_adj,0,4,0,0.0
+2026-11-05 04:00:38.950466,ozone-eighthr,SVC,kdn_adj,0,4,1,0.0
+2026-11-05 04:00:40.259963,ozone-eighthr,SVC,kdn_adj,0,4,2,0.0
+2026-11-05 04:00:41.380929,ozone-eighthr,SVC,kdn_adj,0,4,3,0.0
+2026-11-05 04:00:42.437296,ozone-eighthr,SVC,kdn_adj,0,4,4,0.0

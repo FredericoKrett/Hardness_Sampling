@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:02:09.774552,ringnorm,SVC,disjunct_size_sampling,0,0,0,0.9418636518104119
+2026-11-18 04:02:12.991005,ringnorm,SVC,disjunct_size_sampling,0,0,1,0.9445775913720791
+2026-11-18 04:02:16.531615,ringnorm,SVC,disjunct_size_sampling,0,0,2,0.9432207430629012
+2026-11-18 04:02:16.694562,ringnorm,SVC,disjunct_size_sampling,0,1,0,0.9499859346857955
+2026-11-18 04:02:20.381306,ringnorm,SVC,disjunct_size_sampling,0,1,1,0.9459245172027629
+2026-11-18 04:02:23.335519,ringnorm,SVC,disjunct_size_sampling,0,1,2,0.9445705036155232
+2026-11-18 04:02:23.460780,ringnorm,SVC,disjunct_size_sampling,0,2,0,0.9432178385143097
+2026-11-18 04:02:26.109354,ringnorm,SVC,disjunct_size_sampling,0,2,1,0.945923134119762
+2026-11-18 04:02:30.606392,ringnorm,SVC,disjunct_size_sampling,0,2,2,0.9445676680052765
+2026-11-18 04:02:30.765877,ringnorm,SVC,disjunct_size_sampling,0,3,0,0.9607967789785972
+2026-11-18 04:02:34.074817,ringnorm,SVC,disjunct_size_sampling,0,3,1,0.939153410149869
+2026-11-18 04:02:37.089313,ringnorm,SVC,disjunct_size_sampling,0,3,2,0.9310370031978072
+2026-11-18 04:02:37.253464,ringnorm,SVC,disjunct_size_sampling,0,4,0,0.9350896172626532
+2026-11-18 04:02:40.510739,ringnorm,SVC,disjunct_size_sampling,0,4,1,0.9391527430601236
+2026-11-18 04:02:43.870024,ringnorm,SVC,disjunct_size_sampling,0,4,2,0.9256137323995146

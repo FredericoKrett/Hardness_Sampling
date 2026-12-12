@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:04:32.196469,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.332116788321168
+2026-09-27 03:04:32.240032,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.4548936170212766
+2026-09-27 03:04:32.276263,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.23545210384959725
+2026-09-27 03:04:32.313670,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.3049956178790535
+2026-09-27 03:04:32.352301,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.38356766256590513
+2026-09-27 03:04:32.357417,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,1,0,-0.044967880085653
+2026-09-27 03:04:32.396971,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.07072905331882495
+2026-09-27 03:04:32.433744,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.2081468218442255
+2026-09-27 03:04:32.471327,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.2951111111111112
+2026-09-27 03:04:32.510220,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.3049956178790535
+2026-09-27 03:04:32.515906,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.01984877126654061
+2026-09-27 03:04:32.550439,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.0
+2026-09-27 03:04:32.586135,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.2830558276199804
+2026-09-27 03:04:32.629520,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.3056910569105692
+2026-09-27 03:04:32.668694,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.3552389705882353
+2026-09-27 03:04:32.674432,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.2142857142857143
+2026-09-27 03:04:32.712361,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.22413793103448276
+2026-09-27 03:04:32.748985,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.3728222996515679
+2026-09-27 03:04:32.787776,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.3156934306569342
+2026-09-27 03:04:32.829148,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.28176795580110503
+2026-09-27 03:04:32.834836,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.1863618752421542
+2026-09-27 03:04:32.872056,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.0625
+2026-09-27 03:04:32.909675,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.296875
+2026-09-27 03:04:32.947316,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.246987951807229
+2026-09-27 03:04:32.986273,heart-disease-processed-cleveland,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.29584352078239595

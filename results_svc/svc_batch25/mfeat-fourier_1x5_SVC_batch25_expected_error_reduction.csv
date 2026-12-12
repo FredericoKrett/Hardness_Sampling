@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:24:21.953588,mfeat-fourier,SVC,expected_error_reduction,0,0,0,0.38888888888888884
+2026-09-27 04:27:21.191306,mfeat-fourier,SVC,expected_error_reduction,0,0,1,0.0888888888888889
+2026-09-27 04:31:28.514457,mfeat-fourier,SVC,expected_error_reduction,0,0,2,0.36388888888888893
+2026-09-27 04:36:59.474459,mfeat-fourier,SVC,expected_error_reduction,0,0,3,0.4500000000000002
+2026-09-27 04:44:08.249508,mfeat-fourier,SVC,expected_error_reduction,0,0,4,0.46944444444444444
+2026-09-27 04:44:08.270835,mfeat-fourier,SVC,expected_error_reduction,0,1,0,0.2916666666666665
+2026-09-27 04:47:08.445646,mfeat-fourier,SVC,expected_error_reduction,0,1,1,0.2777777777777778
+2026-09-27 04:51:52.414801,mfeat-fourier,SVC,expected_error_reduction,0,1,2,0.36111111111111094
+2026-09-27 04:58:29.016274,mfeat-fourier,SVC,expected_error_reduction,0,1,3,0.5333333333333334
+2026-09-27 05:07:04.481006,mfeat-fourier,SVC,expected_error_reduction,0,1,4,0.5638888888888889
+2026-09-27 05:07:04.490665,mfeat-fourier,SVC,expected_error_reduction,0,2,0,0.43333333333333346
+2026-09-27 05:10:12.955231,mfeat-fourier,SVC,expected_error_reduction,0,2,1,0.11388888888888904
+2026-09-27 05:14:40.175026,mfeat-fourier,SVC,expected_error_reduction,0,2,2,0.2777777777777778
+2026-09-27 05:20:26.780383,mfeat-fourier,SVC,expected_error_reduction,0,2,3,0.46111111111111125
+2026-09-27 05:27:35.405719,mfeat-fourier,SVC,expected_error_reduction,0,2,4,0.4222222222222223
+2026-09-27 05:27:35.420394,mfeat-fourier,SVC,expected_error_reduction,0,3,0,0.36388888888888904
+2026-09-27 05:30:46.013170,mfeat-fourier,SVC,expected_error_reduction,0,3,1,0.019444444444444486
+2026-09-27 05:34:49.771570,mfeat-fourier,SVC,expected_error_reduction,0,3,2,0.08888888888888902
+2026-09-27 05:40:22.790248,mfeat-fourier,SVC,expected_error_reduction,0,3,3,0.20000000000000018
+2026-09-27 05:47:43.089835,mfeat-fourier,SVC,expected_error_reduction,0,3,4,0.31111111111111134
+2026-09-27 05:47:43.104647,mfeat-fourier,SVC,expected_error_reduction,0,4,0,0.3833333333333332
+2026-09-27 05:50:54.490183,mfeat-fourier,SVC,expected_error_reduction,0,4,1,0.07777777777777772
+2026-09-27 05:55:24.793165,mfeat-fourier,SVC,expected_error_reduction,0,4,2,0.25277777777777777
+2026-09-27 06:00:57.979168,mfeat-fourier,SVC,expected_error_reduction,0,4,3,0.34444444444444444
+2026-09-27 06:07:56.238119,mfeat-fourier,SVC,expected_error_reduction,0,4,4,0.4555555555555556

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:01:39.947565,steel-plates-faults,SVC,mcm_sampling,0,0,0,0.9713907479591086
+2026-11-19 14:01:41.968055,steel-plates-faults,SVC,mcm_sampling,0,0,1,0.9828943318235785
+2026-11-19 14:01:43.832771,steel-plates-faults,SVC,mcm_sampling,0,0,2,0.9771525901562317
+2026-11-19 14:01:44.463694,steel-plates-faults,SVC,mcm_sampling,0,1,0,0.9771199433895507
+2026-11-19 14:01:46.122784,steel-plates-faults,SVC,mcm_sampling,0,1,1,0.9942900871203202
+2026-11-19 14:01:48.466913,steel-plates-faults,SVC,mcm_sampling,0,1,2,1.0
+2026-11-19 14:01:48.966571,steel-plates-faults,SVC,mcm_sampling,0,2,0,0.9770387028050657
+2026-11-19 14:01:50.083729,steel-plates-faults,SVC,mcm_sampling,0,2,1,0.9942900871203202
+2026-11-19 14:01:51.653173,steel-plates-faults,SVC,mcm_sampling,0,2,2,1.0
+2026-11-19 14:01:51.999368,steel-plates-faults,SVC,mcm_sampling,0,3,0,0.9828712696450644
+2026-11-19 14:01:53.648663,steel-plates-faults,SVC,mcm_sampling,0,3,1,0.9828712696450644
+2026-11-19 14:01:55.417197,steel-plates-faults,SVC,mcm_sampling,0,3,2,0.9886006404794783
+2026-11-19 14:01:55.921711,steel-plates-faults,SVC,mcm_sampling,0,4,0,0.9886006404794783
+2026-11-19 14:01:57.928158,steel-plates-faults,SVC,mcm_sampling,0,4,1,1.0
+2026-11-19 14:02:00.546247,steel-plates-faults,SVC,mcm_sampling,0,4,2,1.0

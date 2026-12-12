@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:44:09.797840,systhetic-control,SVC,hier_kdn_sampling,0,0,0,0.97
+2026-11-20 12:44:13.704170,systhetic-control,SVC,hier_kdn_sampling,0,0,1,0.94
+2026-11-20 12:44:14.310758,systhetic-control,SVC,hier_kdn_sampling,0,0,2,0.97
+2026-11-20 12:44:14.461482,systhetic-control,SVC,hier_kdn_sampling,0,1,0,0.99
+2026-11-20 12:44:17.235696,systhetic-control,SVC,hier_kdn_sampling,0,1,1,0.98
+2026-11-20 12:44:18.064840,systhetic-control,SVC,hier_kdn_sampling,0,1,2,1.0
+2026-11-20 12:44:18.903811,systhetic-control,SVC,hier_kdn_sampling,0,2,0,0.9299999999999999
+2026-11-20 12:44:21.003156,systhetic-control,SVC,hier_kdn_sampling,0,2,1,0.94
+2026-11-20 12:44:22.387779,systhetic-control,SVC,hier_kdn_sampling,0,2,2,0.99
+2026-11-20 12:44:23.275370,systhetic-control,SVC,hier_kdn_sampling,0,3,0,0.98
+2026-11-20 12:44:25.637781,systhetic-control,SVC,hier_kdn_sampling,0,3,1,1.0
+2026-11-20 12:44:26.882249,systhetic-control,SVC,hier_kdn_sampling,0,3,2,1.0
+2026-11-20 12:44:27.360561,systhetic-control,SVC,hier_kdn_sampling,0,4,0,0.89
+2026-11-20 12:44:33.368410,systhetic-control,SVC,hier_kdn_sampling,0,4,1,0.9299999999999999
+2026-11-20 12:44:36.665221,systhetic-control,SVC,hier_kdn_sampling,0,4,2,0.94

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:14:05.112646,optdigits,SVC,usefulness_sampling,0,0,0,0.6165718013507977
+2026-09-27 09:14:18.970395,optdigits,SVC,usefulness_sampling,0,0,1,0.3821579529683683
+2026-09-27 09:14:34.066190,optdigits,SVC,usefulness_sampling,0,0,2,0.6163225159963859
+2026-09-27 09:14:47.664838,optdigits,SVC,usefulness_sampling,0,0,3,0.7529162043004891
+2026-09-27 09:15:02.706220,optdigits,SVC,usefulness_sampling,0,0,4,0.8892880605271235
+2026-09-27 09:15:02.719871,optdigits,SVC,usefulness_sampling,0,1,0,0.48785909246441295
+2026-09-27 09:15:17.487639,optdigits,SVC,usefulness_sampling,0,1,1,0.37384806798771275
+2026-09-27 09:15:33.032187,optdigits,SVC,usefulness_sampling,0,1,2,0.6867051850314738
+2026-09-27 09:15:47.855293,optdigits,SVC,usefulness_sampling,0,1,3,0.8388869151679089
+2026-09-27 09:16:03.669417,optdigits,SVC,usefulness_sampling,0,1,4,0.8230856688628984
+2026-09-27 09:16:03.690790,optdigits,SVC,usefulness_sampling,0,2,0,0.5748252043534408
+2026-09-27 09:16:18.110636,optdigits,SVC,usefulness_sampling,0,2,1,0.33988612905608084
+2026-09-27 09:16:32.928590,optdigits,SVC,usefulness_sampling,0,2,2,0.5989062613986037
+2026-09-27 09:16:48.939902,optdigits,SVC,usefulness_sampling,0,2,3,0.8122062424980544
+2026-09-27 09:17:03.702334,optdigits,SVC,usefulness_sampling,0,2,4,0.7648033184543304
+2026-09-27 09:17:03.716785,optdigits,SVC,usefulness_sampling,0,3,0,0.6145540236353404
+2026-09-27 09:17:17.662168,optdigits,SVC,usefulness_sampling,0,3,1,0.5154430745029588
+2026-09-27 09:17:31.701935,optdigits,SVC,usefulness_sampling,0,3,2,0.7093169931018467
+2026-09-27 09:17:45.110552,optdigits,SVC,usefulness_sampling,0,3,3,0.8477626484810213
+2026-09-27 09:17:58.988353,optdigits,SVC,usefulness_sampling,0,3,4,0.879392353048789
+2026-09-27 09:17:59.002257,optdigits,SVC,usefulness_sampling,0,4,0,0.40594578337621856
+2026-09-27 09:18:12.701859,optdigits,SVC,usefulness_sampling,0,4,1,0.11232496442187745
+2026-09-27 09:18:26.582124,optdigits,SVC,usefulness_sampling,0,4,2,0.5001313954193536
+2026-09-27 09:18:39.956569,optdigits,SVC,usefulness_sampling,0,4,3,0.72520005030389
+2026-09-27 09:18:53.964260,optdigits,SVC,usefulness_sampling,0,4,4,0.7716726889954509

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:24:39.964775,spect-heart,SVC,random_sampling,0,0,0,0.0
+2026-09-27 12:24:39.984633,spect-heart,SVC,random_sampling,0,0,1,0.1346153846153847
+2026-09-27 12:24:39.993790,spect-heart,SVC,random_sampling,0,0,2,0.41219158200290273
+2026-09-27 12:24:40.003114,spect-heart,SVC,random_sampling,0,0,3,0.36842105263157887
+2026-09-27 12:24:40.015627,spect-heart,SVC,random_sampling,0,0,4,0.2660944206008584
+2026-09-27 12:24:40.023287,spect-heart,SVC,random_sampling,0,1,0,0.15967523680649542
+2026-09-27 12:24:40.030619,spect-heart,SVC,random_sampling,0,1,1,-0.04419889502762442
+2026-09-27 12:24:40.042840,spect-heart,SVC,random_sampling,0,1,2,0.09869375907111755
+2026-09-27 12:24:40.052829,spect-heart,SVC,random_sampling,0,1,3,0.12903225806451613
+2026-09-27 12:24:40.067550,spect-heart,SVC,random_sampling,0,1,4,0.2764456981664316
+2026-09-27 12:24:40.077429,spect-heart,SVC,random_sampling,0,2,0,0.0
+2026-09-27 12:24:40.087680,spect-heart,SVC,random_sampling,0,2,1,0.052765957446808565
+2026-09-27 12:24:40.095614,spect-heart,SVC,random_sampling,0,2,2,0.29773967264224477
+2026-09-27 12:24:40.105847,spect-heart,SVC,random_sampling,0,2,3,0.4092356687898089
+2026-09-27 12:24:40.116966,spect-heart,SVC,random_sampling,0,2,4,0.4092356687898089
+2026-09-27 12:24:40.124796,spect-heart,SVC,random_sampling,0,3,0,-0.12620734063103667
+2026-09-27 12:24:40.131771,spect-heart,SVC,random_sampling,0,3,1,0.5391304347826087
+2026-09-27 12:24:40.139839,spect-heart,SVC,random_sampling,0,3,2,0.4284687275341481
+2026-09-27 12:24:40.149228,spect-heart,SVC,random_sampling,0,3,3,0.4560117302052785
+2026-09-27 12:24:40.161068,spect-heart,SVC,random_sampling,0,3,4,0.40538519072550483
+2026-09-27 12:24:40.170052,spect-heart,SVC,random_sampling,0,4,0,0.0
+2026-09-27 12:24:40.178595,spect-heart,SVC,random_sampling,0,4,1,0.5397973950795948
+2026-09-27 12:24:40.188225,spect-heart,SVC,random_sampling,0,4,2,0.3522645578720345
+2026-09-27 12:24:40.216862,spect-heart,SVC,random_sampling,0,4,3,0.29123328380386326
+2026-09-27 12:24:40.231259,spect-heart,SVC,random_sampling,0,4,4,0.3005865102639296

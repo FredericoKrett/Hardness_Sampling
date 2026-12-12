@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:09:50.020359,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-09-27 02:09:50.033862,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,0,1,0.0
+2026-09-27 02:09:50.041288,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,0,2,0.0
+2026-09-27 02:09:50.052881,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,0,3,0.0
+2026-09-27 02:09:50.080445,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,0,4,0.0
+2026-09-27 02:09:50.085363,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,1,0,0.0
+2026-09-27 02:09:50.092739,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,1,1,0.0
+2026-09-27 02:09:50.100147,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,1,2,0.0
+2026-09-27 02:09:50.108925,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,1,3,0.0
+2026-09-27 02:09:50.118935,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,1,4,0.0
+2026-09-27 02:09:50.124357,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,2,0,0.0
+2026-09-27 02:09:50.130654,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,2,1,0.0
+2026-09-27 02:09:50.137834,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,2,2,0.0
+2026-09-27 02:09:50.145967,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,2,3,0.0
+2026-09-27 02:09:50.155619,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,2,4,0.0
+2026-09-27 02:09:50.160084,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,3,0,0.0
+2026-09-27 02:09:50.166510,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,3,1,0.0
+2026-09-27 02:09:50.175302,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,3,2,0.0
+2026-09-27 02:09:50.184768,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,3,3,0.0
+2026-09-27 02:09:50.193774,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,3,4,0.0
+2026-09-27 02:09:50.199974,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,4,0,0.0
+2026-09-27 02:09:50.208769,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,4,1,0.0
+2026-09-27 02:09:50.216206,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,4,2,0.0
+2026-09-27 02:09:50.224832,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,4,3,0.0
+2026-09-27 02:09:50.234256,climate-simulation-craches,SVC,class_likeliood_diff_sampling,0,4,4,0.0

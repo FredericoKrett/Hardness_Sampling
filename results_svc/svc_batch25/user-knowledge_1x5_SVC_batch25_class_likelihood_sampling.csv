@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:10:27.853409,user-knowledge,SVC,class_likelihood_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:10:28.020524,user-knowledge,SVC,class_likelihood_sampling,0,0,1,0.27362204724409445
+2026-09-27 16:10:28.120649,user-knowledge,SVC,class_likelihood_sampling,0,0,2,0.4698952879581152
+2026-09-27 16:10:28.268012,user-knowledge,SVC,class_likelihood_sampling,0,0,3,0.6146193771626298
+2026-09-27 16:10:28.480223,user-knowledge,SVC,class_likelihood_sampling,0,0,4,0.7192374350086655
+2026-09-27 16:10:28.506983,user-knowledge,SVC,class_likelihood_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:10:28.683431,user-knowledge,SVC,class_likelihood_sampling,0,1,1,0.42516129032258065
+2026-09-27 16:10:28.865859,user-knowledge,SVC,class_likelihood_sampling,0,1,2,0.47640594699418226
+2026-09-27 16:10:29.055188,user-knowledge,SVC,class_likelihood_sampling,0,1,3,0.6338786052518295
+2026-09-27 16:10:29.268485,user-knowledge,SVC,class_likelihood_sampling,0,1,4,0.7212303721230372
+2026-09-27 16:10:29.284071,user-knowledge,SVC,class_likelihood_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:10:29.548888,user-knowledge,SVC,class_likelihood_sampling,0,2,1,0.2203019033034347
+2026-09-27 16:10:29.675237,user-knowledge,SVC,class_likelihood_sampling,0,2,2,0.4480105517696197
+2026-09-27 16:10:29.871456,user-knowledge,SVC,class_likelihood_sampling,0,2,3,0.4129145618273665
+2026-09-27 16:10:30.025438,user-knowledge,SVC,class_likelihood_sampling,0,2,4,0.43045484508899146
+2026-09-27 16:10:30.040302,user-knowledge,SVC,class_likelihood_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:10:30.278943,user-knowledge,SVC,class_likelihood_sampling,0,3,1,0.39312806782686294
+2026-09-27 16:10:30.498598,user-knowledge,SVC,class_likelihood_sampling,0,3,2,0.5233892321270962
+2026-09-27 16:10:30.738069,user-knowledge,SVC,class_likelihood_sampling,0,3,3,0.7681676326348641
+2026-09-27 16:10:30.931064,user-knowledge,SVC,class_likelihood_sampling,0,3,4,0.7153024911032029
+2026-09-27 16:10:30.949962,user-knowledge,SVC,class_likelihood_sampling,0,4,0,0.30835734870317
+2026-09-27 16:10:31.218445,user-knowledge,SVC,class_likelihood_sampling,0,4,1,0.16039242527948883
+2026-09-27 16:10:31.457646,user-knowledge,SVC,class_likelihood_sampling,0,4,2,0.6224719101123595
+2026-09-27 16:10:31.666431,user-knowledge,SVC,class_likelihood_sampling,0,4,3,0.7128113080547454
+2026-09-27 16:10:31.808636,user-knowledge,SVC,class_likelihood_sampling,0,4,4,0.7490477257450145

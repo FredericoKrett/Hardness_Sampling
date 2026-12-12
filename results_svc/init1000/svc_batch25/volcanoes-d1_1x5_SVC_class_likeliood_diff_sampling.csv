@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:57:59.423228,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-11-20 13:58:01.811528,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,0,1,0.0
+2026-11-20 13:58:04.502426,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,0,2,0.0
+2026-11-20 13:58:06.927886,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,1,0,0.0
+2026-11-20 13:58:10.464889,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,1,1,0.0
+2026-11-20 13:58:14.095428,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,1,2,0.0
+2026-11-20 13:58:16.320218,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,2,0,0.0
+2026-11-20 13:58:20.007273,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,2,1,0.0
+2026-11-20 13:58:23.553688,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,2,2,0.0
+2026-11-20 13:58:24.931459,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,3,0,0.0
+2026-11-20 13:58:27.025178,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,3,1,0.0
+2026-11-20 13:58:30.546492,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,3,2,0.0
+2026-11-20 13:58:32.951283,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,4,0,0.0
+2026-11-20 13:58:35.918805,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,4,1,0.0
+2026-11-20 13:58:38.199476,volcanoes-d1,SVC,class_likeliood_diff_sampling,0,4,2,0.0

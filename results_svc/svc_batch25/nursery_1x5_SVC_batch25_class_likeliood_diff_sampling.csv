@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 08:20:31.875378,nursery,SVC,class_likeliood_diff_sampling,0,0,0,0.17749824153264027
+2026-09-27 08:20:32.875852,nursery,SVC,class_likeliood_diff_sampling,0,0,1,0.4560974221817562
+2026-09-27 08:20:33.173290,nursery,SVC,class_likeliood_diff_sampling,0,0,2,0.4836360644912415
+2026-09-27 08:20:33.575661,nursery,SVC,class_likeliood_diff_sampling,0,0,3,0.5416813184054792
+2026-09-27 08:20:34.539605,nursery,SVC,class_likeliood_diff_sampling,0,0,4,0.6692672047324506
+2026-09-27 08:20:34.568454,nursery,SVC,class_likeliood_diff_sampling,0,1,0,0.12438673475477802
+2026-09-27 08:20:35.655713,nursery,SVC,class_likeliood_diff_sampling,0,1,1,0.5084040156010907
+2026-09-27 08:20:36.842109,nursery,SVC,class_likeliood_diff_sampling,0,1,2,0.5033046783500366
+2026-09-27 08:20:36.928449,nursery,SVC,class_likeliood_diff_sampling,0,1,3,0.5848179040310804
+2026-09-27 08:20:37.996077,nursery,SVC,class_likeliood_diff_sampling,0,1,4,0.7578174375464419
+2026-09-27 08:20:38.009487,nursery,SVC,class_likeliood_diff_sampling,0,2,0,0.13201954925514303
+2026-09-27 08:20:38.924964,nursery,SVC,class_likeliood_diff_sampling,0,2,1,0.4576564205244046
+2026-09-27 08:20:39.645135,nursery,SVC,class_likeliood_diff_sampling,0,2,2,0.23396369755297508
+2026-09-27 08:20:40.336499,nursery,SVC,class_likeliood_diff_sampling,0,2,3,0.5236001686130644
+2026-09-27 08:20:41.134814,nursery,SVC,class_likeliood_diff_sampling,0,2,4,0.5379008280315867
+2026-09-27 08:20:41.145294,nursery,SVC,class_likeliood_diff_sampling,0,3,0,0.16434854598848658
+2026-09-27 08:20:41.829618,nursery,SVC,class_likeliood_diff_sampling,0,3,1,0.005843193103098776
+2026-09-27 08:20:42.427118,nursery,SVC,class_likeliood_diff_sampling,0,3,2,0.6428233622624362
+2026-09-27 08:20:42.923185,nursery,SVC,class_likeliood_diff_sampling,0,3,3,0.4614900402183191
+2026-09-27 08:20:43.441757,nursery,SVC,class_likeliood_diff_sampling,0,3,4,0.6721048816324215
+2026-09-27 08:20:43.476860,nursery,SVC,class_likeliood_diff_sampling,0,4,0,0.15584945792346205
+2026-09-27 08:20:44.178039,nursery,SVC,class_likeliood_diff_sampling,0,4,1,0.3980236817711169
+2026-09-27 08:20:44.228435,nursery,SVC,class_likeliood_diff_sampling,0,4,2,0.5552181313982947
+2026-09-27 08:20:45.037407,nursery,SVC,class_likeliood_diff_sampling,0,4,3,0.6471014156416802
+2026-09-27 08:20:45.580483,nursery,SVC,class_likeliood_diff_sampling,0,4,4,0.6567762467219161

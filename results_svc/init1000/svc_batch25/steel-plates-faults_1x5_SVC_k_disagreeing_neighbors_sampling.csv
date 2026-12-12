@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:35:47.271947,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.9886160779608439
+2026-11-20 13:35:51.091284,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.994317932837674
+2026-11-20 13:35:54.100281,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.994317932837674
+2026-11-20 13:35:55.740797,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.9942900871203202
+2026-11-20 13:36:01.130799,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.9942900871203202
+2026-11-20 13:36:05.650123,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.9942900871203202
+2026-11-20 13:36:06.903619,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,2,0,1.0
+2026-11-20 13:36:11.596051,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,2,1,1.0
+2026-11-20 13:36:16.661759,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,2,2,1.0
+2026-11-20 13:36:19.018257,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.9886006404794783
+2026-11-20 13:36:24.787816,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.9886006404794783
+2026-11-20 13:36:28.756551,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.9886006404794783
+2026-11-20 13:36:30.722561,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.9828712696450644
+2026-11-20 13:36:33.133752,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.9828712696450644
+2026-11-20 13:36:38.010759,steel-plates-faults,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.9828712696450644

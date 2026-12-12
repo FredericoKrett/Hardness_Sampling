@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 01:17:39.172827,iris,SVC,mcm_sampling,0,0,0,0.8
+2026-10-22 01:17:40.702035,iris,SVC,mcm_sampling,0,0,1,0.95
+2026-10-22 01:17:42.011628,iris,SVC,mcm_sampling,0,0,2,0.95
+2026-10-22 01:17:43.245142,iris,SVC,mcm_sampling,0,0,3,1.0
+2026-10-22 01:17:44.435678,iris,SVC,mcm_sampling,0,0,4,1.0
+2026-10-22 01:17:44.835497,iris,SVC,mcm_sampling,0,1,0,0.5
+2026-10-22 01:17:46.064850,iris,SVC,mcm_sampling,0,1,1,0.8
+2026-10-22 01:17:47.529763,iris,SVC,mcm_sampling,0,1,2,0.9
+2026-10-22 01:17:48.990830,iris,SVC,mcm_sampling,0,1,3,0.95
+2026-10-22 01:17:50.447772,iris,SVC,mcm_sampling,0,1,4,0.95
+2026-10-22 01:17:50.950834,iris,SVC,mcm_sampling,0,2,0,0.5
+2026-10-22 01:17:51.808279,iris,SVC,mcm_sampling,0,2,1,0.8
+2026-10-22 01:17:53.252522,iris,SVC,mcm_sampling,0,2,2,0.85
+2026-10-22 01:17:54.516158,iris,SVC,mcm_sampling,0,2,3,0.9
+2026-10-22 01:17:55.657042,iris,SVC,mcm_sampling,0,2,4,0.85
+2026-10-22 01:17:56.140223,iris,SVC,mcm_sampling,0,3,0,0.5
+2026-10-22 01:17:57.766490,iris,SVC,mcm_sampling,0,3,1,0.95
+2026-10-22 01:17:58.740078,iris,SVC,mcm_sampling,0,3,2,1.0
+2026-10-22 01:17:59.603872,iris,SVC,mcm_sampling,0,3,3,1.0
+2026-10-22 01:18:00.750125,iris,SVC,mcm_sampling,0,3,4,1.0
+2026-10-22 01:18:01.275146,iris,SVC,mcm_sampling,0,4,0,0.5
+2026-10-22 01:18:02.892241,iris,SVC,mcm_sampling,0,4,1,0.85
+2026-10-22 01:18:04.421392,iris,SVC,mcm_sampling,0,4,2,0.85
+2026-10-22 01:18:05.554948,iris,SVC,mcm_sampling,0,4,3,0.85
+2026-10-22 01:18:07.112112,iris,SVC,mcm_sampling,0,4,4,0.85

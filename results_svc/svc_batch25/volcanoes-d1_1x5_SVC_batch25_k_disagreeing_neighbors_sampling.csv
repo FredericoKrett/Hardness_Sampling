@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 20:25:39.991540,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.010456977703420023
+2026-09-27 20:25:44.459287,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-09-27 20:25:48.809665,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.0
+2026-09-27 20:25:53.027180,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.0
+2026-09-27 20:25:57.249631,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.0
+2026-09-27 20:25:57.257810,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,1,0,-0.003077717995664031
+2026-09-27 20:26:01.679301,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.0
+2026-09-27 20:26:05.883824,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.0
+2026-09-27 20:26:10.164291,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.0
+2026-09-27 20:26:14.472014,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.0
+2026-09-27 20:26:14.480742,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.043871399657286814
+2026-09-27 20:26:18.784455,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.07619837202291213
+2026-09-27 20:26:23.149961,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.0
+2026-09-27 20:26:27.723466,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.0
+2026-09-27 20:26:31.922662,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.0
+2026-09-27 20:26:31.930951,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0009574954089589527
+2026-09-27 20:26:36.286292,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.0890342372127031
+2026-09-27 20:26:41.109537,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.0
+2026-09-27 20:26:45.287829,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.0
+2026-09-27 20:26:49.618753,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.0
+2026-09-27 20:26:49.626998,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.013005215326527542
+2026-09-27 20:26:54.054609,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.11565701765214165
+2026-09-27 20:26:58.331631,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.008727819201202136
+2026-09-27 20:27:02.541754,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.0
+2026-09-27 20:27:07.174537,volcanoes-d1,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.0

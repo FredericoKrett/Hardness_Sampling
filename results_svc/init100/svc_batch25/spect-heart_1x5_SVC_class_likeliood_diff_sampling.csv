@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:03.638199,spect-heart,SVC,class_likeliood_diff_sampling,0,0,0,0.35905044510385753
+2026-11-18 04:07:03.909074,spect-heart,SVC,class_likeliood_diff_sampling,0,0,1,0.49056603773584906
+2026-11-18 04:07:04.181237,spect-heart,SVC,class_likeliood_diff_sampling,0,0,2,0.4553314121037464
+2026-11-18 04:07:04.258098,spect-heart,SVC,class_likeliood_diff_sampling,0,1,0,0.23318385650224216
+2026-11-18 04:07:04.450372,spect-heart,SVC,class_likeliood_diff_sampling,0,1,1,0.17431192660550454
+2026-11-18 04:07:04.574518,spect-heart,SVC,class_likeliood_diff_sampling,0,1,2,0.18674698795180733
+2026-11-18 04:07:04.673048,spect-heart,SVC,class_likeliood_diff_sampling,0,2,0,0.47763457164518575
+2026-11-18 04:07:04.857256,spect-heart,SVC,class_likeliood_diff_sampling,0,2,1,0.41758241758241754
+2026-11-18 04:07:05.070760,spect-heart,SVC,class_likeliood_diff_sampling,0,2,2,0.37154150197628455
+2026-11-18 04:07:05.149192,spect-heart,SVC,class_likeliood_diff_sampling,0,3,0,0.40197461212976027
+2026-11-18 04:07:05.374869,spect-heart,SVC,class_likeliood_diff_sampling,0,3,1,0.3185714285714285
+2026-11-18 04:07:05.636730,spect-heart,SVC,class_likeliood_diff_sampling,0,3,2,0.39428571428571424
+2026-11-18 04:07:05.708706,spect-heart,SVC,class_likeliood_diff_sampling,0,4,0,0.3437727603787327
+2026-11-18 04:07:05.870783,spect-heart,SVC,class_likeliood_diff_sampling,0,4,1,0.29123328380386326
+2026-11-18 04:07:06.094511,spect-heart,SVC,class_likeliood_diff_sampling,0,4,2,0.39727065959059893

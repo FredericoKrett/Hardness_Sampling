@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:18.699355,heart-disease-processed-hungarian,SVC,kdn_adj,0,0,0,0.7384420519316023
+2026-11-18 03:43:18.946572,heart-disease-processed-hungarian,SVC,kdn_adj,0,0,1,0.7384420519316023
+2026-11-18 03:43:19.186302,heart-disease-processed-hungarian,SVC,kdn_adj,0,0,2,0.6978233034571062
+2026-11-18 03:43:19.358458,heart-disease-processed-hungarian,SVC,kdn_adj,0,1,0,0.5366492146596858
+2026-11-18 03:43:19.510574,heart-disease-processed-hungarian,SVC,kdn_adj,0,1,1,0.6138743455497382
+2026-11-18 03:43:19.589878,heart-disease-processed-hungarian,SVC,kdn_adj,0,1,2,0.5799352750809061
+2026-11-18 03:43:19.716117,heart-disease-processed-hungarian,SVC,kdn_adj,0,2,0,0.4923891462607545
+2026-11-18 03:43:19.923224,heart-disease-processed-hungarian,SVC,kdn_adj,0,2,1,0.47119078104993595
+2026-11-18 03:43:20.404165,heart-disease-processed-hungarian,SVC,kdn_adj,0,2,2,0.4271844660194174
+2026-11-18 03:43:20.480550,heart-disease-processed-hungarian,SVC,kdn_adj,0,3,0,0.5244885306881587
+2026-11-18 03:43:20.759017,heart-disease-processed-hungarian,SVC,kdn_adj,0,3,1,0.580568720379147
+2026-11-18 03:43:21.115353,heart-disease-processed-hungarian,SVC,kdn_adj,0,3,2,0.6441495778045838
+2026-11-18 03:43:21.313364,heart-disease-processed-hungarian,SVC,kdn_adj,0,4,0,0.5007173601147776
+2026-11-18 03:43:21.487003,heart-disease-processed-hungarian,SVC,kdn_adj,0,4,1,0.5328859060402684
+2026-11-18 03:43:21.837392,heart-disease-processed-hungarian,SVC,kdn_adj,0,4,2,0.610738255033557

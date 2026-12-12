@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:44:10.069244,banknote-authentication,SVC,hier_kdn_sampling,0,0,0,0.9852917580360485
+2026-11-20 12:44:11.437340,banknote-authentication,SVC,hier_kdn_sampling,0,0,1,0.9852917580360485
+2026-11-20 12:44:11.974672,banknote-authentication,SVC,hier_kdn_sampling,0,0,2,0.9852917580360485
+2026-11-20 12:44:12.318992,banknote-authentication,SVC,hier_kdn_sampling,0,1,0,1.0
+2026-11-20 12:44:13.245925,banknote-authentication,SVC,hier_kdn_sampling,0,1,1,1.0
+2026-11-20 12:44:14.312368,banknote-authentication,SVC,hier_kdn_sampling,0,1,2,1.0
+2026-11-20 12:44:14.564731,banknote-authentication,SVC,hier_kdn_sampling,0,2,0,1.0
+2026-11-20 12:44:17.204746,banknote-authentication,SVC,hier_kdn_sampling,0,2,1,1.0
+2026-11-20 12:44:18.446806,banknote-authentication,SVC,hier_kdn_sampling,0,2,2,1.0
+2026-11-20 12:44:19.272157,banknote-authentication,SVC,hier_kdn_sampling,0,3,0,0.9926181367530578
+2026-11-20 12:44:22.451074,banknote-authentication,SVC,hier_kdn_sampling,0,3,1,1.0
+2026-11-20 12:44:24.318553,banknote-authentication,SVC,hier_kdn_sampling,0,3,2,1.0
+2026-11-20 12:44:25.042586,banknote-authentication,SVC,hier_kdn_sampling,0,4,0,1.0
+2026-11-20 12:44:27.842678,banknote-authentication,SVC,hier_kdn_sampling,0,4,1,1.0
+2026-11-20 12:44:29.280408,banknote-authentication,SVC,hier_kdn_sampling,0,4,2,1.0

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:44:09.799758,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-20 12:45:55.588552,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,0,1,0.0
+2026-11-20 12:46:20.151292,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,0,2,0.4752694114396242
+2026-11-20 12:46:20.418793,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,1,0,0.5105543957318488
+2026-11-20 12:47:15.641623,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,1,1,0.6695207267411507
+2026-11-20 12:47:20.871993,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,1,2,0.759589821496392
+2026-11-20 12:47:21.011025,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,2,0,0.3970679587526401
+2026-11-20 12:48:14.879551,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,2,1,0.7195214584124573
+2026-11-20 12:48:23.097907,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,2,2,0.7441947216264104
+2026-11-20 12:48:23.285633,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,3,0,0.3970466235274598
+2026-11-20 12:49:18.010462,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,3,1,0.5592188688815622
+2026-11-20 12:49:22.795009,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,3,2,0.6389657245941069
+2026-11-20 12:49:23.100988,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,4,0,0.5781667161079799
+2026-11-20 12:50:21.503149,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,4,1,0.744177357080583
+2026-11-20 12:50:27.623453,thyroid-hypothyroid,SVC,hier_kdn_sampling,0,4,2,0.7679882525697503

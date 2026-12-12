@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:46:18.319107,steel-plates-faults,SVC,hier_kdn_sampling,0,0,0,0.9713907479591086
+2026-11-20 12:46:30.318648,steel-plates-faults,SVC,hier_kdn_sampling,0,0,1,1.0
+2026-11-20 12:46:32.646841,steel-plates-faults,SVC,hier_kdn_sampling,0,0,2,1.0
+2026-11-20 12:46:33.412886,steel-plates-faults,SVC,hier_kdn_sampling,0,1,0,0.9771199433895507
+2026-11-20 12:46:47.491642,steel-plates-faults,SVC,hier_kdn_sampling,0,1,1,0.9828702613609607
+2026-11-20 12:46:49.098736,steel-plates-faults,SVC,hier_kdn_sampling,0,1,2,0.9885599716947753
+2026-11-20 12:46:50.007958,steel-plates-faults,SVC,hier_kdn_sampling,0,2,0,0.9770387028050657
+2026-11-20 12:47:02.030596,steel-plates-faults,SVC,hier_kdn_sampling,0,2,1,0.9942900871203202
+2026-11-20 12:47:04.283612,steel-plates-faults,SVC,hier_kdn_sampling,0,2,2,0.9942900871203202
+2026-11-20 12:47:05.120902,steel-plates-faults,SVC,hier_kdn_sampling,0,3,0,0.9828712696450644
+2026-11-20 12:47:15.196043,steel-plates-faults,SVC,hier_kdn_sampling,0,3,1,0.9828712696450644
+2026-11-20 12:47:17.208894,steel-plates-faults,SVC,hier_kdn_sampling,0,3,2,0.9828712696450644
+2026-11-20 12:47:17.781165,steel-plates-faults,SVC,hier_kdn_sampling,0,4,0,0.9886006404794783
+2026-11-20 12:47:26.130045,steel-plates-faults,SVC,hier_kdn_sampling,0,4,1,0.9943101830126702
+2026-11-20 12:47:28.429573,steel-plates-faults,SVC,hier_kdn_sampling,0,4,2,0.9943101830126702

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:01:50.264948,waveform-v2,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 22:01:50.295036,waveform-v2,SVC,minority_value_sampling,0,0,1,0.3935120729936602
+2026-09-27 22:01:50.331977,waveform-v2,SVC,minority_value_sampling,0,0,2,0.6854926757234792
+2026-09-27 22:01:50.378279,waveform-v2,SVC,minority_value_sampling,0,0,3,0.6574673617475173
+2026-09-27 22:01:50.437220,waveform-v2,SVC,minority_value_sampling,0,0,4,0.6984897486514541
+2026-09-27 22:01:50.459319,waveform-v2,SVC,minority_value_sampling,0,1,0,0.0
+2026-09-27 22:01:50.489568,waveform-v2,SVC,minority_value_sampling,0,1,1,0.5703727876818243
+2026-09-27 22:01:50.527835,waveform-v2,SVC,minority_value_sampling,0,1,2,0.49722268218151155
+2026-09-27 22:01:50.579265,waveform-v2,SVC,minority_value_sampling,0,1,3,0.5806756082458113
+2026-09-27 22:01:50.639266,waveform-v2,SVC,minority_value_sampling,0,1,4,0.644204511847089
+2026-09-27 22:01:50.648774,waveform-v2,SVC,minority_value_sampling,0,2,0,0.0
+2026-09-27 22:01:50.675810,waveform-v2,SVC,minority_value_sampling,0,2,1,0.5250303036659569
+2026-09-27 22:01:50.714562,waveform-v2,SVC,minority_value_sampling,0,2,2,0.5825763149596841
+2026-09-27 22:01:50.765803,waveform-v2,SVC,minority_value_sampling,0,2,3,0.6324549757345275
+2026-09-27 22:01:50.828135,waveform-v2,SVC,minority_value_sampling,0,2,4,0.6699422398919811
+2026-09-27 22:01:50.835835,waveform-v2,SVC,minority_value_sampling,0,3,0,0.32137518684603883
+2026-09-27 22:01:50.861656,waveform-v2,SVC,minority_value_sampling,0,3,1,0.46206991888976034
+2026-09-27 22:01:50.900876,waveform-v2,SVC,minority_value_sampling,0,3,2,0.5754123226446262
+2026-09-27 22:01:50.951013,waveform-v2,SVC,minority_value_sampling,0,3,3,0.6313844660019601
+2026-09-27 22:01:51.013849,waveform-v2,SVC,minority_value_sampling,0,3,4,0.6591504587954948
+2026-09-27 22:01:51.023603,waveform-v2,SVC,minority_value_sampling,0,4,0,0.0
+2026-09-27 22:01:51.049865,waveform-v2,SVC,minority_value_sampling,0,4,1,0.34589239929968485
+2026-09-27 22:01:51.086691,waveform-v2,SVC,minority_value_sampling,0,4,2,0.483953959718493
+2026-09-27 22:01:51.133468,waveform-v2,SVC,minority_value_sampling,0,4,3,0.6759126584614554
+2026-09-27 22:01:51.191090,waveform-v2,SVC,minority_value_sampling,0,4,4,0.6896509847958968

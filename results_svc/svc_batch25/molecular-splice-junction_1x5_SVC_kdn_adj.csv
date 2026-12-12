@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:59:50.146655,molecular-splice-junction,SVC,kdn_adj,0,0,0,0.0
+2026-11-05 03:59:54.044681,molecular-splice-junction,SVC,kdn_adj,0,0,1,0.0
+2026-11-05 03:59:57.324390,molecular-splice-junction,SVC,kdn_adj,0,0,2,0.008317110211902734
+2026-11-05 04:00:00.896424,molecular-splice-junction,SVC,kdn_adj,0,0,3,0.11532459270598294
+2026-11-05 04:00:04.855095,molecular-splice-junction,SVC,kdn_adj,0,0,4,0.0898579451602246
+2026-11-05 04:00:06.245717,molecular-splice-junction,SVC,kdn_adj,0,1,0,0.22387714955555638
+2026-11-05 04:00:09.662517,molecular-splice-junction,SVC,kdn_adj,0,1,1,0.0
+2026-11-05 04:00:13.278892,molecular-splice-junction,SVC,kdn_adj,0,1,2,0.02662071062902338
+2026-11-05 04:00:15.771583,molecular-splice-junction,SVC,kdn_adj,0,1,3,0.008317110211902734
+2026-11-05 04:00:18.625992,molecular-splice-junction,SVC,kdn_adj,0,1,4,0.008317110211902734
+2026-11-05 04:00:19.822712,molecular-splice-junction,SVC,kdn_adj,0,2,0,0.225986770120282
+2026-11-05 04:00:22.931450,molecular-splice-junction,SVC,kdn_adj,0,2,1,0.0
+2026-11-05 04:00:25.963514,molecular-splice-junction,SVC,kdn_adj,0,2,2,0.2653754443874051
+2026-11-05 04:00:29.551306,molecular-splice-junction,SVC,kdn_adj,0,2,3,0.045320580548295464
+2026-11-05 04:00:32.555517,molecular-splice-junction,SVC,kdn_adj,0,2,4,0.3233624948150383
+2026-11-05 04:00:33.021442,molecular-splice-junction,SVC,kdn_adj,0,3,0,0.0
+2026-11-05 04:00:35.216871,molecular-splice-junction,SVC,kdn_adj,0,3,1,0.0
+2026-11-05 04:00:37.066166,molecular-splice-junction,SVC,kdn_adj,0,3,2,0.0
+2026-11-05 04:00:39.175166,molecular-splice-junction,SVC,kdn_adj,0,3,3,0.012459330240988997
+2026-11-05 04:00:40.776960,molecular-splice-junction,SVC,kdn_adj,0,3,4,0.012459330240988997
+2026-11-05 04:00:40.953430,molecular-splice-junction,SVC,kdn_adj,0,4,0,0.11387616819075785
+2026-11-05 04:00:42.174584,molecular-splice-junction,SVC,kdn_adj,0,4,1,0.0
+2026-11-05 04:00:43.161295,molecular-splice-junction,SVC,kdn_adj,0,4,2,0.03478111275273743
+2026-11-05 04:00:44.317219,molecular-splice-junction,SVC,kdn_adj,0,4,3,0.004157251215294533
+2026-11-05 04:00:45.321944,molecular-splice-junction,SVC,kdn_adj,0,4,4,0.004157251215294533

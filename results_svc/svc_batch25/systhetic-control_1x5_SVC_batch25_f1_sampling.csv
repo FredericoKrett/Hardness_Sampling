@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:02:18.026661,systhetic-control,SVC,f1_sampling,0,0,0,0.65
+2026-09-27 13:02:18.569475,systhetic-control,SVC,f1_sampling,0,0,1,0.19999999999999996
+2026-09-27 13:02:18.635579,systhetic-control,SVC,f1_sampling,0,0,2,0.40000000000000013
+2026-09-27 13:02:18.754053,systhetic-control,SVC,f1_sampling,0,0,3,0.45000000000000007
+2026-09-27 13:02:18.991148,systhetic-control,SVC,f1_sampling,0,0,4,0.5800000000000001
+2026-09-27 13:02:19.003972,systhetic-control,SVC,f1_sampling,0,1,0,0.5700000000000001
+2026-09-27 13:02:19.535209,systhetic-control,SVC,f1_sampling,0,1,1,0.16000000000000003
+2026-09-27 13:02:19.590664,systhetic-control,SVC,f1_sampling,0,1,2,0.15000000000000002
+2026-09-27 13:02:19.681354,systhetic-control,SVC,f1_sampling,0,1,3,0.19999999999999996
+2026-09-27 13:02:19.747882,systhetic-control,SVC,f1_sampling,0,1,4,0.19999999999999996
+2026-09-27 13:02:19.762439,systhetic-control,SVC,f1_sampling,0,2,0,0.74
+2026-09-27 13:02:20.436184,systhetic-control,SVC,f1_sampling,0,2,1,0.19999999999999996
+2026-09-27 13:02:20.576943,systhetic-control,SVC,f1_sampling,0,2,2,0.4
+2026-09-27 13:02:20.736966,systhetic-control,SVC,f1_sampling,0,2,3,0.57
+2026-09-27 13:02:21.050798,systhetic-control,SVC,f1_sampling,0,2,4,0.6
+2026-09-27 13:02:21.064567,systhetic-control,SVC,f1_sampling,0,3,0,0.6799999999999999
+2026-09-27 13:02:21.637113,systhetic-control,SVC,f1_sampling,0,3,1,0.19999999999999984
+2026-09-27 13:02:21.711878,systhetic-control,SVC,f1_sampling,0,3,2,0.44000000000000006
+2026-09-27 13:02:21.968865,systhetic-control,SVC,f1_sampling,0,3,3,0.44999999999999996
+2026-09-27 13:02:22.281955,systhetic-control,SVC,f1_sampling,0,3,4,0.4899999999999999
+2026-09-27 13:02:22.291258,systhetic-control,SVC,f1_sampling,0,4,0,0.6200000000000001
+2026-09-27 13:02:22.916979,systhetic-control,SVC,f1_sampling,0,4,1,0.19999999999999996
+2026-09-27 13:02:22.984068,systhetic-control,SVC,f1_sampling,0,4,2,0.51
+2026-09-27 13:02:23.265500,systhetic-control,SVC,f1_sampling,0,4,3,0.5800000000000001
+2026-09-27 13:02:23.519611,systhetic-control,SVC,f1_sampling,0,4,4,0.5800000000000001

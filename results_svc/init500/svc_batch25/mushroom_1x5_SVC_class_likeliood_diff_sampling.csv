@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:39:04.898702,mushroom,SVC,class_likeliood_diff_sampling,0,0,0,0.9926043694144026
+2026-11-19 13:39:08.098824,mushroom,SVC,class_likeliood_diff_sampling,0,0,1,0.9889051150264571
+2026-11-19 13:39:09.107601,mushroom,SVC,class_likeliood_diff_sampling,0,0,2,0.9975352160743348
+2026-11-19 13:39:09.904750,mushroom,SVC,class_likeliood_diff_sampling,0,1,0,0.9482626091412578
+2026-11-19 13:39:11.931125,mushroom,SVC,class_likeliood_diff_sampling,0,1,1,0.970411956604203
+2026-11-19 13:39:13.460874,mushroom,SVC,class_likeliood_diff_sampling,0,1,2,0.9802675717273768
+2026-11-19 13:39:14.278162,mushroom,SVC,class_likeliood_diff_sampling,0,2,0,0.993836651932788
+2026-11-19 13:39:16.395458,mushroom,SVC,class_likeliood_diff_sampling,0,2,1,0.993836651932788
+2026-11-19 13:39:18.442418,mushroom,SVC,class_likeliood_diff_sampling,0,2,2,0.993836651932788
+2026-11-19 13:39:19.411998,mushroom,SVC,class_likeliood_diff_sampling,0,3,0,0.996302322141695
+2026-11-19 13:39:21.441628,mushroom,SVC,class_likeliood_diff_sampling,0,3,1,0.9901373188680677
+2026-11-19 13:39:23.875612,mushroom,SVC,class_likeliood_diff_sampling,0,3,2,0.996302322141695
+2026-11-19 13:39:24.779184,mushroom,SVC,class_likeliood_diff_sampling,0,4,0,0.9802686632900243
+2026-11-19 13:39:27.331328,mushroom,SVC,class_likeliood_diff_sampling,0,4,1,0.9852041040996962
+2026-11-19 13:39:29.684471,mushroom,SVC,class_likeliood_diff_sampling,0,4,2,0.9852041040996962

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:48:32.942253,wine,SVC,class_balance_sampling,0,0,0,0.5285714285714287
+2026-09-27 22:48:32.961948,wine,SVC,class_balance_sampling,0,0,1,0.5973154362416108
+2026-09-27 22:48:32.971972,wine,SVC,class_balance_sampling,0,0,2,0.8752886836027713
+2026-09-27 22:48:32.983176,wine,SVC,class_balance_sampling,0,0,3,0.916083916083916
+2026-09-27 22:48:32.994080,wine,SVC,class_balance_sampling,0,0,4,0.916083916083916
+2026-09-27 22:48:33.000214,wine,SVC,class_balance_sampling,0,1,0,0.704225352112676
+2026-09-27 22:48:33.009899,wine,SVC,class_balance_sampling,0,1,1,0.8348623853211009
+2026-09-27 22:48:33.019783,wine,SVC,class_balance_sampling,0,1,2,0.9154929577464789
+2026-09-27 22:48:33.030682,wine,SVC,class_balance_sampling,0,1,3,1.0
+2026-09-27 22:48:33.041646,wine,SVC,class_balance_sampling,0,1,4,1.0
+2026-09-27 22:48:33.047279,wine,SVC,class_balance_sampling,0,2,0,0.6651162790697673
+2026-09-27 22:48:33.056149,wine,SVC,class_balance_sampling,0,2,1,0.6133651551312649
+2026-09-27 22:48:33.065963,wine,SVC,class_balance_sampling,0,2,2,0.9578454332552693
+2026-09-27 22:48:33.076239,wine,SVC,class_balance_sampling,0,2,3,1.0
+2026-09-27 22:48:33.087276,wine,SVC,class_balance_sampling,0,2,4,1.0
+2026-09-27 22:48:33.092408,wine,SVC,class_balance_sampling,0,3,0,0.15999999999999992
+2026-09-27 22:48:33.101899,wine,SVC,class_balance_sampling,0,3,1,0.8271604938271605
+2026-09-27 22:48:33.111609,wine,SVC,class_balance_sampling,0,3,2,0.9136868064118372
+2026-09-27 22:48:33.121608,wine,SVC,class_balance_sampling,0,3,3,0.956575682382134
+2026-09-27 22:48:33.132436,wine,SVC,class_balance_sampling,0,3,4,1.0
+2026-09-27 22:48:33.138526,wine,SVC,class_balance_sampling,0,4,0,0.5777479892761395
+2026-09-27 22:48:33.147445,wine,SVC,class_balance_sampling,0,4,1,0.39236111111111116
+2026-09-27 22:48:33.156733,wine,SVC,class_balance_sampling,0,4,2,0.9564676616915423
+2026-09-27 22:48:33.166573,wine,SVC,class_balance_sampling,0,4,3,1.0
+2026-09-27 22:48:33.177536,wine,SVC,class_balance_sampling,0,4,4,1.0

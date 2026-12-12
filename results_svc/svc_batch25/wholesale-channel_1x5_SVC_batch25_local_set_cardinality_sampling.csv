@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:12:48.013553,wholesale-channel,SVC,local_set_cardinality_sampling,0,0,0,0.33810888252148996
+2026-09-27 22:12:48.205196,wholesale-channel,SVC,local_set_cardinality_sampling,0,0,1,0.6241457858769932
+2026-09-27 22:12:48.475947,wholesale-channel,SVC,local_set_cardinality_sampling,0,0,2,0.630012936610608
+2026-09-27 22:12:48.620994,wholesale-channel,SVC,local_set_cardinality_sampling,0,0,3,0.6617552850736708
+2026-09-27 22:12:48.750680,wholesale-channel,SVC,local_set_cardinality_sampling,0,0,4,0.6199876619370759
+2026-09-27 22:12:48.765031,wholesale-channel,SVC,local_set_cardinality_sampling,0,1,0,0.0
+2026-09-27 22:12:48.924610,wholesale-channel,SVC,local_set_cardinality_sampling,0,1,1,0.6108490566037736
+2026-09-27 22:12:49.066869,wholesale-channel,SVC,local_set_cardinality_sampling,0,1,2,0.8082191780821918
+2026-09-27 22:12:49.208656,wholesale-channel,SVC,local_set_cardinality_sampling,0,1,3,0.8215527230590962
+2026-09-27 22:12:49.331039,wholesale-channel,SVC,local_set_cardinality_sampling,0,1,4,0.8151260504201681
+2026-09-27 22:12:49.345219,wholesale-channel,SVC,local_set_cardinality_sampling,0,2,0,0.4107142857142857
+2026-09-27 22:12:49.645227,wholesale-channel,SVC,local_set_cardinality_sampling,0,2,1,0.021472392638036686
+2026-09-27 22:12:49.826633,wholesale-channel,SVC,local_set_cardinality_sampling,0,2,2,0.44556451612903225
+2026-09-27 22:12:50.034429,wholesale-channel,SVC,local_set_cardinality_sampling,0,2,3,0.5969827586206896
+2026-09-27 22:12:50.157844,wholesale-channel,SVC,local_set_cardinality_sampling,0,2,4,0.7034313725490196
+2026-09-27 22:12:50.163869,wholesale-channel,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-09-27 22:12:50.302254,wholesale-channel,SVC,local_set_cardinality_sampling,0,3,1,0.6276041666666666
+2026-09-27 22:12:50.431357,wholesale-channel,SVC,local_set_cardinality_sampling,0,3,2,0.65625
+2026-09-27 22:12:50.555938,wholesale-channel,SVC,local_set_cardinality_sampling,0,3,3,0.7864077669902912
+2026-09-27 22:12:50.667548,wholesale-channel,SVC,local_set_cardinality_sampling,0,3,4,0.7330097087378641
+2026-09-27 22:12:50.673048,wholesale-channel,SVC,local_set_cardinality_sampling,0,4,0,0.0
+2026-09-27 22:12:50.819854,wholesale-channel,SVC,local_set_cardinality_sampling,0,4,1,0.4320652173913043
+2026-09-27 22:12:50.960301,wholesale-channel,SVC,local_set_cardinality_sampling,0,4,2,0.7821782178217822
+2026-09-27 22:12:51.074733,wholesale-channel,SVC,local_set_cardinality_sampling,0,4,3,0.8398058252427184
+2026-09-27 22:12:51.180413,wholesale-channel,SVC,local_set_cardinality_sampling,0,4,4,0.7821782178217822

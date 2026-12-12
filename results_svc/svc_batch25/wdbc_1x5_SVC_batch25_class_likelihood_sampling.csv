@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:10:31.502125,wdbc,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 22:10:31.532802,wdbc,SVC,class_likelihood_sampling,0,0,1,0.808016167059616
+2026-09-27 22:10:31.607626,wdbc,SVC,class_likelihood_sampling,0,0,2,0.9447495961227786
+2026-09-27 22:10:31.700337,wdbc,SVC,class_likelihood_sampling,0,0,3,0.8710823909531502
+2026-09-27 22:10:31.779501,wdbc,SVC,class_likelihood_sampling,0,0,4,0.9447495961227786
+2026-09-27 22:10:31.790380,wdbc,SVC,class_likelihood_sampling,0,1,0,0.7648365598222786
+2026-09-27 22:10:31.877924,wdbc,SVC,class_likelihood_sampling,0,1,1,0.6776246023329799
+2026-09-27 22:10:31.942531,wdbc,SVC,class_likelihood_sampling,0,1,2,0.8889970788704966
+2026-09-27 22:10:32.015817,wdbc,SVC,class_likelihood_sampling,0,1,3,0.8464129336476929
+2026-09-27 22:10:32.102724,wdbc,SVC,class_likelihood_sampling,0,1,4,0.8478478478478478
+2026-09-27 22:10:32.125927,wdbc,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 22:10:32.157199,wdbc,SVC,class_likelihood_sampling,0,2,1,0.7408184679958028
+2026-09-27 22:10:32.259974,wdbc,SVC,class_likelihood_sampling,0,2,2,0.9431704885343968
+2026-09-27 22:10:32.371798,wdbc,SVC,class_likelihood_sampling,0,2,3,0.8673978065802592
+2026-09-27 22:10:32.464526,wdbc,SVC,class_likelihood_sampling,0,2,4,0.9238476953907816
+2026-09-27 22:10:32.483231,wdbc,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 22:10:32.502783,wdbc,SVC,class_likelihood_sampling,0,3,1,0.7164179104477613
+2026-09-27 22:10:32.615389,wdbc,SVC,class_likelihood_sampling,0,3,2,0.8328445747800587
+2026-09-27 22:10:32.694420,wdbc,SVC,class_likelihood_sampling,0,3,3,0.8901734104046243
+2026-09-27 22:10:32.782194,wdbc,SVC,class_likelihood_sampling,0,3,4,0.9260700389105059
+2026-09-27 22:10:32.796064,wdbc,SVC,class_likelihood_sampling,0,4,0,0.5626674605537363
+2026-09-27 22:10:32.873155,wdbc,SVC,class_likelihood_sampling,0,4,1,0.38586956521739135
+2026-09-27 22:10:32.964615,wdbc,SVC,class_likelihood_sampling,0,4,2,0.8048359240069085
+2026-09-27 22:10:33.075034,wdbc,SVC,class_likelihood_sampling,0,4,3,0.9066270038010247
+2026-09-27 22:10:33.152960,wdbc,SVC,class_likelihood_sampling,0,4,4,0.9227086183310533

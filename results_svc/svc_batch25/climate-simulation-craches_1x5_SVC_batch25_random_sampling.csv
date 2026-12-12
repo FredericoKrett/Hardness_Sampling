@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:08:53.313679,climate-simulation-craches,SVC,random_sampling,0,0,0,0.0
+2026-09-27 02:08:53.323410,climate-simulation-craches,SVC,random_sampling,0,0,1,0.0
+2026-09-27 02:08:53.329640,climate-simulation-craches,SVC,random_sampling,0,0,2,0.0
+2026-09-27 02:08:53.336599,climate-simulation-craches,SVC,random_sampling,0,0,3,0.0
+2026-09-27 02:08:53.344529,climate-simulation-craches,SVC,random_sampling,0,0,4,0.0
+2026-09-27 02:08:53.349262,climate-simulation-craches,SVC,random_sampling,0,1,0,0.0
+2026-09-27 02:08:53.367723,climate-simulation-craches,SVC,random_sampling,0,1,1,0.0
+2026-09-27 02:08:53.374378,climate-simulation-craches,SVC,random_sampling,0,1,2,0.0
+2026-09-27 02:08:53.382130,climate-simulation-craches,SVC,random_sampling,0,1,3,0.0
+2026-09-27 02:08:53.390502,climate-simulation-craches,SVC,random_sampling,0,1,4,0.0
+2026-09-27 02:08:53.395951,climate-simulation-craches,SVC,random_sampling,0,2,0,0.0
+2026-09-27 02:08:53.401221,climate-simulation-craches,SVC,random_sampling,0,2,1,0.0
+2026-09-27 02:08:53.406607,climate-simulation-craches,SVC,random_sampling,0,2,2,0.0
+2026-09-27 02:08:53.414565,climate-simulation-craches,SVC,random_sampling,0,2,3,0.0
+2026-09-27 02:08:53.428932,climate-simulation-craches,SVC,random_sampling,0,2,4,0.0
+2026-09-27 02:08:53.434887,climate-simulation-craches,SVC,random_sampling,0,3,0,0.0
+2026-09-27 02:08:53.441292,climate-simulation-craches,SVC,random_sampling,0,3,1,0.0
+2026-09-27 02:08:53.449172,climate-simulation-craches,SVC,random_sampling,0,3,2,0.0
+2026-09-27 02:08:53.457518,climate-simulation-craches,SVC,random_sampling,0,3,3,0.0
+2026-09-27 02:08:53.466343,climate-simulation-craches,SVC,random_sampling,0,3,4,0.0
+2026-09-27 02:08:53.472366,climate-simulation-craches,SVC,random_sampling,0,4,0,0.0
+2026-09-27 02:08:53.479639,climate-simulation-craches,SVC,random_sampling,0,4,1,0.0
+2026-09-27 02:08:53.486139,climate-simulation-craches,SVC,random_sampling,0,4,2,0.0
+2026-09-27 02:08:53.494107,climate-simulation-craches,SVC,random_sampling,0,4,3,0.0
+2026-09-27 02:08:53.503177,climate-simulation-craches,SVC,random_sampling,0,4,4,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:14:35.526964,ecoli,SVC,disjunct_class_percentage_sampling,0,0,0,0.6407396536542413
+2026-09-27 02:14:37.176336,ecoli,SVC,disjunct_class_percentage_sampling,0,0,1,0.6080097087378641
+2026-09-27 02:14:38.828958,ecoli,SVC,disjunct_class_percentage_sampling,0,0,2,0.6322115384615384
+2026-09-27 02:14:40.258696,ecoli,SVC,disjunct_class_percentage_sampling,0,0,3,0.6681915218054284
+2026-09-27 02:14:41.587996,ecoli,SVC,disjunct_class_percentage_sampling,0,0,4,0.6675832569508097
+2026-09-27 02:14:41.594278,ecoli,SVC,disjunct_class_percentage_sampling,0,1,0,0.5813689292814541
+2026-09-27 02:14:43.183020,ecoli,SVC,disjunct_class_percentage_sampling,0,1,1,0.7418111753371869
+2026-09-27 02:14:44.652139,ecoli,SVC,disjunct_class_percentage_sampling,0,1,2,0.7296710117939169
+2026-09-27 02:14:46.131999,ecoli,SVC,disjunct_class_percentage_sampling,0,1,3,0.7679471032745592
+2026-09-27 02:14:47.498625,ecoli,SVC,disjunct_class_percentage_sampling,0,1,4,0.7679471032745592
+2026-09-27 02:14:47.505446,ecoli,SVC,disjunct_class_percentage_sampling,0,2,0,0.5872689938398358
+2026-09-27 02:14:49.081017,ecoli,SVC,disjunct_class_percentage_sampling,0,2,1,0.3514821536600121
+2026-09-27 02:14:50.778649,ecoli,SVC,disjunct_class_percentage_sampling,0,2,2,0.654305062882941
+2026-09-27 02:14:52.372366,ecoli,SVC,disjunct_class_percentage_sampling,0,2,3,0.7675812046672974
+2026-09-27 02:14:53.759539,ecoli,SVC,disjunct_class_percentage_sampling,0,2,4,0.7682389937106918
+2026-09-27 02:14:53.766366,ecoli,SVC,disjunct_class_percentage_sampling,0,3,0,0.5557797636206399
+2026-09-27 02:14:55.352381,ecoli,SVC,disjunct_class_percentage_sampling,0,3,1,0.6138328530259366
+2026-09-27 02:14:56.808344,ecoli,SVC,disjunct_class_percentage_sampling,0,3,2,0.770404984423676
+2026-09-27 02:14:58.255030,ecoli,SVC,disjunct_class_percentage_sampling,0,3,3,0.750232991612302
+2026-09-27 02:14:59.617894,ecoli,SVC,disjunct_class_percentage_sampling,0,3,4,0.7708333333333334
+2026-09-27 02:14:59.624712,ecoli,SVC,disjunct_class_percentage_sampling,0,4,0,0.5156159629843841
+2026-09-27 02:15:01.198311,ecoli,SVC,disjunct_class_percentage_sampling,0,4,1,0.36532996526681394
+2026-09-27 02:15:02.733808,ecoli,SVC,disjunct_class_percentage_sampling,0,4,2,0.7503105590062111
+2026-09-27 02:15:04.392441,ecoli,SVC,disjunct_class_percentage_sampling,0,4,3,0.7718266253869969
+2026-09-27 02:15:05.940086,ecoli,SVC,disjunct_class_percentage_sampling,0,4,4,0.7718266253869969

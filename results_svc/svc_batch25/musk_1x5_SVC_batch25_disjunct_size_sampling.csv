@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 07:18:03.562517,musk,SVC,disjunct_size_sampling,0,0,0,0.0
+2026-09-27 07:18:03.644746,musk,SVC,disjunct_size_sampling,0,0,1,0.4116674018526687
+2026-09-27 07:18:03.953294,musk,SVC,disjunct_size_sampling,0,0,2,0.44635168160130345
+2026-09-27 07:18:04.217430,musk,SVC,disjunct_size_sampling,0,0,3,0.5032950939711984
+2026-09-27 07:18:04.747206,musk,SVC,disjunct_size_sampling,0,0,4,0.5032950939711984
+2026-09-27 07:18:04.767029,musk,SVC,disjunct_size_sampling,0,1,0,0.17235494880546065
+2026-09-27 07:18:05.052922,musk,SVC,disjunct_size_sampling,0,1,1,0.3700461632261999
+2026-09-27 07:18:05.983294,musk,SVC,disjunct_size_sampling,0,1,2,0.5647842422862348
+2026-09-27 07:18:07.155953,musk,SVC,disjunct_size_sampling,0,1,3,0.6195313473762931
+2026-09-27 07:18:08.055304,musk,SVC,disjunct_size_sampling,0,1,4,0.5955882352941176
+2026-09-27 07:18:08.072507,musk,SVC,disjunct_size_sampling,0,2,0,0.0
+2026-09-27 07:18:08.128818,musk,SVC,disjunct_size_sampling,0,2,1,0.45932991420217606
+2026-09-27 07:18:08.419408,musk,SVC,disjunct_size_sampling,0,2,2,0.508726744663945
+2026-09-27 07:18:08.654830,musk,SVC,disjunct_size_sampling,0,2,3,0.5442781265089329
+2026-09-27 07:18:08.903423,musk,SVC,disjunct_size_sampling,0,2,4,0.6082185334131942
+2026-09-27 07:18:08.922139,musk,SVC,disjunct_size_sampling,0,3,0,0.0
+2026-09-27 07:18:08.977224,musk,SVC,disjunct_size_sampling,0,3,1,0.34602478263628866
+2026-09-27 07:18:09.173656,musk,SVC,disjunct_size_sampling,0,3,2,0.4514333099445047
+2026-09-27 07:18:09.485018,musk,SVC,disjunct_size_sampling,0,3,3,0.44783917798099415
+2026-09-27 07:18:09.735467,musk,SVC,disjunct_size_sampling,0,3,4,0.5385138275912051
+2026-09-27 07:18:09.759026,musk,SVC,disjunct_size_sampling,0,4,0,0.04411285121062125
+2026-09-27 07:18:10.515260,musk,SVC,disjunct_size_sampling,0,4,1,0.04402620915090216
+2026-09-27 07:18:11.789984,musk,SVC,disjunct_size_sampling,0,4,2,0.06323059418640886
+2026-09-27 07:18:12.720794,musk,SVC,disjunct_size_sampling,0,4,3,0.15831986007650833
+2026-09-27 07:18:13.511686,musk,SVC,disjunct_size_sampling,0,4,4,0.17764261884074317

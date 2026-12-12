@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:34:28.669920,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 12:34:29.145506,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.058441558441558406
+2026-09-27 12:34:29.596963,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.2441860465116279
+2026-09-27 12:34:30.078759,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.38725490196078427
+2026-09-27 12:34:30.479084,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.37845303867403324
+2026-09-27 12:34:30.487498,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 12:34:30.936998,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.0
+2026-09-27 12:34:31.413775,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.12576687116564422
+2026-09-27 12:34:31.893940,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.17613636363636376
+2026-09-27 12:34:32.372178,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.24863387978142082
+2026-09-27 12:34:32.383451,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-09-27 12:34:32.917493,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.26165803108808294
+2026-09-27 12:34:33.464141,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.2932489451476793
+2026-09-27 12:34:33.930482,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.296116504854369
+2026-09-27 12:34:34.367653,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.20673076923076927
+2026-09-27 12:34:34.385678,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0
+2026-09-27 12:34:34.942117,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.08227848101265822
+2026-09-27 12:34:35.410842,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.1352201257861635
+2026-09-27 12:34:35.829421,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.1467065868263473
+2026-09-27 12:34:36.202159,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.2052023121387283
+2026-09-27 12:34:36.209528,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 12:34:36.701241,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.08064516129032262
+2026-09-27 12:34:37.180097,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.375
+2026-09-27 12:34:37.648738,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.16666666666666663
+2026-09-27 12:34:38.024578,statlog-german-credit,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.13742690058479534

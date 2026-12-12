@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:15:50.374560,kr-vs-kp,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 03:16:16.723594,kr-vs-kp,SVC,expected_error_reduction,0,0,1,0.4375279196690427
+2026-09-27 03:17:14.947041,kr-vs-kp,SVC,expected_error_reduction,0,0,2,0.4339767745904791
+2026-09-27 03:18:46.158950,kr-vs-kp,SVC,expected_error_reduction,0,0,3,0.6453983436369999
+2026-09-27 03:20:34.858127,kr-vs-kp,SVC,expected_error_reduction,0,0,4,0.611446777922406
+2026-09-27 03:20:34.867305,kr-vs-kp,SVC,expected_error_reduction,0,1,0,0.013701791181010226
+2026-09-27 03:21:01.929717,kr-vs-kp,SVC,expected_error_reduction,0,1,1,0.1467819785134964
+2026-09-27 03:22:01.331994,kr-vs-kp,SVC,expected_error_reduction,0,1,2,0.46541761512869895
+2026-09-27 03:23:27.627311,kr-vs-kp,SVC,expected_error_reduction,0,1,3,0.5809220830070478
+2026-09-27 03:25:19.440185,kr-vs-kp,SVC,expected_error_reduction,0,1,4,0.5966165726281998
+2026-09-27 03:25:19.449505,kr-vs-kp,SVC,expected_error_reduction,0,2,0,0.0362286608279524
+2026-09-27 03:25:43.848662,kr-vs-kp,SVC,expected_error_reduction,0,2,1,0.27118764351938685
+2026-09-27 03:26:35.297662,kr-vs-kp,SVC,expected_error_reduction,0,2,2,0.5316907552635122
+2026-09-27 03:27:53.663909,kr-vs-kp,SVC,expected_error_reduction,0,2,3,0.5615671456272062
+2026-09-27 03:29:35.745506,kr-vs-kp,SVC,expected_error_reduction,0,2,4,0.6686552127727872
+2026-09-27 03:29:35.754972,kr-vs-kp,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 03:29:59.633274,kr-vs-kp,SVC,expected_error_reduction,0,3,1,0.26287882620794334
+2026-09-27 03:30:55.256989,kr-vs-kp,SVC,expected_error_reduction,0,3,2,0.32058779276794214
+2026-09-27 03:32:11.060323,kr-vs-kp,SVC,expected_error_reduction,0,3,3,0.5534942770817546
+2026-09-27 03:33:52.924104,kr-vs-kp,SVC,expected_error_reduction,0,3,4,0.6704486848891181
+2026-09-27 03:33:52.934176,kr-vs-kp,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 03:34:17.711125,kr-vs-kp,SVC,expected_error_reduction,0,4,1,0.20643108933023813
+2026-09-27 03:35:15.248846,kr-vs-kp,SVC,expected_error_reduction,0,4,2,0.4609310599158315
+2026-09-27 03:36:34.979607,kr-vs-kp,SVC,expected_error_reduction,0,4,3,0.6234494849879465
+2026-09-27 03:38:19.598574,kr-vs-kp,SVC,expected_error_reduction,0,4,4,0.6601677425020858

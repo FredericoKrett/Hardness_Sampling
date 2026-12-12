@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:37:28.551758,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,0,0.029694283004441324
+2026-09-27 11:37:37.782388,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,1,0.05281857532464285
+2026-09-27 11:37:46.657256,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,2,0.2428549438144595
+2026-09-27 11:37:55.767827,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,3,0.5246873751805081
+2026-09-27 11:38:04.601054,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,4,0.6091455647832068
+2026-09-27 11:38:04.610132,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,0,0.07108443742991233
+2026-09-27 11:38:13.529832,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,1,0.33887786202699677
+2026-09-27 11:38:22.549603,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,2,0.6542773017151459
+2026-09-27 11:38:30.815455,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,3,0.5420878465371255
+2026-09-27 11:38:39.785941,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,4,0.6904027696324183
+2026-09-27 11:38:39.799095,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,0,0.023565808933875276
+2026-09-27 11:38:49.253953,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,1,0.41904626063804506
+2026-09-27 11:38:58.154569,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,2,0.6729090729844303
+2026-09-27 11:39:07.107382,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,3,0.14498782813850408
+2026-09-27 11:39:16.287610,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,4,0.7127396705374021
+2026-09-27 11:39:16.298359,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,0,0.27747699005848026
+2026-09-27 11:39:24.922693,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,1,0.5803633934108992
+2026-09-27 11:39:34.133838,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,2,0.14014335412911616
+2026-09-27 11:39:42.868157,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,3,0.3736218170219552
+2026-09-27 11:39:51.721590,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,4,0.8172235208450956
+2026-09-27 11:39:51.732743,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,0,0.41384473175164815
+2026-09-27 11:40:01.243244,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,1,0.686261255373262
+2026-09-27 11:40:10.571954,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,2,0.8044454879269495
+2026-09-27 11:40:19.256792,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,3,0.773538453453848
+2026-09-27 11:40:28.361662,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,4,0.8456165176561394

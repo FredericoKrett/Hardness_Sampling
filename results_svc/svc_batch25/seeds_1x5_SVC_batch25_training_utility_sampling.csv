@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:54:30.524117,seeds,SVC,training_utility_sampling,0,0,0,0.6785714285714286
+2026-09-27 11:54:30.543131,seeds,SVC,training_utility_sampling,0,0,1,0.7142857142857143
+2026-09-27 11:54:30.554863,seeds,SVC,training_utility_sampling,0,0,2,0.8928571428571429
+2026-09-27 11:54:30.566621,seeds,SVC,training_utility_sampling,0,0,3,0.9642857142857143
+2026-09-27 11:54:30.577994,seeds,SVC,training_utility_sampling,0,0,4,0.9642857142857143
+2026-09-27 11:54:30.585221,seeds,SVC,training_utility_sampling,0,1,0,0.6071428571428572
+2026-09-27 11:54:30.593979,seeds,SVC,training_utility_sampling,0,1,1,0.2142857142857143
+2026-09-27 11:54:30.604139,seeds,SVC,training_utility_sampling,0,1,2,0.6071428571428572
+2026-09-27 11:54:30.614530,seeds,SVC,training_utility_sampling,0,1,3,0.75
+2026-09-27 11:54:30.624996,seeds,SVC,training_utility_sampling,0,1,4,0.7142857142857143
+2026-09-27 11:54:30.632972,seeds,SVC,training_utility_sampling,0,2,0,0.5357142857142857
+2026-09-27 11:54:30.645611,seeds,SVC,training_utility_sampling,0,2,1,1.0
+2026-09-27 11:54:30.655844,seeds,SVC,training_utility_sampling,0,2,2,0.9642857142857143
+2026-09-27 11:54:30.665903,seeds,SVC,training_utility_sampling,0,2,3,1.0
+2026-09-27 11:54:30.676972,seeds,SVC,training_utility_sampling,0,2,4,1.0
+2026-09-27 11:54:30.684027,seeds,SVC,training_utility_sampling,0,3,0,0.6071428571428572
+2026-09-27 11:54:30.692566,seeds,SVC,training_utility_sampling,0,3,1,0.5
+2026-09-27 11:54:30.702594,seeds,SVC,training_utility_sampling,0,3,2,0.8214285714285714
+2026-09-27 11:54:30.712106,seeds,SVC,training_utility_sampling,0,3,3,0.8214285714285714
+2026-09-27 11:54:30.723661,seeds,SVC,training_utility_sampling,0,3,4,0.8571428571428572
+2026-09-27 11:54:30.732628,seeds,SVC,training_utility_sampling,0,4,0,0.4642857142857143
+2026-09-27 11:54:30.744169,seeds,SVC,training_utility_sampling,0,4,1,0.6071428571428572
+2026-09-27 11:54:30.756690,seeds,SVC,training_utility_sampling,0,4,2,0.5357142857142857
+2026-09-27 11:54:30.770734,seeds,SVC,training_utility_sampling,0,4,3,0.7857142857142857
+2026-09-27 11:54:30.781004,seeds,SVC,training_utility_sampling,0,4,4,0.75

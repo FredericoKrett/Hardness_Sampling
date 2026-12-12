@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:10:40.150781,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 02:10:40.176934,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,0,1,0.0
+2026-09-27 02:10:40.188644,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,0,2,0.0
+2026-09-27 02:10:40.202957,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,0,3,0.0
+2026-09-27 02:10:40.215341,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,0,4,0.1746724890829695
+2026-09-27 02:10:40.225793,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,1,0,0.0
+2026-09-27 02:10:40.235339,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,1,1,0.0
+2026-09-27 02:10:40.244411,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,1,2,0.0
+2026-09-27 02:10:40.258239,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,1,3,0.0
+2026-09-27 02:10:40.271171,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,1,4,0.1746724890829695
+2026-09-27 02:10:40.277241,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,2,0,0.17037037037037028
+2026-09-27 02:10:40.285529,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,2,1,0.0
+2026-09-27 02:10:40.295216,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,2,2,0.0
+2026-09-27 02:10:40.304954,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,2,3,0.0
+2026-09-27 02:10:40.323335,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,2,4,0.27741935483870983
+2026-09-27 02:10:40.342438,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,3,0,0.0
+2026-09-27 02:10:40.353922,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,3,1,0.0
+2026-09-27 02:10:40.367497,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,3,2,0.0
+2026-09-27 02:10:40.378047,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,3,3,0.0
+2026-09-27 02:10:40.391542,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,3,4,0.3462414578587699
+2026-09-27 02:10:40.409725,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,4,0,0.02931228861330326
+2026-09-27 02:10:40.419282,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,4,1,0.29714285714285726
+2026-09-27 02:10:40.430253,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,4,2,0.2873696407879489
+2026-09-27 02:10:40.442622,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,4,3,0.3231132075471699
+2026-09-27 02:10:40.456232,connectionist-mines-vs-rocks,SVC,minority_value_sampling,0,4,4,0.3780630105017503

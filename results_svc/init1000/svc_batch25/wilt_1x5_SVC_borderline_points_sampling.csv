@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 14:05:54.157570,wilt,SVC,borderline_points_sampling,0,0,0,0.2515463917525772
+2026-11-20 14:06:27.800137,wilt,SVC,borderline_points_sampling,0,0,1,0.5339635854341735
+2026-11-20 14:07:05.595289,wilt,SVC,borderline_points_sampling,0,0,2,0.5929241955613436
+2026-11-20 14:07:06.089948,wilt,SVC,borderline_points_sampling,0,1,0,0.25600894354387926
+2026-11-20 14:07:38.506045,wilt,SVC,borderline_points_sampling,0,1,1,0.5004856726566294
+2026-11-20 14:08:14.806787,wilt,SVC,borderline_points_sampling,0,1,2,0.7269183422240459
+2026-11-20 14:08:15.011303,wilt,SVC,borderline_points_sampling,0,2,0,0.3106348345089528
+2026-11-20 14:08:48.317632,wilt,SVC,borderline_points_sampling,0,2,1,0.6862033195020747
+2026-11-20 14:09:21.670031,wilt,SVC,borderline_points_sampling,0,2,2,0.7385068762278979
+2026-11-20 14:09:22.480741,wilt,SVC,borderline_points_sampling,0,3,0,0.3106348345089528
+2026-11-20 14:09:57.256353,wilt,SVC,borderline_points_sampling,0,3,1,0.7020927369716865
+2026-11-20 14:10:30.670882,wilt,SVC,borderline_points_sampling,0,3,2,0.7385068762278979
+2026-11-20 14:10:31.462595,wilt,SVC,borderline_points_sampling,0,4,0,0.1362215274676195
+2026-11-20 14:11:05.496379,wilt,SVC,borderline_points_sampling,0,4,1,0.6366634659541602
+2026-11-20 14:11:33.510566,wilt,SVC,borderline_points_sampling,0,4,2,0.7530012771392082

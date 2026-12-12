@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:18:13.047949,volcanoes-e1,SVC,kdn_adj,0,0,0,0.0
+2026-11-19 14:18:13.762600,volcanoes-e1,SVC,kdn_adj,0,0,1,0.0
+2026-11-19 14:18:14.402344,volcanoes-e1,SVC,kdn_adj,0,0,2,0.0
+2026-11-19 14:18:14.588379,volcanoes-e1,SVC,kdn_adj,0,1,0,0.0
+2026-11-19 14:18:14.640852,volcanoes-e1,SVC,kdn_adj,0,1,1,0.0
+2026-11-19 14:18:14.832797,volcanoes-e1,SVC,kdn_adj,0,1,2,0.0
+2026-11-19 14:18:15.128945,volcanoes-e1,SVC,kdn_adj,0,2,0,0.0
+2026-11-19 14:18:15.273350,volcanoes-e1,SVC,kdn_adj,0,2,1,0.0
+2026-11-19 14:18:15.930116,volcanoes-e1,SVC,kdn_adj,0,2,2,0.0
+2026-11-19 14:18:16.418414,volcanoes-e1,SVC,kdn_adj,0,3,0,0.0
+2026-11-19 14:18:17.117947,volcanoes-e1,SVC,kdn_adj,0,3,1,0.0
+2026-11-19 14:18:17.998819,volcanoes-e1,SVC,kdn_adj,0,3,2,0.0
+2026-11-19 14:18:18.413730,volcanoes-e1,SVC,kdn_adj,0,4,0,0.0
+2026-11-19 14:18:18.926009,volcanoes-e1,SVC,kdn_adj,0,4,1,0.0
+2026-11-19 14:18:19.334717,volcanoes-e1,SVC,kdn_adj,0,4,2,0.0

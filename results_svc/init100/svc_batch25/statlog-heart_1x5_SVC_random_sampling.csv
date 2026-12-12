@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:08:00.728768,statlog-heart,SVC,random_sampling,0,0,0,0.6186440677966101
+2026-11-18 04:08:00.805648,statlog-heart,SVC,random_sampling,0,0,1,0.6186440677966101
+2026-11-18 04:08:00.873974,statlog-heart,SVC,random_sampling,0,0,2,0.6974789915966386
+2026-11-18 04:08:01.007636,statlog-heart,SVC,random_sampling,0,1,0,0.7341772151898733
+2026-11-18 04:08:01.063570,statlog-heart,SVC,random_sampling,0,1,1,0.7731092436974789
+2026-11-18 04:08:01.228928,statlog-heart,SVC,random_sampling,0,1,2,0.8117154811715481
+2026-11-18 04:08:01.284040,statlog-heart,SVC,random_sampling,0,2,0,0.6218487394957983
+2026-11-18 04:08:01.321423,statlog-heart,SVC,random_sampling,0,2,1,0.5462184873949579
+2026-11-18 04:08:01.375656,statlog-heart,SVC,random_sampling,0,2,2,0.5822784810126582
+2026-11-18 04:08:01.430232,statlog-heart,SVC,random_sampling,0,3,0,0.475
+2026-11-18 04:08:01.469832,statlog-heart,SVC,random_sampling,0,3,1,0.5462184873949579
+2026-11-18 04:08:01.508754,statlog-heart,SVC,random_sampling,0,3,2,0.5462184873949579
+2026-11-18 04:08:01.545014,statlog-heart,SVC,random_sampling,0,4,0,0.6666666666666667
+2026-11-18 04:08:01.579312,statlog-heart,SVC,random_sampling,0,4,1,0.7385892116182573
+2026-11-18 04:08:01.635281,statlog-heart,SVC,random_sampling,0,4,2,0.775

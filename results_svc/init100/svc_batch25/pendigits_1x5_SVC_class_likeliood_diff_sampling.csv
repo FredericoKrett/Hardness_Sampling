@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:57:47.230047,pendigits,SVC,class_likeliood_diff_sampling,0,0,0,0.7952991164208909
+2026-11-18 03:57:51.339901,pendigits,SVC,class_likeliood_diff_sampling,0,0,1,0.8008613651658741
+2026-11-18 03:57:52.759595,pendigits,SVC,class_likeliood_diff_sampling,0,0,2,0.7973271889400921
+2026-11-18 03:57:52.951894,pendigits,SVC,class_likeliood_diff_sampling,0,1,0,0.8731550338089157
+2026-11-18 03:57:54.343846,pendigits,SVC,class_likeliood_diff_sampling,0,1,1,0.884263955890904
+2026-11-18 03:57:56.202084,pendigits,SVC,class_likeliood_diff_sampling,0,1,2,0.888815242732013
+2026-11-18 03:57:56.442943,pendigits,SVC,class_likeliood_diff_sampling,0,2,0,0.8923237917377725
+2026-11-18 03:57:58.020096,pendigits,SVC,class_likeliood_diff_sampling,0,2,1,0.9054631048828552
+2026-11-18 03:58:00.131692,pendigits,SVC,class_likeliood_diff_sampling,0,2,2,0.9155674000631175
+2026-11-18 03:58:00.518945,pendigits,SVC,class_likeliood_diff_sampling,0,3,0,0.9034234882501698
+2026-11-18 03:58:02.147511,pendigits,SVC,class_likeliood_diff_sampling,0,3,1,0.9059586568466748
+2026-11-18 03:58:03.961768,pendigits,SVC,class_likeliood_diff_sampling,0,3,2,0.9120253545995697
+2026-11-18 03:58:04.459748,pendigits,SVC,class_likeliood_diff_sampling,0,4,0,0.8645202629447288
+2026-11-18 03:58:06.119903,pendigits,SVC,class_likeliood_diff_sampling,0,4,1,0.8720857267200872
+2026-11-18 03:58:07.958057,pendigits,SVC,class_likeliood_diff_sampling,0,4,2,0.8599743060305394

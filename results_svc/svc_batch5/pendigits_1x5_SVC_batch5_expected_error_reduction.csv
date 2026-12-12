@@ -1,0 +1,6 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-01 19:41:17.615089,pendigits,SVC,expected_error_reduction,0,0,0,0.4466050477218556
+2026-10-02 00:25:50.067337,pendigits,SVC,expected_error_reduction,0,0,1,0.46216377995327207
+2026-10-02 05:34:51.102705,pendigits,SVC,expected_error_reduction,0,0,2,0.45859190571417474
+2026-10-02 10:47:46.057310,pendigits,SVC,expected_error_reduction,0,0,3,0.33988511400038557
+2026-10-02 15:49:44.392343,pendigits,SVC,expected_error_reduction,0,0,4,0.3251719306305272

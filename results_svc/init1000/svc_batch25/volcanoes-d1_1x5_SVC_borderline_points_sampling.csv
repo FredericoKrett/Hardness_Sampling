@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:58:08.318184,volcanoes-d1,SVC,borderline_points_sampling,0,0,0,0.0
+2026-11-20 14:00:30.134253,volcanoes-d1,SVC,borderline_points_sampling,0,0,1,0.0
+2026-11-20 14:03:13.995531,volcanoes-d1,SVC,borderline_points_sampling,0,0,2,0.0
+2026-11-20 14:03:15.797770,volcanoes-d1,SVC,borderline_points_sampling,0,1,0,0.0
+2026-11-20 14:06:03.289183,volcanoes-d1,SVC,borderline_points_sampling,0,1,1,0.0
+2026-11-20 14:08:43.247984,volcanoes-d1,SVC,borderline_points_sampling,0,1,2,0.0
+2026-11-20 14:08:45.194913,volcanoes-d1,SVC,borderline_points_sampling,0,2,0,0.0
+2026-11-20 14:11:16.603426,volcanoes-d1,SVC,borderline_points_sampling,0,2,1,0.0
+2026-11-20 14:13:17.897828,volcanoes-d1,SVC,borderline_points_sampling,0,2,2,0.0
+2026-11-20 14:13:18.919907,volcanoes-d1,SVC,borderline_points_sampling,0,3,0,0.0
+2026-11-20 14:14:47.305818,volcanoes-d1,SVC,borderline_points_sampling,0,3,1,0.0
+2026-11-20 14:15:56.221366,volcanoes-d1,SVC,borderline_points_sampling,0,3,2,0.0
+2026-11-20 14:15:57.093048,volcanoes-d1,SVC,borderline_points_sampling,0,4,0,0.0
+2026-11-20 14:16:57.045210,volcanoes-d1,SVC,borderline_points_sampling,0,4,1,0.0
+2026-11-20 14:17:52.331439,volcanoes-d1,SVC,borderline_points_sampling,0,4,2,0.0

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:32:58.681822,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.8964646464646464
+2026-11-20 13:33:03.247768,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.9090909090909091
+2026-11-20 13:33:07.458701,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.9116161616161617
+2026-11-20 13:33:08.875039,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.9217171717171717
+2026-11-20 13:33:13.688966,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.9343434343434344
+2026-11-20 13:33:17.480362,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.9368686868686869
+2026-11-20 13:33:19.459470,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.9116161616161617
+2026-11-20 13:33:23.969000,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.9141414141414141
+2026-11-20 13:33:28.012757,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.9166666666666666
+2026-11-20 13:33:29.059605,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.9166666666666666
+2026-11-20 13:33:33.357499,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.9166666666666667
+2026-11-20 13:33:38.341081,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.9191919191919192
+2026-11-20 13:33:40.301785,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.9242424242424242
+2026-11-20 13:33:44.359802,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.9242424242424242
+2026-11-20 13:33:49.087391,statlog-image-segmentation,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.9292929292929293

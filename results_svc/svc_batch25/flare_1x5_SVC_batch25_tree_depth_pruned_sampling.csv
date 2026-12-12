@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:01:21.127912,flare,SVC,tree_depth_pruned_sampling,0,0,0,0.20541070508666104
+2026-09-27 03:01:22.871077,flare,SVC,tree_depth_pruned_sampling,0,0,1,0.08936381181719999
+2026-09-27 03:01:24.720612,flare,SVC,tree_depth_pruned_sampling,0,0,2,0.3755719348451825
+2026-09-27 03:01:26.615696,flare,SVC,tree_depth_pruned_sampling,0,0,3,0.41480528593147004
+2026-09-27 03:01:28.488098,flare,SVC,tree_depth_pruned_sampling,0,0,4,0.3450898566332369
+2026-09-27 03:01:28.494616,flare,SVC,tree_depth_pruned_sampling,0,1,0,0.3546214869934198
+2026-09-27 03:01:30.805730,flare,SVC,tree_depth_pruned_sampling,0,1,1,0.13407970382500045
+2026-09-27 03:01:32.970844,flare,SVC,tree_depth_pruned_sampling,0,1,2,0.17193919474116692
+2026-09-27 03:01:35.036539,flare,SVC,tree_depth_pruned_sampling,0,1,3,0.2738839214178125
+2026-09-27 03:01:36.889725,flare,SVC,tree_depth_pruned_sampling,0,1,4,0.2459143444418237
+2026-09-27 03:01:36.896457,flare,SVC,tree_depth_pruned_sampling,0,2,0,0.18419579784900697
+2026-09-27 03:01:38.750574,flare,SVC,tree_depth_pruned_sampling,0,2,1,0.19668471960272016
+2026-09-27 03:01:40.531279,flare,SVC,tree_depth_pruned_sampling,0,2,2,0.3170706567487245
+2026-09-27 03:01:42.329609,flare,SVC,tree_depth_pruned_sampling,0,2,3,0.3547222365502657
+2026-09-27 03:01:44.094376,flare,SVC,tree_depth_pruned_sampling,0,2,4,0.4762833882796206
+2026-09-27 03:01:44.130435,flare,SVC,tree_depth_pruned_sampling,0,3,0,0.26939984709480125
+2026-09-27 03:01:46.034797,flare,SVC,tree_depth_pruned_sampling,0,3,1,0.08702791461412152
+2026-09-27 03:01:47.966599,flare,SVC,tree_depth_pruned_sampling,0,3,2,0.14406246278939216
+2026-09-27 03:01:49.815999,flare,SVC,tree_depth_pruned_sampling,0,3,3,0.1560073131048828
+2026-09-27 03:01:51.602013,flare,SVC,tree_depth_pruned_sampling,0,3,4,0.1079279487900493
+2026-09-27 03:01:51.614245,flare,SVC,tree_depth_pruned_sampling,0,4,0,0.2071997583120001
+2026-09-27 03:01:53.346066,flare,SVC,tree_depth_pruned_sampling,0,4,1,0.18366884294523034
+2026-09-27 03:01:55.256264,flare,SVC,tree_depth_pruned_sampling,0,4,2,0.17483959670027494
+2026-09-27 03:01:57.241128,flare,SVC,tree_depth_pruned_sampling,0,4,3,0.2671000195988762
+2026-09-27 03:01:59.282249,flare,SVC,tree_depth_pruned_sampling,0,4,4,0.2902335665714003

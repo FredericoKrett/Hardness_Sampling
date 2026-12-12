@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:08:40.785109,tic-tac-toe,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-11 09:08:49.269042,tic-tac-toe,SVC,hier_kdn_sampling,0,0,1,0.009380863039399667
+2026-11-11 09:08:55.519982,tic-tac-toe,SVC,hier_kdn_sampling,0,0,2,0.21815008726003493
+2026-11-11 09:08:57.516392,tic-tac-toe,SVC,hier_kdn_sampling,0,0,3,0.37357259380097885
+2026-11-11 09:08:59.136343,tic-tac-toe,SVC,hier_kdn_sampling,0,0,4,0.475209763539283
+2026-11-11 09:08:59.242925,tic-tac-toe,SVC,hier_kdn_sampling,0,1,0,0.0
+2026-11-11 09:09:07.399416,tic-tac-toe,SVC,hier_kdn_sampling,0,1,1,0.019346850332765952
+2026-11-11 09:09:10.847362,tic-tac-toe,SVC,hier_kdn_sampling,0,1,2,0.019346850332765952
+2026-11-11 09:09:16.091990,tic-tac-toe,SVC,hier_kdn_sampling,0,1,3,0.1929203539823009
+2026-11-11 09:09:17.119691,tic-tac-toe,SVC,hier_kdn_sampling,0,1,4,0.2386547216918783
+2026-11-11 09:09:17.480374,tic-tac-toe,SVC,hier_kdn_sampling,0,2,0,0.005596859076100524
+2026-11-11 09:09:25.445351,tic-tac-toe,SVC,hier_kdn_sampling,0,2,1,0.019346850332765952
+2026-11-11 09:09:31.927726,tic-tac-toe,SVC,hier_kdn_sampling,0,2,2,0.09967536371287733
+2026-11-11 09:09:33.511608,tic-tac-toe,SVC,hier_kdn_sampling,0,2,3,0.1717114568599717
+2026-11-11 09:09:36.075008,tic-tac-toe,SVC,hier_kdn_sampling,0,2,4,0.24461623412479283
+2026-11-11 09:09:36.280106,tic-tac-toe,SVC,hier_kdn_sampling,0,3,0,0.0345529988683515
+2026-11-11 09:09:46.546142,tic-tac-toe,SVC,hier_kdn_sampling,0,3,1,0.019739439399920844
+2026-11-11 09:09:49.153005,tic-tac-toe,SVC,hier_kdn_sampling,0,3,2,0.14387537658902194
+2026-11-11 09:09:51.942577,tic-tac-toe,SVC,hier_kdn_sampling,0,3,3,0.23072497123130042
+2026-11-11 09:09:53.545412,tic-tac-toe,SVC,hier_kdn_sampling,0,3,4,0.37142672775375885
+2026-11-11 09:09:53.575585,tic-tac-toe,SVC,hier_kdn_sampling,0,4,0,0.0
+2026-11-11 09:10:01.901264,tic-tac-toe,SVC,hier_kdn_sampling,0,4,1,0.003527077669189471
+2026-11-11 09:10:06.900062,tic-tac-toe,SVC,hier_kdn_sampling,0,4,2,0.2688335139039365
+2026-11-11 09:10:08.344266,tic-tac-toe,SVC,hier_kdn_sampling,0,4,3,0.4367996854727737
+2026-11-11 09:10:09.718118,tic-tac-toe,SVC,hier_kdn_sampling,0,4,4,0.4220497302986449

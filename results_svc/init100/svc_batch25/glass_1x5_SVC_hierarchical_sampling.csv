@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:55.265062,glass,SVC,hierarchical_sampling,0,0,0,0.5340557275541795
+2026-11-18 03:42:55.580755,glass,SVC,hierarchical_sampling,0,0,1,0.535851966075559
+2026-11-18 03:42:55.941702,glass,SVC,hierarchical_sampling,0,0,2,0.6036866359447004
+2026-11-18 03:42:56.169456,glass,SVC,hierarchical_sampling,0,1,0,0.4158490566037736
+2026-11-18 03:42:56.406411,glass,SVC,hierarchical_sampling,0,1,1,0.39120715350223545
+2026-11-18 03:42:56.564894,glass,SVC,hierarchical_sampling,0,1,2,0.4419847328244275
+2026-11-18 03:42:56.711667,glass,SVC,hierarchical_sampling,0,2,0,0.5612244897959184
+2026-11-18 03:42:57.021058,glass,SVC,hierarchical_sampling,0,2,1,0.5952941176470589
+2026-11-18 03:42:57.156449,glass,SVC,hierarchical_sampling,0,2,2,0.5952941176470589
+2026-11-18 03:42:57.314466,glass,SVC,hierarchical_sampling,0,3,0,0.44070390206579957
+2026-11-18 03:42:57.486006,glass,SVC,hierarchical_sampling,0,3,1,0.506503442999235
+2026-11-18 03:42:57.731403,glass,SVC,hierarchical_sampling,0,3,2,0.506503442999235
+2026-11-18 03:42:57.974189,glass,SVC,hierarchical_sampling,0,4,0,0.6277195809830782
+2026-11-18 03:42:58.225080,glass,SVC,hierarchical_sampling,0,4,1,0.7617504051863857
+2026-11-18 03:42:58.845444,glass,SVC,hierarchical_sampling,0,4,2,0.659643435980551

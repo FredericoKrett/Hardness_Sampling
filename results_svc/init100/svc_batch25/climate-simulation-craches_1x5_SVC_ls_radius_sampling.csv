@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:03.883268,climate-simulation-craches,SVC,ls_radius_sampling,0,0,0,0.0
+2026-11-18 03:42:04.830727,climate-simulation-craches,SVC,ls_radius_sampling,0,0,1,0.0
+2026-11-18 03:42:05.935071,climate-simulation-craches,SVC,ls_radius_sampling,0,0,2,0.0
+2026-11-18 03:42:06.275936,climate-simulation-craches,SVC,ls_radius_sampling,0,1,0,0.0
+2026-11-18 03:42:07.887210,climate-simulation-craches,SVC,ls_radius_sampling,0,1,1,0.0
+2026-11-18 03:42:08.800911,climate-simulation-craches,SVC,ls_radius_sampling,0,1,2,0.0
+2026-11-18 03:42:08.981080,climate-simulation-craches,SVC,ls_radius_sampling,0,2,0,0.0
+2026-11-18 03:42:10.623377,climate-simulation-craches,SVC,ls_radius_sampling,0,2,1,0.0
+2026-11-18 03:42:11.344375,climate-simulation-craches,SVC,ls_radius_sampling,0,2,2,0.0
+2026-11-18 03:42:11.528958,climate-simulation-craches,SVC,ls_radius_sampling,0,3,0,0.0
+2026-11-18 03:42:12.486726,climate-simulation-craches,SVC,ls_radius_sampling,0,3,1,0.0
+2026-11-18 03:42:12.734714,climate-simulation-craches,SVC,ls_radius_sampling,0,3,2,0.0
+2026-11-18 03:42:12.971063,climate-simulation-craches,SVC,ls_radius_sampling,0,4,0,0.0
+2026-11-18 03:42:13.190900,climate-simulation-craches,SVC,ls_radius_sampling,0,4,1,0.0
+2026-11-18 03:42:14.576213,climate-simulation-craches,SVC,ls_radius_sampling,0,4,2,0.0

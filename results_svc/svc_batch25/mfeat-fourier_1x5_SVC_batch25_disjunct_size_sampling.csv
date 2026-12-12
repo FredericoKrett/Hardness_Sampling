@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:28:03.777167,mfeat-fourier,SVC,disjunct_size_sampling,0,0,0,0.38888888888888884
+2026-09-27 04:28:04.060415,mfeat-fourier,SVC,disjunct_size_sampling,0,0,1,0.188888888888889
+2026-09-27 04:28:04.315375,mfeat-fourier,SVC,disjunct_size_sampling,0,0,2,0.33333333333333337
+2026-09-27 04:28:04.575852,mfeat-fourier,SVC,disjunct_size_sampling,0,0,3,0.4805555555555555
+2026-09-27 04:28:04.785103,mfeat-fourier,SVC,disjunct_size_sampling,0,0,4,0.5527777777777779
+2026-09-27 04:28:04.794058,mfeat-fourier,SVC,disjunct_size_sampling,0,1,0,0.2916666666666665
+2026-09-27 04:28:05.028149,mfeat-fourier,SVC,disjunct_size_sampling,0,1,1,0.27500000000000024
+2026-09-27 04:28:05.232539,mfeat-fourier,SVC,disjunct_size_sampling,0,1,2,0.4
+2026-09-27 04:28:05.541782,mfeat-fourier,SVC,disjunct_size_sampling,0,1,3,0.49444444444444424
+2026-09-27 04:28:05.776388,mfeat-fourier,SVC,disjunct_size_sampling,0,1,4,0.5305555555555556
+2026-09-27 04:28:05.785403,mfeat-fourier,SVC,disjunct_size_sampling,0,2,0,0.43333333333333346
+2026-09-27 04:28:06.010819,mfeat-fourier,SVC,disjunct_size_sampling,0,2,1,0.16388888888888875
+2026-09-27 04:28:06.271498,mfeat-fourier,SVC,disjunct_size_sampling,0,2,2,0.4027777777777777
+2026-09-27 04:28:06.551033,mfeat-fourier,SVC,disjunct_size_sampling,0,2,3,0.5111111111111112
+2026-09-27 04:28:06.782926,mfeat-fourier,SVC,disjunct_size_sampling,0,2,4,0.5694444444444443
+2026-09-27 04:28:06.791558,mfeat-fourier,SVC,disjunct_size_sampling,0,3,0,0.36388888888888904
+2026-09-27 04:28:06.990837,mfeat-fourier,SVC,disjunct_size_sampling,0,3,1,0.23333333333333328
+2026-09-27 04:28:07.196664,mfeat-fourier,SVC,disjunct_size_sampling,0,3,2,0.4277777777777779
+2026-09-27 04:28:07.386974,mfeat-fourier,SVC,disjunct_size_sampling,0,3,3,0.511111111111111
+2026-09-27 04:28:07.595299,mfeat-fourier,SVC,disjunct_size_sampling,0,3,4,0.5666666666666667
+2026-09-27 04:28:07.604296,mfeat-fourier,SVC,disjunct_size_sampling,0,4,0,0.3833333333333332
+2026-09-27 04:28:07.837924,mfeat-fourier,SVC,disjunct_size_sampling,0,4,1,0.26111111111111107
+2026-09-27 04:28:08.075173,mfeat-fourier,SVC,disjunct_size_sampling,0,4,2,0.3305555555555554
+2026-09-27 04:28:08.290496,mfeat-fourier,SVC,disjunct_size_sampling,0,4,3,0.35833333333333317
+2026-09-27 04:28:08.506780,mfeat-fourier,SVC,disjunct_size_sampling,0,4,4,0.5388888888888888

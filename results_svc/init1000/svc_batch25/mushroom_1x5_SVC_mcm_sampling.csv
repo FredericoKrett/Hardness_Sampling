@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:38:27.297029,mushroom,SVC,mcm_sampling,0,0,0,0.9987676613093428
+2026-11-20 03:38:36.663573,mushroom,SVC,mcm_sampling,0,0,1,1.0
+2026-11-20 03:38:43.029543,mushroom,SVC,mcm_sampling,0,0,2,1.0
+2026-11-20 03:38:45.698611,mushroom,SVC,mcm_sampling,0,1,0,0.9987675510214916
+2026-11-20 03:38:55.738905,mushroom,SVC,mcm_sampling,0,1,1,0.9987675510214916
+2026-11-20 03:39:04.958499,mushroom,SVC,mcm_sampling,0,1,2,1.0
+2026-11-20 03:39:09.458835,mushroom,SVC,mcm_sampling,0,2,0,0.9987675510214916
+2026-11-20 03:39:19.413634,mushroom,SVC,mcm_sampling,0,2,1,1.0
+2026-11-20 03:39:30.210686,mushroom,SVC,mcm_sampling,0,2,2,1.0
+2026-11-20 03:39:33.898958,mushroom,SVC,mcm_sampling,0,3,0,0.996302322141695
+2026-11-20 03:39:46.270704,mushroom,SVC,mcm_sampling,0,3,1,0.996302322141695
+2026-11-20 03:39:58.012787,mushroom,SVC,mcm_sampling,0,3,2,0.996302322141695
+2026-11-20 03:40:02.542053,mushroom,SVC,mcm_sampling,0,4,0,0.997533582911253
+2026-11-20 03:40:15.730299,mushroom,SVC,mcm_sampling,0,4,1,0.997533582911253
+2026-11-20 03:40:24.800769,mushroom,SVC,mcm_sampling,0,4,2,1.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:29:43.677949,statlog-australian-credit,SVC,harmfulness_sampling,0,0,0,0.0
+2026-09-27 12:29:43.801312,statlog-australian-credit,SVC,harmfulness_sampling,0,0,1,0.5900700190961171
+2026-09-27 12:29:43.914091,statlog-australian-credit,SVC,harmfulness_sampling,0,0,2,0.6167485580004273
+2026-09-27 12:29:44.014788,statlog-australian-credit,SVC,harmfulness_sampling,0,0,3,0.7540364856364017
+2026-09-27 12:29:44.110312,statlog-australian-credit,SVC,harmfulness_sampling,0,0,4,0.7408721051533487
+2026-09-27 12:29:44.118108,statlog-australian-credit,SVC,harmfulness_sampling,0,1,0,0.0
+2026-09-27 12:29:44.238519,statlog-australian-credit,SVC,harmfulness_sampling,0,1,1,0.6321177223288548
+2026-09-27 12:29:44.336623,statlog-australian-credit,SVC,harmfulness_sampling,0,1,2,0.6045845272206304
+2026-09-27 12:29:44.449018,statlog-australian-credit,SVC,harmfulness_sampling,0,1,3,0.7232425585813806
+2026-09-27 12:29:44.556000,statlog-australian-credit,SVC,harmfulness_sampling,0,1,4,0.7232425585813806
+2026-09-27 12:29:44.563673,statlog-australian-credit,SVC,harmfulness_sampling,0,2,0,0.0
+2026-09-27 12:29:44.682098,statlog-australian-credit,SVC,harmfulness_sampling,0,2,1,0.5234189510036693
+2026-09-27 12:29:44.864650,statlog-australian-credit,SVC,harmfulness_sampling,0,2,2,0.6370713233747107
+2026-09-27 12:29:45.043181,statlog-australian-credit,SVC,harmfulness_sampling,0,2,3,0.6544961402044649
+2026-09-27 12:29:45.131829,statlog-australian-credit,SVC,harmfulness_sampling,0,2,4,0.7260188087774295
+2026-09-27 12:29:45.141229,statlog-australian-credit,SVC,harmfulness_sampling,0,3,0,0.0
+2026-09-27 12:29:45.226939,statlog-australian-credit,SVC,harmfulness_sampling,0,3,1,0.6259382819015846
+2026-09-27 12:29:45.323377,statlog-australian-credit,SVC,harmfulness_sampling,0,3,2,0.5761298815269855
+2026-09-27 12:29:45.448784,statlog-australian-credit,SVC,harmfulness_sampling,0,3,3,0.6146907216494846
+2026-09-27 12:29:45.568173,statlog-australian-credit,SVC,harmfulness_sampling,0,3,4,0.6495979686838764
+2026-09-27 12:29:45.578972,statlog-australian-credit,SVC,harmfulness_sampling,0,4,0,0.2983050847457628
+2026-09-27 12:29:45.710581,statlog-australian-credit,SVC,harmfulness_sampling,0,4,1,0.5845962217147602
+2026-09-27 12:29:45.840766,statlog-australian-credit,SVC,harmfulness_sampling,0,4,2,0.6565678424583423
+2026-09-27 12:29:45.963811,statlog-australian-credit,SVC,harmfulness_sampling,0,4,3,0.7379746835443037
+2026-09-27 12:29:46.082540,statlog-australian-credit,SVC,harmfulness_sampling,0,4,4,0.6759180187873612

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:44:23.367246,mammographic-mass,SVC,hierarchical_sampling,0,0,0,0.5454346278139892
+2026-11-18 03:44:23.760963,mammographic-mass,SVC,hierarchical_sampling,0,0,1,0.5992787673478308
+2026-11-18 03:44:23.976875,mammographic-mass,SVC,hierarchical_sampling,0,0,2,0.5672882375457975
+2026-11-18 03:44:24.061392,mammographic-mass,SVC,hierarchical_sampling,0,1,0,0.5541153596889177
+2026-11-18 03:44:24.439141,mammographic-mass,SVC,hierarchical_sampling,0,1,1,0.6247149527636008
+2026-11-18 03:44:24.695170,mammographic-mass,SVC,hierarchical_sampling,0,1,2,0.6471732785644795
+2026-11-18 03:44:24.800301,mammographic-mass,SVC,hierarchical_sampling,0,2,0,0.5197389885807504
+2026-11-18 03:44:25.256554,mammographic-mass,SVC,hierarchical_sampling,0,2,1,0.4864628820960699
+2026-11-18 03:44:25.667480,mammographic-mass,SVC,hierarchical_sampling,0,2,2,0.5420145288951534
+2026-11-18 03:44:28.657221,mammographic-mass,SVC,hierarchical_sampling,0,3,0,0.6387096774193548
+2026-11-18 03:44:29.292731,mammographic-mass,SVC,hierarchical_sampling,0,3,1,0.6988316745997404
+2026-11-18 03:44:29.371140,mammographic-mass,SVC,hierarchical_sampling,0,3,2,0.6684295736643282
+2026-11-18 03:44:29.461278,mammographic-mass,SVC,hierarchical_sampling,0,4,0,0.5349554112077507
+2026-11-18 03:44:29.853577,mammographic-mass,SVC,hierarchical_sampling,0,4,1,0.5581369863013699
+2026-11-18 03:44:30.060577,mammographic-mass,SVC,hierarchical_sampling,0,4,2,0.5182720628340787

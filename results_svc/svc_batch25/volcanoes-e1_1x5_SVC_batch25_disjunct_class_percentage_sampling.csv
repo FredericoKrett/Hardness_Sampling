@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 20:44:21.957305,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,0,0,0.08055130168453295
+2026-09-27 20:44:25.041908,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,0,1,0.2260135135135135
+2026-09-27 20:44:27.638837,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,0,2,0.0
+2026-09-27 20:44:29.312952,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,0,3,0.0
+2026-09-27 20:44:30.989205,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,0,4,0.0
+2026-09-27 20:44:30.996716,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,1,0,0.05506242542417261
+2026-09-27 20:44:34.038769,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,1,1,0.16966966966966968
+2026-09-27 20:44:36.200646,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,1,2,0.2330849186114925
+2026-09-27 20:44:38.712511,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,1,3,0.0
+2026-09-27 20:44:40.445021,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,1,4,0.0
+2026-09-27 20:44:40.451019,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,2,0,-0.0031317617583419555
+2026-09-27 20:44:43.591280,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,2,1,0.0
+2026-09-27 20:44:45.701013,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,2,2,0.0
+2026-09-27 20:44:47.388262,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,2,3,0.0
+2026-09-27 20:44:49.025958,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,2,4,0.0
+2026-09-27 20:44:49.033019,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,3,0,0.09954908081859182
+2026-09-27 20:44:52.694569,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,3,1,0.203652242953553
+2026-09-27 20:44:54.977432,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,3,2,0.0
+2026-09-27 20:44:56.723892,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,3,3,0.0
+2026-09-27 20:44:58.434811,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,3,4,0.0
+2026-09-27 20:44:58.442568,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,4,0,0.05651739368733277
+2026-09-27 20:45:01.542458,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,4,1,0.0
+2026-09-27 20:45:03.321416,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,4,2,0.0
+2026-09-27 20:45:05.449653,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,4,3,0.0
+2026-09-27 20:45:07.271462,volcanoes-e1,SVC,disjunct_class_percentage_sampling,0,4,4,0.0

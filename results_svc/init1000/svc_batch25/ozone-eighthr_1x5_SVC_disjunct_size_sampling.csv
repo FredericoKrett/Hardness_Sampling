@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:11:34.815028,ozone-eighthr,SVC,disjunct_size_sampling,0,0,0,0.0
+2026-11-20 13:11:35.943052,ozone-eighthr,SVC,disjunct_size_sampling,0,0,1,0.0
+2026-11-20 13:11:37.919084,ozone-eighthr,SVC,disjunct_size_sampling,0,0,2,0.0
+2026-11-20 13:11:38.781674,ozone-eighthr,SVC,disjunct_size_sampling,0,1,0,0.0
+2026-11-20 13:11:40.044016,ozone-eighthr,SVC,disjunct_size_sampling,0,1,1,0.0
+2026-11-20 13:11:42.077763,ozone-eighthr,SVC,disjunct_size_sampling,0,1,2,0.0
+2026-11-20 13:11:43.785450,ozone-eighthr,SVC,disjunct_size_sampling,0,2,0,0.11104617182933951
+2026-11-20 13:11:46.014561,ozone-eighthr,SVC,disjunct_size_sampling,0,2,1,0.10459750470005125
+2026-11-20 13:11:48.495943,ozone-eighthr,SVC,disjunct_size_sampling,0,2,2,0.051782583284628814
+2026-11-20 13:11:50.482868,ozone-eighthr,SVC,disjunct_size_sampling,0,3,0,0.0
+2026-11-20 13:11:51.764526,ozone-eighthr,SVC,disjunct_size_sampling,0,3,1,0.0
+2026-11-20 13:11:54.529535,ozone-eighthr,SVC,disjunct_size_sampling,0,3,2,0.0
+2026-11-20 13:11:56.043114,ozone-eighthr,SVC,disjunct_size_sampling,0,4,0,0.11103302881236832
+2026-11-20 13:11:58.380715,ozone-eighthr,SVC,disjunct_size_sampling,0,4,1,0.11103302881236832
+2026-11-20 13:12:00.579718,ozone-eighthr,SVC,disjunct_size_sampling,0,4,2,0.11103302881236832

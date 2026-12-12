@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:00:52.549126,banana,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 02:00:56.269925,banana,SVC,disjunct_class_percentage_sampling,0,0,1,0.5476225364495568
+2026-09-27 02:01:03.411039,banana,SVC,disjunct_class_percentage_sampling,0,0,2,0.5123849964614295
+2026-09-27 02:01:10.017411,banana,SVC,disjunct_class_percentage_sampling,0,0,3,0.609543906411965
+2026-09-27 02:01:16.876451,banana,SVC,disjunct_class_percentage_sampling,0,0,4,0.7040186881775377
+2026-09-27 02:01:16.884665,banana,SVC,disjunct_class_percentage_sampling,0,1,0,0.0
+2026-09-27 02:01:20.226888,banana,SVC,disjunct_class_percentage_sampling,0,1,1,0.47335662808473467
+2026-09-27 02:01:27.631934,banana,SVC,disjunct_class_percentage_sampling,0,1,2,0.36598771419333975
+2026-09-27 02:01:35.035855,banana,SVC,disjunct_class_percentage_sampling,0,1,3,0.43341992636477467
+2026-09-27 02:01:42.548189,banana,SVC,disjunct_class_percentage_sampling,0,1,4,0.6405123951709519
+2026-09-27 02:01:42.554608,banana,SVC,disjunct_class_percentage_sampling,0,2,0,0.0
+2026-09-27 02:01:45.865803,banana,SVC,disjunct_class_percentage_sampling,0,2,1,0.49169032615469843
+2026-09-27 02:01:53.485119,banana,SVC,disjunct_class_percentage_sampling,0,2,2,0.42759049032124496
+2026-09-27 02:02:00.275883,banana,SVC,disjunct_class_percentage_sampling,0,2,3,0.3750380106091834
+2026-09-27 02:02:07.088169,banana,SVC,disjunct_class_percentage_sampling,0,2,4,0.413372905027933
+2026-09-27 02:02:07.096503,banana,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 02:02:11.080182,banana,SVC,disjunct_class_percentage_sampling,0,3,1,0.3870237020939612
+2026-09-27 02:02:18.207428,banana,SVC,disjunct_class_percentage_sampling,0,3,2,0.5416959411987246
+2026-09-27 02:02:25.235744,banana,SVC,disjunct_class_percentage_sampling,0,3,3,0.5447175634970809
+2026-09-27 02:02:31.970313,banana,SVC,disjunct_class_percentage_sampling,0,3,4,0.6724363101260002
+2026-09-27 02:02:31.978239,banana,SVC,disjunct_class_percentage_sampling,0,4,0,0.06549118387909325
+2026-09-27 02:02:37.884692,banana,SVC,disjunct_class_percentage_sampling,0,4,1,0.2099876356642396
+2026-09-27 02:02:44.352569,banana,SVC,disjunct_class_percentage_sampling,0,4,2,0.38805017926118046
+2026-09-27 02:02:51.024518,banana,SVC,disjunct_class_percentage_sampling,0,4,3,0.4055963662872204
+2026-09-27 02:02:58.090023,banana,SVC,disjunct_class_percentage_sampling,0,4,4,0.4632229592866639

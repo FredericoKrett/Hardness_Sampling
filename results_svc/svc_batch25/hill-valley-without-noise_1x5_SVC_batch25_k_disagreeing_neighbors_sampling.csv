@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:11:04.823153,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 03:11:05.524363,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-09-27 03:11:06.215596,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.025300833076211005
+2026-09-27 03:11:06.865504,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.03412828947368418
+2026-09-27 03:11:07.465133,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.04215938303341893
+2026-09-27 03:11:07.471766,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0012330456226881115
+2026-09-27 03:11:08.151195,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,1,1,-0.006366156689598723
+2026-09-27 03:11:08.882011,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.019692307692307787
+2026-09-27 03:11:09.525075,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.0
+2026-09-27 03:11:10.149923,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.0
+2026-09-27 03:11:10.157742,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-09-27 03:11:10.862408,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,2,1,-0.04190114584039595
+2026-09-27 03:11:11.537866,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,2,2,-0.01735828586927024
+2026-09-27 03:11:12.263616,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,2,3,-0.017220338983050754
+2026-09-27 03:11:12.952908,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,2,4,-0.025354213273676374
+2026-09-27 03:11:12.961558,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.017613870923352093
+2026-09-27 03:11:13.736358,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,3,1,-0.023097545885749637
+2026-09-27 03:11:14.427575,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,3,2,-0.024224072672218044
+2026-09-27 03:11:15.091950,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.0
+2026-09-27 03:11:15.741848,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.0
+2026-09-27 03:11:15.748863,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 03:11:16.444826,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.0
+2026-09-27 03:11:17.111469,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.023200596974425114
+2026-09-27 03:11:17.802997,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,4,3,-0.01735828586927024
+2026-09-27 03:11:18.433509,hill-valley-without-noise,SVC,k_disagreeing_neighbors_sampling,0,4,4,-0.01749627017496258

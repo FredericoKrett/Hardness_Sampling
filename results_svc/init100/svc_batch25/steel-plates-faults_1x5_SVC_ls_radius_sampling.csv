@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:09:18.106198,steel-plates-faults,SVC,ls_radius_sampling,0,0,0,0.9135670799448963
+2026-11-18 04:09:26.727378,steel-plates-faults,SVC,ls_radius_sampling,0,0,1,0.9422763021219766
+2026-11-18 04:09:36.458196,steel-plates-faults,SVC,ls_radius_sampling,0,0,2,0.9422763021219766
+2026-11-18 04:09:36.670915,steel-plates-faults,SVC,ls_radius_sampling,0,1,0,0.9071659289388683
+2026-11-18 04:09:47.194381,steel-plates-faults,SVC,ls_radius_sampling,0,1,1,0.9371909583235225
+2026-11-18 04:09:51.723920,steel-plates-faults,SVC,ls_radius_sampling,0,1,2,0.9654353248604347
+2026-11-18 04:09:51.818276,steel-plates-faults,SVC,ls_radius_sampling,0,2,0,0.9419787055867926
+2026-11-18 04:10:01.039554,steel-plates-faults,SVC,ls_radius_sampling,0,2,1,0.9596025702046644
+2026-11-18 04:10:10.374585,steel-plates-faults,SVC,ls_radius_sampling,0,2,2,0.9596025702046644
+2026-11-18 04:10:10.487094,steel-plates-faults,SVC,ls_radius_sampling,0,3,0,0.9084878681564905
+2026-11-18 04:10:20.572121,steel-plates-faults,SVC,ls_radius_sampling,0,3,1,0.9713526284701713
+2026-11-18 04:10:29.556607,steel-plates-faults,SVC,ls_radius_sampling,0,3,2,0.9713526284701713
+2026-11-18 04:10:29.747935,steel-plates-faults,SVC,ls_radius_sampling,0,4,0,0.9311262980385195
+2026-11-18 04:10:40.391966,steel-plates-faults,SVC,ls_radius_sampling,0,4,1,0.9428049175978065
+2026-11-18 04:10:49.656399,steel-plates-faults,SVC,ls_radius_sampling,0,4,2,0.9484347312463083

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:31:41.959824,texture,SVC,minority_value_sampling,0,0,0,0.5820000000000001
+2026-09-27 13:31:42.006236,texture,SVC,minority_value_sampling,0,0,1,0.2689999999999999
+2026-09-27 13:31:42.059378,texture,SVC,minority_value_sampling,0,0,2,0.384
+2026-09-27 13:31:42.122563,texture,SVC,minority_value_sampling,0,0,3,0.21799999999999997
+2026-09-27 13:31:42.195103,texture,SVC,minority_value_sampling,0,0,4,0.33499999999999996
+2026-09-27 13:31:42.208305,texture,SVC,minority_value_sampling,0,1,0,0.5569999999999999
+2026-09-27 13:31:42.260467,texture,SVC,minority_value_sampling,0,1,1,0.42000000000000004
+2026-09-27 13:31:42.312097,texture,SVC,minority_value_sampling,0,1,2,0.518
+2026-09-27 13:31:42.378634,texture,SVC,minority_value_sampling,0,1,3,0.495
+2026-09-27 13:31:42.452080,texture,SVC,minority_value_sampling,0,1,4,0.5379999999999998
+2026-09-27 13:31:42.464146,texture,SVC,minority_value_sampling,0,2,0,0.562
+2026-09-27 13:31:42.503367,texture,SVC,minority_value_sampling,0,2,1,0.372
+2026-09-27 13:31:42.552584,texture,SVC,minority_value_sampling,0,2,2,0.25
+2026-09-27 13:31:42.611831,texture,SVC,minority_value_sampling,0,2,3,0.28600000000000003
+2026-09-27 13:31:42.670600,texture,SVC,minority_value_sampling,0,2,4,0.32399999999999995
+2026-09-27 13:31:42.682335,texture,SVC,minority_value_sampling,0,3,0,0.5359999999999999
+2026-09-27 13:31:42.717615,texture,SVC,minority_value_sampling,0,3,1,0.2270000000000001
+2026-09-27 13:31:42.767011,texture,SVC,minority_value_sampling,0,3,2,0.139
+2026-09-27 13:31:42.833040,texture,SVC,minority_value_sampling,0,3,3,0.1409999999999999
+2026-09-27 13:31:42.912333,texture,SVC,minority_value_sampling,0,3,4,0.2490000000000001
+2026-09-27 13:31:42.926122,texture,SVC,minority_value_sampling,0,4,0,0.546
+2026-09-27 13:31:42.969481,texture,SVC,minority_value_sampling,0,4,1,0.30200000000000005
+2026-09-27 13:31:43.022599,texture,SVC,minority_value_sampling,0,4,2,0.28200000000000003
+2026-09-27 13:31:43.080863,texture,SVC,minority_value_sampling,0,4,3,0.41500000000000004
+2026-09-27 13:31:43.148652,texture,SVC,minority_value_sampling,0,4,4,0.479

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 08:20:18.561956,nursery,SVC,class_likelihood_sampling,0,0,0,0.17749824153264027
+2026-09-27 08:20:19.496288,nursery,SVC,class_likelihood_sampling,0,0,1,0.0899330878845992
+2026-09-27 08:20:19.771717,nursery,SVC,class_likelihood_sampling,0,0,2,0.47436257202792664
+2026-09-27 08:20:20.038390,nursery,SVC,class_likelihood_sampling,0,0,3,0.5134529944908477
+2026-09-27 08:20:20.660606,nursery,SVC,class_likelihood_sampling,0,0,4,0.6032378460976004
+2026-09-27 08:20:20.673405,nursery,SVC,class_likelihood_sampling,0,1,0,0.12438673475477802
+2026-09-27 08:20:21.502175,nursery,SVC,class_likelihood_sampling,0,1,1,0.20351517156902588
+2026-09-27 08:20:22.225723,nursery,SVC,class_likelihood_sampling,0,1,2,0.29131685182148925
+2026-09-27 08:20:22.961515,nursery,SVC,class_likelihood_sampling,0,1,3,0.5908927673633556
+2026-09-27 08:20:24.041645,nursery,SVC,class_likelihood_sampling,0,1,4,0.5860134002606937
+2026-09-27 08:20:24.053868,nursery,SVC,class_likelihood_sampling,0,2,0,0.13201954925514303
+2026-09-27 08:20:24.933013,nursery,SVC,class_likelihood_sampling,0,2,1,0.4865597295198387
+2026-09-27 08:20:25.373494,nursery,SVC,class_likelihood_sampling,0,2,2,0.25494810771943277
+2026-09-27 08:20:25.995470,nursery,SVC,class_likelihood_sampling,0,2,3,0.4323377393567991
+2026-09-27 08:20:26.591436,nursery,SVC,class_likelihood_sampling,0,2,4,0.5001341947868436
+2026-09-27 08:20:26.601950,nursery,SVC,class_likelihood_sampling,0,3,0,0.16434854598848658
+2026-09-27 08:20:27.303609,nursery,SVC,class_likelihood_sampling,0,3,1,0.004712737339122919
+2026-09-27 08:20:27.859067,nursery,SVC,class_likelihood_sampling,0,3,2,0.5746478124466586
+2026-09-27 08:20:28.552900,nursery,SVC,class_likelihood_sampling,0,3,3,0.4091032111187175
+2026-09-27 08:20:29.212057,nursery,SVC,class_likelihood_sampling,0,3,4,0.5874331621930782
+2026-09-27 08:20:29.224329,nursery,SVC,class_likelihood_sampling,0,4,0,0.15584945792346205
+2026-09-27 08:20:30.073789,nursery,SVC,class_likelihood_sampling,0,4,1,0.15099204627589025
+2026-09-27 08:20:30.141618,nursery,SVC,class_likelihood_sampling,0,4,2,0.5881493257890874
+2026-09-27 08:20:30.953031,nursery,SVC,class_likelihood_sampling,0,4,3,0.6166924868047214
+2026-09-27 08:20:31.808181,nursery,SVC,class_likelihood_sampling,0,4,4,0.6922113486318382

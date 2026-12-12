@@ -1,0 +1,14 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-01 19:41:00.686858,pendigits,SVC,expected_error_reduction,0,0,0,0.4466050477218556
+2026-10-01 20:46:17.316597,pendigits,SVC,expected_error_reduction,0,0,1,0.4605969833581235
+2026-10-01 21:58:17.390580,pendigits,SVC,expected_error_reduction,0,0,2,0.3145680053248464
+2026-10-01 23:19:51.774297,pendigits,SVC,expected_error_reduction,0,0,3,0.32301841949445587
+2026-10-02 00:43:20.747709,pendigits,SVC,expected_error_reduction,0,0,4,0.3217907363418794
+2026-10-02 02:12:20.736524,pendigits,SVC,expected_error_reduction,0,0,5,0.3218013113829369
+2026-10-02 03:41:02.596714,pendigits,SVC,expected_error_reduction,0,0,6,0.3217907363418794
+2026-10-02 05:10:54.353718,pendigits,SVC,expected_error_reduction,0,0,7,0.32027535221602577
+2026-10-02 06:44:34.498459,pendigits,SVC,expected_error_reduction,0,0,8,0.3176344177267302
+2026-10-02 08:11:33.204299,pendigits,SVC,expected_error_reduction,0,0,9,0.3176184544687465
+2026-10-02 09:36:22.437055,pendigits,SVC,expected_error_reduction,0,0,10,0.317108782243543
+2026-10-02 09:36:22.447844,pendigits,SVC,expected_error_reduction,0,1,0,0.664871883811716
+2026-10-02 10:34:16.658396,pendigits,SVC,expected_error_reduction,0,1,1,0.5441611353910276

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:38:07.692550,eeg-eye-state,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 02:38:07.768800,eeg-eye-state,SVC,minority_value_sampling,0,0,1,0.016119204564338352
+2026-09-27 02:38:07.850965,eeg-eye-state,SVC,minority_value_sampling,0,0,2,0.003281150070906347
+2026-09-27 02:38:07.932014,eeg-eye-state,SVC,minority_value_sampling,0,0,3,0.02463624453240365
+2026-09-27 02:38:08.023979,eeg-eye-state,SVC,minority_value_sampling,0,0,4,0.03879645627826611
+2026-09-27 02:38:08.035869,eeg-eye-state,SVC,minority_value_sampling,0,1,0,0.03627982365890525
+2026-09-27 02:38:08.098074,eeg-eye-state,SVC,minority_value_sampling,0,1,1,0.04712938637929043
+2026-09-27 02:38:08.162211,eeg-eye-state,SVC,minority_value_sampling,0,1,2,-0.0044515025353943916
+2026-09-27 02:38:08.241419,eeg-eye-state,SVC,minority_value_sampling,0,1,3,0.07557287645081079
+2026-09-27 02:38:08.341863,eeg-eye-state,SVC,minority_value_sampling,0,1,4,0.08451932843400856
+2026-09-27 02:38:08.351985,eeg-eye-state,SVC,minority_value_sampling,0,2,0,0.020543470031191946
+2026-09-27 02:38:08.411953,eeg-eye-state,SVC,minority_value_sampling,0,2,1,0.021379222854878144
+2026-09-27 02:38:08.495968,eeg-eye-state,SVC,minority_value_sampling,0,2,2,0.0404060313393122
+2026-09-27 02:38:08.583877,eeg-eye-state,SVC,minority_value_sampling,0,2,3,-0.0005155639271978707
+2026-09-27 02:38:08.685631,eeg-eye-state,SVC,minority_value_sampling,0,2,4,0.02859246994278919
+2026-09-27 02:38:08.696926,eeg-eye-state,SVC,minority_value_sampling,0,3,0,-0.006960659218551157
+2026-09-27 02:38:08.755064,eeg-eye-state,SVC,minority_value_sampling,0,3,1,0.02991147167690844
+2026-09-27 02:38:08.832589,eeg-eye-state,SVC,minority_value_sampling,0,3,2,0.019860668830935513
+2026-09-27 02:38:08.953028,eeg-eye-state,SVC,minority_value_sampling,0,3,3,0.01250858058119153
+2026-09-27 02:38:09.059196,eeg-eye-state,SVC,minority_value_sampling,0,3,4,0.025770863484541273
+2026-09-27 02:38:09.069038,eeg-eye-state,SVC,minority_value_sampling,0,4,0,0.0031441402437609733
+2026-09-27 02:38:09.126350,eeg-eye-state,SVC,minority_value_sampling,0,4,1,0.01854795017064914
+2026-09-27 02:38:09.200409,eeg-eye-state,SVC,minority_value_sampling,0,4,2,0.03659962581852216
+2026-09-27 02:38:09.295817,eeg-eye-state,SVC,minority_value_sampling,0,4,3,-0.005458541568496678
+2026-09-27 02:38:09.405391,eeg-eye-state,SVC,minority_value_sampling,0,4,4,0.003152351430202427

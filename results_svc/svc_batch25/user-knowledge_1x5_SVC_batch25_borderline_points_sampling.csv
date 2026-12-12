@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:10:26.533599,user-knowledge,SVC,borderline_points_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:10:26.594051,user-knowledge,SVC,borderline_points_sampling,0,0,1,0.24545060658578866
+2026-09-27 16:10:26.637444,user-knowledge,SVC,borderline_points_sampling,0,0,2,0.40337954939341425
+2026-09-27 16:10:26.675893,user-knowledge,SVC,borderline_points_sampling,0,0,3,0.37371134020618557
+2026-09-27 16:10:26.715278,user-knowledge,SVC,borderline_points_sampling,0,0,4,0.41103507271171935
+2026-09-27 16:10:26.721534,user-knowledge,SVC,borderline_points_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:10:26.766969,user-knowledge,SVC,borderline_points_sampling,0,1,1,0.29110231298187117
+2026-09-27 16:10:26.812456,user-knowledge,SVC,borderline_points_sampling,0,1,2,0.6269625287837555
+2026-09-27 16:10:26.857275,user-knowledge,SVC,borderline_points_sampling,0,1,3,0.6356041131105399
+2026-09-27 16:10:26.898084,user-knowledge,SVC,borderline_points_sampling,0,1,4,0.7604056623705895
+2026-09-27 16:10:26.906887,user-knowledge,SVC,borderline_points_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:10:26.947651,user-knowledge,SVC,borderline_points_sampling,0,2,1,0.411459414573386
+2026-09-27 16:10:26.991383,user-knowledge,SVC,borderline_points_sampling,0,2,2,0.6703790961662026
+2026-09-27 16:10:27.039977,user-knowledge,SVC,borderline_points_sampling,0,2,3,0.7562862669245648
+2026-09-27 16:10:27.083102,user-knowledge,SVC,borderline_points_sampling,0,2,4,0.7916398713826367
+2026-09-27 16:10:27.091789,user-knowledge,SVC,borderline_points_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:10:27.141869,user-knowledge,SVC,borderline_points_sampling,0,3,1,0.34498782916574455
+2026-09-27 16:10:27.184891,user-knowledge,SVC,borderline_points_sampling,0,3,2,0.625083686677081
+2026-09-27 16:10:27.227835,user-knowledge,SVC,borderline_points_sampling,0,3,3,0.6981132075471699
+2026-09-27 16:10:27.269209,user-knowledge,SVC,borderline_points_sampling,0,3,4,0.7329773030707609
+2026-09-27 16:10:27.275471,user-knowledge,SVC,borderline_points_sampling,0,4,0,0.30835734870317
+2026-09-27 16:10:27.320360,user-knowledge,SVC,borderline_points_sampling,0,4,1,0.21675774134790515
+2026-09-27 16:10:27.357165,user-knowledge,SVC,borderline_points_sampling,0,4,2,0.5731436193863939
+2026-09-27 16:10:27.392841,user-knowledge,SVC,borderline_points_sampling,0,4,3,0.6052926665171563
+2026-09-27 16:10:27.429836,user-knowledge,SVC,borderline_points_sampling,0,4,4,0.7496087636932707

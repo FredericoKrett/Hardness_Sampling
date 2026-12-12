@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:22:48.665750,lymphography,SVC,borderline_points_sampling,0,0,0,0.15662650602409645
+2026-09-27 03:22:48.732571,lymphography,SVC,borderline_points_sampling,0,0,1,0.569377990430622
+2026-09-27 03:22:48.793776,lymphography,SVC,borderline_points_sampling,0,0,2,0.7982062780269058
+2026-09-27 03:22:48.859538,lymphography,SVC,borderline_points_sampling,0,0,3,0.8642533936651584
+2026-09-27 03:22:48.920338,lymphography,SVC,borderline_points_sampling,0,0,4,0.7982062780269058
+2026-09-27 03:22:48.926849,lymphography,SVC,borderline_points_sampling,0,1,0,0.0
+2026-09-27 03:22:48.988180,lymphography,SVC,borderline_points_sampling,0,1,1,0.6449704142011834
+2026-09-27 03:22:49.051051,lymphography,SVC,borderline_points_sampling,0,1,2,0.7515527950310559
+2026-09-27 03:22:49.112141,lymphography,SVC,borderline_points_sampling,0,1,3,0.6017699115044248
+2026-09-27 03:22:49.174321,lymphography,SVC,borderline_points_sampling,0,1,4,0.7452229299363058
+2026-09-27 03:22:49.181378,lymphography,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 03:22:49.243392,lymphography,SVC,borderline_points_sampling,0,2,1,0.5550847457627119
+2026-09-27 03:22:49.304842,lymphography,SVC,borderline_points_sampling,0,2,2,0.4078947368421052
+2026-09-27 03:22:49.368133,lymphography,SVC,borderline_points_sampling,0,2,3,0.5512820512820513
+2026-09-27 03:22:49.435729,lymphography,SVC,borderline_points_sampling,0,2,4,0.5512820512820513
+2026-09-27 03:22:49.441478,lymphography,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 03:22:49.509280,lymphography,SVC,borderline_points_sampling,0,3,1,0.26327944572748263
+2026-09-27 03:22:49.571413,lymphography,SVC,borderline_points_sampling,0,3,2,0.7264150943396226
+2026-09-27 03:22:49.633202,lymphography,SVC,borderline_points_sampling,0,3,3,0.6547619047619048
+2026-09-27 03:22:49.697467,lymphography,SVC,borderline_points_sampling,0,3,4,0.6547619047619048
+2026-09-27 03:22:49.705506,lymphography,SVC,borderline_points_sampling,0,4,0,0.0
+2026-09-27 03:22:49.767658,lymphography,SVC,borderline_points_sampling,0,4,1,0.4592074592074592
+2026-09-27 03:22:49.835558,lymphography,SVC,borderline_points_sampling,0,4,2,0.513189448441247
+2026-09-27 03:22:49.905083,lymphography,SVC,borderline_points_sampling,0,4,3,0.5344036697247707
+2026-09-27 03:22:49.966026,lymphography,SVC,borderline_points_sampling,0,4,4,0.6045454545454545

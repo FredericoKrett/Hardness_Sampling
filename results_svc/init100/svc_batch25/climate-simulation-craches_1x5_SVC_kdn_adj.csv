@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:04.116663,climate-simulation-craches,SVC,kdn_adj,0,0,0,0.0
+2026-11-18 03:42:04.606186,climate-simulation-craches,SVC,kdn_adj,0,0,1,0.0
+2026-11-18 03:42:04.814723,climate-simulation-craches,SVC,kdn_adj,0,0,2,0.0
+2026-11-18 03:42:04.965898,climate-simulation-craches,SVC,kdn_adj,0,1,0,0.0
+2026-11-18 03:42:05.128331,climate-simulation-craches,SVC,kdn_adj,0,1,1,-0.016949152542373058
+2026-11-18 03:42:05.309381,climate-simulation-craches,SVC,kdn_adj,0,1,2,0.0
+2026-11-18 03:42:05.421483,climate-simulation-craches,SVC,kdn_adj,0,2,0,0.0
+2026-11-18 03:42:05.615062,climate-simulation-craches,SVC,kdn_adj,0,2,1,0.0
+2026-11-18 03:42:05.882981,climate-simulation-craches,SVC,kdn_adj,0,2,2,0.0
+2026-11-18 03:42:06.171979,climate-simulation-craches,SVC,kdn_adj,0,3,0,0.0
+2026-11-18 03:42:06.413647,climate-simulation-craches,SVC,kdn_adj,0,3,1,0.0
+2026-11-18 03:42:06.667766,climate-simulation-craches,SVC,kdn_adj,0,3,2,0.0
+2026-11-18 03:42:06.792921,climate-simulation-craches,SVC,kdn_adj,0,4,0,0.0
+2026-11-18 03:42:06.964635,climate-simulation-craches,SVC,kdn_adj,0,4,1,0.0
+2026-11-18 03:42:07.162103,climate-simulation-craches,SVC,kdn_adj,0,4,2,0.0

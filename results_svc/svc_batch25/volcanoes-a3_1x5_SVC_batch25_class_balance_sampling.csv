@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:14:28.709136,volcanoes-a3,SVC,class_balance_sampling,0,0,0,0.06500871764412841
+2026-09-27 16:14:28.736679,volcanoes-a3,SVC,class_balance_sampling,0,0,1,0.34151128557409227
+2026-09-27 16:14:28.754467,volcanoes-a3,SVC,class_balance_sampling,0,0,2,0.2476717845456834
+2026-09-27 16:14:28.775419,volcanoes-a3,SVC,class_balance_sampling,0,0,3,0.22159836663263832
+2026-09-27 16:14:28.799944,volcanoes-a3,SVC,class_balance_sampling,0,0,4,0.1643097047905251
+2026-09-27 16:14:28.822807,volcanoes-a3,SVC,class_balance_sampling,0,1,0,0.05085820245019568
+2026-09-27 16:14:28.838836,volcanoes-a3,SVC,class_balance_sampling,0,1,1,0.050086460577010605
+2026-09-27 16:14:28.857921,volcanoes-a3,SVC,class_balance_sampling,0,1,2,0.32691567192914894
+2026-09-27 16:14:28.884124,volcanoes-a3,SVC,class_balance_sampling,0,1,3,0.3226965646111829
+2026-09-27 16:14:28.907656,volcanoes-a3,SVC,class_balance_sampling,0,1,4,0.34140146421634554
+2026-09-27 16:14:28.914652,volcanoes-a3,SVC,class_balance_sampling,0,2,0,0.01962284777261547
+2026-09-27 16:14:28.930384,volcanoes-a3,SVC,class_balance_sampling,0,2,1,-0.038724373576309645
+2026-09-27 16:14:28.949639,volcanoes-a3,SVC,class_balance_sampling,0,2,2,0.19877004173072688
+2026-09-27 16:14:28.968483,volcanoes-a3,SVC,class_balance_sampling,0,2,3,0.2169505608641462
+2026-09-27 16:14:28.989462,volcanoes-a3,SVC,class_balance_sampling,0,2,4,0.4098409616964086
+2026-09-27 16:14:28.996560,volcanoes-a3,SVC,class_balance_sampling,0,3,0,0.37431003835718957
+2026-09-27 16:14:29.010716,volcanoes-a3,SVC,class_balance_sampling,0,3,1,0.006866002214839351
+2026-09-27 16:14:29.031168,volcanoes-a3,SVC,class_balance_sampling,0,3,2,0.40047894069587264
+2026-09-27 16:14:29.054209,volcanoes-a3,SVC,class_balance_sampling,0,3,3,0.18215742428187098
+2026-09-27 16:14:29.079220,volcanoes-a3,SVC,class_balance_sampling,0,3,4,0.2255434782608695
+2026-09-27 16:14:29.087315,volcanoes-a3,SVC,class_balance_sampling,0,4,0,0.020968101717599663
+2026-09-27 16:14:29.102721,volcanoes-a3,SVC,class_balance_sampling,0,4,1,8.919810900009928e-05
+2026-09-27 16:14:29.121251,volcanoes-a3,SVC,class_balance_sampling,0,4,2,0.21565836298932384
+2026-09-27 16:14:29.142413,volcanoes-a3,SVC,class_balance_sampling,0,4,3,0.25712103856433743
+2026-09-27 16:14:29.166331,volcanoes-a3,SVC,class_balance_sampling,0,4,4,0.2509770603228546

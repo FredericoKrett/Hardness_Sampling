@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:44.864390,banana,SVC,hierarchical_sampling,0,0,0,0.0
+2026-10-22 02:03:48.361797,banana,SVC,hierarchical_sampling,0,0,1,0.4096435583748679
+2026-10-22 02:03:48.950109,banana,SVC,hierarchical_sampling,0,0,2,0.5073708475080401
+2026-10-22 02:03:49.550858,banana,SVC,hierarchical_sampling,0,0,3,0.6125618271748619
+2026-10-22 02:03:50.245459,banana,SVC,hierarchical_sampling,0,0,4,0.6663998544660723
+2026-10-22 02:03:50.376869,banana,SVC,hierarchical_sampling,0,1,0,0.0
+2026-10-22 02:03:54.411548,banana,SVC,hierarchical_sampling,0,1,1,0.4458193132891929
+2026-10-22 02:03:55.073411,banana,SVC,hierarchical_sampling,0,1,2,0.5897594301911475
+2026-10-22 02:03:55.753122,banana,SVC,hierarchical_sampling,0,1,3,0.5565260473053563
+2026-10-22 02:03:56.667247,banana,SVC,hierarchical_sampling,0,1,4,0.5379678747635123
+2026-10-22 02:03:57.218405,banana,SVC,hierarchical_sampling,0,2,0,0.0
+2026-10-22 02:04:02.447094,banana,SVC,hierarchical_sampling,0,2,1,0.35841681845780204
+2026-10-22 02:04:03.402283,banana,SVC,hierarchical_sampling,0,2,2,0.5095243239350402
+2026-10-22 02:04:04.148166,banana,SVC,hierarchical_sampling,0,2,3,0.6290907751523969
+2026-10-22 02:04:05.139663,banana,SVC,hierarchical_sampling,0,2,4,0.5634671610924908
+2026-10-22 02:04:05.417512,banana,SVC,hierarchical_sampling,0,3,0,0.0
+2026-10-22 02:04:08.934665,banana,SVC,hierarchical_sampling,0,3,1,0.5719975991706225
+2026-10-22 02:04:09.294574,banana,SVC,hierarchical_sampling,0,3,2,0.6147179946284691
+2026-10-22 02:04:09.498625,banana,SVC,hierarchical_sampling,0,3,3,0.6731344898474412
+2026-10-22 02:04:09.906409,banana,SVC,hierarchical_sampling,0,3,4,0.6568896925858951
+2026-10-22 02:04:10.003586,banana,SVC,hierarchical_sampling,0,4,0,0.06549118387909325
+2026-10-22 02:04:12.373184,banana,SVC,hierarchical_sampling,0,4,1,0.5019317113918763
+2026-10-22 02:04:12.754981,banana,SVC,hierarchical_sampling,0,4,2,0.4961684711619402
+2026-10-22 02:04:13.104668,banana,SVC,hierarchical_sampling,0,4,3,0.7677576001379232
+2026-10-22 02:04:13.470915,banana,SVC,hierarchical_sampling,0,4,4,0.7464592725744024

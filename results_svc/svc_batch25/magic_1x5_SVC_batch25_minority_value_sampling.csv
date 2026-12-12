@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:13:33.292227,magic,SVC,minority_value_sampling,0,0,0,0.06778457811741878
+2026-09-27 04:13:33.366827,magic,SVC,minority_value_sampling,0,0,1,0.25197030673342313
+2026-09-27 04:13:33.458144,magic,SVC,minority_value_sampling,0,0,2,0.1486878618017713
+2026-09-27 04:13:33.567920,magic,SVC,minority_value_sampling,0,0,3,0.06874914365468454
+2026-09-27 04:13:33.698319,magic,SVC,minority_value_sampling,0,0,4,0.15855804578692045
+2026-09-27 04:13:33.707973,magic,SVC,minority_value_sampling,0,1,0,0.0
+2026-09-27 04:13:33.777631,magic,SVC,minority_value_sampling,0,1,1,0.4247667921917252
+2026-09-27 04:13:33.872573,magic,SVC,minority_value_sampling,0,1,2,0.40417504936588056
+2026-09-27 04:13:33.992073,magic,SVC,minority_value_sampling,0,1,3,0.4448821571453996
+2026-09-27 04:13:34.133240,magic,SVC,minority_value_sampling,0,1,4,0.36413178138131574
+2026-09-27 04:13:34.144273,magic,SVC,minority_value_sampling,0,2,0,0.3012547939997976
+2026-09-27 04:13:34.216543,magic,SVC,minority_value_sampling,0,2,1,0.32710296107203407
+2026-09-27 04:13:34.313010,magic,SVC,minority_value_sampling,0,2,2,0.3840692846571905
+2026-09-27 04:13:34.429009,magic,SVC,minority_value_sampling,0,2,3,0.41583963715368644
+2026-09-27 04:13:34.561919,magic,SVC,minority_value_sampling,0,2,4,0.38507828986306636
+2026-09-27 04:13:34.572202,magic,SVC,minority_value_sampling,0,3,0,0.12304825202483105
+2026-09-27 04:13:34.644191,magic,SVC,minority_value_sampling,0,3,1,0.06754381107942764
+2026-09-27 04:13:34.741867,magic,SVC,minority_value_sampling,0,3,2,0.04337400495889343
+2026-09-27 04:13:34.858979,magic,SVC,minority_value_sampling,0,3,3,0.21305915517580487
+2026-09-27 04:13:35.010624,magic,SVC,minority_value_sampling,0,3,4,0.2028614784305225
+2026-09-27 04:13:35.021357,magic,SVC,minority_value_sampling,0,4,0,0.0
+2026-09-27 04:13:35.092665,magic,SVC,minority_value_sampling,0,4,1,0.32638017770808836
+2026-09-27 04:13:35.186877,magic,SVC,minority_value_sampling,0,4,2,0.42725115810106684
+2026-09-27 04:13:35.300450,magic,SVC,minority_value_sampling,0,4,3,0.4995659181512395
+2026-09-27 04:13:35.435235,magic,SVC,minority_value_sampling,0,4,4,0.4523192241322095

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:12:44.129379,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 03:12:45.636838,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,0,1,0.23728813559322037
+2026-09-27 03:12:47.486167,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,0,2,0.44581280788177335
+2026-09-27 03:12:49.247271,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,0,3,0.6538461538461539
+2026-09-27 03:12:50.718600,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,0,4,0.7361809045226131
+2026-09-27 03:12:50.729836,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,1,0,0.0
+2026-09-27 03:12:51.975595,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,1,1,0.2647058823529411
+2026-09-27 03:12:53.848167,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,1,2,0.44444444444444453
+2026-09-27 03:12:55.594649,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,1,3,0.6674876847290641
+2026-09-27 03:12:57.098787,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,1,4,0.7014925373134329
+2026-09-27 03:12:57.114146,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,2,0,0.0
+2026-09-27 03:12:58.984366,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,2,1,0.15094339622641517
+2026-09-27 03:13:00.923855,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,2,2,0.39573459715639814
+2026-09-27 03:13:02.677597,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,2,3,0.5769230769230769
+2026-09-27 03:13:04.400540,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,2,4,0.4895287958115183
+2026-09-27 03:13:04.410913,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 03:13:05.695741,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,3,1,0.4776119402985075
+2026-09-27 03:13:07.453184,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,3,2,0.11242603550295849
+2026-09-27 03:13:08.963635,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,3,3,0.38524590163934425
+2026-09-27 03:13:10.484736,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,3,4,0.43243243243243235
+2026-09-27 03:13:10.503216,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,4,0,0.0
+2026-09-27 03:13:12.161223,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,4,1,0.5189003436426117
+2026-09-27 03:13:14.202010,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,4,2,0.6934865900383143
+2026-09-27 03:13:15.923844,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,4,3,0.3589743589743589
+2026-09-27 03:13:17.409686,horse-colic-surgical,SVC,disjunct_class_percentage_sampling,0,4,4,0.7701149425287357

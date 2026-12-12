@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:35:18.101479,statlog-heart,SVC,density_weighted_sampling,0,0,0,0.4285714285714286
+2026-09-27 12:35:18.135563,statlog-heart,SVC,density_weighted_sampling,0,0,1,0.4
+2026-09-27 12:35:18.168686,statlog-heart,SVC,density_weighted_sampling,0,0,2,0.628099173553719
+2026-09-27 12:35:18.191228,statlog-heart,SVC,density_weighted_sampling,0,0,3,0.6666666666666667
+2026-09-27 12:35:18.216123,statlog-heart,SVC,density_weighted_sampling,0,0,4,0.6582278481012658
+2026-09-27 12:35:18.221814,statlog-heart,SVC,density_weighted_sampling,0,1,0,0.23318385650224216
+2026-09-27 12:35:18.273175,statlog-heart,SVC,density_weighted_sampling,0,1,1,0.4621513944223107
+2026-09-27 12:35:18.301786,statlog-heart,SVC,density_weighted_sampling,0,1,2,0.7364016736401674
+2026-09-27 12:35:18.319165,statlog-heart,SVC,density_weighted_sampling,0,1,3,0.7364016736401674
+2026-09-27 12:35:18.350359,statlog-heart,SVC,density_weighted_sampling,0,1,4,0.7731092436974789
+2026-09-27 12:35:18.380727,statlog-heart,SVC,density_weighted_sampling,0,2,0,0.0
+2026-09-27 12:35:18.418665,statlog-heart,SVC,density_weighted_sampling,0,2,1,0.03076923076923066
+2026-09-27 12:35:18.445999,statlog-heart,SVC,density_weighted_sampling,0,2,2,0.4521739130434783
+2026-09-27 12:35:18.478829,statlog-heart,SVC,density_weighted_sampling,0,2,3,0.44736842105263164
+2026-09-27 12:35:18.506262,statlog-heart,SVC,density_weighted_sampling,0,2,4,0.44736842105263164
+2026-09-27 12:35:18.526093,statlog-heart,SVC,density_weighted_sampling,0,3,0,0.23318385650224216
+2026-09-27 12:35:18.557909,statlog-heart,SVC,density_weighted_sampling,0,3,1,0.5145228215767634
+2026-09-27 12:35:18.592333,statlog-heart,SVC,density_weighted_sampling,0,3,2,0.4661016949152542
+2026-09-27 12:35:18.637838,statlog-heart,SVC,density_weighted_sampling,0,3,3,0.5021276595744681
+2026-09-27 12:35:18.666668,statlog-heart,SVC,density_weighted_sampling,0,3,4,0.5384615384615384
+2026-09-27 12:35:18.684232,statlog-heart,SVC,density_weighted_sampling,0,4,0,0.45783132530120474
+2026-09-27 12:35:18.716547,statlog-heart,SVC,density_weighted_sampling,0,4,1,0.5925925925925926
+2026-09-27 12:35:18.738166,statlog-heart,SVC,density_weighted_sampling,0,4,2,0.564516129032258
+2026-09-27 12:35:18.779130,statlog-heart,SVC,density_weighted_sampling,0,4,3,0.6666666666666667
+2026-09-27 12:35:18.805204,statlog-heart,SVC,density_weighted_sampling,0,4,4,0.6639004149377594

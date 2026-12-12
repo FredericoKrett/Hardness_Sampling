@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:23:55.978610,wholesale-channel,SVC,ls_radius_sampling,0,0,0,0.6370558375634519
+2026-11-18 04:23:56.725686,wholesale-channel,SVC,ls_radius_sampling,0,0,1,0.6617552850736708
+2026-11-18 04:23:57.159098,wholesale-channel,SVC,ls_radius_sampling,0,0,2,0.5976485956890921
+2026-11-18 04:23:57.223296,wholesale-channel,SVC,ls_radius_sampling,0,1,0,0.7534246575342466
+2026-11-18 04:23:57.861611,wholesale-channel,SVC,ls_radius_sampling,0,1,1,0.8183962264150944
+2026-11-18 04:23:58.955758,wholesale-channel,SVC,ls_radius_sampling,0,1,2,0.8183962264150944
+2026-11-18 04:23:59.035566,wholesale-channel,SVC,ls_radius_sampling,0,2,0,0.6857142857142857
+2026-11-18 04:24:00.158004,wholesale-channel,SVC,ls_radius_sampling,0,2,1,0.7790178571428572
+2026-11-18 04:24:01.037916,wholesale-channel,SVC,ls_radius_sampling,0,2,2,0.7790178571428572
+2026-11-18 04:24:01.148205,wholesale-channel,SVC,ls_radius_sampling,0,3,0,0.7573529411764706
+2026-11-18 04:24:02.319310,wholesale-channel,SVC,ls_radius_sampling,0,3,1,0.7665094339622641
+2026-11-18 04:24:03.238286,wholesale-channel,SVC,ls_radius_sampling,0,3,2,0.8398058252427184
+2026-11-18 04:24:03.312015,wholesale-channel,SVC,ls_radius_sampling,0,4,0,0.8112745098039216
+2026-11-18 04:24:03.987115,wholesale-channel,SVC,ls_radius_sampling,0,4,1,0.7821782178217822
+2026-11-18 04:24:04.135107,wholesale-channel,SVC,ls_radius_sampling,0,4,2,0.8112745098039216

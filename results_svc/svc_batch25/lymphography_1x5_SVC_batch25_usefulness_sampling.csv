@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:23:12.322320,lymphography,SVC,usefulness_sampling,0,0,0,0.15662650602409645
+2026-09-27 03:23:12.390336,lymphography,SVC,usefulness_sampling,0,0,1,0.25373134328358204
+2026-09-27 03:23:12.451914,lymphography,SVC,usefulness_sampling,0,0,2,0.6511627906976745
+2026-09-27 03:23:12.515556,lymphography,SVC,usefulness_sampling,0,0,3,0.7906976744186046
+2026-09-27 03:23:12.583474,lymphography,SVC,usefulness_sampling,0,0,4,1.0
+2026-09-27 03:23:12.594221,lymphography,SVC,usefulness_sampling,0,1,0,0.0
+2026-09-27 03:23:12.656989,lymphography,SVC,usefulness_sampling,0,1,1,0.6449704142011834
+2026-09-27 03:23:12.735052,lymphography,SVC,usefulness_sampling,0,1,2,0.7494780793319415
+2026-09-27 03:23:12.794540,lymphography,SVC,usefulness_sampling,0,1,3,0.6815286624203821
+2026-09-27 03:23:12.856387,lymphography,SVC,usefulness_sampling,0,1,4,0.7452229299363058
+2026-09-27 03:23:12.864940,lymphography,SVC,usefulness_sampling,0,2,0,0.0
+2026-09-27 03:23:12.922517,lymphography,SVC,usefulness_sampling,0,2,1,0.38636363636363646
+2026-09-27 03:23:12.985241,lymphography,SVC,usefulness_sampling,0,2,2,0.4915254237288136
+2026-09-27 03:23:13.044313,lymphography,SVC,usefulness_sampling,0,2,3,0.6848739495798319
+2026-09-27 03:23:13.106644,lymphography,SVC,usefulness_sampling,0,2,4,0.6848739495798319
+2026-09-27 03:23:13.112885,lymphography,SVC,usefulness_sampling,0,3,0,0.0
+2026-09-27 03:23:13.172056,lymphography,SVC,usefulness_sampling,0,3,1,0.26327944572748263
+2026-09-27 03:23:13.230546,lymphography,SVC,usefulness_sampling,0,3,2,0.6547619047619048
+2026-09-27 03:23:13.291422,lymphography,SVC,usefulness_sampling,0,3,3,0.7264150943396226
+2026-09-27 03:23:13.354055,lymphography,SVC,usefulness_sampling,0,3,4,0.7264150943396226
+2026-09-27 03:23:13.360050,lymphography,SVC,usefulness_sampling,0,4,0,0.0
+2026-09-27 03:23:13.435152,lymphography,SVC,usefulness_sampling,0,4,1,0.4592074592074592
+2026-09-27 03:23:13.519495,lymphography,SVC,usefulness_sampling,0,4,2,0.5344036697247707
+2026-09-27 03:23:13.592449,lymphography,SVC,usefulness_sampling,0,4,3,0.6734234234234234
+2026-09-27 03:23:13.664266,lymphography,SVC,usefulness_sampling,0,4,4,0.6045454545454545

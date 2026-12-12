@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:55.359507,vertebra-column-2c,SVC,hierarchical_sampling,0,0,0,0.0
+2026-10-22 02:03:55.802379,vertebra-column-2c,SVC,hierarchical_sampling,0,0,1,0.3642943305186972
+2026-10-22 02:03:56.395029,vertebra-column-2c,SVC,hierarchical_sampling,0,0,2,0.6368477103301384
+2026-10-22 02:03:56.786242,vertebra-column-2c,SVC,hierarchical_sampling,0,0,3,0.5452322738386308
+2026-10-22 02:03:57.352607,vertebra-column-2c,SVC,hierarchical_sampling,0,0,4,0.599483204134367
+2026-10-22 02:03:57.661965,vertebra-column-2c,SVC,hierarchical_sampling,0,1,0,0.0
+2026-10-22 02:03:58.231127,vertebra-column-2c,SVC,hierarchical_sampling,0,1,1,0.5894039735099338
+2026-10-22 02:03:58.613801,vertebra-column-2c,SVC,hierarchical_sampling,0,1,2,0.6493212669683257
+2026-10-22 02:03:58.887594,vertebra-column-2c,SVC,hierarchical_sampling,0,1,3,0.6403712296983759
+2026-10-22 02:03:59.362354,vertebra-column-2c,SVC,hierarchical_sampling,0,1,4,0.6493212669683257
+2026-10-22 02:03:59.710902,vertebra-column-2c,SVC,hierarchical_sampling,0,2,0,-0.11190817790530838
+2026-10-22 02:04:00.156301,vertebra-column-2c,SVC,hierarchical_sampling,0,2,1,0.49651972157772617
+2026-10-22 02:04:00.299851,vertebra-column-2c,SVC,hierarchical_sampling,0,2,2,0.3111111111111111
+2026-10-22 02:04:00.585550,vertebra-column-2c,SVC,hierarchical_sampling,0,2,3,0.3673469387755103
+2026-10-22 02:04:00.761359,vertebra-column-2c,SVC,hierarchical_sampling,0,2,4,0.5398110661268556
+2026-10-22 02:04:00.996416,vertebra-column-2c,SVC,hierarchical_sampling,0,3,0,0.18628281117696865
+2026-10-22 02:04:01.338522,vertebra-column-2c,SVC,hierarchical_sampling,0,3,1,0.1929555895865237
+2026-10-22 02:04:01.584978,vertebra-column-2c,SVC,hierarchical_sampling,0,3,2,0.4904109589041096
+2026-10-22 02:04:02.125048,vertebra-column-2c,SVC,hierarchical_sampling,0,3,3,0.4054794520547945
+2026-10-22 02:04:02.437897,vertebra-column-2c,SVC,hierarchical_sampling,0,3,4,0.471821756225426
+2026-10-22 02:04:02.967133,vertebra-column-2c,SVC,hierarchical_sampling,0,4,0,0.0
+2026-10-22 02:04:03.585261,vertebra-column-2c,SVC,hierarchical_sampling,0,4,1,0.4228723404255319
+2026-10-22 02:04:04.031208,vertebra-column-2c,SVC,hierarchical_sampling,0,4,2,0.599483204134367
+2026-10-22 02:04:04.465170,vertebra-column-2c,SVC,hierarchical_sampling,0,4,3,0.6634499396863691
+2026-10-22 02:04:04.982201,vertebra-column-2c,SVC,hierarchical_sampling,0,4,4,0.6968215158924205

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:59:06.535316,systhetic-control,SVC,borderline_points_sampling,0,0,0,0.65
+2026-09-27 12:59:06.865881,systhetic-control,SVC,borderline_points_sampling,0,0,1,0.3799999999999999
+2026-09-27 12:59:07.143315,systhetic-control,SVC,borderline_points_sampling,0,0,2,0.47999999999999987
+2026-09-27 12:59:07.399035,systhetic-control,SVC,borderline_points_sampling,0,0,3,0.74
+2026-09-27 12:59:07.612127,systhetic-control,SVC,borderline_points_sampling,0,0,4,0.78
+2026-09-27 12:59:07.619281,systhetic-control,SVC,borderline_points_sampling,0,1,0,0.5700000000000001
+2026-09-27 12:59:07.900022,systhetic-control,SVC,borderline_points_sampling,0,1,1,0.3600000000000001
+2026-09-27 12:59:08.148017,systhetic-control,SVC,borderline_points_sampling,0,1,2,0.5900000000000001
+2026-09-27 12:59:08.362915,systhetic-control,SVC,borderline_points_sampling,0,1,3,0.6000000000000001
+2026-09-27 12:59:08.584356,systhetic-control,SVC,borderline_points_sampling,0,1,4,0.6000000000000001
+2026-09-27 12:59:08.592139,systhetic-control,SVC,borderline_points_sampling,0,2,0,0.74
+2026-09-27 12:59:08.856164,systhetic-control,SVC,borderline_points_sampling,0,2,1,0.3799999999999999
+2026-09-27 12:59:09.163116,systhetic-control,SVC,borderline_points_sampling,0,2,2,0.74
+2026-09-27 12:59:09.468748,systhetic-control,SVC,borderline_points_sampling,0,2,3,0.79
+2026-09-27 12:59:09.738245,systhetic-control,SVC,borderline_points_sampling,0,2,4,0.7999999999999999
+2026-09-27 12:59:09.756889,systhetic-control,SVC,borderline_points_sampling,0,3,0,0.6799999999999999
+2026-09-27 12:59:10.071291,systhetic-control,SVC,borderline_points_sampling,0,3,1,0.3600000000000001
+2026-09-27 12:59:10.377222,systhetic-control,SVC,borderline_points_sampling,0,3,2,0.78
+2026-09-27 12:59:10.729717,systhetic-control,SVC,borderline_points_sampling,0,3,3,0.7999999999999999
+2026-09-27 12:59:11.107233,systhetic-control,SVC,borderline_points_sampling,0,3,4,0.7999999999999999
+2026-09-27 12:59:11.116152,systhetic-control,SVC,borderline_points_sampling,0,4,0,0.6200000000000001
+2026-09-27 12:59:11.420283,systhetic-control,SVC,borderline_points_sampling,0,4,1,0.4099999999999999
+2026-09-27 12:59:11.712520,systhetic-control,SVC,borderline_points_sampling,0,4,2,0.7
+2026-09-27 12:59:12.012016,systhetic-control,SVC,borderline_points_sampling,0,4,3,0.75
+2026-09-27 12:59:12.222310,systhetic-control,SVC,borderline_points_sampling,0,4,4,0.75

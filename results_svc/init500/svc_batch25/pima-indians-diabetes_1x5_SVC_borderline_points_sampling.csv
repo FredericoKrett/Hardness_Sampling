@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:55:05.600596,pima-indians-diabetes,SVC,borderline_points_sampling,0,0,0,0.4185214626391097
+2026-11-19 13:55:05.969985,pima-indians-diabetes,SVC,borderline_points_sampling,0,0,1,0.42172154823801267
+2026-11-19 13:55:06.149896,pima-indians-diabetes,SVC,borderline_points_sampling,0,0,2,0.43903374233128833
+2026-11-19 13:55:06.473281,pima-indians-diabetes,SVC,borderline_points_sampling,0,1,0,0.5103338632750397
+2026-11-19 13:55:07.098656,pima-indians-diabetes,SVC,borderline_points_sampling,0,1,1,0.4844426939740055
+2026-11-19 13:55:07.733158,pima-indians-diabetes,SVC,borderline_points_sampling,0,1,2,0.5018623799255048
+2026-11-19 13:55:08.268582,pima-indians-diabetes,SVC,borderline_points_sampling,0,2,0,0.4732041049030786
+2026-11-19 13:55:08.916734,pima-indians-diabetes,SVC,borderline_points_sampling,0,2,1,0.45411579361953536
+2026-11-19 13:55:10.075191,pima-indians-diabetes,SVC,borderline_points_sampling,0,2,2,0.47167222113311114
+2026-11-19 13:55:10.562527,pima-indians-diabetes,SVC,borderline_points_sampling,0,3,0,0.37786373103243087
+2026-11-19 13:55:11.242547,pima-indians-diabetes,SVC,borderline_points_sampling,0,3,1,0.3599632690541782
+2026-11-19 13:55:11.872754,pima-indians-diabetes,SVC,borderline_points_sampling,0,3,2,0.37256510149682176
+2026-11-19 13:55:12.307726,pima-indians-diabetes,SVC,borderline_points_sampling,0,4,0,0.3947901591895804
+2026-11-19 13:55:12.994327,pima-indians-diabetes,SVC,borderline_points_sampling,0,4,1,0.4055718752961244
+2026-11-19 13:55:13.665690,pima-indians-diabetes,SVC,borderline_points_sampling,0,4,2,0.39910230035533945

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:11:31.394759,user-knowledge,SVC,tree_depth_unpruned_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:11:31.519572,user-knowledge,SVC,tree_depth_unpruned_sampling,0,0,1,0.017857142857142905
+2026-09-27 16:11:31.652257,user-knowledge,SVC,tree_depth_unpruned_sampling,0,0,2,0.28884986830553117
+2026-09-27 16:11:31.755143,user-knowledge,SVC,tree_depth_unpruned_sampling,0,0,3,0.38848144952545305
+2026-09-27 16:11:31.846059,user-knowledge,SVC,tree_depth_unpruned_sampling,0,0,4,0.3981643356643356
+2026-09-27 16:11:31.861641,user-knowledge,SVC,tree_depth_unpruned_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:11:31.976497,user-knowledge,SVC,tree_depth_unpruned_sampling,0,1,1,0.207436399217221
+2026-09-27 16:11:32.079696,user-knowledge,SVC,tree_depth_unpruned_sampling,0,1,2,0.3334002408671216
+2026-09-27 16:11:32.183511,user-knowledge,SVC,tree_depth_unpruned_sampling,0,1,3,0.56004828002414
+2026-09-27 16:11:32.279689,user-knowledge,SVC,tree_depth_unpruned_sampling,0,1,4,0.5988444077589765
+2026-09-27 16:11:32.287406,user-knowledge,SVC,tree_depth_unpruned_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:11:32.391433,user-knowledge,SVC,tree_depth_unpruned_sampling,0,2,1,0.5050196420776953
+2026-09-27 16:11:32.514983,user-knowledge,SVC,tree_depth_unpruned_sampling,0,2,2,0.47561501942166595
+2026-09-27 16:11:32.611404,user-knowledge,SVC,tree_depth_unpruned_sampling,0,2,3,0.5957908440008679
+2026-09-27 16:11:32.706355,user-knowledge,SVC,tree_depth_unpruned_sampling,0,2,4,0.7542795232936078
+2026-09-27 16:11:32.715181,user-knowledge,SVC,tree_depth_unpruned_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:11:32.825038,user-knowledge,SVC,tree_depth_unpruned_sampling,0,3,1,0.07647907647907648
+2026-09-27 16:11:32.929071,user-knowledge,SVC,tree_depth_unpruned_sampling,0,3,2,0.46421096693177066
+2026-09-27 16:11:33.025645,user-knowledge,SVC,tree_depth_unpruned_sampling,0,3,3,0.6471885336273429
+2026-09-27 16:11:33.134890,user-knowledge,SVC,tree_depth_unpruned_sampling,0,3,4,0.8277347114556417
+2026-09-27 16:11:33.152512,user-knowledge,SVC,tree_depth_unpruned_sampling,0,4,0,0.30835734870317
+2026-09-27 16:11:33.255654,user-knowledge,SVC,tree_depth_unpruned_sampling,0,4,1,0.33825173261792985
+2026-09-27 16:11:33.352647,user-knowledge,SVC,tree_depth_unpruned_sampling,0,4,2,0.6107916850950907
+2026-09-27 16:11:33.457381,user-knowledge,SVC,tree_depth_unpruned_sampling,0,4,3,0.7184957114581042
+2026-09-27 16:11:33.559066,user-knowledge,SVC,tree_depth_unpruned_sampling,0,4,4,0.8055678303137428

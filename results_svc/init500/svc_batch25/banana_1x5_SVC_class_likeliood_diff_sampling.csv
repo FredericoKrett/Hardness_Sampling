@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:49.256631,banana,SVC,class_likeliood_diff_sampling,0,0,0,0.7838296336401371
+2026-11-19 13:34:52.893740,banana,SVC,class_likeliood_diff_sampling,0,0,1,0.7899439730494153
+2026-11-19 13:34:53.685213,banana,SVC,class_likeliood_diff_sampling,0,0,2,0.7974217975299739
+2026-11-19 13:34:54.075970,banana,SVC,class_likeliood_diff_sampling,0,1,0,0.7700276617670988
+2026-11-19 13:34:54.853876,banana,SVC,class_likeliood_diff_sampling,0,1,1,0.766473445654333
+2026-11-19 13:34:55.594621,banana,SVC,class_likeliood_diff_sampling,0,1,2,0.7666588477292001
+2026-11-19 13:34:56.099163,banana,SVC,class_likeliood_diff_sampling,0,2,0,0.762927691502985
+2026-11-19 13:34:56.707172,banana,SVC,class_likeliood_diff_sampling,0,2,1,0.7625508084183904
+2026-11-19 13:34:57.287612,banana,SVC,class_likeliood_diff_sampling,0,2,2,0.7646060518523867
+2026-11-19 13:34:57.911181,banana,SVC,class_likeliood_diff_sampling,0,3,0,0.7709876543209877
+2026-11-19 13:34:58.718544,banana,SVC,class_likeliood_diff_sampling,0,3,1,0.7671387073347857
+2026-11-19 13:34:59.926287,banana,SVC,class_likeliood_diff_sampling,0,3,2,0.7787739102028964
+2026-11-19 13:35:00.233208,banana,SVC,class_likeliood_diff_sampling,0,4,0,0.8068722174518533
+2026-11-19 13:35:01.321894,banana,SVC,class_likeliood_diff_sampling,0,4,1,0.8027404586221101
+2026-11-19 13:35:02.978854,banana,SVC,class_likeliood_diff_sampling,0,4,2,0.8068722174518533

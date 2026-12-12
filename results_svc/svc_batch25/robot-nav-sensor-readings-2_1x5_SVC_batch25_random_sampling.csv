@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:36:31.917772,robot-nav-sensor-readings-2,SVC,random_sampling,0,0,0,0.029694283004441324
+2026-09-27 11:36:31.944952,robot-nav-sensor-readings-2,SVC,random_sampling,0,0,1,0.4548652692540649
+2026-09-27 11:36:31.958462,robot-nav-sensor-readings-2,SVC,random_sampling,0,0,2,0.6649493285146897
+2026-09-27 11:36:31.971847,robot-nav-sensor-readings-2,SVC,random_sampling,0,0,3,0.706719280593636
+2026-09-27 11:36:31.986237,robot-nav-sensor-readings-2,SVC,random_sampling,0,0,4,0.796333980999245
+2026-09-27 11:36:31.994322,robot-nav-sensor-readings-2,SVC,random_sampling,0,1,0,0.07108443742991233
+2026-09-27 11:36:32.004655,robot-nav-sensor-readings-2,SVC,random_sampling,0,1,1,0.7837031278735651
+2026-09-27 11:36:32.016254,robot-nav-sensor-readings-2,SVC,random_sampling,0,1,2,0.8138117754239191
+2026-09-27 11:36:32.031010,robot-nav-sensor-readings-2,SVC,random_sampling,0,1,3,0.7998144731342827
+2026-09-27 11:36:32.045998,robot-nav-sensor-readings-2,SVC,random_sampling,0,1,4,0.8152860079816181
+2026-09-27 11:36:32.082816,robot-nav-sensor-readings-2,SVC,random_sampling,0,2,0,0.023565808933875276
+2026-09-27 11:36:32.097097,robot-nav-sensor-readings-2,SVC,random_sampling,0,2,1,0.510518586531514
+2026-09-27 11:36:32.109998,robot-nav-sensor-readings-2,SVC,random_sampling,0,2,2,0.6523032575878787
+2026-09-27 11:36:32.124444,robot-nav-sensor-readings-2,SVC,random_sampling,0,2,3,0.7621508809014148
+2026-09-27 11:36:32.141056,robot-nav-sensor-readings-2,SVC,random_sampling,0,2,4,0.803768968578747
+2026-09-27 11:36:32.151957,robot-nav-sensor-readings-2,SVC,random_sampling,0,3,0,0.27747699005848026
+2026-09-27 11:36:32.166495,robot-nav-sensor-readings-2,SVC,random_sampling,0,3,1,0.672893365567443
+2026-09-27 11:36:32.180192,robot-nav-sensor-readings-2,SVC,random_sampling,0,3,2,0.7249406181851689
+2026-09-27 11:36:32.201500,robot-nav-sensor-readings-2,SVC,random_sampling,0,3,3,0.7668575342042523
+2026-09-27 11:36:32.218453,robot-nav-sensor-readings-2,SVC,random_sampling,0,3,4,0.6338077341989194
+2026-09-27 11:36:32.231308,robot-nav-sensor-readings-2,SVC,random_sampling,0,4,0,0.41384473175164815
+2026-09-27 11:36:32.243193,robot-nav-sensor-readings-2,SVC,random_sampling,0,4,1,0.7173292112048464
+2026-09-27 11:36:32.258938,robot-nav-sensor-readings-2,SVC,random_sampling,0,4,2,0.7632930984243675
+2026-09-27 11:36:32.275248,robot-nav-sensor-readings-2,SVC,random_sampling,0,4,3,0.776631275113328
+2026-09-27 11:36:32.294535,robot-nav-sensor-readings-2,SVC,random_sampling,0,4,4,0.8056825760944258

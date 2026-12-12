@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:22:50.295902,lymphography,SVC,class_likelihood_sampling,0,0,0,0.15662650602409645
+2026-09-27 03:22:50.311475,lymphography,SVC,class_likelihood_sampling,0,0,1,0.6069868995633187
+2026-09-27 03:22:50.321615,lymphography,SVC,class_likelihood_sampling,0,0,2,0.7945205479452054
+2026-09-27 03:22:50.332812,lymphography,SVC,class_likelihood_sampling,0,0,3,0.9327354260089686
+2026-09-27 03:22:50.397106,lymphography,SVC,class_likelihood_sampling,0,0,4,0.8666666666666667
+2026-09-27 03:22:50.406665,lymphography,SVC,class_likelihood_sampling,0,1,0,0.0
+2026-09-27 03:22:50.438883,lymphography,SVC,class_likelihood_sampling,0,1,1,0.611231101511879
+2026-09-27 03:22:50.500200,lymphography,SVC,class_likelihood_sampling,0,1,2,0.6788008565310493
+2026-09-27 03:22:50.576690,lymphography,SVC,class_likelihood_sampling,0,1,3,0.6788008565310493
+2026-09-27 03:22:50.627804,lymphography,SVC,class_likelihood_sampling,0,1,4,0.7452229299363058
+2026-09-27 03:22:50.637176,lymphography,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 03:22:50.652468,lymphography,SVC,class_likelihood_sampling,0,2,1,0.6767241379310345
+2026-09-27 03:22:50.723625,lymphography,SVC,class_likelihood_sampling,0,2,2,0.6311475409836065
+2026-09-27 03:22:50.787436,lymphography,SVC,class_likelihood_sampling,0,2,3,0.75
+2026-09-27 03:22:50.808172,lymphography,SVC,class_likelihood_sampling,0,2,4,0.75
+2026-09-27 03:22:50.822247,lymphography,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 03:22:50.862896,lymphography,SVC,class_likelihood_sampling,0,3,1,0.49376558603491283
+2026-09-27 03:22:50.885084,lymphography,SVC,class_likelihood_sampling,0,3,2,0.6547619047619048
+2026-09-27 03:22:50.921462,lymphography,SVC,class_likelihood_sampling,0,3,3,0.5072815533980584
+2026-09-27 03:22:50.980220,lymphography,SVC,class_likelihood_sampling,0,3,4,0.6547619047619048
+2026-09-27 03:22:50.989434,lymphography,SVC,class_likelihood_sampling,0,4,0,0.0
+2026-09-27 03:22:51.022283,lymphography,SVC,class_likelihood_sampling,0,4,1,0.4271604938271605
+2026-09-27 03:22:51.042726,lymphography,SVC,class_likelihood_sampling,0,4,2,0.5786924939467313
+2026-09-27 03:22:51.120040,lymphography,SVC,class_likelihood_sampling,0,4,3,0.5223529411764706
+2026-09-27 03:22:51.193216,lymphography,SVC,class_likelihood_sampling,0,4,4,0.7363636363636363

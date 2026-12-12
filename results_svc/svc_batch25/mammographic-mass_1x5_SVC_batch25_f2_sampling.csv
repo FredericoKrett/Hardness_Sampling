@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:23:16.587617,mammographic-mass,SVC,f2_sampling,0,0,0,0.0
+2026-09-27 04:23:16.602352,mammographic-mass,SVC,f2_sampling,0,0,1,0.48964301454385184
+2026-09-27 04:23:16.617394,mammographic-mass,SVC,f2_sampling,0,0,2,0.5149164025789532
+2026-09-27 04:23:16.633280,mammographic-mass,SVC,f2_sampling,0,0,3,0.547664468305445
+2026-09-27 04:23:16.649529,mammographic-mass,SVC,f2_sampling,0,0,4,0.5329446705532945
+2026-09-27 04:23:16.655524,mammographic-mass,SVC,f2_sampling,0,1,0,0.0
+2026-09-27 04:23:16.664158,mammographic-mass,SVC,f2_sampling,0,1,1,0.590640717253444
+2026-09-27 04:23:16.678033,mammographic-mass,SVC,f2_sampling,0,1,2,0.5247524752475248
+2026-09-27 04:23:16.695516,mammographic-mass,SVC,f2_sampling,0,1,3,0.5996048732301613
+2026-09-27 04:23:16.730555,mammographic-mass,SVC,f2_sampling,0,1,4,0.590640717253444
+2026-09-27 04:23:16.738375,mammographic-mass,SVC,f2_sampling,0,2,0,0.0
+2026-09-27 04:23:16.747418,mammographic-mass,SVC,f2_sampling,0,2,1,0.47316430688179123
+2026-09-27 04:23:16.761373,mammographic-mass,SVC,f2_sampling,0,2,2,0.4965585054080629
+2026-09-27 04:23:16.778389,mammographic-mass,SVC,f2_sampling,0,2,3,0.4840973897784602
+2026-09-27 04:23:16.795762,mammographic-mass,SVC,f2_sampling,0,2,4,0.49110988404196576
+2026-09-27 04:23:16.801600,mammographic-mass,SVC,f2_sampling,0,3,0,0.4979722518676628
+2026-09-27 04:23:16.816192,mammographic-mass,SVC,f2_sampling,0,3,1,0.6218404639457271
+2026-09-27 04:23:16.834623,mammographic-mass,SVC,f2_sampling,0,3,2,0.6674244884702826
+2026-09-27 04:23:16.851045,mammographic-mass,SVC,f2_sampling,0,3,3,0.6433956079973779
+2026-09-27 04:23:16.870442,mammographic-mass,SVC,f2_sampling,0,3,4,0.665905383360522
+2026-09-27 04:23:16.878598,mammographic-mass,SVC,f2_sampling,0,4,0,0.0
+2026-09-27 04:23:16.886843,mammographic-mass,SVC,f2_sampling,0,4,1,0.5430595528005313
+2026-09-27 04:23:16.901095,mammographic-mass,SVC,f2_sampling,0,4,2,0.5458745874587458
+2026-09-27 04:23:16.917189,mammographic-mass,SVC,f2_sampling,0,4,3,0.5451740855002204
+2026-09-27 04:23:16.934264,mammographic-mass,SVC,f2_sampling,0,4,4,0.5868461708232178

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:13:38.564444,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.05320197044334973
+2026-09-27 16:13:38.592267,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.6039182282793867
+2026-09-27 16:13:38.619759,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.33285509325681495
+2026-09-27 16:13:38.645430,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.6125
+2026-09-27 16:13:38.670793,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.7418817651956703
+2026-09-27 16:13:38.679485,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.3975708502024292
+2026-09-27 16:13:38.707169,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.5535553555355535
+2026-09-27 16:13:38.728967,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.6248919619706137
+2026-09-27 16:13:38.752101,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.6593406593406592
+2026-09-27 16:13:38.774330,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.7172470978441128
+2026-09-27 16:13:38.783935,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.25
+2026-09-27 16:13:38.803293,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.770935960591133
+2026-09-27 16:13:38.824002,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.7075471698113207
+2026-09-27 16:13:38.845276,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.8156329651656755
+2026-09-27 16:13:38.867807,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.8426395939086295
+2026-09-27 16:13:38.874187,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.04851485148514845
+2026-09-27 16:13:38.900797,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.11751824817518253
+2026-09-27 16:13:38.927152,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.5947712418300654
+2026-09-27 16:13:38.954345,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.6704824202780049
+2026-09-27 16:13:38.982557,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.615702479338843
+2026-09-27 16:13:38.990693,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.38332058148431514
+2026-09-27 16:13:39.016198,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.5476394849785408
+2026-09-27 16:13:39.039024,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.7452752670501233
+2026-09-27 16:13:39.061592,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.6894824707846411
+2026-09-27 16:13:39.088013,vertebra-column-3c,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.6644462947543713

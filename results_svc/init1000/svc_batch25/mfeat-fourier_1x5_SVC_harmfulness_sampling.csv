@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:35:47.688375,mfeat-fourier,SVC,harmfulness_sampling,0,0,0,0.8055555555555555
+2026-11-20 03:36:03.614357,mfeat-fourier,SVC,harmfulness_sampling,0,0,1,0.7972222222222222
+2026-11-20 03:36:15.976702,mfeat-fourier,SVC,harmfulness_sampling,0,0,2,0.7972222222222222
+2026-11-20 03:36:24.675725,mfeat-fourier,SVC,harmfulness_sampling,0,1,0,0.7694444444444444
+2026-11-20 03:36:35.011526,mfeat-fourier,SVC,harmfulness_sampling,0,1,1,0.7722222222222223
+2026-11-20 03:36:46.029132,mfeat-fourier,SVC,harmfulness_sampling,0,1,2,0.7666666666666666
+2026-11-20 03:36:51.451442,mfeat-fourier,SVC,harmfulness_sampling,0,2,0,0.8138888888888889
+2026-11-20 03:37:01.717492,mfeat-fourier,SVC,harmfulness_sampling,0,2,1,0.8166666666666667
+2026-11-20 03:37:09.134386,mfeat-fourier,SVC,harmfulness_sampling,0,2,2,0.8027777777777778
+2026-11-20 03:37:15.160483,mfeat-fourier,SVC,harmfulness_sampling,0,3,0,0.8
+2026-11-20 03:37:24.042007,mfeat-fourier,SVC,harmfulness_sampling,0,3,1,0.8027777777777778
+2026-11-20 03:37:36.867991,mfeat-fourier,SVC,harmfulness_sampling,0,3,2,0.8
+2026-11-20 03:37:42.860389,mfeat-fourier,SVC,harmfulness_sampling,0,4,0,0.8111111111111111
+2026-11-20 03:37:53.969553,mfeat-fourier,SVC,harmfulness_sampling,0,4,1,0.8166666666666667
+2026-11-20 03:38:05.860849,mfeat-fourier,SVC,harmfulness_sampling,0,4,2,0.8083333333333333

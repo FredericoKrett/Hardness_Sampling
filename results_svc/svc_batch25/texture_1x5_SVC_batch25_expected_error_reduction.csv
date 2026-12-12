@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:03:55.611826,texture,SVC,expected_error_reduction,0,0,0,0.5820000000000001
+2026-09-27 13:29:00.075790,texture,SVC,expected_error_reduction,0,0,1,0.583
+2026-09-27 13:57:41.776275,texture,SVC,expected_error_reduction,0,0,2,0.20899999999999996
+2026-09-27 14:34:20.421836,texture,SVC,expected_error_reduction,0,0,3,0.45199999999999996
+2026-09-27 15:20:21.912798,texture,SVC,expected_error_reduction,0,0,4,0.525
+2026-09-27 15:20:21.926093,texture,SVC,expected_error_reduction,0,1,0,0.5569999999999999
+2026-09-27 15:45:22.676504,texture,SVC,expected_error_reduction,0,1,1,0.21399999999999997
+2026-09-27 16:17:45.212757,texture,SVC,expected_error_reduction,0,1,2,0.348
+2026-09-27 16:55:21.989325,texture,SVC,expected_error_reduction,0,1,3,0.42600000000000005
+2026-09-27 17:38:01.230935,texture,SVC,expected_error_reduction,0,1,4,0.565
+2026-09-27 17:38:01.242190,texture,SVC,expected_error_reduction,0,2,0,0.562
+2026-09-27 18:00:41.959007,texture,SVC,expected_error_reduction,0,2,1,0.53
+2026-09-27 18:28:05.647471,texture,SVC,expected_error_reduction,0,2,2,0.30200000000000005
+2026-09-27 18:59:30.723063,texture,SVC,expected_error_reduction,0,2,3,0.43700000000000006
+2026-09-27 19:40:22.630415,texture,SVC,expected_error_reduction,0,2,4,0.484
+2026-09-27 19:40:22.646573,texture,SVC,expected_error_reduction,0,3,0,0.5359999999999999
+2026-09-27 20:04:16.443837,texture,SVC,expected_error_reduction,0,3,1,0.31699999999999984
+2026-09-27 20:33:14.362188,texture,SVC,expected_error_reduction,0,3,2,0.22399999999999998
+2026-09-27 21:06:02.694439,texture,SVC,expected_error_reduction,0,3,3,0.515
+2026-09-27 21:47:50.023244,texture,SVC,expected_error_reduction,0,3,4,0.538
+2026-09-27 21:47:50.037236,texture,SVC,expected_error_reduction,0,4,0,0.546
+2026-09-27 22:10:26.334994,texture,SVC,expected_error_reduction,0,4,1,0.5469999999999999
+2026-09-27 22:38:11.569512,texture,SVC,expected_error_reduction,0,4,2,0.19900000000000007
+2026-09-27 23:07:20.930121,texture,SVC,expected_error_reduction,0,4,3,0.42100000000000004
+2026-09-27 23:40:50.840056,texture,SVC,expected_error_reduction,0,4,4,0.5469999999999999

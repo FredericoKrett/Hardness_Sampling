@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 15:21:10.659938,twonorm,SVC,harmfulness_sampling,0,0,0,0.6581081081081082
+2026-09-27 15:21:20.250340,twonorm,SVC,harmfulness_sampling,0,0,1,0.3675675675675676
+2026-09-27 15:21:29.881904,twonorm,SVC,harmfulness_sampling,0,0,2,0.327027027027027
+2026-09-27 15:21:39.886084,twonorm,SVC,harmfulness_sampling,0,0,3,0.8243243243243243
+2026-09-27 15:21:48.658679,twonorm,SVC,harmfulness_sampling,0,0,4,0.8675675675675676
+2026-09-27 15:21:48.678796,twonorm,SVC,harmfulness_sampling,0,1,0,0.0
+2026-09-27 15:21:58.503652,twonorm,SVC,harmfulness_sampling,0,1,1,0.8986486486486487
+2026-09-27 15:22:08.451845,twonorm,SVC,harmfulness_sampling,0,1,2,0.8756756756756756
+2026-09-27 15:22:18.260320,twonorm,SVC,harmfulness_sampling,0,1,3,0.9121621621621622
+2026-09-27 15:22:27.223646,twonorm,SVC,harmfulness_sampling,0,1,4,0.9216216216216216
+2026-09-27 15:22:27.232985,twonorm,SVC,harmfulness_sampling,0,2,0,0.09483846196039714
+2026-09-27 15:22:37.207127,twonorm,SVC,harmfulness_sampling,0,2,1,0.009434048288175179
+2026-09-27 15:22:47.040353,twonorm,SVC,harmfulness_sampling,0,2,2,0.8891991038055397
+2026-09-27 15:22:56.543390,twonorm,SVC,harmfulness_sampling,0,2,3,0.8878423438064943
+2026-09-27 15:23:05.973279,twonorm,SVC,harmfulness_sampling,0,2,4,0.8810930238927792
+2026-09-27 15:23:05.985394,twonorm,SVC,harmfulness_sampling,0,3,0,0.38056865887960645
+2026-09-27 15:23:16.152331,twonorm,SVC,harmfulness_sampling,0,3,1,0.7540859384557517
+2026-09-27 15:23:25.536489,twonorm,SVC,harmfulness_sampling,0,3,2,0.8986608626425595
+2026-09-27 15:23:35.372756,twonorm,SVC,harmfulness_sampling,0,3,3,0.8891991038055397
+2026-09-27 15:23:44.513561,twonorm,SVC,harmfulness_sampling,0,3,4,0.9189172901573991
+2026-09-27 15:23:44.523727,twonorm,SVC,harmfulness_sampling,0,4,0,0.0
+2026-09-27 15:23:54.686203,twonorm,SVC,harmfulness_sampling,0,4,1,0.8851472999572726
+2026-09-27 15:24:04.049368,twonorm,SVC,harmfulness_sampling,0,4,2,0.9040579085573626
+2026-09-27 15:24:14.058249,twonorm,SVC,harmfulness_sampling,0,4,3,0.8648853442593617
+2026-09-27 15:24:23.022751,twonorm,SVC,harmfulness_sampling,0,4,4,0.9283786399611397

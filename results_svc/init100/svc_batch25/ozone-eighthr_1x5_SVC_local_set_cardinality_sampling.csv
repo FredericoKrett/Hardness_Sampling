@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:51:19.767652,ozone-eighthr,SVC,local_set_cardinality_sampling,0,0,0,0.0
+2026-11-18 03:51:48.553969,ozone-eighthr,SVC,local_set_cardinality_sampling,0,0,1,0.0
+2026-11-18 03:52:10.286371,ozone-eighthr,SVC,local_set_cardinality_sampling,0,0,2,0.0
+2026-11-18 03:52:10.408751,ozone-eighthr,SVC,local_set_cardinality_sampling,0,1,0,0.0
+2026-11-18 03:52:39.017503,ozone-eighthr,SVC,local_set_cardinality_sampling,0,1,1,0.34754632807137953
+2026-11-18 03:53:03.818059,ozone-eighthr,SVC,local_set_cardinality_sampling,0,1,2,0.34754632807137953
+2026-11-18 03:53:03.881338,ozone-eighthr,SVC,local_set_cardinality_sampling,0,2,0,0.0
+2026-11-18 03:53:29.570784,ozone-eighthr,SVC,local_set_cardinality_sampling,0,2,1,0.0
+2026-11-18 03:53:52.699192,ozone-eighthr,SVC,local_set_cardinality_sampling,0,2,2,0.0
+2026-11-18 03:53:52.765348,ozone-eighthr,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-11-18 03:54:21.573506,ozone-eighthr,SVC,local_set_cardinality_sampling,0,3,1,0.0
+2026-11-18 03:54:43.890966,ozone-eighthr,SVC,local_set_cardinality_sampling,0,3,2,0.0
+2026-11-18 03:54:44.020486,ozone-eighthr,SVC,local_set_cardinality_sampling,0,4,0,0.0
+2026-11-18 03:55:11.454088,ozone-eighthr,SVC,local_set_cardinality_sampling,0,4,1,0.0
+2026-11-18 03:55:36.503759,ozone-eighthr,SVC,local_set_cardinality_sampling,0,4,2,0.0

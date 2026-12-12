@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:20:50.368275,tic-tac-toe,SVC,local_set_cardinality_sampling,0,0,0,0.0
+2026-09-27 14:20:50.888117,tic-tac-toe,SVC,local_set_cardinality_sampling,0,0,1,0.15094339622641506
+2026-09-27 14:20:51.386018,tic-tac-toe,SVC,local_set_cardinality_sampling,0,0,2,0.3262099308610936
+2026-09-27 14:20:51.870587,tic-tac-toe,SVC,local_set_cardinality_sampling,0,0,3,0.4727793696275072
+2026-09-27 14:20:52.337346,tic-tac-toe,SVC,local_set_cardinality_sampling,0,0,4,0.4907475943745374
+2026-09-27 14:20:52.344427,tic-tac-toe,SVC,local_set_cardinality_sampling,0,1,0,0.0
+2026-09-27 14:20:52.877237,tic-tac-toe,SVC,local_set_cardinality_sampling,0,1,1,0.17647058823529416
+2026-09-27 14:20:53.367249,tic-tac-toe,SVC,local_set_cardinality_sampling,0,1,2,0.28242182633611557
+2026-09-27 14:20:53.813547,tic-tac-toe,SVC,local_set_cardinality_sampling,0,1,3,0.3556371263765076
+2026-09-27 14:20:54.285304,tic-tac-toe,SVC,local_set_cardinality_sampling,0,1,4,0.38696055206509417
+2026-09-27 14:20:54.292775,tic-tac-toe,SVC,local_set_cardinality_sampling,0,2,0,0.005596859076100524
+2026-09-27 14:20:54.776032,tic-tac-toe,SVC,local_set_cardinality_sampling,0,2,1,0.019346850332765952
+2026-09-27 14:20:55.255391,tic-tac-toe,SVC,local_set_cardinality_sampling,0,2,2,0.0
+2026-09-27 14:20:55.726117,tic-tac-toe,SVC,local_set_cardinality_sampling,0,2,3,0.17808219178082185
+2026-09-27 14:20:56.159645,tic-tac-toe,SVC,local_set_cardinality_sampling,0,2,4,0.28664987405541553
+2026-09-27 14:20:56.168399,tic-tac-toe,SVC,local_set_cardinality_sampling,0,3,0,0.0345529988683515
+2026-09-27 14:20:56.698665,tic-tac-toe,SVC,local_set_cardinality_sampling,0,3,1,0.27713343914052
+2026-09-27 14:20:57.190397,tic-tac-toe,SVC,local_set_cardinality_sampling,0,3,2,0.24240847909486962
+2026-09-27 14:20:57.653696,tic-tac-toe,SVC,local_set_cardinality_sampling,0,3,3,0.3330270170924462
+2026-09-27 14:20:58.103638,tic-tac-toe,SVC,local_set_cardinality_sampling,0,3,4,0.40416770651360123
+2026-09-27 14:20:58.111852,tic-tac-toe,SVC,local_set_cardinality_sampling,0,4,0,0.0
+2026-09-27 14:20:58.621029,tic-tac-toe,SVC,local_set_cardinality_sampling,0,4,1,0.0821810336373443
+2026-09-27 14:20:59.133570,tic-tac-toe,SVC,local_set_cardinality_sampling,0,4,2,0.37009054386280515
+2026-09-27 14:20:59.755563,tic-tac-toe,SVC,local_set_cardinality_sampling,0,4,3,0.41392698353059043
+2026-09-27 14:21:00.235859,tic-tac-toe,SVC,local_set_cardinality_sampling,0,4,4,0.499500873471425

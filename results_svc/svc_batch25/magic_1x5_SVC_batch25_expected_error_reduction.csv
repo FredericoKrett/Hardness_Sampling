@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:23:39.761622,magic,SVC,expected_error_reduction,0,0,0,0.06778457811741878
+2026-09-27 03:31:41.711035,magic,SVC,expected_error_reduction,0,0,1,0.295766712339639
+2026-09-27 03:50:22.223215,magic,SVC,expected_error_reduction,0,0,2,0.40830815360913586
+2026-09-27 04:18:34.569675,magic,SVC,expected_error_reduction,0,0,3,0.41483582752657167
+2026-09-27 04:51:23.940793,magic,SVC,expected_error_reduction,0,0,4,0.417686493674828
+2026-09-27 04:51:23.954926,magic,SVC,expected_error_reduction,0,1,0,0.0
+2026-09-27 04:59:04.354896,magic,SVC,expected_error_reduction,0,1,1,0.23563840280078674
+2026-09-27 05:15:42.237674,magic,SVC,expected_error_reduction,0,1,2,0.46143563300164114
+2026-09-27 05:40:53.269785,magic,SVC,expected_error_reduction,0,1,3,0.4773241043627735
+2026-09-27 06:11:25.144514,magic,SVC,expected_error_reduction,0,1,4,0.5049128467612664
+2026-09-27 06:11:25.159326,magic,SVC,expected_error_reduction,0,2,0,0.3012547939997976
+2026-09-27 06:20:00.189226,magic,SVC,expected_error_reduction,0,2,1,0.4504952723998199
+2026-09-27 06:39:10.031369,magic,SVC,expected_error_reduction,0,2,2,0.5483308411284309
+2026-09-27 07:06:18.637659,magic,SVC,expected_error_reduction,0,2,3,0.5385249602105779
+2026-09-27 07:38:37.590985,magic,SVC,expected_error_reduction,0,2,4,0.5565391454015385
+2026-09-27 07:38:37.604995,magic,SVC,expected_error_reduction,0,3,0,0.12304825202483105
+2026-09-27 07:47:12.209577,magic,SVC,expected_error_reduction,0,3,1,0.15209883590548612
+2026-09-27 08:02:37.085157,magic,SVC,expected_error_reduction,0,3,2,0.42093237314389065
+2026-09-27 08:29:18.416778,magic,SVC,expected_error_reduction,0,3,3,0.46827550211363844
+2026-09-27 09:02:35.817018,magic,SVC,expected_error_reduction,0,3,4,0.47154627553039663
+2026-09-27 09:02:35.832435,magic,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 09:10:45.229396,magic,SVC,expected_error_reduction,0,4,1,0.13064197046793258
+2026-09-27 09:28:08.132641,magic,SVC,expected_error_reduction,0,4,2,0.5259240582343385
+2026-09-27 09:55:34.886897,magic,SVC,expected_error_reduction,0,4,3,0.5337283196128951
+2026-09-27 10:31:00.614617,magic,SVC,expected_error_reduction,0,4,4,0.5186163516985898

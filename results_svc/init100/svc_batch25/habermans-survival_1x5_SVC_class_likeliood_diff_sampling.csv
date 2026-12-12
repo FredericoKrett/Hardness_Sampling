@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:07.446671,habermans-survival,SVC,class_likeliood_diff_sampling,0,0,0,0.0504504504504506
+2026-11-18 03:43:07.875685,habermans-survival,SVC,class_likeliood_diff_sampling,0,0,1,0.12829525483304027
+2026-11-18 03:43:08.195291,habermans-survival,SVC,class_likeliood_diff_sampling,0,0,2,0.12829525483304027
+2026-11-18 03:43:08.426906,habermans-survival,SVC,class_likeliood_diff_sampling,0,1,0,0.1920529801324503
+2026-11-18 03:43:08.583393,habermans-survival,SVC,class_likeliood_diff_sampling,0,1,1,0.1327014218009479
+2026-11-18 03:43:08.713450,habermans-survival,SVC,class_likeliood_diff_sampling,0,1,2,0.1327014218009479
+2026-11-18 03:43:08.970561,habermans-survival,SVC,class_likeliood_diff_sampling,0,2,0,0.0560928433268858
+2026-11-18 03:43:09.297697,habermans-survival,SVC,class_likeliood_diff_sampling,0,2,1,0.1392285983066791
+2026-11-18 03:43:09.605021,habermans-survival,SVC,class_likeliood_diff_sampling,0,2,2,0.2925958965209634
+2026-11-18 03:43:09.706673,habermans-survival,SVC,class_likeliood_diff_sampling,0,3,0,0.2925958965209634
+2026-11-18 03:43:09.881702,habermans-survival,SVC,class_likeliood_diff_sampling,0,3,1,0.12044105173876163
+2026-11-18 03:43:10.349443,habermans-survival,SVC,class_likeliood_diff_sampling,0,3,2,0.15130434782608693
+2026-11-18 03:43:10.559880,habermans-survival,SVC,class_likeliood_diff_sampling,0,4,0,0.07493309545049065
+2026-11-18 03:43:10.742593,habermans-survival,SVC,class_likeliood_diff_sampling,0,4,1,-0.061895551257253434
+2026-11-18 03:43:11.487597,habermans-survival,SVC,class_likeliood_diff_sampling,0,4,2,0.07493309545049065

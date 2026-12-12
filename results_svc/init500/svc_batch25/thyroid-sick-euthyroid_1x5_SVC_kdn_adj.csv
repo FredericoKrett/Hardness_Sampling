@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:09:20.906321,thyroid-sick-euthyroid,SVC,kdn_adj,0,0,0,0.40906390562675043
+2026-11-19 14:09:21.405592,thyroid-sick-euthyroid,SVC,kdn_adj,0,0,1,0.0
+2026-11-19 14:09:21.951384,thyroid-sick-euthyroid,SVC,kdn_adj,0,0,2,0.0
+2026-11-19 14:09:22.316050,thyroid-sick-euthyroid,SVC,kdn_adj,0,1,0,0.44798804036377227
+2026-11-19 14:09:22.963771,thyroid-sick-euthyroid,SVC,kdn_adj,0,1,1,0.08855291576673874
+2026-11-19 14:09:23.531917,thyroid-sick-euthyroid,SVC,kdn_adj,0,1,2,0.0
+2026-11-19 14:09:23.780700,thyroid-sick-euthyroid,SVC,kdn_adj,0,2,0,0.1390310853920914
+2026-11-19 14:09:24.207829,thyroid-sick-euthyroid,SVC,kdn_adj,0,2,1,0.03032063810680885
+2026-11-19 14:09:24.848817,thyroid-sick-euthyroid,SVC,kdn_adj,0,2,2,0.0
+2026-11-19 14:09:25.274499,thyroid-sick-euthyroid,SVC,kdn_adj,0,3,0,0.1941938014907807
+2026-11-19 14:09:25.724600,thyroid-sick-euthyroid,SVC,kdn_adj,0,3,1,0.0
+2026-11-19 14:09:26.306666,thyroid-sick-euthyroid,SVC,kdn_adj,0,3,2,0.0
+2026-11-19 14:09:26.651146,thyroid-sick-euthyroid,SVC,kdn_adj,0,4,0,0.4017786387250154
+2026-11-19 14:09:27.059206,thyroid-sick-euthyroid,SVC,kdn_adj,0,4,1,0.0
+2026-11-19 14:09:27.625717,thyroid-sick-euthyroid,SVC,kdn_adj,0,4,2,0.0

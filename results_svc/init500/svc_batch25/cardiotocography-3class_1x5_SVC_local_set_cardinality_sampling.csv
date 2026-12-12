@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:07.063891,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,0,0,0.9807303760441483
+2026-11-19 13:35:11.157501,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,0,1,0.9808871474291867
+2026-11-19 13:35:17.327047,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,0,2,0.9872060545995135
+2026-11-19 13:35:17.867282,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,1,0,0.9805468249366818
+2026-11-19 13:35:23.947260,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,1,1,0.9741696295620993
+2026-11-19 13:35:28.385510,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,1,2,0.9741696295620993
+2026-11-19 13:35:28.891058,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,2,0,0.9476326895234575
+2026-11-19 13:35:36.335227,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,2,1,0.9808644754615038
+2026-11-19 13:35:43.436108,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,2,2,0.9742572458281595
+2026-11-19 13:35:43.782862,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,3,0,0.9198592036204783
+2026-11-19 13:35:51.791580,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,3,1,0.9205384687295504
+2026-11-19 13:35:57.735285,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,3,2,0.9268502581755593
+2026-11-19 13:35:57.943240,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,4,0,0.9742852821055816
+2026-11-19 13:36:04.946843,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,4,1,0.9745043342631753
+2026-11-19 13:36:09.767770,cardiotocography-3class,SVC,local_set_cardinality_sampling,0,4,2,0.9745043342631753

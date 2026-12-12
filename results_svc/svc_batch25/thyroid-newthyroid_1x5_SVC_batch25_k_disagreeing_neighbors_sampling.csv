@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:12:03.101545,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.7218628719275549
+2026-09-27 14:12:03.128903,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.09213051823416507
+2026-09-27 14:12:03.152497,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,2,1.0
+2026-09-27 14:12:03.172600,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,3,1.0
+2026-09-27 14:12:03.191897,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.9488703923900119
+2026-09-27 14:12:03.198962,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.3163751987281399
+2026-09-27 14:12:03.220741,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.8946078431372548
+2026-09-27 14:12:03.240771,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.57
+2026-09-27 14:12:03.260253,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.8946078431372548
+2026-09-27 14:12:03.277495,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.8946078431372548
+2026-09-27 14:12:03.286570,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.6431535269709543
+2026-09-27 14:12:03.309112,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.8946078431372548
+2026-09-27 14:12:03.329821,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.9003476245654692
+2026-09-27 14:12:03.350747,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.8373266078184112
+2026-09-27 14:12:03.371839,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.8373266078184112
+2026-09-27 14:12:03.380995,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.31746031746031755
+2026-09-27 14:12:03.403160,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.16815476190476186
+2026-09-27 14:12:03.422113,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.8107810781078107
+2026-09-27 14:12:03.446168,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.7892156862745098
+2026-09-27 14:12:03.469179,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.7892156862745098
+2026-09-27 14:12:03.480696,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.22075782537067545
+2026-09-27 14:12:03.503791,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.30948905109489044
+2026-09-27 14:12:03.530440,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.95152198421646
+2026-09-27 14:12:03.569692,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,3,1.0
+2026-09-27 14:12:03.597226,thyroid-newthyroid,SVC,k_disagreeing_neighbors_sampling,0,4,4,1.0

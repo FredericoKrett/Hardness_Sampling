@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:53:51.796217,autoUniv-au1-1000,SVC,class_balance_sampling,0,0,0,-0.009904835890464314
+2026-09-27 01:53:51.813804,autoUniv-au1-1000,SVC,class_balance_sampling,0,0,1,0.0
+2026-09-27 01:53:51.825837,autoUniv-au1-1000,SVC,class_balance_sampling,0,0,2,-0.009904835890464314
+2026-09-27 01:53:51.840337,autoUniv-au1-1000,SVC,class_balance_sampling,0,0,3,0.018853405155829228
+2026-09-27 01:53:51.857115,autoUniv-au1-1000,SVC,class_balance_sampling,0,0,4,-0.009904835890464314
+2026-09-27 01:53:51.862662,autoUniv-au1-1000,SVC,class_balance_sampling,0,1,0,0.007072905331882651
+2026-09-27 01:53:51.872954,autoUniv-au1-1000,SVC,class_balance_sampling,0,1,1,0.0
+2026-09-27 01:53:51.885586,autoUniv-au1-1000,SVC,class_balance_sampling,0,1,2,0.0
+2026-09-27 01:53:51.901468,autoUniv-au1-1000,SVC,class_balance_sampling,0,1,3,0.0
+2026-09-27 01:53:51.921031,autoUniv-au1-1000,SVC,class_balance_sampling,0,1,4,0.0
+2026-09-27 01:53:51.927387,autoUniv-au1-1000,SVC,class_balance_sampling,0,2,0,0.0
+2026-09-27 01:53:51.938765,autoUniv-au1-1000,SVC,class_balance_sampling,0,2,1,0.0
+2026-09-27 01:53:51.952133,autoUniv-au1-1000,SVC,class_balance_sampling,0,2,2,0.0
+2026-09-27 01:53:51.967502,autoUniv-au1-1000,SVC,class_balance_sampling,0,2,3,0.0
+2026-09-27 01:53:51.984976,autoUniv-au1-1000,SVC,class_balance_sampling,0,2,4,0.05589123867069479
+2026-09-27 01:53:51.991967,autoUniv-au1-1000,SVC,class_balance_sampling,0,3,0,0.0
+2026-09-27 01:53:52.003240,autoUniv-au1-1000,SVC,class_balance_sampling,0,3,1,0.0
+2026-09-27 01:53:52.016553,autoUniv-au1-1000,SVC,class_balance_sampling,0,3,2,0.035608308605341255
+2026-09-27 01:53:52.054348,autoUniv-au1-1000,SVC,class_balance_sampling,0,3,3,0.052478134110787056
+2026-09-27 01:53:52.073055,autoUniv-au1-1000,SVC,class_balance_sampling,0,3,4,0.018126888217522508
+2026-09-27 01:53:52.078468,autoUniv-au1-1000,SVC,class_balance_sampling,0,4,0,0.0
+2026-09-27 01:53:52.089027,autoUniv-au1-1000,SVC,class_balance_sampling,0,4,1,0.0
+2026-09-27 01:53:52.101118,autoUniv-au1-1000,SVC,class_balance_sampling,0,4,2,0.02820121951219523
+2026-09-27 01:53:52.115392,autoUniv-au1-1000,SVC,class_balance_sampling,0,4,3,0.0
+2026-09-27 01:53:52.132600,autoUniv-au1-1000,SVC,class_balance_sampling,0,4,4,0.0

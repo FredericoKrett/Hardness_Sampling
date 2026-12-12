@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:48:48.520773,first-order-theorem,SVC,harmfulness_sampling,0,0,0,0.07060658739234171
+2026-09-27 02:48:59.800670,first-order-theorem,SVC,harmfulness_sampling,0,0,1,0.005027090495631992
+2026-09-27 02:49:11.825208,first-order-theorem,SVC,harmfulness_sampling,0,0,2,0.013003980810452176
+2026-09-27 02:49:23.004264,first-order-theorem,SVC,harmfulness_sampling,0,0,3,-0.00706544585593516
+2026-09-27 02:49:35.110445,first-order-theorem,SVC,harmfulness_sampling,0,0,4,0.011960338495069056
+2026-09-27 02:49:35.120011,first-order-theorem,SVC,harmfulness_sampling,0,1,0,0.017711362400134045
+2026-09-27 02:49:46.310977,first-order-theorem,SVC,harmfulness_sampling,0,1,1,-0.01170184847485678
+2026-09-27 02:49:58.987189,first-order-theorem,SVC,harmfulness_sampling,0,1,2,0.0
+2026-09-27 02:50:10.548065,first-order-theorem,SVC,harmfulness_sampling,0,1,3,-0.0035012452175187114
+2026-09-27 02:50:21.573349,first-order-theorem,SVC,harmfulness_sampling,0,1,4,0.0028411127331231523
+2026-09-27 02:50:21.582392,first-order-theorem,SVC,harmfulness_sampling,0,2,0,0.05858832289084115
+2026-09-27 02:50:32.947419,first-order-theorem,SVC,harmfulness_sampling,0,2,1,0.01451004474076667
+2026-09-27 02:50:44.215594,first-order-theorem,SVC,harmfulness_sampling,0,2,2,0.03535624258969583
+2026-09-27 02:50:56.242444,first-order-theorem,SVC,harmfulness_sampling,0,2,3,0.07815920980061175
+2026-09-27 02:51:07.289458,first-order-theorem,SVC,harmfulness_sampling,0,2,4,0.06315060265004335
+2026-09-27 02:51:07.311152,first-order-theorem,SVC,harmfulness_sampling,0,3,0,0.045451339266546875
+2026-09-27 02:51:19.712239,first-order-theorem,SVC,harmfulness_sampling,0,3,1,0.0018283952981513751
+2026-09-27 02:51:31.326587,first-order-theorem,SVC,harmfulness_sampling,0,3,2,-0.04545696764080254
+2026-09-27 02:51:43.930692,first-order-theorem,SVC,harmfulness_sampling,0,3,3,0.004678988304796072
+2026-09-27 02:51:55.519154,first-order-theorem,SVC,harmfulness_sampling,0,3,4,0.007233893613310061
+2026-09-27 02:51:55.533168,first-order-theorem,SVC,harmfulness_sampling,0,4,0,0.046431697032381036
+2026-09-27 02:52:07.941622,first-order-theorem,SVC,harmfulness_sampling,0,4,1,0.08221067772826629
+2026-09-27 02:52:19.735506,first-order-theorem,SVC,harmfulness_sampling,0,4,2,-0.06149473169315578
+2026-09-27 02:52:32.855872,first-order-theorem,SVC,harmfulness_sampling,0,4,3,0.02183690306238173
+2026-09-27 02:52:44.758257,first-order-theorem,SVC,harmfulness_sampling,0,4,4,0.018211889578391482

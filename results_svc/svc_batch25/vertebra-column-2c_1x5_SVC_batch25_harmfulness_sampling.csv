@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:12:12.738224,vertebra-column-2c,SVC,harmfulness_sampling,0,0,0,0.0
+2026-09-27 16:12:12.769801,vertebra-column-2c,SVC,harmfulness_sampling,0,0,1,0.0
+2026-09-27 16:12:12.792054,vertebra-column-2c,SVC,harmfulness_sampling,0,0,2,0.0
+2026-09-27 16:12:12.813023,vertebra-column-2c,SVC,harmfulness_sampling,0,0,3,0.0
+2026-09-27 16:12:12.832093,vertebra-column-2c,SVC,harmfulness_sampling,0,0,4,0.0
+2026-09-27 16:12:12.838999,vertebra-column-2c,SVC,harmfulness_sampling,0,1,0,0.0
+2026-09-27 16:12:12.858316,vertebra-column-2c,SVC,harmfulness_sampling,0,1,1,-0.031695721077654726
+2026-09-27 16:12:12.880041,vertebra-column-2c,SVC,harmfulness_sampling,0,1,2,0.37246963562753044
+2026-09-27 16:12:12.898939,vertebra-column-2c,SVC,harmfulness_sampling,0,1,3,0.3905635648754915
+2026-09-27 16:12:12.922194,vertebra-column-2c,SVC,harmfulness_sampling,0,1,4,0.5886610373944512
+2026-09-27 16:12:12.929422,vertebra-column-2c,SVC,harmfulness_sampling,0,2,0,-0.11190817790530838
+2026-09-27 16:12:12.955252,vertebra-column-2c,SVC,harmfulness_sampling,0,2,1,0.33285509325681495
+2026-09-27 16:12:12.981091,vertebra-column-2c,SVC,harmfulness_sampling,0,2,2,0.3673469387755103
+2026-09-27 16:12:13.001270,vertebra-column-2c,SVC,harmfulness_sampling,0,2,3,0.5753424657534246
+2026-09-27 16:12:13.026042,vertebra-column-2c,SVC,harmfulness_sampling,0,2,4,0.6343381389252949
+2026-09-27 16:12:13.033260,vertebra-column-2c,SVC,harmfulness_sampling,0,3,0,0.18628281117696865
+2026-09-27 16:12:13.073313,vertebra-column-2c,SVC,harmfulness_sampling,0,3,1,0.0
+2026-09-27 16:12:13.093746,vertebra-column-2c,SVC,harmfulness_sampling,0,3,2,0.0
+2026-09-27 16:12:13.115597,vertebra-column-2c,SVC,harmfulness_sampling,0,3,3,0.0
+2026-09-27 16:12:13.137428,vertebra-column-2c,SVC,harmfulness_sampling,0,3,4,0.0
+2026-09-27 16:12:13.146873,vertebra-column-2c,SVC,harmfulness_sampling,0,4,0,0.0
+2026-09-27 16:12:13.168583,vertebra-column-2c,SVC,harmfulness_sampling,0,4,1,0.0
+2026-09-27 16:12:13.194478,vertebra-column-2c,SVC,harmfulness_sampling,0,4,2,0.0
+2026-09-27 16:12:13.219072,vertebra-column-2c,SVC,harmfulness_sampling,0,4,3,0.0
+2026-09-27 16:12:13.235411,vertebra-column-2c,SVC,harmfulness_sampling,0,4,4,0.0

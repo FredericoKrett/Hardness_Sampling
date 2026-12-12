@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:01:11.279455,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,0,0,0.6704666082060277
+2026-11-19 14:01:13.168617,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,0,1,0.6547904744323427
+2026-11-19 14:01:14.609920,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,0,2,0.6627606569477764
+2026-11-19 14:01:15.196308,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,1,0,0.6843923619216583
+2026-11-19 14:01:16.714754,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,1,1,0.6763510673081414
+2026-11-19 14:01:17.854296,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,1,2,0.6606267220847148
+2026-11-19 14:01:18.414625,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,2,0,0.582112531492022
+2026-11-19 14:01:19.549275,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,2,1,0.613705275924803
+2026-11-19 14:01:20.811741,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,2,2,0.6056377467680962
+2026-11-19 14:01:21.418248,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,3,0,0.7156876489555586
+2026-11-19 14:01:22.701641,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,3,1,0.6920381272778244
+2026-11-19 14:01:24.075986,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,3,2,0.7158204493437339
+2026-11-19 14:01:24.506035,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,4,0,0.6766380436811649
+2026-11-19 14:01:25.687344,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,4,1,0.6687666246675066
+2026-11-19 14:01:26.939273,statlog-vehicle-silhouettes,SVC,local_set_cardinality_sampling,0,4,2,0.6527667522764418

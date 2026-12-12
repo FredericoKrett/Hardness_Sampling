@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:20.508207,car-evaluation,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 02:05:43.863576,car-evaluation,SVC,expected_error_reduction,0,0,1,0.029967218181216282
+2026-09-27 02:06:24.013515,car-evaluation,SVC,expected_error_reduction,0,0,2,0.3555082490686534
+2026-09-27 02:07:27.101336,car-evaluation,SVC,expected_error_reduction,0,0,3,0.33566582753765417
+2026-09-27 02:08:39.473801,car-evaluation,SVC,expected_error_reduction,0,0,4,0.3788708374472669
+2026-09-27 02:08:39.480280,car-evaluation,SVC,expected_error_reduction,0,1,0,0.024718126626192438
+2026-09-27 02:09:02.316029,car-evaluation,SVC,expected_error_reduction,0,1,1,0.0
+2026-09-27 02:09:39.999326,car-evaluation,SVC,expected_error_reduction,0,1,2,0.0
+2026-09-27 02:10:30.909276,car-evaluation,SVC,expected_error_reduction,0,1,3,0.0
+2026-09-27 02:11:35.212427,car-evaluation,SVC,expected_error_reduction,0,1,4,0.0
+2026-09-27 02:11:35.219285,car-evaluation,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 02:11:57.619121,car-evaluation,SVC,expected_error_reduction,0,2,1,0.18748579653056585
+2026-09-27 02:12:37.407217,car-evaluation,SVC,expected_error_reduction,0,2,2,0.3757294961464783
+2026-09-27 02:13:33.035810,car-evaluation,SVC,expected_error_reduction,0,2,3,0.19850320741268712
+2026-09-27 02:14:41.999509,car-evaluation,SVC,expected_error_reduction,0,2,4,0.3178823868827234
+2026-09-27 02:14:42.006477,car-evaluation,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 02:15:04.814259,car-evaluation,SVC,expected_error_reduction,0,3,1,0.33071665425999863
+2026-09-27 02:15:45.030301,car-evaluation,SVC,expected_error_reduction,0,3,2,0.4692519779429394
+2026-09-27 02:16:47.737522,car-evaluation,SVC,expected_error_reduction,0,3,3,0.546233559186927
+2026-09-27 02:17:59.480851,car-evaluation,SVC,expected_error_reduction,0,3,4,0.5142529133994714
+2026-09-27 02:17:59.488980,car-evaluation,SVC,expected_error_reduction,0,4,0,0.00048816206980717425
+2026-09-27 02:18:20.678618,car-evaluation,SVC,expected_error_reduction,0,4,1,0.16721527320605667
+2026-09-27 02:19:06.433575,car-evaluation,SVC,expected_error_reduction,0,4,2,0.16715371127995327
+2026-09-27 02:19:58.178255,car-evaluation,SVC,expected_error_reduction,0,4,3,0.19003751244035016
+2026-09-27 02:21:01.540408,car-evaluation,SVC,expected_error_reduction,0,4,4,0.2002015875015749

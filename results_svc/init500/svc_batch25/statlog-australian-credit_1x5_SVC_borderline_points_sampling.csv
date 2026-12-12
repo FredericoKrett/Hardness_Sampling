@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:59:03.347683,statlog-australian-credit,SVC,borderline_points_sampling,0,0,0,0.7260188087774295
+2026-11-19 13:59:03.952509,statlog-australian-credit,SVC,borderline_points_sampling,0,0,1,0.7391304347826086
+2026-11-19 13:59:04.584995,statlog-australian-credit,SVC,borderline_points_sampling,0,0,2,0.7540364856364017
+2026-11-19 13:59:04.893213,statlog-australian-credit,SVC,borderline_points_sampling,0,1,0,0.666105617504734
+2026-11-19 13:59:05.488619,statlog-australian-credit,SVC,borderline_points_sampling,0,1,1,0.666105617504734
+2026-11-19 13:59:06.343177,statlog-australian-credit,SVC,borderline_points_sampling,0,1,2,0.666105617504734
+2026-11-19 13:59:06.734385,statlog-australian-credit,SVC,borderline_points_sampling,0,2,0,0.7223045964837957
+2026-11-19 13:59:07.362242,statlog-australian-credit,SVC,borderline_points_sampling,0,2,1,0.7232425585813806
+2026-11-19 13:59:08.116823,statlog-australian-credit,SVC,borderline_points_sampling,0,2,2,0.7091675447839831
+2026-11-19 13:59:08.498652,statlog-australian-credit,SVC,borderline_points_sampling,0,3,0,0.6075416052243522
+2026-11-19 13:59:09.231983,statlog-australian-credit,SVC,borderline_points_sampling,0,3,1,0.5924050632911393
+2026-11-19 13:59:10.188720,statlog-australian-credit,SVC,borderline_points_sampling,0,3,2,0.6215189873417721
+2026-11-19 13:59:10.571432,statlog-australian-credit,SVC,borderline_points_sampling,0,4,0,0.7528965662523699
+2026-11-19 13:59:11.628789,statlog-australian-credit,SVC,borderline_points_sampling,0,4,1,0.7528965662523699
+2026-11-19 13:59:12.725924,statlog-australian-credit,SVC,borderline_points_sampling,0,4,2,0.7528965662523699

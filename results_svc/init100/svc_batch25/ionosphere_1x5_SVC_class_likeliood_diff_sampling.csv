@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:47.664230,ionosphere,SVC,class_likeliood_diff_sampling,0,0,0,0.7748074309016765
+2026-11-18 03:43:47.992619,ionosphere,SVC,class_likeliood_diff_sampling,0,0,1,0.9067017082785809
+2026-11-18 03:43:48.250471,ionosphere,SVC,class_likeliood_diff_sampling,0,0,2,0.9082292115467471
+2026-11-18 03:43:48.678566,ionosphere,SVC,class_likeliood_diff_sampling,0,1,0,0.8028169014084507
+2026-11-18 03:43:49.010274,ionosphere,SVC,class_likeliood_diff_sampling,0,1,1,0.8733031674208145
+2026-11-18 03:43:49.338089,ionosphere,SVC,class_likeliood_diff_sampling,0,1,2,0.8733031674208145
+2026-11-18 03:43:50.002345,ionosphere,SVC,class_likeliood_diff_sampling,0,2,0,0.8064516129032258
+2026-11-18 03:43:50.311288,ionosphere,SVC,class_likeliood_diff_sampling,0,2,1,0.8064516129032258
+2026-11-18 03:43:50.479093,ionosphere,SVC,class_likeliood_diff_sampling,0,2,2,0.772093023255814
+2026-11-18 03:43:50.553233,ionosphere,SVC,class_likeliood_diff_sampling,0,3,0,0.8733031674208145
+2026-11-18 03:43:50.784089,ionosphere,SVC,class_likeliood_diff_sampling,0,3,1,0.8733031674208145
+2026-11-18 03:43:51.093750,ionosphere,SVC,class_likeliood_diff_sampling,0,3,2,0.8733031674208145
+2026-11-18 03:43:51.198459,ionosphere,SVC,class_likeliood_diff_sampling,0,4,0,0.8733031674208145
+2026-11-18 03:43:51.481974,ionosphere,SVC,class_likeliood_diff_sampling,0,4,1,0.8133333333333334
+2026-11-18 03:43:51.766372,ionosphere,SVC,class_likeliood_diff_sampling,0,4,2,0.8458149779735683

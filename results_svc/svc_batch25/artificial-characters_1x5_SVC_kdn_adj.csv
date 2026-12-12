@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-05 03:59:28.221026,artificial-characters,SVC,kdn_adj,0,0,0,0.09257016875044066
+2026-11-05 03:59:31.560502,artificial-characters,SVC,kdn_adj,0,0,1,0.0018059070745389816
+2026-11-05 03:59:33.987237,artificial-characters,SVC,kdn_adj,0,0,2,0.04340947219562752
+2026-11-05 03:59:37.021171,artificial-characters,SVC,kdn_adj,0,0,3,0.09317736341818894
+2026-11-05 03:59:40.305092,artificial-characters,SVC,kdn_adj,0,0,4,0.11490663291385461
+2026-11-05 03:59:41.965394,artificial-characters,SVC,kdn_adj,0,1,0,0.147976297402156
+2026-11-05 03:59:45.408809,artificial-characters,SVC,kdn_adj,0,1,1,0.0
+2026-11-05 03:59:47.001737,artificial-characters,SVC,kdn_adj,0,1,2,0.05675535934454923
+2026-11-05 03:59:48.771058,artificial-characters,SVC,kdn_adj,0,1,3,0.13925820126722677
+2026-11-05 03:59:51.100897,artificial-characters,SVC,kdn_adj,0,1,4,0.17047045946243156
+2026-11-05 03:59:52.617683,artificial-characters,SVC,kdn_adj,0,2,0,0.14996104355164364
+2026-11-05 03:59:56.291060,artificial-characters,SVC,kdn_adj,0,2,1,0.0023215373736386047
+2026-11-05 03:59:57.848060,artificial-characters,SVC,kdn_adj,0,2,2,0.05424147941081603
+2026-11-05 03:59:59.563018,artificial-characters,SVC,kdn_adj,0,2,3,0.11966194767411731
+2026-11-05 04:00:01.121179,artificial-characters,SVC,kdn_adj,0,2,4,0.1720793238535986
+2026-11-05 04:00:02.735178,artificial-characters,SVC,kdn_adj,0,3,0,0.09675183125230424
+2026-11-05 04:00:07.079567,artificial-characters,SVC,kdn_adj,0,3,1,0.0
+2026-11-05 04:00:08.588251,artificial-characters,SVC,kdn_adj,0,3,2,0.03100331071403406
+2026-11-05 04:00:09.758160,artificial-characters,SVC,kdn_adj,0,3,3,0.10281706735304763
+2026-11-05 04:00:12.141115,artificial-characters,SVC,kdn_adj,0,3,4,0.13798718489309203
+2026-11-05 04:00:13.563832,artificial-characters,SVC,kdn_adj,0,4,0,0.1523614400437897
+2026-11-05 04:00:16.756203,artificial-characters,SVC,kdn_adj,0,4,1,0.0
+2026-11-05 04:00:18.744585,artificial-characters,SVC,kdn_adj,0,4,2,0.06210941916797863
+2026-11-05 04:00:21.084238,artificial-characters,SVC,kdn_adj,0,4,3,0.13834522475955124
+2026-11-05 04:00:23.489076,artificial-characters,SVC,kdn_adj,0,4,4,0.16278985069344032

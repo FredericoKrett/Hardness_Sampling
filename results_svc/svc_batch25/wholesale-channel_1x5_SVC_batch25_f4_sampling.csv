@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:12:43.272570,wholesale-channel,SVC,f4_sampling,0,0,0,0.33810888252148996
+2026-09-27 22:12:43.296512,wholesale-channel,SVC,f4_sampling,0,0,1,0.5896069287141905
+2026-09-27 22:12:43.310546,wholesale-channel,SVC,f4_sampling,0,0,2,0.6370558375634519
+2026-09-27 22:12:43.325977,wholesale-channel,SVC,f4_sampling,0,0,3,0.6986301369863014
+2026-09-27 22:12:43.344056,wholesale-channel,SVC,f4_sampling,0,0,4,0.6503667481662592
+2026-09-27 22:12:43.357104,wholesale-channel,SVC,f4_sampling,0,1,0,0.0
+2026-09-27 22:12:43.366111,wholesale-channel,SVC,f4_sampling,0,1,1,0.7867958812840703
+2026-09-27 22:12:43.381799,wholesale-channel,SVC,f4_sampling,0,1,2,0.8117359413202934
+2026-09-27 22:12:43.397370,wholesale-channel,SVC,f4_sampling,0,1,3,0.8400969109630527
+2026-09-27 22:12:43.414792,wholesale-channel,SVC,f4_sampling,0,1,4,0.7534246575342466
+2026-09-27 22:12:43.422024,wholesale-channel,SVC,f4_sampling,0,2,0,0.4107142857142857
+2026-09-27 22:12:43.442355,wholesale-channel,SVC,f4_sampling,0,2,1,0.5
+2026-09-27 22:12:43.465038,wholesale-channel,SVC,f4_sampling,0,2,2,0.6864035087719298
+2026-09-27 22:12:43.481806,wholesale-channel,SVC,f4_sampling,0,2,3,0.7522522522522523
+2026-09-27 22:12:43.499533,wholesale-channel,SVC,f4_sampling,0,2,4,0.7299107142857143
+2026-09-27 22:12:43.506647,wholesale-channel,SVC,f4_sampling,0,3,0,0.0
+2026-09-27 22:12:43.516141,wholesale-channel,SVC,f4_sampling,0,3,1,0.5416666666666667
+2026-09-27 22:12:43.531336,wholesale-channel,SVC,f4_sampling,0,3,2,0.6597938144329897
+2026-09-27 22:12:43.546890,wholesale-channel,SVC,f4_sampling,0,3,3,0.6915887850467289
+2026-09-27 22:12:43.564940,wholesale-channel,SVC,f4_sampling,0,3,4,0.7199074074074074
+2026-09-27 22:12:43.571797,wholesale-channel,SVC,f4_sampling,0,4,0,0.0
+2026-09-27 22:12:43.593339,wholesale-channel,SVC,f4_sampling,0,4,1,0.49184782608695654
+2026-09-27 22:12:43.608671,wholesale-channel,SVC,f4_sampling,0,4,2,0.7277227722772277
+2026-09-27 22:12:43.624191,wholesale-channel,SVC,f4_sampling,0,4,3,0.6276041666666666
+2026-09-27 22:12:43.641098,wholesale-channel,SVC,f4_sampling,0,4,4,0.7222222222222222

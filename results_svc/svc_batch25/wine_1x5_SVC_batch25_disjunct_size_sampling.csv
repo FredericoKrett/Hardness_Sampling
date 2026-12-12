@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:49:05.233333,wine,SVC,disjunct_size_sampling,0,0,0,0.5285714285714287
+2026-09-27 22:49:05.250511,wine,SVC,disjunct_size_sampling,0,0,1,0.9578454332552693
+2026-09-27 22:49:05.266565,wine,SVC,disjunct_size_sampling,0,0,2,0.916083916083916
+2026-09-27 22:49:05.280238,wine,SVC,disjunct_size_sampling,0,0,3,0.9164733178654292
+2026-09-27 22:49:05.296006,wine,SVC,disjunct_size_sampling,0,0,4,0.8744186046511628
+2026-09-27 22:49:05.301747,wine,SVC,disjunct_size_sampling,0,1,0,0.704225352112676
+2026-09-27 22:49:05.313618,wine,SVC,disjunct_size_sampling,0,1,1,0.6563245823389021
+2026-09-27 22:49:05.326945,wine,SVC,disjunct_size_sampling,0,1,2,0.9577464788732395
+2026-09-27 22:49:05.340291,wine,SVC,disjunct_size_sampling,0,1,3,1.0
+2026-09-27 22:49:05.353838,wine,SVC,disjunct_size_sampling,0,1,4,1.0
+2026-09-27 22:49:05.359899,wine,SVC,disjunct_size_sampling,0,2,0,0.6651162790697673
+2026-09-27 22:49:05.371837,wine,SVC,disjunct_size_sampling,0,2,1,0.6105769230769231
+2026-09-27 22:49:05.384635,wine,SVC,disjunct_size_sampling,0,2,2,0.8720379146919431
+2026-09-27 22:49:05.397225,wine,SVC,disjunct_size_sampling,0,2,3,0.8720379146919431
+2026-09-27 22:49:05.410336,wine,SVC,disjunct_size_sampling,0,2,4,0.9577464788732395
+2026-09-27 22:49:05.416144,wine,SVC,disjunct_size_sampling,0,3,0,0.15999999999999992
+2026-09-27 22:49:05.430090,wine,SVC,disjunct_size_sampling,0,3,1,0.8695652173913043
+2026-09-27 22:49:05.442824,wine,SVC,disjunct_size_sampling,0,3,2,0.9567367119901112
+2026-09-27 22:49:05.456387,wine,SVC,disjunct_size_sampling,0,3,3,0.9567367119901112
+2026-09-27 22:49:05.469064,wine,SVC,disjunct_size_sampling,0,3,4,0.9567367119901112
+2026-09-27 22:49:05.474523,wine,SVC,disjunct_size_sampling,0,4,0,0.5777479892761395
+2026-09-27 22:49:05.486235,wine,SVC,disjunct_size_sampling,0,4,1,0.9564676616915423
+2026-09-27 22:49:05.500244,wine,SVC,disjunct_size_sampling,0,4,2,1.0
+2026-09-27 22:49:05.514092,wine,SVC,disjunct_size_sampling,0,4,3,1.0
+2026-09-27 22:49:05.554395,wine,SVC,disjunct_size_sampling,0,4,4,1.0

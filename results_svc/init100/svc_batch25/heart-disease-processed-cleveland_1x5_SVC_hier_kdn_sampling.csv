@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.615494,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,0,0,0.33570075757575746
+2026-11-20 04:00:02.740686,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,0,1,0.4003574620196605
+2026-11-20 04:00:04.959118,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,0,2,0.36801801801801803
+2026-11-20 04:00:06.707986,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,1,0,0.32472324723247226
+2026-11-20 04:00:08.565741,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,1,1,0.293327154772938
+2026-11-20 04:00:10.951185,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,1,2,0.35405156537753235
+2026-11-20 04:00:12.778102,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,2,0,0.21717670286278368
+2026-11-20 04:00:15.273585,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,2,1,0.26682692307692313
+2026-11-20 04:00:16.872937,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,2,2,0.26473214285714286
+2026-11-20 04:00:17.804183,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,3,0,0.20432220039292726
+2026-11-20 04:00:19.357184,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,3,1,0.25784966698382494
+2026-11-20 04:00:20.174034,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,3,2,0.20454545454545459
+2026-11-20 04:00:20.797873,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,4,0,0.30055752660922463
+2026-11-20 04:00:22.381577,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,4,1,0.3058350100603623
+2026-11-20 04:00:23.872612,heart-disease-processed-cleveland,SVC,hier_kdn_sampling,0,4,2,0.3157076205287713

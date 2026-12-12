@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:10.471081,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,0,0,0.6651480637813212
+2026-11-18 03:42:11.334174,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,0,1,0.7619047619047619
+2026-11-18 03:42:12.144615,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,0,2,0.7619047619047619
+2026-11-18 03:42:12.294743,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,1,0,0.6620689655172414
+2026-11-18 03:42:13.341736,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,1,1,0.6620689655172414
+2026-11-18 03:42:14.218694,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,1,2,0.5675057208237986
+2026-11-18 03:42:14.369959,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,2,0,0.5655172413793104
+2026-11-18 03:42:15.285537,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,2,1,0.6155606407322655
+2026-11-18 03:42:15.622431,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,2,2,0.7142857142857143
+2026-11-18 03:42:15.685386,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,3,0,0.7014563106796117
+2026-11-18 03:42:16.291061,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,3,1,0.6992665036674817
+2026-11-18 03:42:17.292501,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,3,2,0.8512696493349456
+2026-11-18 03:42:17.451128,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,4,0,0.513064133016627
+2026-11-18 03:42:18.431515,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,4,1,0.6554621848739496
+2026-11-18 03:42:19.359721,connectionist-mines-vs-rocks,SVC,local_set_cardinality_sampling,0,4,2,0.4662721893491124

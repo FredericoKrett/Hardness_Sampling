@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:59.249751,glass,SVC,class_likeliood_diff_sampling,0,0,0,0.5340557275541795
+2026-11-18 03:42:59.462344,glass,SVC,class_likeliood_diff_sampling,0,0,1,0.4980544747081713
+2026-11-18 03:42:59.582186,glass,SVC,class_likeliood_diff_sampling,0,0,2,0.5347758887171561
+2026-11-18 03:42:59.782419,glass,SVC,class_likeliood_diff_sampling,0,1,0,0.4158490566037736
+2026-11-18 03:43:00.026395,glass,SVC,class_likeliood_diff_sampling,0,1,1,0.3833962264150943
+2026-11-18 03:43:00.195759,glass,SVC,class_likeliood_diff_sampling,0,1,2,0.41496598639455784
+2026-11-18 03:43:00.386994,glass,SVC,class_likeliood_diff_sampling,0,2,0,0.5612244897959184
+2026-11-18 03:43:00.723604,glass,SVC,class_likeliood_diff_sampling,0,2,1,0.5996896819239721
+2026-11-18 03:43:00.912352,glass,SVC,class_likeliood_diff_sampling,0,2,2,0.5619122257053292
+2026-11-18 03:43:01.121661,glass,SVC,class_likeliood_diff_sampling,0,3,0,0.44070390206579957
+2026-11-18 03:43:03.273498,glass,SVC,class_likeliood_diff_sampling,0,3,1,0.43898695318495773
+2026-11-18 03:43:03.722614,glass,SVC,class_likeliood_diff_sampling,0,3,2,0.47839272175890835
+2026-11-18 03:43:03.888749,glass,SVC,class_likeliood_diff_sampling,0,4,0,0.6277195809830782
+2026-11-18 03:43:04.108926,glass,SVC,class_likeliood_diff_sampling,0,4,1,0.6216216216216216
+2026-11-18 03:43:04.461481,glass,SVC,class_likeliood_diff_sampling,0,4,2,0.6563011456628478

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:47.480706,ionosphere,SVC,harmfulness_sampling,0,0,0,0.7748074309016765
+2026-11-18 03:43:48.194127,ionosphere,SVC,harmfulness_sampling,0,0,1,0.844502847130968
+2026-11-18 03:43:48.710883,ionosphere,SVC,harmfulness_sampling,0,0,2,0.9383145091225021
+2026-11-18 03:43:48.988201,ionosphere,SVC,harmfulness_sampling,0,1,0,0.8028169014084507
+2026-11-18 03:43:49.568098,ionosphere,SVC,harmfulness_sampling,0,1,1,0.8064516129032258
+2026-11-18 03:43:50.391268,ionosphere,SVC,harmfulness_sampling,0,1,2,0.8401826484018264
+2026-11-18 03:43:50.458096,ionosphere,SVC,harmfulness_sampling,0,2,0,0.8064516129032258
+2026-11-18 03:43:50.870456,ionosphere,SVC,harmfulness_sampling,0,2,1,0.8372093023255814
+2026-11-18 03:43:51.388328,ionosphere,SVC,harmfulness_sampling,0,2,2,0.8064516129032258
+2026-11-18 03:43:51.626927,ionosphere,SVC,harmfulness_sampling,0,3,0,0.8733031674208145
+2026-11-18 03:43:52.301243,ionosphere,SVC,harmfulness_sampling,0,3,1,0.9366515837104072
+2026-11-18 03:43:52.923683,ionosphere,SVC,harmfulness_sampling,0,3,2,0.9366515837104072
+2026-11-18 03:43:53.188509,ionosphere,SVC,harmfulness_sampling,0,4,0,0.8733031674208145
+2026-11-18 03:43:53.848646,ionosphere,SVC,harmfulness_sampling,0,4,1,0.8458149779735683
+2026-11-18 03:43:54.439914,ionosphere,SVC,harmfulness_sampling,0,4,2,0.8133333333333334

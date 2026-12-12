@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:51:00.026547,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,0,0,0.029694283004441324
+2026-09-27 11:51:01.582579,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,0,1,0.009768195161453552
+2026-09-27 11:51:03.284288,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,0,2,0.0430287898884294
+2026-09-27 11:51:04.918008,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,0,3,0.1708224805230525
+2026-09-27 11:51:06.261533,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,0,4,0.25441367676377036
+2026-09-27 11:51:06.281297,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,1,0,0.07108443742991233
+2026-09-27 11:51:07.728152,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,1,1,0.002040853719554536
+2026-09-27 11:51:09.180947,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,1,2,0.1042483871012031
+2026-09-27 11:51:10.623004,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,1,3,0.1151938992814745
+2026-09-27 11:51:11.994362,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,1,4,0.12784124994102142
+2026-09-27 11:51:12.002996,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,2,0,0.023565808933875276
+2026-09-27 11:51:13.434979,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,2,1,0.09198826054579701
+2026-09-27 11:51:14.915368,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,2,2,0.5009397431184546
+2026-09-27 11:51:16.568867,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,2,3,0.3019806311017449
+2026-09-27 11:51:18.148148,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,2,4,0.18447888756995068
+2026-09-27 11:51:18.159032,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,3,0,0.27747699005848026
+2026-09-27 11:51:19.559607,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,3,1,0.005201756561739046
+2026-09-27 11:51:20.991056,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,3,2,0.03145386798701144
+2026-09-27 11:51:22.425753,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,3,3,0.0895366127514946
+2026-09-27 11:51:23.883241,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,3,4,0.11505108646951867
+2026-09-27 11:51:23.893844,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,4,0,0.41384473175164815
+2026-09-27 11:51:25.217071,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,4,1,0.16864894658702834
+2026-09-27 11:51:26.637092,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,4,2,0.41023458458559403
+2026-09-27 11:51:27.960287,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,4,3,0.5581697162485464
+2026-09-27 11:51:29.388001,robot-nav-sensor-readings-2,SVC,usefulness_sampling,0,4,4,0.5801960536335578

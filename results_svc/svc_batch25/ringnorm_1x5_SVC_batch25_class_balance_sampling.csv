@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:53:35.058808,ringnorm,SVC,class_balance_sampling,0,0,0,0.0
+2026-09-27 10:53:35.098423,ringnorm,SVC,class_balance_sampling,0,0,1,0.8890885262921242
+2026-09-27 10:53:35.143132,ringnorm,SVC,class_balance_sampling,0,0,2,0.9067615242463862
+2026-09-27 10:53:35.193213,ringnorm,SVC,class_balance_sampling,0,0,3,0.8285799753394474
+2026-09-27 10:53:35.248445,ringnorm,SVC,class_balance_sampling,0,0,4,0.9486322327259442
+2026-09-27 10:53:35.261369,ringnorm,SVC,class_balance_sampling,0,1,0,0.015146627538954238
+2026-09-27 10:53:35.295206,ringnorm,SVC,class_balance_sampling,0,1,1,0.730312345681262
+2026-09-27 10:53:35.345261,ringnorm,SVC,class_balance_sampling,0,1,2,0.7982618241697923
+2026-09-27 10:53:35.397647,ringnorm,SVC,class_balance_sampling,0,1,3,0.920219278209228
+2026-09-27 10:53:35.454251,ringnorm,SVC,class_balance_sampling,0,1,4,0.9107800172082767
+2026-09-27 10:53:35.464923,ringnorm,SVC,class_balance_sampling,0,2,0,0.10087496921672867
+2026-09-27 10:53:35.506853,ringnorm,SVC,class_balance_sampling,0,2,1,0.0
+2026-09-27 10:53:35.580753,ringnorm,SVC,class_balance_sampling,0,2,2,0.893128487126425
+2026-09-27 10:53:35.629437,ringnorm,SVC,class_balance_sampling,0,2,3,0.9405184902365193
+2026-09-27 10:53:35.681933,ringnorm,SVC,class_balance_sampling,0,2,4,0.9459383441426205
+2026-09-27 10:53:35.689836,ringnorm,SVC,class_balance_sampling,0,3,0,0.18730393462765937
+2026-09-27 10:53:35.721564,ringnorm,SVC,class_balance_sampling,0,3,1,0.0
+2026-09-27 10:53:35.762825,ringnorm,SVC,class_balance_sampling,0,3,2,0.9134415922653044
+2026-09-27 10:53:35.811026,ringnorm,SVC,class_balance_sampling,0,3,3,0.9486296052042668
+2026-09-27 10:53:35.861420,ringnorm,SVC,class_balance_sampling,0,3,4,0.9540440672827002
+2026-09-27 10:53:35.869745,ringnorm,SVC,class_balance_sampling,0,4,0,0.6658898922225459
+2026-09-27 10:53:35.901396,ringnorm,SVC,class_balance_sampling,0,4,1,0.3151577150090521
+2026-09-27 10:53:35.943845,ringnorm,SVC,class_balance_sampling,0,4,2,0.8592291258157979
+2026-09-27 10:53:35.991140,ringnorm,SVC,class_balance_sampling,0,4,3,0.9066735878576964
+2026-09-27 10:53:36.038544,ringnorm,SVC,class_balance_sampling,0,4,4,0.9216032966069497

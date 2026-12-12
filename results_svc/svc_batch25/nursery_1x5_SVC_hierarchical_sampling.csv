@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:45.120551,nursery,SVC,hierarchical_sampling,0,0,0,0.17749824153264027
+2026-10-22 02:04:20.528134,nursery,SVC,hierarchical_sampling,0,0,1,0.542969306507527
+2026-10-22 02:04:21.257837,nursery,SVC,hierarchical_sampling,0,0,2,0.727532788935449
+2026-10-22 02:04:22.013337,nursery,SVC,hierarchical_sampling,0,0,3,0.7467596654267714
+2026-10-22 02:04:22.556218,nursery,SVC,hierarchical_sampling,0,0,4,0.7732919069456785
+2026-10-22 02:04:22.600069,nursery,SVC,hierarchical_sampling,0,1,0,0.12438673475477802
+2026-10-22 02:04:39.352013,nursery,SVC,hierarchical_sampling,0,1,1,0.4449066176965303
+2026-10-22 02:04:39.568610,nursery,SVC,hierarchical_sampling,0,1,2,0.6149430506245079
+2026-10-22 02:04:39.953344,nursery,SVC,hierarchical_sampling,0,1,3,0.7170791392870819
+2026-10-22 02:04:40.310994,nursery,SVC,hierarchical_sampling,0,1,4,0.7933431357088677
+2026-10-22 02:04:40.330130,nursery,SVC,hierarchical_sampling,0,2,0,0.13201954925514303
+2026-10-22 02:04:49.102285,nursery,SVC,hierarchical_sampling,0,2,1,0.4915010943687954
+2026-10-22 02:04:49.302732,nursery,SVC,hierarchical_sampling,0,2,2,0.6243759525252941
+2026-10-22 02:04:49.512170,nursery,SVC,hierarchical_sampling,0,2,3,0.7287036153772776
+2026-10-22 02:04:49.730639,nursery,SVC,hierarchical_sampling,0,2,4,0.783114000663661
+2026-10-22 02:04:49.747741,nursery,SVC,hierarchical_sampling,0,3,0,0.16434854598848658
+2026-10-22 02:04:55.223036,nursery,SVC,hierarchical_sampling,0,3,1,0.5115640961161052
+2026-10-22 02:04:55.353700,nursery,SVC,hierarchical_sampling,0,3,2,0.7581930642737451
+2026-10-22 02:04:55.489515,nursery,SVC,hierarchical_sampling,0,3,3,0.7590546173956052
+2026-10-22 02:04:55.629975,nursery,SVC,hierarchical_sampling,0,3,4,0.7424599315876074
+2026-10-22 02:04:55.641417,nursery,SVC,hierarchical_sampling,0,4,0,0.15584945792346205
+2026-10-22 02:05:00.717871,nursery,SVC,hierarchical_sampling,0,4,1,0.5072479181511693
+2026-10-22 02:05:00.850089,nursery,SVC,hierarchical_sampling,0,4,2,0.695508123606244
+2026-10-22 02:05:00.987343,nursery,SVC,hierarchical_sampling,0,4,3,0.7131309017340528
+2026-10-22 02:05:01.134869,nursery,SVC,hierarchical_sampling,0,4,4,0.7253639640628069

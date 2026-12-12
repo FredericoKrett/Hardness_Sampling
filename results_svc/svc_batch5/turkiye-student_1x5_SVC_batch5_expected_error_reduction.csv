@@ -1,0 +1,9 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-01 19:41:17.722411,turkiye-student,SVC,expected_error_reduction,0,0,0,0.04283790567405843
+2026-10-01 22:23:17.717958,turkiye-student,SVC,expected_error_reduction,0,0,1,0.009898214371047653
+2026-10-02 01:20:26.591493,turkiye-student,SVC,expected_error_reduction,0,0,2,0.05307300976213403
+2026-10-02 04:25:05.730798,turkiye-student,SVC,expected_error_reduction,0,0,3,0.04924355328227226
+2026-10-02 07:43:34.475262,turkiye-student,SVC,expected_error_reduction,0,0,4,0.042672439723664524
+2026-10-02 11:02:57.426287,turkiye-student,SVC,expected_error_reduction,0,0,5,0.02373048364203678
+2026-10-02 14:24:25.610011,turkiye-student,SVC,expected_error_reduction,0,0,6,0.03807567913228482
+2026-10-02 17:52:13.169352,turkiye-student,SVC,expected_error_reduction,0,0,7,0.07693779454611371

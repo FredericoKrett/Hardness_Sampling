@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:32:14.169872,first-order-theorem,SVC,disjunct_size_sampling,0,0,0,0.21006696222453813
+2026-11-20 03:32:29.014839,first-order-theorem,SVC,disjunct_size_sampling,0,0,1,0.18030991656410977
+2026-11-20 03:32:38.230456,first-order-theorem,SVC,disjunct_size_sampling,0,0,2,0.17931945718238484
+2026-11-20 03:32:43.244244,first-order-theorem,SVC,disjunct_size_sampling,0,1,0,0.22313439850098982
+2026-11-20 03:32:56.229283,first-order-theorem,SVC,disjunct_size_sampling,0,1,1,0.20050929304535514
+2026-11-20 03:33:12.444845,first-order-theorem,SVC,disjunct_size_sampling,0,1,2,0.20067750438729692
+2026-11-20 03:33:18.423354,first-order-theorem,SVC,disjunct_size_sampling,0,2,0,0.29871928989427665
+2026-11-20 03:33:33.027852,first-order-theorem,SVC,disjunct_size_sampling,0,2,1,0.2898608915161307
+2026-11-20 03:33:44.136036,first-order-theorem,SVC,disjunct_size_sampling,0,2,2,0.22863361722496678
+2026-11-20 03:33:51.268915,first-order-theorem,SVC,disjunct_size_sampling,0,3,0,0.20547587251126054
+2026-11-20 03:34:03.728918,first-order-theorem,SVC,disjunct_size_sampling,0,3,1,0.20365851488247588
+2026-11-20 03:34:18.245538,first-order-theorem,SVC,disjunct_size_sampling,0,3,2,0.2077313382390067
+2026-11-20 03:34:25.030501,first-order-theorem,SVC,disjunct_size_sampling,0,4,0,0.1840128633086966
+2026-11-20 03:34:41.751728,first-order-theorem,SVC,disjunct_size_sampling,0,4,1,0.17809571312314598
+2026-11-20 03:34:56.473156,first-order-theorem,SVC,disjunct_size_sampling,0,4,2,0.14979380228584893

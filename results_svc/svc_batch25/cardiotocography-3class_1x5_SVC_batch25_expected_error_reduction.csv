@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:06:41.880847,cardiotocography-3class,SVC,expected_error_reduction,0,0,0,0.0351193375547979
+2026-09-27 02:07:03.181324,cardiotocography-3class,SVC,expected_error_reduction,0,0,1,0.0
+2026-09-27 02:07:34.407151,cardiotocography-3class,SVC,expected_error_reduction,0,0,2,0.0
+2026-09-27 02:08:13.141898,cardiotocography-3class,SVC,expected_error_reduction,0,0,3,0.052303228146536096
+2026-09-27 02:09:04.817268,cardiotocography-3class,SVC,expected_error_reduction,0,0,4,0.0351193375547979
+2026-09-27 02:09:04.825146,cardiotocography-3class,SVC,expected_error_reduction,0,1,0,0.4542178889359897
+2026-09-27 02:09:24.724323,cardiotocography-3class,SVC,expected_error_reduction,0,1,1,0.14402550596063213
+2026-09-27 02:09:53.649615,cardiotocography-3class,SVC,expected_error_reduction,0,1,2,0.9189833200953137
+2026-09-27 02:10:41.045859,cardiotocography-3class,SVC,expected_error_reduction,0,1,3,0.9126095346556579
+2026-09-27 02:11:43.609617,cardiotocography-3class,SVC,expected_error_reduction,0,1,4,0.9126095346556579
+2026-09-27 02:11:43.646253,cardiotocography-3class,SVC,expected_error_reduction,0,2,0,0.5059513279927219
+2026-09-27 02:12:03.715564,cardiotocography-3class,SVC,expected_error_reduction,0,2,1,0.429968260468926
+2026-09-27 02:12:31.041277,cardiotocography-3class,SVC,expected_error_reduction,0,2,2,0.75778038755138
+2026-09-27 02:13:11.097761,cardiotocography-3class,SVC,expected_error_reduction,0,2,3,0.6425044801228834
+2026-09-27 02:14:04.481625,cardiotocography-3class,SVC,expected_error_reduction,0,2,4,0.8621517304012196
+2026-09-27 02:14:04.488691,cardiotocography-3class,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 02:14:24.369613,cardiotocography-3class,SVC,expected_error_reduction,0,3,1,0.23254029163468914
+2026-09-27 02:14:56.229354,cardiotocography-3class,SVC,expected_error_reduction,0,3,2,0.2276887871853548
+2026-09-27 02:15:36.876571,cardiotocography-3class,SVC,expected_error_reduction,0,3,3,0.5100377658517193
+2026-09-27 02:16:31.109090,cardiotocography-3class,SVC,expected_error_reduction,0,3,4,0.8688399441250041
+2026-09-27 02:16:31.116295,cardiotocography-3class,SVC,expected_error_reduction,0,4,0,0.118089013977007
+2026-09-27 02:16:52.913517,cardiotocography-3class,SVC,expected_error_reduction,0,4,1,0.034424853064651595
+2026-09-27 02:17:22.280115,cardiotocography-3class,SVC,expected_error_reduction,0,4,2,0.0
+2026-09-27 02:17:59.467023,cardiotocography-3class,SVC,expected_error_reduction,0,4,3,0.0
+2026-09-27 02:18:43.737044,cardiotocography-3class,SVC,expected_error_reduction,0,4,4,0.017328825021132754

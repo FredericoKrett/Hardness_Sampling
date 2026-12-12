@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:09:42.100465,thyroid-hypothyroid,SVC,ls_radius_sampling,0,0,0,0.0
+2026-09-27 14:09:47.125374,thyroid-hypothyroid,SVC,ls_radius_sampling,0,0,1,0.8105460778711941
+2026-09-27 14:09:52.302017,thyroid-hypothyroid,SVC,ls_radius_sampling,0,0,2,0.7597267033592712
+2026-09-27 14:09:57.295430,thyroid-hypothyroid,SVC,ls_radius_sampling,0,0,3,0.8193493150684932
+2026-09-27 14:10:01.965149,thyroid-hypothyroid,SVC,ls_radius_sampling,0,0,4,0.7196811539191497
+2026-09-27 14:10:01.974650,thyroid-hypothyroid,SVC,ls_radius_sampling,0,1,0,0.36702752054258514
+2026-09-27 14:10:07.545755,thyroid-hypothyroid,SVC,ls_radius_sampling,0,1,1,0.3391750516425668
+2026-09-27 14:10:12.659044,thyroid-hypothyroid,SVC,ls_radius_sampling,0,1,2,0.6158473838359851
+2026-09-27 14:10:17.860197,thyroid-hypothyroid,SVC,ls_radius_sampling,0,1,3,0.6622293369281321
+2026-09-27 14:10:22.542063,thyroid-hypothyroid,SVC,ls_radius_sampling,0,1,4,0.7505418719211823
+2026-09-27 14:10:22.555255,thyroid-hypothyroid,SVC,ls_radius_sampling,0,2,0,0.06164698665848789
+2026-09-27 14:10:27.623336,thyroid-hypothyroid,SVC,ls_radius_sampling,0,2,1,0.73333895020642
+2026-09-27 14:10:32.727494,thyroid-hypothyroid,SVC,ls_radius_sampling,0,2,2,0.768893756845564
+2026-09-27 14:10:37.585755,thyroid-hypothyroid,SVC,ls_radius_sampling,0,2,3,0.6939367565999419
+2026-09-27 14:10:42.040981,thyroid-hypothyroid,SVC,ls_radius_sampling,0,2,4,0.6939367565999419
+2026-09-27 14:10:42.052496,thyroid-hypothyroid,SVC,ls_radius_sampling,0,3,0,0.061642432930575586
+2026-09-27 14:10:47.308955,thyroid-hypothyroid,SVC,ls_radius_sampling,0,3,1,0.594663930220626
+2026-09-27 14:10:52.101127,thyroid-hypothyroid,SVC,ls_radius_sampling,0,3,2,0.6543614984960351
+2026-09-27 14:10:56.676367,thyroid-hypothyroid,SVC,ls_radius_sampling,0,3,3,0.6543614984960351
+2026-09-27 14:11:01.580622,thyroid-hypothyroid,SVC,ls_radius_sampling,0,3,4,0.5953329538986909
+2026-09-27 14:11:01.591294,thyroid-hypothyroid,SVC,ls_radius_sampling,0,4,0,0.0
+2026-09-27 14:11:06.548434,thyroid-hypothyroid,SVC,ls_radius_sampling,0,4,1,0.7422044960116025
+2026-09-27 14:11:11.688213,thyroid-hypothyroid,SVC,ls_radius_sampling,0,4,2,0.7195029165609941
+2026-09-27 14:11:16.231492,thyroid-hypothyroid,SVC,ls_radius_sampling,0,4,3,0.6595177013853258
+2026-09-27 14:11:20.888929,thyroid-hypothyroid,SVC,ls_radius_sampling,0,4,4,0.6374760994263862

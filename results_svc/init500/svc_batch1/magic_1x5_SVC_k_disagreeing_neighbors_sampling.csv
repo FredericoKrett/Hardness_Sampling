@@ -1,0 +1,2 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-23 22:33:52.923121,magic,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.579575868945666

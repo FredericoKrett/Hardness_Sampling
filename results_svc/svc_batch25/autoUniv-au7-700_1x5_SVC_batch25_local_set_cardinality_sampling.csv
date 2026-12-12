@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:57:59.317923,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,0,0,0.020753266717909225
+2026-09-27 01:57:59.619521,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,0,1,0.003215434083601254
+2026-09-27 01:57:59.905125,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,0,2,0.06206684121361472
+2026-09-27 01:58:00.182474,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,0,3,0.06795224977043157
+2026-09-27 01:58:00.445051,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,0,4,0.02348291095094157
+2026-09-27 01:58:00.452027,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,1,0,0.04271665642286404
+2026-09-27 01:58:00.750090,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,1,1,0.0003104625892579316
+2026-09-27 01:58:01.010556,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,1,2,0.1057100568668693
+2026-09-27 01:58:01.270347,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,1,3,0.09670398009950254
+2026-09-27 01:58:01.513171,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,1,4,0.037094281298299725
+2026-09-27 01:58:01.521318,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,2,0,0.026790595954073404
+2026-09-27 01:58:01.841243,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,2,1,-0.00837704532999295
+2026-09-27 01:58:02.195186,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,2,2,0.13593750000000004
+2026-09-27 01:58:02.496092,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,2,3,0.09317933510223186
+2026-09-27 01:58:02.768941,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,2,4,0.04004986753934847
+2026-09-27 01:58:02.785884,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-09-27 01:58:03.062212,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,3,1,0.03292654846880039
+2026-09-27 01:58:03.314846,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,3,2,0.14150430800279434
+2026-09-27 01:58:03.636070,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,3,3,0.14909986151715648
+2026-09-27 01:58:03.868070,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,3,4,0.15495110024449887
+2026-09-27 01:58:03.874244,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,4,0,0.017250392054364738
+2026-09-27 01:58:04.141049,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,4,1,0.23203510696653873
+2026-09-27 01:58:04.420364,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,4,2,0.19956140350877183
+2026-09-27 01:58:04.694071,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,4,3,0.1361399671951885
+2026-09-27 01:58:04.911340,autoUniv-au7-700,SVC,local_set_cardinality_sampling,0,4,4,0.14392723381487416

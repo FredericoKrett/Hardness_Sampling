@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:35:12.597047,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.8611111111111112
+2026-11-19 13:35:13.841994,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.8611111111111112
+2026-11-19 13:35:15.170416,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.8777777777777778
+2026-11-19 13:35:16.103393,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.8722222222222222
+2026-11-19 13:35:16.814203,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.8888888888888888
+2026-11-19 13:35:18.324539,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.9111111111111111
+2026-11-19 13:35:19.265733,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.8666666666666667
+2026-11-19 13:35:20.757501,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.8666666666666667
+2026-11-19 13:35:21.946343,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.8944444444444445
+2026-11-19 13:35:22.801745,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.861111111111111
+2026-11-19 13:35:23.864190,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.8611111111111112
+2026-11-19 13:35:24.948791,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.8722222222222222
+2026-11-19 13:35:25.689563,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.8277777777777777
+2026-11-19 13:35:26.691321,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.8333333333333334
+2026-11-19 13:35:28.056415,connectionist-vowel,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.85

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:56:38.508830,spambase,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 11:57:31.401131,spambase,SVC,expected_error_reduction,0,0,1,0.13465107321684922
+2026-09-27 11:59:24.329068,spambase,SVC,expected_error_reduction,0,0,2,0.3731365583186692
+2026-09-27 12:02:11.323955,spambase,SVC,expected_error_reduction,0,0,3,0.3967769099945512
+2026-09-27 12:05:35.099090,spambase,SVC,expected_error_reduction,0,0,4,0.673041303945175
+2026-09-27 12:05:35.112354,spambase,SVC,expected_error_reduction,0,1,0,0.0033337922035948653
+2026-09-27 12:06:32.113264,spambase,SVC,expected_error_reduction,0,1,1,0.26051339934670714
+2026-09-27 12:08:33.982891,spambase,SVC,expected_error_reduction,0,1,2,0.371780864679257
+2026-09-27 12:11:22.723349,spambase,SVC,expected_error_reduction,0,1,3,0.6199253197743704
+2026-09-27 12:15:23.931736,spambase,SVC,expected_error_reduction,0,1,4,0.6146566212999243
+2026-09-27 12:15:23.944576,spambase,SVC,expected_error_reduction,0,2,0,0.03428014083166819
+2026-09-27 12:16:20.961124,spambase,SVC,expected_error_reduction,0,2,1,0.5980396801583416
+2026-09-27 12:18:28.178648,spambase,SVC,expected_error_reduction,0,2,2,0.5542896691244976
+2026-09-27 12:21:23.823761,spambase,SVC,expected_error_reduction,0,2,3,0.5335336409485996
+2026-09-27 12:25:03.518846,spambase,SVC,expected_error_reduction,0,2,4,0.6423562043949
+2026-09-27 12:25:03.532090,spambase,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 12:25:59.172054,spambase,SVC,expected_error_reduction,0,3,1,0.00334897790154709
+2026-09-27 12:27:40.189738,spambase,SVC,expected_error_reduction,0,3,2,0.1634225419218388
+2026-09-27 12:30:07.926803,spambase,SVC,expected_error_reduction,0,3,3,0.4737759571176432
+2026-09-27 12:33:16.177989,spambase,SVC,expected_error_reduction,0,3,4,0.6007157083062635
+2026-09-27 12:33:16.193617,spambase,SVC,expected_error_reduction,0,4,0,0.02699181376511861
+2026-09-27 12:34:09.659149,spambase,SVC,expected_error_reduction,0,4,1,0.17938448081393998
+2026-09-27 12:36:12.784262,spambase,SVC,expected_error_reduction,0,4,2,0.02003494745912815
+2026-09-27 12:39:03.814467,spambase,SVC,expected_error_reduction,0,4,3,0.4130048823790502
+2026-09-27 12:42:40.591673,spambase,SVC,expected_error_reduction,0,4,4,0.44440154866036474

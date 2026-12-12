@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:02:39.737802,glass,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.13072776280323462
+2026-09-27 03:02:39.761162,glass,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.31068702290076333
+2026-09-27 03:02:39.783572,glass,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.3302180685358256
+2026-09-27 03:02:39.807270,glass,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.3302180685358256
+2026-09-27 03:02:39.832661,glass,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.4666666666666668
+2026-09-27 03:02:39.838266,glass,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.3435114503816795
+2026-09-27 03:02:39.858424,glass,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.06896551724137923
+2026-09-27 03:02:39.879936,glass,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.19122257053291536
+2026-09-27 03:02:39.901652,glass,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.33333333333333326
+2026-09-27 03:02:39.926421,glass,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.4050730207532668
+2026-09-27 03:02:39.932793,glass,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.2548138639281129
+2026-09-27 03:02:39.973887,glass,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.21006389776357837
+2026-09-27 03:02:39.996755,glass,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.295631825273011
+2026-09-27 03:02:40.024392,glass,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.295631825273011
+2026-09-27 03:02:40.050389,glass,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.5673374613003097
+2026-09-27 03:02:40.061155,glass,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.3959866220735786
+2026-09-27 03:02:40.084448,glass,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.27118644067796605
+2026-09-27 03:02:40.108137,glass,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.3866366366366367
+2026-09-27 03:02:40.131427,glass,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.36370716510903434
+2026-09-27 03:02:40.156199,glass,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.36370716510903434
+2026-09-27 03:02:40.162816,glass,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.24096385542168675
+2026-09-27 03:02:40.184541,glass,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.21463414634146327
+2026-09-27 03:02:40.206670,glass,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.3838630806845965
+2026-09-27 03:02:40.230081,glass,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.37981952420016407
+2026-09-27 03:02:40.255398,glass,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.41571194762684116

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:18:28.337191,tic-tac-toe,SVC,margin_sampling,0,0,0,0.0
+2026-09-27 14:18:28.374249,tic-tac-toe,SVC,margin_sampling,0,0,1,0.0
+2026-09-27 14:18:28.410004,tic-tac-toe,SVC,margin_sampling,0,0,2,0.0
+2026-09-27 14:18:28.444333,tic-tac-toe,SVC,margin_sampling,0,0,3,0.3197278911564626
+2026-09-27 14:18:28.483924,tic-tac-toe,SVC,margin_sampling,0,0,4,0.4411047928513404
+2026-09-27 14:18:28.509145,tic-tac-toe,SVC,margin_sampling,0,1,0,0.0
+2026-09-27 14:18:28.532138,tic-tac-toe,SVC,margin_sampling,0,1,1,0.0
+2026-09-27 14:18:28.559214,tic-tac-toe,SVC,margin_sampling,0,1,2,0.27243199350385705
+2026-09-27 14:18:28.590972,tic-tac-toe,SVC,margin_sampling,0,1,3,0.5078769692423106
+2026-09-27 14:18:28.638849,tic-tac-toe,SVC,margin_sampling,0,1,4,0.4083812654067379
+2026-09-27 14:18:28.658838,tic-tac-toe,SVC,margin_sampling,0,2,0,0.005596859076100524
+2026-09-27 14:18:28.681871,tic-tac-toe,SVC,margin_sampling,0,2,1,0.2253954772268819
+2026-09-27 14:18:28.706375,tic-tac-toe,SVC,margin_sampling,0,2,2,0.21762383802368512
+2026-09-27 14:18:28.738825,tic-tac-toe,SVC,margin_sampling,0,2,3,0.3122388059701492
+2026-09-27 14:18:28.769520,tic-tac-toe,SVC,margin_sampling,0,2,4,0.47493163172288055
+2026-09-27 14:18:28.788505,tic-tac-toe,SVC,margin_sampling,0,3,0,0.0345529988683515
+2026-09-27 14:18:28.803445,tic-tac-toe,SVC,margin_sampling,0,3,1,0.16341942304787793
+2026-09-27 14:18:28.833398,tic-tac-toe,SVC,margin_sampling,0,3,2,0.3315063065442778
+2026-09-27 14:18:28.859252,tic-tac-toe,SVC,margin_sampling,0,3,3,0.4201738650476059
+2026-09-27 14:18:28.896749,tic-tac-toe,SVC,margin_sampling,0,3,4,0.47177875549968573
+2026-09-27 14:18:28.913667,tic-tac-toe,SVC,margin_sampling,0,4,0,0.0
+2026-09-27 14:18:28.943669,tic-tac-toe,SVC,margin_sampling,0,4,1,0.0
+2026-09-27 14:18:28.981885,tic-tac-toe,SVC,margin_sampling,0,4,2,0.2722549359196397
+2026-09-27 14:18:29.007620,tic-tac-toe,SVC,margin_sampling,0,4,3,0.4025291181364393
+2026-09-27 14:18:29.054665,tic-tac-toe,SVC,margin_sampling,0,4,4,0.4162819429091619

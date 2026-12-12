@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:10:27.445016,user-knowledge,SVC,class_balance_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:10:27.472877,user-knowledge,SVC,class_balance_sampling,0,0,1,0.07142857142857129
+2026-09-27 16:10:27.488902,user-knowledge,SVC,class_balance_sampling,0,0,2,0.5977979274611399
+2026-09-27 16:10:27.512036,user-knowledge,SVC,class_balance_sampling,0,0,3,0.7016897746967071
+2026-09-27 16:10:27.532342,user-knowledge,SVC,class_balance_sampling,0,0,4,0.7543327556325823
+2026-09-27 16:10:27.541808,user-knowledge,SVC,class_balance_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:10:27.554942,user-knowledge,SVC,class_balance_sampling,0,1,1,0.30002215820961664
+2026-09-27 16:10:27.569237,user-knowledge,SVC,class_balance_sampling,0,1,2,0.31857427496125745
+2026-09-27 16:10:27.584425,user-knowledge,SVC,class_balance_sampling,0,1,3,0.41381578947368425
+2026-09-27 16:10:27.605169,user-knowledge,SVC,class_balance_sampling,0,1,4,0.5154881435590686
+2026-09-27 16:10:27.613085,user-knowledge,SVC,class_balance_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:10:27.626196,user-knowledge,SVC,class_balance_sampling,0,2,1,0.2382445141065831
+2026-09-27 16:10:27.639721,user-knowledge,SVC,class_balance_sampling,0,2,2,0.44093867087359495
+2026-09-27 16:10:27.656355,user-knowledge,SVC,class_balance_sampling,0,2,3,0.6528571428571428
+2026-09-27 16:10:27.674818,user-knowledge,SVC,class_balance_sampling,0,2,4,0.7157308009909166
+2026-09-27 16:10:27.681457,user-knowledge,SVC,class_balance_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:10:27.713739,user-knowledge,SVC,class_balance_sampling,0,3,1,0.11752227407721672
+2026-09-27 16:10:27.726769,user-knowledge,SVC,class_balance_sampling,0,3,2,0.5375722543352601
+2026-09-27 16:10:27.743754,user-knowledge,SVC,class_balance_sampling,0,3,3,0.607318161535029
+2026-09-27 16:10:27.762811,user-knowledge,SVC,class_balance_sampling,0,3,4,0.6980461811722913
+2026-09-27 16:10:27.770649,user-knowledge,SVC,class_balance_sampling,0,4,0,0.30835734870317
+2026-09-27 16:10:27.784684,user-knowledge,SVC,class_balance_sampling,0,4,1,0.4042553191489362
+2026-09-27 16:10:27.799389,user-knowledge,SVC,class_balance_sampling,0,4,2,0.4752433347439695
+2026-09-27 16:10:27.820005,user-knowledge,SVC,class_balance_sampling,0,4,3,0.46262188515709646
+2026-09-27 16:10:27.839149,user-knowledge,SVC,class_balance_sampling,0,4,4,0.6726959517657192

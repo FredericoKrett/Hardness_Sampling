@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:20:54.119433,leaf,SVC,disjunct_class_percentage_sampling,0,0,0,0.40697674418604657
+2026-09-27 03:20:58.020388,leaf,SVC,disjunct_class_percentage_sampling,0,0,1,0.2089485458612974
+2026-09-27 03:21:00.436273,leaf,SVC,disjunct_class_percentage_sampling,0,0,2,0.28612910431092253
+2026-09-27 03:21:02.754384,leaf,SVC,disjunct_class_percentage_sampling,0,0,3,0.34630002235636037
+2026-09-27 03:21:04.990536,leaf,SVC,disjunct_class_percentage_sampling,0,0,4,0.3612167300380228
+2026-09-27 03:21:05.009632,leaf,SVC,disjunct_class_percentage_sampling,0,1,0,0.28340807174887894
+2026-09-27 03:21:08.206721,leaf,SVC,disjunct_class_percentage_sampling,0,1,1,0.22572002679169445
+2026-09-27 03:21:10.882400,leaf,SVC,disjunct_class_percentage_sampling,0,1,2,0.36078782452999103
+2026-09-27 03:21:13.423561,leaf,SVC,disjunct_class_percentage_sampling,0,1,3,0.35992828328104
+2026-09-27 03:21:15.735202,leaf,SVC,disjunct_class_percentage_sampling,0,1,4,0.3758674725766733
+2026-09-27 03:21:15.756929,leaf,SVC,disjunct_class_percentage_sampling,0,2,0,0.42153570629057535
+2026-09-27 03:21:19.058471,leaf,SVC,disjunct_class_percentage_sampling,0,2,1,0.28212039532794253
+2026-09-27 03:21:21.864867,leaf,SVC,disjunct_class_percentage_sampling,0,2,2,0.314516129032258
+2026-09-27 03:21:24.498341,leaf,SVC,disjunct_class_percentage_sampling,0,2,3,0.35978480161398785
+2026-09-27 03:21:26.746443,leaf,SVC,disjunct_class_percentage_sampling,0,2,4,0.40564769161810854
+2026-09-27 03:21:26.764576,leaf,SVC,disjunct_class_percentage_sampling,0,3,0,0.420757677650751
+2026-09-27 03:21:29.693358,leaf,SVC,disjunct_class_percentage_sampling,0,3,1,0.11944630497878983
+2026-09-27 03:21:31.995677,leaf,SVC,disjunct_class_percentage_sampling,0,3,2,0.22485471613768426
+2026-09-27 03:21:34.248532,leaf,SVC,disjunct_class_percentage_sampling,0,3,3,0.25707915273132664
+2026-09-27 03:21:36.485151,leaf,SVC,disjunct_class_percentage_sampling,0,3,4,0.40763904400268036
+2026-09-27 03:21:36.508019,leaf,SVC,disjunct_class_percentage_sampling,0,4,0,0.29959695476936854
+2026-09-27 03:21:40.227432,leaf,SVC,disjunct_class_percentage_sampling,0,4,1,0.1659232827832292
+2026-09-27 03:21:42.737019,leaf,SVC,disjunct_class_percentage_sampling,0,4,2,0.27077747989276124
+2026-09-27 03:21:45.125533,leaf,SVC,disjunct_class_percentage_sampling,0,4,3,0.34615384615384615
+2026-09-27 03:21:47.414667,leaf,SVC,disjunct_class_percentage_sampling,0,4,4,0.3920429146177916

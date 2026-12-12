@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:15:57.170368,kr-vs-kp,SVC,class_balance_sampling,0,0,0,0.0
+2026-09-27 03:15:57.199632,kr-vs-kp,SVC,class_balance_sampling,0,0,1,0.3296001879625641
+2026-09-27 03:15:57.224101,kr-vs-kp,SVC,class_balance_sampling,0,0,2,0.1265347539320142
+2026-09-27 03:15:57.252913,kr-vs-kp,SVC,class_balance_sampling,0,0,3,0.2757921023880132
+2026-09-27 03:15:57.285488,kr-vs-kp,SVC,class_balance_sampling,0,0,4,0.2410280337493682
+2026-09-27 03:15:57.293286,kr-vs-kp,SVC,class_balance_sampling,0,1,0,0.013701791181010226
+2026-09-27 03:15:57.312818,kr-vs-kp,SVC,class_balance_sampling,0,1,1,0.08872823800177909
+2026-09-27 03:15:57.336394,kr-vs-kp,SVC,class_balance_sampling,0,1,2,0.42265146150277166
+2026-09-27 03:15:57.368372,kr-vs-kp,SVC,class_balance_sampling,0,1,3,0.43171779903117635
+2026-09-27 03:15:57.402601,kr-vs-kp,SVC,class_balance_sampling,0,1,4,0.1621653238188544
+2026-09-27 03:15:57.411896,kr-vs-kp,SVC,class_balance_sampling,0,2,0,0.0362286608279524
+2026-09-27 03:15:57.430866,kr-vs-kp,SVC,class_balance_sampling,0,2,1,0.1784442201100932
+2026-09-27 03:15:57.455190,kr-vs-kp,SVC,class_balance_sampling,0,2,2,0.25500077083172745
+2026-09-27 03:15:57.484449,kr-vs-kp,SVC,class_balance_sampling,0,2,3,0.06890405209772565
+2026-09-27 03:15:57.518507,kr-vs-kp,SVC,class_balance_sampling,0,2,4,0.14584701131237743
+2026-09-27 03:15:57.526512,kr-vs-kp,SVC,class_balance_sampling,0,3,0,0.0
+2026-09-27 03:15:57.547804,kr-vs-kp,SVC,class_balance_sampling,0,3,1,0.09351526779882424
+2026-09-27 03:15:57.572245,kr-vs-kp,SVC,class_balance_sampling,0,3,2,0.15639345901885282
+2026-09-27 03:15:57.599465,kr-vs-kp,SVC,class_balance_sampling,0,3,3,0.16085661922101913
+2026-09-27 03:15:57.631034,kr-vs-kp,SVC,class_balance_sampling,0,3,4,0.11561343649382483
+2026-09-27 03:15:57.638552,kr-vs-kp,SVC,class_balance_sampling,0,4,0,0.0
+2026-09-27 03:15:57.658132,kr-vs-kp,SVC,class_balance_sampling,0,4,1,0.17453152783476944
+2026-09-27 03:15:57.684403,kr-vs-kp,SVC,class_balance_sampling,0,4,2,0.24692672968535034
+2026-09-27 03:15:57.713302,kr-vs-kp,SVC,class_balance_sampling,0,4,3,0.22779082920038285
+2026-09-27 03:15:57.746815,kr-vs-kp,SVC,class_balance_sampling,0,4,4,0.22601520086862104

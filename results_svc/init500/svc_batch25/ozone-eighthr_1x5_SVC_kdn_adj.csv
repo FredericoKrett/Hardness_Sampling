@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:47:05.181029,ozone-eighthr,SVC,kdn_adj,0,0,0,0.0
+2026-11-19 13:47:05.781986,ozone-eighthr,SVC,kdn_adj,0,0,1,0.0
+2026-11-19 13:47:06.344186,ozone-eighthr,SVC,kdn_adj,0,0,2,0.0
+2026-11-19 13:47:06.795950,ozone-eighthr,SVC,kdn_adj,0,1,0,0.0
+2026-11-19 13:47:07.222413,ozone-eighthr,SVC,kdn_adj,0,1,1,0.0
+2026-11-19 13:47:07.642549,ozone-eighthr,SVC,kdn_adj,0,1,2,0.0
+2026-11-19 13:47:07.845647,ozone-eighthr,SVC,kdn_adj,0,2,0,0.0
+2026-11-19 13:47:08.373574,ozone-eighthr,SVC,kdn_adj,0,2,1,0.0
+2026-11-19 13:47:09.050000,ozone-eighthr,SVC,kdn_adj,0,2,2,0.0
+2026-11-19 13:47:09.527928,ozone-eighthr,SVC,kdn_adj,0,3,0,0.0
+2026-11-19 13:47:10.181648,ozone-eighthr,SVC,kdn_adj,0,3,1,0.0
+2026-11-19 13:47:10.264186,ozone-eighthr,SVC,kdn_adj,0,3,2,0.0
+2026-11-19 13:47:10.308045,ozone-eighthr,SVC,kdn_adj,0,4,0,0.0
+2026-11-19 13:47:10.375880,ozone-eighthr,SVC,kdn_adj,0,4,1,0.0
+2026-11-19 13:47:10.449245,ozone-eighthr,SVC,kdn_adj,0,4,2,0.0

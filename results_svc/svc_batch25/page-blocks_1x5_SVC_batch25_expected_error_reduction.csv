@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:25:53.353151,page-blocks,SVC,expected_error_reduction,0,0,0,0.23499876712130063
+2026-09-27 09:29:51.836377,page-blocks,SVC,expected_error_reduction,0,0,1,0.018918414338166434
+2026-09-27 09:36:41.664926,page-blocks,SVC,expected_error_reduction,0,0,2,0.15280782404903548
+2026-09-27 09:44:24.887048,page-blocks,SVC,expected_error_reduction,0,0,3,0.16677235256816736
+2026-09-27 09:52:03.671044,page-blocks,SVC,expected_error_reduction,0,0,4,0.2075426182052107
+2026-09-27 09:52:03.684140,page-blocks,SVC,expected_error_reduction,0,1,0,0.32768671252340675
+2026-09-27 09:56:07.513506,page-blocks,SVC,expected_error_reduction,0,1,1,-0.026837545771188687
+2026-09-27 10:02:34.452907,page-blocks,SVC,expected_error_reduction,0,1,2,0.06344161958568739
+2026-09-27 10:09:41.027167,page-blocks,SVC,expected_error_reduction,0,1,3,0.04772069636165277
+2026-09-27 10:17:15.121832,page-blocks,SVC,expected_error_reduction,0,1,4,0.0635297994539118
+2026-09-27 10:17:15.130090,page-blocks,SVC,expected_error_reduction,0,2,0,0.4259765279443276
+2026-09-27 10:21:06.083506,page-blocks,SVC,expected_error_reduction,0,2,1,0.002741586320353262
+2026-09-27 10:27:22.843093,page-blocks,SVC,expected_error_reduction,0,2,2,0.10077132660501187
+2026-09-27 10:35:59.771503,page-blocks,SVC,expected_error_reduction,0,2,3,0.09409672555766047
+2026-09-27 10:45:05.113898,page-blocks,SVC,expected_error_reduction,0,2,4,0.10734829149365743
+2026-09-27 10:45:05.122094,page-blocks,SVC,expected_error_reduction,0,3,0,0.17800751364247125
+2026-09-27 10:48:54.653991,page-blocks,SVC,expected_error_reduction,0,3,1,0.009786783489843742
+2026-09-27 10:54:26.206890,page-blocks,SVC,expected_error_reduction,0,3,2,0.2825833350590541
+2026-09-27 11:01:16.563494,page-blocks,SVC,expected_error_reduction,0,3,3,0.27295748833500055
+2026-09-27 11:08:37.705778,page-blocks,SVC,expected_error_reduction,0,3,4,0.2702004058148261
+2026-09-27 11:08:37.713860,page-blocks,SVC,expected_error_reduction,0,4,0,0.18465829342885243
+2026-09-27 11:12:29.996100,page-blocks,SVC,expected_error_reduction,0,4,1,0.0
+2026-09-27 11:18:27.096117,page-blocks,SVC,expected_error_reduction,0,4,2,0.0
+2026-09-27 11:25:33.529471,page-blocks,SVC,expected_error_reduction,0,4,3,0.0654232220402935
+2026-09-27 11:34:22.737296,page-blocks,SVC,expected_error_reduction,0,4,4,0.0654232220402935

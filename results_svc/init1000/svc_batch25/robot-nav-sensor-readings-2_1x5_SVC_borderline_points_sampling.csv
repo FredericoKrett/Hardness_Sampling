@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:27:47.453366,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,0,0.909940772545258
+2026-11-20 13:28:33.424964,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,1,0.930897884538718
+2026-11-20 13:29:14.355490,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,0,2,0.9363053771185259
+2026-11-20 13:29:16.091896,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,0,0.9268427225443545
+2026-11-20 13:30:02.873461,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,1,0.9351811822288967
+2026-11-20 13:30:53.236626,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,1,2,0.9447728460587377
+2026-11-20 13:30:54.548068,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,0,0.917213224637223
+2026-11-20 13:31:40.849582,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,1,0.9309419367906674
+2026-11-20 13:32:25.737730,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,2,2,0.9323874652666673
+2026-11-20 13:32:26.682516,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,0,0.9127993940754894
+2026-11-20 13:33:07.035016,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,1,0.9170574528554106
+2026-11-20 13:33:46.325678,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,3,2,0.911886556970747
+2026-11-20 13:33:47.378041,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,0,0.9003995328850687
+2026-11-20 13:34:30.631086,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,1,0.907475431250538
+2026-11-20 13:35:19.322854,robot-nav-sensor-readings-2,SVC,borderline_points_sampling,0,4,2,0.9145508176426375

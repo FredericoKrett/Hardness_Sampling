@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 07:02:41.676332,musk,SVC,class_likeliood_diff_sampling,0,0,0,0.0
+2026-09-27 07:02:41.718033,musk,SVC,class_likeliood_diff_sampling,0,0,1,0.3422263109475622
+2026-09-27 07:02:41.934496,musk,SVC,class_likeliood_diff_sampling,0,0,2,0.5660679923027582
+2026-09-27 07:02:42.216789,musk,SVC,class_likeliood_diff_sampling,0,0,3,0.3938345224150783
+2026-09-27 07:02:42.475823,musk,SVC,class_likeliood_diff_sampling,0,0,4,0.36674854160270187
+2026-09-27 07:02:42.519058,musk,SVC,class_likeliood_diff_sampling,0,1,0,0.17235494880546065
+2026-09-27 07:02:42.722666,musk,SVC,class_likeliood_diff_sampling,0,1,1,0.5043079015984582
+2026-09-27 07:02:42.973689,musk,SVC,class_likeliood_diff_sampling,0,1,2,0.37809375909929144
+2026-09-27 07:02:43.234660,musk,SVC,class_likeliood_diff_sampling,0,1,3,0.36707374354156874
+2026-09-27 07:02:43.506832,musk,SVC,class_likeliood_diff_sampling,0,1,4,0.4926422139248847
+2026-09-27 07:02:43.541668,musk,SVC,class_likeliood_diff_sampling,0,2,0,0.0
+2026-09-27 07:02:43.572034,musk,SVC,class_likeliood_diff_sampling,0,2,1,0.0
+2026-09-27 07:02:43.624452,musk,SVC,class_likeliood_diff_sampling,0,2,2,0.008308724532680722
+2026-09-27 07:02:43.688932,musk,SVC,class_likeliood_diff_sampling,0,2,3,0.443565384732871
+2026-09-27 07:02:43.950534,musk,SVC,class_likeliood_diff_sampling,0,2,4,0.6218273858755767
+2026-09-27 07:02:43.984599,musk,SVC,class_likeliood_diff_sampling,0,3,0,0.0
+2026-09-27 07:02:44.013115,musk,SVC,class_likeliood_diff_sampling,0,3,1,0.008307589235865498
+2026-09-27 07:02:44.243146,musk,SVC,class_likeliood_diff_sampling,0,3,2,0.3706014824922971
+2026-09-27 07:02:44.482847,musk,SVC,class_likeliood_diff_sampling,0,3,3,0.37045810819094993
+2026-09-27 07:02:44.740691,musk,SVC,class_likeliood_diff_sampling,0,3,4,0.36375490353715456
+2026-09-27 07:02:44.794439,musk,SVC,class_likeliood_diff_sampling,0,4,0,0.04411285121062125
+2026-09-27 07:02:44.998297,musk,SVC,class_likeliood_diff_sampling,0,4,1,0.0
+2026-09-27 07:02:45.092557,musk,SVC,class_likeliood_diff_sampling,0,4,2,0.008307589235865498
+2026-09-27 07:02:45.402696,musk,SVC,class_likeliood_diff_sampling,0,4,3,0.11138558275320021
+2026-09-27 07:02:45.716138,musk,SVC,class_likeliood_diff_sampling,0,4,4,0.11895456418856509

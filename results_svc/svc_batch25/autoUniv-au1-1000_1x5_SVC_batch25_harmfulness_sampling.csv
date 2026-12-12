@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:54:18.724312,autoUniv-au1-1000,SVC,harmfulness_sampling,0,0,0,-0.009904835890464314
+2026-09-27 01:54:18.860250,autoUniv-au1-1000,SVC,harmfulness_sampling,0,0,1,0.0
+2026-09-27 01:54:18.984975,autoUniv-au1-1000,SVC,harmfulness_sampling,0,0,2,-0.009904835890464314
+2026-09-27 01:54:19.116865,autoUniv-au1-1000,SVC,harmfulness_sampling,0,0,3,-0.019622931896883244
+2026-09-27 01:54:19.243697,autoUniv-au1-1000,SVC,harmfulness_sampling,0,0,4,0.0
+2026-09-27 01:54:19.250114,autoUniv-au1-1000,SVC,harmfulness_sampling,0,1,0,0.007072905331882651
+2026-09-27 01:54:19.390155,autoUniv-au1-1000,SVC,harmfulness_sampling,0,1,1,0.0
+2026-09-27 01:54:19.526385,autoUniv-au1-1000,SVC,harmfulness_sampling,0,1,2,0.0
+2026-09-27 01:54:19.665847,autoUniv-au1-1000,SVC,harmfulness_sampling,0,1,3,0.05589123867069479
+2026-09-27 01:54:19.794002,autoUniv-au1-1000,SVC,harmfulness_sampling,0,1,4,0.02820121951219523
+2026-09-27 01:54:19.800892,autoUniv-au1-1000,SVC,harmfulness_sampling,0,2,0,0.0
+2026-09-27 01:54:19.930955,autoUniv-au1-1000,SVC,harmfulness_sampling,0,2,1,0.0
+2026-09-27 01:54:20.049742,autoUniv-au1-1000,SVC,harmfulness_sampling,0,2,2,-0.009908536585365724
+2026-09-27 01:54:20.166747,autoUniv-au1-1000,SVC,harmfulness_sampling,0,2,3,0.02820121951219523
+2026-09-27 01:54:20.285185,autoUniv-au1-1000,SVC,harmfulness_sampling,0,2,4,0.018126888217522508
+2026-09-27 01:54:20.290343,autoUniv-au1-1000,SVC,harmfulness_sampling,0,3,0,0.0
+2026-09-27 01:54:20.421830,autoUniv-au1-1000,SVC,harmfulness_sampling,0,3,1,0.0
+2026-09-27 01:54:20.548237,autoUniv-au1-1000,SVC,harmfulness_sampling,0,3,2,0.035608308605341255
+2026-09-27 01:54:20.671674,autoUniv-au1-1000,SVC,harmfulness_sampling,0,3,3,0.035608308605341255
+2026-09-27 01:54:20.790723,autoUniv-au1-1000,SVC,harmfulness_sampling,0,3,4,0.06250000000000011
+2026-09-27 01:54:20.796081,autoUniv-au1-1000,SVC,harmfulness_sampling,0,4,0,0.0
+2026-09-27 01:54:20.932897,autoUniv-au1-1000,SVC,harmfulness_sampling,0,4,1,0.0
+2026-09-27 01:54:21.103827,autoUniv-au1-1000,SVC,harmfulness_sampling,0,4,2,0.02820121951219523
+2026-09-27 01:54:21.238932,autoUniv-au1-1000,SVC,harmfulness_sampling,0,4,3,0.0
+2026-09-27 01:54:21.367099,autoUniv-au1-1000,SVC,harmfulness_sampling,0,4,4,0.0

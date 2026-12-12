@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:46:24.378774,mushroom,SVC,ls_radius_sampling,0,0,0,0.975335101110907
+2026-11-18 03:52:51.444308,mushroom,SVC,ls_radius_sampling,0,0,1,0.9753713246438315
+2026-11-18 03:59:06.219070,mushroom,SVC,ls_radius_sampling,0,0,2,0.9790375563519809
+2026-11-18 03:59:06.355174,mushroom,SVC,ls_radius_sampling,0,1,0,0.8739574398189549
+2026-11-18 04:05:25.791234,mushroom,SVC,ls_radius_sampling,0,1,1,0.8987988006233842
+2026-11-18 04:11:20.647259,mushroom,SVC,ls_radius_sampling,0,1,2,0.8651925434827777
+2026-11-18 04:11:20.747493,mushroom,SVC,ls_radius_sampling,0,2,0,0.9617427242825669
+2026-11-18 04:17:33.460726,mushroom,SVC,ls_radius_sampling,0,2,1,0.9691722219903551
+2026-11-18 04:23:20.076842,mushroom,SVC,ls_radius_sampling,0,2,2,0.9728606197343909
+2026-11-18 04:23:20.225753,mushroom,SVC,ls_radius_sampling,0,3,0,0.8438941453633321
+2026-11-18 04:28:41.196381,mushroom,SVC,ls_radius_sampling,0,3,1,0.8701629269784887
+2026-11-18 04:31:43.460351,mushroom,SVC,ls_radius_sampling,0,3,2,0.881243833814448
+2026-11-18 04:31:43.548776,mushroom,SVC,ls_radius_sampling,0,4,0,0.9518815545959285
+2026-11-18 04:33:47.824319,mushroom,SVC,ls_radius_sampling,0,4,1,0.915949322385556
+2026-11-18 04:35:19.560831,mushroom,SVC,ls_radius_sampling,0,4,2,0.9272374911909795

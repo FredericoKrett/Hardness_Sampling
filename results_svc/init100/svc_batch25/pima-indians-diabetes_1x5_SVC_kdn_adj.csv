@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:01:27.845483,pima-indians-diabetes,SVC,kdn_adj,0,0,0,0.42058165548098436
+2026-11-18 04:01:28.122417,pima-indians-diabetes,SVC,kdn_adj,0,0,1,0.38663299009131535
+2026-11-18 04:01:28.260825,pima-indians-diabetes,SVC,kdn_adj,0,0,2,0.34500494559841743
+2026-11-18 04:01:28.335716,pima-indians-diabetes,SVC,kdn_adj,0,1,0,0.4834088848594742
+2026-11-18 04:01:28.456476,pima-indians-diabetes,SVC,kdn_adj,0,1,1,0.5274316533382927
+2026-11-18 04:01:28.476560,pima-indians-diabetes,SVC,kdn_adj,0,1,2,0.5610034207525656
+2026-11-18 04:01:28.485689,pima-indians-diabetes,SVC,kdn_adj,0,2,0,0.31975867269984914
+2026-11-18 04:01:28.525734,pima-indians-diabetes,SVC,kdn_adj,0,2,1,0.33280819220165425
+2026-11-18 04:01:28.576533,pima-indians-diabetes,SVC,kdn_adj,0,2,2,0.4042553191489361
+2026-11-18 04:01:28.596539,pima-indians-diabetes,SVC,kdn_adj,0,3,0,0.2844758754419985
+2026-11-18 04:01:28.644441,pima-indians-diabetes,SVC,kdn_adj,0,3,1,0.4639103013314646
+2026-11-18 04:01:28.666148,pima-indians-diabetes,SVC,kdn_adj,0,3,2,0.4816660023913909
+2026-11-18 04:01:28.675246,pima-indians-diabetes,SVC,kdn_adj,0,4,0,0.47177091795288384
+2026-11-18 04:01:28.689429,pima-indians-diabetes,SVC,kdn_adj,0,4,1,0.3645592985694509
+2026-11-18 04:01:28.706072,pima-indians-diabetes,SVC,kdn_adj,0,4,2,0.34766388346065025

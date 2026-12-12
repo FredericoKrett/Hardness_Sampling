@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:21:14.677638,ozone-eighthr,SVC,f3_sampling,0,0,0,0.0
+2026-09-27 09:21:14.715889,ozone-eighthr,SVC,f3_sampling,0,0,1,0.0
+2026-09-27 09:21:14.731815,ozone-eighthr,SVC,f3_sampling,0,0,2,0.0
+2026-09-27 09:21:14.748737,ozone-eighthr,SVC,f3_sampling,0,0,3,0.0
+2026-09-27 09:21:14.767840,ozone-eighthr,SVC,f3_sampling,0,0,4,0.0
+2026-09-27 09:21:14.775804,ozone-eighthr,SVC,f3_sampling,0,1,0,0.0
+2026-09-27 09:21:14.788998,ozone-eighthr,SVC,f3_sampling,0,1,1,0.0
+2026-09-27 09:21:14.804205,ozone-eighthr,SVC,f3_sampling,0,1,2,0.0
+2026-09-27 09:21:14.823186,ozone-eighthr,SVC,f3_sampling,0,1,3,0.0
+2026-09-27 09:21:14.844145,ozone-eighthr,SVC,f3_sampling,0,1,4,0.0
+2026-09-27 09:21:14.853959,ozone-eighthr,SVC,f3_sampling,0,2,0,0.0
+2026-09-27 09:21:14.870107,ozone-eighthr,SVC,f3_sampling,0,2,1,0.0
+2026-09-27 09:21:14.885948,ozone-eighthr,SVC,f3_sampling,0,2,2,0.0
+2026-09-27 09:21:14.905212,ozone-eighthr,SVC,f3_sampling,0,2,3,0.0
+2026-09-27 09:21:14.927471,ozone-eighthr,SVC,f3_sampling,0,2,4,0.0
+2026-09-27 09:21:14.936625,ozone-eighthr,SVC,f3_sampling,0,3,0,0.0
+2026-09-27 09:21:14.954254,ozone-eighthr,SVC,f3_sampling,0,3,1,0.0
+2026-09-27 09:21:14.974087,ozone-eighthr,SVC,f3_sampling,0,3,2,0.0
+2026-09-27 09:21:14.996364,ozone-eighthr,SVC,f3_sampling,0,3,3,0.0
+2026-09-27 09:21:15.022205,ozone-eighthr,SVC,f3_sampling,0,3,4,0.0
+2026-09-27 09:21:15.032695,ozone-eighthr,SVC,f3_sampling,0,4,0,0.0
+2026-09-27 09:21:15.070856,ozone-eighthr,SVC,f3_sampling,0,4,1,-0.0038475411807141757
+2026-09-27 09:21:15.153146,ozone-eighthr,SVC,f3_sampling,0,4,2,0.0
+2026-09-27 09:21:15.172223,ozone-eighthr,SVC,f3_sampling,0,4,3,0.0
+2026-09-27 09:21:15.194553,ozone-eighthr,SVC,f3_sampling,0,4,4,0.0

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:02.861080,habermans-survival,SVC,hierarchical_sampling,0,0,0,0.0504504504504506
+2026-11-18 03:43:03.126769,habermans-survival,SVC,hierarchical_sampling,0,0,1,0.12829525483304027
+2026-11-18 03:43:03.351744,habermans-survival,SVC,hierarchical_sampling,0,0,2,0.3056
+2026-11-18 03:43:03.548095,habermans-survival,SVC,hierarchical_sampling,0,1,0,0.1920529801324503
+2026-11-18 03:43:03.695451,habermans-survival,SVC,hierarchical_sampling,0,1,1,0.09105960264900659
+2026-11-18 03:43:03.846415,habermans-survival,SVC,hierarchical_sampling,0,1,2,0.07493309545049065
+2026-11-18 03:43:03.918359,habermans-survival,SVC,hierarchical_sampling,0,2,0,0.0560928433268858
+2026-11-18 03:43:04.394340,habermans-survival,SVC,hierarchical_sampling,0,2,1,0.0560928433268858
+2026-11-18 03:43:04.616647,habermans-survival,SVC,hierarchical_sampling,0,2,2,0.0560928433268858
+2026-11-18 03:43:04.722002,habermans-survival,SVC,hierarchical_sampling,0,3,0,0.2925958965209634
+2026-11-18 03:43:04.867759,habermans-survival,SVC,hierarchical_sampling,0,3,1,0.1616814874696847
+2026-11-18 03:43:05.170217,habermans-survival,SVC,hierarchical_sampling,0,3,2,0.1920529801324503
+2026-11-18 03:43:05.259530,habermans-survival,SVC,hierarchical_sampling,0,4,0,0.07493309545049065
+2026-11-18 03:43:05.414197,habermans-survival,SVC,hierarchical_sampling,0,4,1,0.1062271062271063
+2026-11-18 03:43:05.698966,habermans-survival,SVC,hierarchical_sampling,0,4,2,0.1327014218009479

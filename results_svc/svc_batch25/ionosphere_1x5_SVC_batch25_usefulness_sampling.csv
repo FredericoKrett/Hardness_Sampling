@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:14:56.284116,ionosphere,SVC,usefulness_sampling,0,0,0,0.0
+2026-09-27 03:14:56.360777,ionosphere,SVC,usefulness_sampling,0,0,1,0.27551020408163274
+2026-09-27 03:14:56.433989,ionosphere,SVC,usefulness_sampling,0,0,2,0.6399262332872291
+2026-09-27 03:14:56.507815,ionosphere,SVC,usefulness_sampling,0,0,3,0.6324173636001593
+2026-09-27 03:14:56.571448,ionosphere,SVC,usefulness_sampling,0,0,4,0.9067017082785809
+2026-09-27 03:14:56.578978,ionosphere,SVC,usefulness_sampling,0,1,0,0.4466403162055337
+2026-09-27 03:14:56.648948,ionosphere,SVC,usefulness_sampling,0,1,1,0.5748987854251012
+2026-09-27 03:14:56.713031,ionosphere,SVC,usefulness_sampling,0,1,2,0.5502008032128514
+2026-09-27 03:14:56.799735,ionosphere,SVC,usefulness_sampling,0,1,3,0.35424354243542433
+2026-09-27 03:14:56.861047,ionosphere,SVC,usefulness_sampling,0,1,4,0.5933609958506224
+2026-09-27 03:14:56.867953,ionosphere,SVC,usefulness_sampling,0,2,0,0.0
+2026-09-27 03:14:56.931053,ionosphere,SVC,usefulness_sampling,0,2,1,0.0
+2026-09-27 03:14:56.988175,ionosphere,SVC,usefulness_sampling,0,2,2,0.6547085201793721
+2026-09-27 03:14:57.053839,ionosphere,SVC,usefulness_sampling,0,2,3,0.5793991416309012
+2026-09-27 03:14:57.127385,ionosphere,SVC,usefulness_sampling,0,2,4,0.6394849785407726
+2026-09-27 03:14:57.134777,ionosphere,SVC,usefulness_sampling,0,3,0,0.4536585365853658
+2026-09-27 03:14:57.203199,ionosphere,SVC,usefulness_sampling,0,3,1,0.5019762845849802
+2026-09-27 03:14:57.264492,ionosphere,SVC,usefulness_sampling,0,3,2,0.6
+2026-09-27 03:14:57.326334,ionosphere,SVC,usefulness_sampling,0,3,3,0.6514522821576764
+2026-09-27 03:14:57.393214,ionosphere,SVC,usefulness_sampling,0,3,4,0.606425702811245
+2026-09-27 03:14:57.424670,ionosphere,SVC,usefulness_sampling,0,4,0,0.4466403162055337
+2026-09-27 03:14:57.525473,ionosphere,SVC,usefulness_sampling,0,4,1,0.0
+2026-09-27 03:14:57.610077,ionosphere,SVC,usefulness_sampling,0,4,2,0.5679012345679013
+2026-09-27 03:14:57.664986,ionosphere,SVC,usefulness_sampling,0,4,3,0.5428571428571429
+2026-09-27 03:14:57.738962,ionosphere,SVC,usefulness_sampling,0,4,4,0.5428571428571429

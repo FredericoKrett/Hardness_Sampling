@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:50:53.084595,ozone-eighthr,SVC,random_sampling,0,0,0,0.0
+2026-11-18 03:50:53.129772,ozone-eighthr,SVC,random_sampling,0,0,1,0.0
+2026-11-18 03:50:53.164118,ozone-eighthr,SVC,random_sampling,0,0,2,0.0
+2026-11-18 03:50:53.200647,ozone-eighthr,SVC,random_sampling,0,1,0,0.0
+2026-11-18 03:50:53.350987,ozone-eighthr,SVC,random_sampling,0,1,1,0.0
+2026-11-18 03:50:53.381426,ozone-eighthr,SVC,random_sampling,0,1,2,0.0
+2026-11-18 03:50:53.445049,ozone-eighthr,SVC,random_sampling,0,2,0,0.0
+2026-11-18 03:50:53.604058,ozone-eighthr,SVC,random_sampling,0,2,1,0.0
+2026-11-18 03:50:53.654866,ozone-eighthr,SVC,random_sampling,0,2,2,0.0
+2026-11-18 03:50:53.681088,ozone-eighthr,SVC,random_sampling,0,3,0,0.0
+2026-11-18 03:50:53.704209,ozone-eighthr,SVC,random_sampling,0,3,1,0.0
+2026-11-18 03:50:53.725687,ozone-eighthr,SVC,random_sampling,0,3,2,0.0
+2026-11-18 03:50:53.753630,ozone-eighthr,SVC,random_sampling,0,4,0,0.0
+2026-11-18 03:50:53.777707,ozone-eighthr,SVC,random_sampling,0,4,1,0.0
+2026-11-18 03:50:53.806970,ozone-eighthr,SVC,random_sampling,0,4,2,0.0

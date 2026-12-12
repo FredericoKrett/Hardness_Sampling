@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:22:47.416461,waveform-v2,SVC,class_likeliood_diff_sampling,0,0,0,0.6510163213525588
+2026-11-18 04:22:51.737505,waveform-v2,SVC,class_likeliood_diff_sampling,0,0,1,0.6641336747974307
+2026-11-18 04:22:52.487474,waveform-v2,SVC,class_likeliood_diff_sampling,0,0,2,0.6520377539037014
+2026-11-18 04:22:52.539378,waveform-v2,SVC,class_likeliood_diff_sampling,0,1,0,0.715107831685707
+2026-11-18 04:22:52.900269,waveform-v2,SVC,class_likeliood_diff_sampling,0,1,1,0.7255050781560541
+2026-11-18 04:22:53.668629,waveform-v2,SVC,class_likeliood_diff_sampling,0,1,2,0.7720746455535812
+2026-11-18 04:22:53.875493,waveform-v2,SVC,class_likeliood_diff_sampling,0,2,0,0.5660040496311782
+2026-11-18 04:22:54.184172,waveform-v2,SVC,class_likeliood_diff_sampling,0,2,1,0.6017499049290187
+2026-11-18 04:22:54.813631,waveform-v2,SVC,class_likeliood_diff_sampling,0,2,2,0.564425378283836
+2026-11-18 04:22:54.991913,waveform-v2,SVC,class_likeliood_diff_sampling,0,3,0,0.6907673023950522
+2026-11-18 04:22:55.669913,waveform-v2,SVC,class_likeliood_diff_sampling,0,3,1,0.616773018415935
+2026-11-18 04:22:56.489540,waveform-v2,SVC,class_likeliood_diff_sampling,0,3,2,0.6875746328626424
+2026-11-18 04:22:56.717515,waveform-v2,SVC,class_likeliood_diff_sampling,0,4,0,0.6764156441051469
+2026-11-18 04:22:57.211577,waveform-v2,SVC,class_likeliood_diff_sampling,0,4,1,0.6625755830693925
+2026-11-18 04:22:57.740987,waveform-v2,SVC,class_likeliood_diff_sampling,0,4,2,0.7032098306497306

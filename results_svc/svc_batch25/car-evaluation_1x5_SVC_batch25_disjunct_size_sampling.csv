@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:42.373445,car-evaluation,SVC,disjunct_size_sampling,0,0,0,0.0
+2026-09-27 02:05:42.394779,car-evaluation,SVC,disjunct_size_sampling,0,0,1,0.0
+2026-09-27 02:05:42.413335,car-evaluation,SVC,disjunct_size_sampling,0,0,2,0.08855303070618914
+2026-09-27 02:05:42.437422,car-evaluation,SVC,disjunct_size_sampling,0,0,3,0.42952566162171313
+2026-09-27 02:05:42.466598,car-evaluation,SVC,disjunct_size_sampling,0,0,4,0.6745002261420172
+2026-09-27 02:05:42.473330,car-evaluation,SVC,disjunct_size_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:05:42.487627,car-evaluation,SVC,disjunct_size_sampling,0,1,1,0.2904401864319005
+2026-09-27 02:05:42.506926,car-evaluation,SVC,disjunct_size_sampling,0,1,2,0.4393951084021295
+2026-09-27 02:05:42.530793,car-evaluation,SVC,disjunct_size_sampling,0,1,3,0.5550572912373258
+2026-09-27 02:05:42.560143,car-evaluation,SVC,disjunct_size_sampling,0,1,4,0.6343521408166972
+2026-09-27 02:05:42.566619,car-evaluation,SVC,disjunct_size_sampling,0,2,0,0.0
+2026-09-27 02:05:42.580169,car-evaluation,SVC,disjunct_size_sampling,0,2,1,0.12450296927446436
+2026-09-27 02:05:42.599101,car-evaluation,SVC,disjunct_size_sampling,0,2,2,0.26229179783641454
+2026-09-27 02:05:42.624905,car-evaluation,SVC,disjunct_size_sampling,0,2,3,0.5807512549766315
+2026-09-27 02:05:42.653502,car-evaluation,SVC,disjunct_size_sampling,0,2,4,0.5583030218242866
+2026-09-27 02:05:42.659337,car-evaluation,SVC,disjunct_size_sampling,0,3,0,0.0
+2026-09-27 02:05:42.672664,car-evaluation,SVC,disjunct_size_sampling,0,3,1,0.08804013594432758
+2026-09-27 02:05:42.689610,car-evaluation,SVC,disjunct_size_sampling,0,3,2,0.26838051415424635
+2026-09-27 02:05:42.712354,car-evaluation,SVC,disjunct_size_sampling,0,3,3,0.44472681067344344
+2026-09-27 02:05:42.739443,car-evaluation,SVC,disjunct_size_sampling,0,3,4,0.6232116203720558
+2026-09-27 02:05:42.745621,car-evaluation,SVC,disjunct_size_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:05:42.759119,car-evaluation,SVC,disjunct_size_sampling,0,4,1,0.22942789968652044
+2026-09-27 02:05:42.778318,car-evaluation,SVC,disjunct_size_sampling,0,4,2,0.40193164933135217
+2026-09-27 02:05:42.800927,car-evaluation,SVC,disjunct_size_sampling,0,4,3,0.5372676757999617
+2026-09-27 02:05:42.827948,car-evaluation,SVC,disjunct_size_sampling,0,4,4,0.629918231865285

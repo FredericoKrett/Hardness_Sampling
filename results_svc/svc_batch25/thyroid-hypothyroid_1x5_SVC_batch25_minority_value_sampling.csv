@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:10:36.230895,thyroid-hypothyroid,SVC,minority_value_sampling,0,0,0,0.0
+2026-09-27 14:10:36.261222,thyroid-hypothyroid,SVC,minority_value_sampling,0,0,1,0.8105460778711941
+2026-09-27 14:10:36.288719,thyroid-hypothyroid,SVC,minority_value_sampling,0,0,2,0.8105460778711941
+2026-09-27 14:10:36.318643,thyroid-hypothyroid,SVC,minority_value_sampling,0,0,3,0.7379110462202271
+2026-09-27 14:10:36.354029,thyroid-hypothyroid,SVC,minority_value_sampling,0,0,4,0.8488971641363506
+2026-09-27 14:10:36.363364,thyroid-hypothyroid,SVC,minority_value_sampling,0,1,0,0.36702752054258514
+2026-09-27 14:10:36.386494,thyroid-hypothyroid,SVC,minority_value_sampling,0,1,1,0.41737093130281977
+2026-09-27 14:10:36.419556,thyroid-hypothyroid,SVC,minority_value_sampling,0,1,2,0.6765607580824972
+2026-09-27 14:10:36.458877,thyroid-hypothyroid,SVC,minority_value_sampling,0,1,3,0.22564967268399128
+2026-09-27 14:10:36.498302,thyroid-hypothyroid,SVC,minority_value_sampling,0,1,4,0.5403050108932462
+2026-09-27 14:10:36.506498,thyroid-hypothyroid,SVC,minority_value_sampling,0,2,0,0.06164698665848789
+2026-09-27 14:10:36.533146,thyroid-hypothyroid,SVC,minority_value_sampling,0,2,1,0.6784236882212062
+2026-09-27 14:10:36.560611,thyroid-hypothyroid,SVC,minority_value_sampling,0,2,2,0.7059643255295429
+2026-09-27 14:10:36.596885,thyroid-hypothyroid,SVC,minority_value_sampling,0,2,3,0.5906004096151773
+2026-09-27 14:10:36.627207,thyroid-hypothyroid,SVC,minority_value_sampling,0,2,4,0.35493020000736675
+2026-09-27 14:10:36.637584,thyroid-hypothyroid,SVC,minority_value_sampling,0,3,0,0.061642432930575586
+2026-09-27 14:10:36.659345,thyroid-hypothyroid,SVC,minority_value_sampling,0,3,1,0.7007277439936197
+2026-09-27 14:10:36.687279,thyroid-hypothyroid,SVC,minority_value_sampling,0,3,2,0.4958155217050997
+2026-09-27 14:10:36.719267,thyroid-hypothyroid,SVC,minority_value_sampling,0,3,3,0.6605800214822771
+2026-09-27 14:10:36.756027,thyroid-hypothyroid,SVC,minority_value_sampling,0,3,4,0.48564664101805277
+2026-09-27 14:10:36.764402,thyroid-hypothyroid,SVC,minority_value_sampling,0,4,0,0.0
+2026-09-27 14:10:36.784937,thyroid-hypothyroid,SVC,minority_value_sampling,0,4,1,0.7422044960116025
+2026-09-27 14:10:36.814861,thyroid-hypothyroid,SVC,minority_value_sampling,0,4,2,0.6281769689363037
+2026-09-27 14:10:36.846018,thyroid-hypothyroid,SVC,minority_value_sampling,0,4,3,0.5166267624368184
+2026-09-27 14:10:36.883290,thyroid-hypothyroid,SVC,minority_value_sampling,0,4,4,0.40252100840336125

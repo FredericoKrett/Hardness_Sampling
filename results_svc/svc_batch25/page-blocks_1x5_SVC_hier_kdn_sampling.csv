@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:07:59.445832,page-blocks,SVC,hier_kdn_sampling,0,0,0,0.23499876712130063
+2026-11-11 09:09:11.211926,page-blocks,SVC,hier_kdn_sampling,0,0,1,0.06496833416352388
+2026-11-11 09:09:48.954119,page-blocks,SVC,hier_kdn_sampling,0,0,2,0.10295151903919153
+2026-11-11 09:10:02.759883,page-blocks,SVC,hier_kdn_sampling,0,0,3,0.12242367422237688
+2026-11-11 09:10:14.573838,page-blocks,SVC,hier_kdn_sampling,0,0,4,0.26643917348797297
+2026-11-11 09:10:14.716505,page-blocks,SVC,hier_kdn_sampling,0,1,0,0.32768671252340675
+2026-11-11 09:11:18.416221,page-blocks,SVC,hier_kdn_sampling,0,1,1,0.10302777391384976
+2026-11-11 09:11:44.524970,page-blocks,SVC,hier_kdn_sampling,0,1,2,0.3818814567177268
+2026-11-11 09:11:57.256379,page-blocks,SVC,hier_kdn_sampling,0,1,3,0.42752495357823195
+2026-11-11 09:12:06.588448,page-blocks,SVC,hier_kdn_sampling,0,1,4,0.4787099774146406
+2026-11-11 09:12:06.758934,page-blocks,SVC,hier_kdn_sampling,0,2,0,0.4259765279443276
+2026-11-11 09:12:54.542133,page-blocks,SVC,hier_kdn_sampling,0,2,1,0.00574505429019001
+2026-11-11 09:13:08.964624,page-blocks,SVC,hier_kdn_sampling,0,2,2,0.3412443050467088
+2026-11-11 09:13:21.218971,page-blocks,SVC,hier_kdn_sampling,0,2,3,0.42501280737704916
+2026-11-11 09:13:30.872820,page-blocks,SVC,hier_kdn_sampling,0,2,4,0.4781260444906599
+2026-11-11 09:13:30.980294,page-blocks,SVC,hier_kdn_sampling,0,3,0,0.17800751364247125
+2026-11-11 09:14:19.487985,page-blocks,SVC,hier_kdn_sampling,0,3,1,0.04952215464813203
+2026-11-11 09:14:46.513449,page-blocks,SVC,hier_kdn_sampling,0,3,2,0.07077901331733283
+2026-11-11 09:14:52.650774,page-blocks,SVC,hier_kdn_sampling,0,3,3,0.3179735993277858
+2026-11-11 09:15:00.790796,page-blocks,SVC,hier_kdn_sampling,0,3,4,0.4177163857559245
+2026-11-11 09:15:00.912962,page-blocks,SVC,hier_kdn_sampling,0,4,0,0.18465829342885243
+2026-11-11 09:15:37.005789,page-blocks,SVC,hier_kdn_sampling,0,4,1,0.0
+2026-11-11 09:15:54.313074,page-blocks,SVC,hier_kdn_sampling,0,4,2,0.0
+2026-11-11 09:16:00.569724,page-blocks,SVC,hier_kdn_sampling,0,4,3,0.16703856707776743
+2026-11-11 09:16:06.146834,page-blocks,SVC,hier_kdn_sampling,0,4,4,0.2359246272698765

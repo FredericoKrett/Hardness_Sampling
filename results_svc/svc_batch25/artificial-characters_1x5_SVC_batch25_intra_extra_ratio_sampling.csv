@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:47:33.044282,artificial-characters,SVC,intra_extra_ratio_sampling,0,0,0,0.09257016875044066
+2026-09-27 01:47:48.930546,artificial-characters,SVC,intra_extra_ratio_sampling,0,0,1,0.10512849123320034
+2026-09-27 01:48:03.842572,artificial-characters,SVC,intra_extra_ratio_sampling,0,0,2,0.11553269971190872
+2026-09-27 01:48:19.212290,artificial-characters,SVC,intra_extra_ratio_sampling,0,0,3,0.12061796504179856
+2026-09-27 01:48:33.537139,artificial-characters,SVC,intra_extra_ratio_sampling,0,0,4,0.1262086501419616
+2026-09-27 01:48:33.547068,artificial-characters,SVC,intra_extra_ratio_sampling,0,1,0,0.147976297402156
+2026-09-27 01:48:48.966985,artificial-characters,SVC,intra_extra_ratio_sampling,0,1,1,0.0891205349613231
+2026-09-27 01:49:04.665944,artificial-characters,SVC,intra_extra_ratio_sampling,0,1,2,0.10731766807629806
+2026-09-27 01:49:20.503813,artificial-characters,SVC,intra_extra_ratio_sampling,0,1,3,0.10606478768240157
+2026-09-27 01:49:35.943442,artificial-characters,SVC,intra_extra_ratio_sampling,0,1,4,0.1246685223922388
+2026-09-27 01:49:35.954533,artificial-characters,SVC,intra_extra_ratio_sampling,0,2,0,0.14996104355164364
+2026-09-27 01:49:51.995073,artificial-characters,SVC,intra_extra_ratio_sampling,0,2,1,0.06709908748464033
+2026-09-27 01:50:07.777883,artificial-characters,SVC,intra_extra_ratio_sampling,0,2,2,0.10930281405918885
+2026-09-27 01:50:22.924638,artificial-characters,SVC,intra_extra_ratio_sampling,0,2,3,0.11739441424752539
+2026-09-27 01:50:39.281740,artificial-characters,SVC,intra_extra_ratio_sampling,0,2,4,0.12264566237615615
+2026-09-27 01:50:39.291533,artificial-characters,SVC,intra_extra_ratio_sampling,0,3,0,0.09675183125230424
+2026-09-27 01:50:55.221839,artificial-characters,SVC,intra_extra_ratio_sampling,0,3,1,0.09937362824475393
+2026-09-27 01:51:10.096252,artificial-characters,SVC,intra_extra_ratio_sampling,0,3,2,0.1215996125452744
+2026-09-27 01:51:25.367604,artificial-characters,SVC,intra_extra_ratio_sampling,0,3,3,0.12088806479516301
+2026-09-27 01:51:40.383298,artificial-characters,SVC,intra_extra_ratio_sampling,0,3,4,0.13404445967136214
+2026-09-27 01:51:40.393362,artificial-characters,SVC,intra_extra_ratio_sampling,0,4,0,0.1523614400437897
+2026-09-27 01:51:55.493581,artificial-characters,SVC,intra_extra_ratio_sampling,0,4,1,0.07455172961402257
+2026-09-27 01:52:11.495681,artificial-characters,SVC,intra_extra_ratio_sampling,0,4,2,0.1006133519464032
+2026-09-27 01:52:27.719023,artificial-characters,SVC,intra_extra_ratio_sampling,0,4,3,0.1093605085478595
+2026-09-27 01:52:42.936557,artificial-characters,SVC,intra_extra_ratio_sampling,0,4,4,0.12853362616789576

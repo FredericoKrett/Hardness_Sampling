@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:46:59.335839,artificial-characters,SVC,borderline_points_sampling,0,0,0,0.09257016875044066
+2026-09-27 01:47:36.532589,artificial-characters,SVC,borderline_points_sampling,0,0,1,0.0795830951340083
+2026-09-27 01:48:05.768089,artificial-characters,SVC,borderline_points_sampling,0,0,2,0.14178522820632433
+2026-09-27 01:48:35.018568,artificial-characters,SVC,borderline_points_sampling,0,0,3,0.25769580579284224
+2026-09-27 01:49:04.307029,artificial-characters,SVC,borderline_points_sampling,0,0,4,0.22238594433577752
+2026-09-27 01:49:04.326608,artificial-characters,SVC,borderline_points_sampling,0,1,0,0.147976297402156
+2026-09-27 01:49:34.193562,artificial-characters,SVC,borderline_points_sampling,0,1,1,0.13294110626610145
+2026-09-27 01:50:04.256542,artificial-characters,SVC,borderline_points_sampling,0,1,2,0.14196656740014868
+2026-09-27 01:50:35.056425,artificial-characters,SVC,borderline_points_sampling,0,1,3,0.16294843134571213
+2026-09-27 01:51:05.570392,artificial-characters,SVC,borderline_points_sampling,0,1,4,0.17897229242082746
+2026-09-27 01:51:05.583239,artificial-characters,SVC,borderline_points_sampling,0,2,0,0.14996104355164364
+2026-09-27 01:51:35.370054,artificial-characters,SVC,borderline_points_sampling,0,2,1,0.06785680703088137
+2026-09-27 01:52:05.684322,artificial-characters,SVC,borderline_points_sampling,0,2,2,0.11472255369928408
+2026-09-27 01:52:34.746520,artificial-characters,SVC,borderline_points_sampling,0,2,3,0.17420033319725348
+2026-09-27 01:53:04.396654,artificial-characters,SVC,borderline_points_sampling,0,2,4,0.2580013785372641
+2026-09-27 01:53:04.407209,artificial-characters,SVC,borderline_points_sampling,0,3,0,0.09675183125230424
+2026-09-27 01:53:34.595058,artificial-characters,SVC,borderline_points_sampling,0,3,1,0.08214102735797724
+2026-09-27 01:54:03.848065,artificial-characters,SVC,borderline_points_sampling,0,3,2,0.1449703037167167
+2026-09-27 01:54:33.354085,artificial-characters,SVC,borderline_points_sampling,0,3,3,0.16045011016682398
+2026-09-27 01:55:02.511199,artificial-characters,SVC,borderline_points_sampling,0,3,4,0.1745802491424444
+2026-09-27 01:55:02.521449,artificial-characters,SVC,borderline_points_sampling,0,4,0,0.1523614400437897
+2026-09-27 01:55:32.360553,artificial-characters,SVC,borderline_points_sampling,0,4,1,0.08170139548242228
+2026-09-27 01:56:00.065862,artificial-characters,SVC,borderline_points_sampling,0,4,2,0.18282161674280373
+2026-09-27 01:56:33.249958,artificial-characters,SVC,borderline_points_sampling,0,4,3,0.20835104029213491
+2026-09-27 01:57:01.177731,artificial-characters,SVC,borderline_points_sampling,0,4,4,0.22337777841532602

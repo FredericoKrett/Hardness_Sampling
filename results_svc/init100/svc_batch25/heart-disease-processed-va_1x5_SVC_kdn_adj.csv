@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:25.392873,heart-disease-processed-va,SVC,kdn_adj,0,0,0,0.18566775244299683
+2026-11-18 03:43:25.804690,heart-disease-processed-va,SVC,kdn_adj,0,0,1,0.08794788273615639
+2026-11-18 03:43:26.029510,heart-disease-processed-va,SVC,kdn_adj,0,0,2,0.07590759075907583
+2026-11-18 03:43:26.469753,heart-disease-processed-va,SVC,kdn_adj,0,1,0,0.29589270746018437
+2026-11-18 03:43:26.839211,heart-disease-processed-va,SVC,kdn_adj,0,1,1,0.19933277731442878
+2026-11-18 03:43:27.334338,heart-disease-processed-va,SVC,kdn_adj,0,1,2,0.13477537437604004
+2026-11-18 03:43:27.555857,heart-disease-processed-va,SVC,kdn_adj,0,2,0,-0.05610561056105601
+2026-11-18 03:43:27.699349,heart-disease-processed-va,SVC,kdn_adj,0,2,1,0.028475711892797406
+2026-11-18 03:43:27.926266,heart-disease-processed-va,SVC,kdn_adj,0,2,2,-0.01180438448566612
+2026-11-18 03:43:28.698769,heart-disease-processed-va,SVC,kdn_adj,0,3,0,0.10373443983402486
+2026-11-18 03:43:29.085528,heart-disease-processed-va,SVC,kdn_adj,0,3,1,0.13835956917978465
+2026-11-18 03:43:29.375532,heart-disease-processed-va,SVC,kdn_adj,0,3,2,0.16874480465502917
+2026-11-18 03:43:29.469267,heart-disease-processed-va,SVC,kdn_adj,0,4,0,0.14614121510673228
+2026-11-18 03:43:29.530336,heart-disease-processed-va,SVC,kdn_adj,0,4,1,0.20922570016474462
+2026-11-18 03:43:29.673939,heart-disease-processed-va,SVC,kdn_adj,0,4,2,0.10669975186104219

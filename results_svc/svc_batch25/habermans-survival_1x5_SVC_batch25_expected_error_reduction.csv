@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:02:45.997135,habermans-survival,SVC,expected_error_reduction,0,0,0,-0.010291595197255754
+2026-09-27 03:02:46.888989,habermans-survival,SVC,expected_error_reduction,0,0,1,0.08472400513478817
+2026-09-27 03:02:47.924548,habermans-survival,SVC,expected_error_reduction,0,0,2,0.0
+2026-09-27 03:02:49.070234,habermans-survival,SVC,expected_error_reduction,0,0,3,0.0
+2026-09-27 03:02:50.284433,habermans-survival,SVC,expected_error_reduction,0,0,4,0.0
+2026-09-27 03:02:50.296751,habermans-survival,SVC,expected_error_reduction,0,1,0,0.1392285983066791
+2026-09-27 03:02:51.240287,habermans-survival,SVC,expected_error_reduction,0,1,1,0.0
+2026-09-27 03:02:52.068447,habermans-survival,SVC,expected_error_reduction,0,1,2,0.0
+2026-09-27 03:02:52.969978,habermans-survival,SVC,expected_error_reduction,0,1,3,0.12044105173876163
+2026-09-27 03:02:54.013898,habermans-survival,SVC,expected_error_reduction,0,1,4,0.045217391304347876
+2026-09-27 03:02:54.019819,habermans-survival,SVC,expected_error_reduction,0,2,0,0.17069486404833834
+2026-09-27 03:02:54.826273,habermans-survival,SVC,expected_error_reduction,0,2,1,0.2925958965209634
+2026-09-27 03:02:55.714676,habermans-survival,SVC,expected_error_reduction,0,2,2,0.25399811853245524
+2026-09-27 03:02:56.702961,habermans-survival,SVC,expected_error_reduction,0,2,3,0.2925958965209634
+2026-09-27 03:02:57.781481,habermans-survival,SVC,expected_error_reduction,0,2,4,0.2573913043478261
+2026-09-27 03:02:57.788870,habermans-survival,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 03:02:58.601679,habermans-survival,SVC,expected_error_reduction,0,3,1,0.0
+2026-09-27 03:02:59.539799,habermans-survival,SVC,expected_error_reduction,0,3,2,0.0
+2026-09-27 03:03:00.630408,habermans-survival,SVC,expected_error_reduction,0,3,3,-0.005494505494505475
+2026-09-27 03:03:01.882849,habermans-survival,SVC,expected_error_reduction,0,3,4,0.024459078080902974
+2026-09-27 03:03:01.894247,habermans-survival,SVC,expected_error_reduction,0,4,0,0.1062271062271063
+2026-09-27 03:03:02.907860,habermans-survival,SVC,expected_error_reduction,0,4,1,0.0
+2026-09-27 03:03:04.003585,habermans-survival,SVC,expected_error_reduction,0,4,2,0.22391857506361323
+2026-09-27 03:03:05.066186,habermans-survival,SVC,expected_error_reduction,0,4,3,0.3589329021827
+2026-09-27 03:03:06.181014,habermans-survival,SVC,expected_error_reduction,0,4,4,0.325434439178515

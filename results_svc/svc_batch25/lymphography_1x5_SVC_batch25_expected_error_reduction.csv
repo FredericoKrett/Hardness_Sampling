@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:22:27.305530,lymphography,SVC,expected_error_reduction,0,0,0,0.15662650602409645
+2026-09-27 03:22:28.185183,lymphography,SVC,expected_error_reduction,0,0,1,0.0
+2026-09-27 03:22:29.242081,lymphography,SVC,expected_error_reduction,0,0,2,0.6445497630331753
+2026-09-27 03:22:30.630252,lymphography,SVC,expected_error_reduction,0,0,3,0.7982062780269058
+2026-09-27 03:22:32.013011,lymphography,SVC,expected_error_reduction,0,0,4,0.9315068493150684
+2026-09-27 03:22:32.029084,lymphography,SVC,expected_error_reduction,0,1,0,0.0
+2026-09-27 03:22:32.913871,lymphography,SVC,expected_error_reduction,0,1,1,0.6242171189979122
+2026-09-27 03:22:33.996421,lymphography,SVC,expected_error_reduction,0,1,2,0.6788008565310493
+2026-09-27 03:22:35.174912,lymphography,SVC,expected_error_reduction,0,1,3,0.7452229299363058
+2026-09-27 03:22:36.152419,lymphography,SVC,expected_error_reduction,0,1,4,0.7452229299363058
+2026-09-27 03:22:36.161223,lymphography,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 03:22:37.047838,lymphography,SVC,expected_error_reduction,0,2,1,0.08018867924528295
+2026-09-27 03:22:38.103572,lymphography,SVC,expected_error_reduction,0,2,2,0.3973214285714286
+2026-09-27 03:22:39.221408,lymphography,SVC,expected_error_reduction,0,2,3,0.5434782608695652
+2026-09-27 03:22:40.163767,lymphography,SVC,expected_error_reduction,0,2,4,0.5512820512820513
+2026-09-27 03:22:40.170788,lymphography,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 03:22:41.050039,lymphography,SVC,expected_error_reduction,0,3,1,0.13000000000000012
+2026-09-27 03:22:42.124243,lymphography,SVC,expected_error_reduction,0,3,2,0.7264150943396226
+2026-09-27 03:22:43.526182,lymphography,SVC,expected_error_reduction,0,3,3,0.6547619047619048
+2026-09-27 03:22:44.701113,lymphography,SVC,expected_error_reduction,0,3,4,0.7264150943396226
+2026-09-27 03:22:44.708627,lymphography,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 03:22:45.646879,lymphography,SVC,expected_error_reduction,0,4,1,0.0
+2026-09-27 03:22:46.653552,lymphography,SVC,expected_error_reduction,0,4,2,0.5786924939467313
+2026-09-27 03:22:47.726454,lymphography,SVC,expected_error_reduction,0,4,3,0.4592074592074592
+2026-09-27 03:22:48.652563,lymphography,SVC,expected_error_reduction,0,4,4,0.6116071428571428

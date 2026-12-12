@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:09:47.951666,systhetic-control,SVC,mcm_sampling,0,0,0,0.97
+2026-11-18 04:09:49.443527,systhetic-control,SVC,mcm_sampling,0,0,1,0.99
+2026-11-18 04:09:50.947087,systhetic-control,SVC,mcm_sampling,0,0,2,0.99
+2026-11-18 04:09:51.080339,systhetic-control,SVC,mcm_sampling,0,1,0,0.99
+2026-11-18 04:09:52.279855,systhetic-control,SVC,mcm_sampling,0,1,1,0.96
+2026-11-18 04:09:53.544530,systhetic-control,SVC,mcm_sampling,0,1,2,0.98
+2026-11-18 04:09:53.781944,systhetic-control,SVC,mcm_sampling,0,2,0,0.9299999999999999
+2026-11-18 04:09:54.909160,systhetic-control,SVC,mcm_sampling,0,2,1,0.99
+2026-11-18 04:09:56.137601,systhetic-control,SVC,mcm_sampling,0,2,2,1.0
+2026-11-18 04:09:56.290920,systhetic-control,SVC,mcm_sampling,0,3,0,0.98
+2026-11-18 04:09:57.524869,systhetic-control,SVC,mcm_sampling,0,3,1,0.99
+2026-11-18 04:09:58.719849,systhetic-control,SVC,mcm_sampling,0,3,2,0.99
+2026-11-18 04:09:58.861748,systhetic-control,SVC,mcm_sampling,0,4,0,0.89
+2026-11-18 04:10:00.317356,systhetic-control,SVC,mcm_sampling,0,4,1,0.9400000000000001
+2026-11-18 04:10:01.367766,systhetic-control,SVC,mcm_sampling,0,4,2,0.96

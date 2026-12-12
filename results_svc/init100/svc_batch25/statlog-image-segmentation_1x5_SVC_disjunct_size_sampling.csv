@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:08:18.155679,statlog-image-segmentation,SVC,disjunct_size_sampling,0,0,0,0.7575757575757576
+2026-11-18 04:08:18.313072,statlog-image-segmentation,SVC,disjunct_size_sampling,0,0,1,0.8585858585858586
+2026-11-18 04:08:18.418570,statlog-image-segmentation,SVC,disjunct_size_sampling,0,0,2,0.8661616161616161
+2026-11-18 04:08:18.454179,statlog-image-segmentation,SVC,disjunct_size_sampling,0,1,0,0.8484848484848485
+2026-11-18 04:08:18.732302,statlog-image-segmentation,SVC,disjunct_size_sampling,0,1,1,0.8762626262626263
+2026-11-18 04:08:19.010431,statlog-image-segmentation,SVC,disjunct_size_sampling,0,1,2,0.8863636363636364
+2026-11-18 04:08:19.423825,statlog-image-segmentation,SVC,disjunct_size_sampling,0,2,0,0.7171717171717171
+2026-11-18 04:08:19.573216,statlog-image-segmentation,SVC,disjunct_size_sampling,0,2,1,0.7803030303030303
+2026-11-18 04:08:19.812654,statlog-image-segmentation,SVC,disjunct_size_sampling,0,2,2,0.8383838383838383
+2026-11-18 04:08:19.904232,statlog-image-segmentation,SVC,disjunct_size_sampling,0,3,0,0.8282828282828283
+2026-11-18 04:08:20.328807,statlog-image-segmentation,SVC,disjunct_size_sampling,0,3,1,0.8434343434343434
+2026-11-18 04:08:20.904246,statlog-image-segmentation,SVC,disjunct_size_sampling,0,3,2,0.8333333333333334
+2026-11-18 04:08:21.058101,statlog-image-segmentation,SVC,disjunct_size_sampling,0,4,0,0.7323232323232323
+2026-11-18 04:08:21.483198,statlog-image-segmentation,SVC,disjunct_size_sampling,0,4,1,0.7601010101010102
+2026-11-18 04:08:21.974222,statlog-image-segmentation,SVC,disjunct_size_sampling,0,4,2,0.7904040404040404

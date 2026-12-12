@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:37.805012,first-order-theorem,SVC,harmfulness_sampling,0,0,0,0.057226065995902964
+2026-11-18 03:43:55.382328,first-order-theorem,SVC,harmfulness_sampling,0,0,1,0.07009476588428154
+2026-11-18 03:45:33.193344,first-order-theorem,SVC,harmfulness_sampling,0,0,2,0.06971515549980345
+2026-11-18 03:45:33.403553,first-order-theorem,SVC,harmfulness_sampling,0,1,0,0.02107187934526622
+2026-11-18 03:47:05.819826,first-order-theorem,SVC,harmfulness_sampling,0,1,1,0.023853177986596585
+2026-11-18 03:48:34.770160,first-order-theorem,SVC,harmfulness_sampling,0,1,2,0.039817047227343694
+2026-11-18 03:48:34.939420,first-order-theorem,SVC,harmfulness_sampling,0,2,0,0.0572338777542879
+2026-11-18 03:50:00.441112,first-order-theorem,SVC,harmfulness_sampling,0,2,1,0.044549027218475534
+2026-11-18 03:51:34.291949,first-order-theorem,SVC,harmfulness_sampling,0,2,2,0.03342405197956122
+2026-11-18 03:51:34.482350,first-order-theorem,SVC,harmfulness_sampling,0,3,0,0.06140809616373455
+2026-11-18 03:53:05.556087,first-order-theorem,SVC,harmfulness_sampling,0,3,1,0.0447814427218306
+2026-11-18 03:54:36.216207,first-order-theorem,SVC,harmfulness_sampling,0,3,2,0.0464303996004336
+2026-11-18 03:54:36.436691,first-order-theorem,SVC,harmfulness_sampling,0,4,0,0.07891357564474477
+2026-11-18 03:56:04.239043,first-order-theorem,SVC,harmfulness_sampling,0,4,1,0.018999932966809463
+2026-11-18 03:57:34.105026,first-order-theorem,SVC,harmfulness_sampling,0,4,2,0.08526157646404575

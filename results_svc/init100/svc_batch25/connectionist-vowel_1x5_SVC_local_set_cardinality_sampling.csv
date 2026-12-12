@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:14.947561,connectionist-vowel,SVC,local_set_cardinality_sampling,0,0,0,0.3666666666666667
+2026-11-18 03:42:17.905242,connectionist-vowel,SVC,local_set_cardinality_sampling,0,0,1,0.5166666666666666
+2026-11-18 03:42:19.491197,connectionist-vowel,SVC,local_set_cardinality_sampling,0,0,2,0.5444444444444445
+2026-11-18 03:42:19.565857,connectionist-vowel,SVC,local_set_cardinality_sampling,0,1,0,0.40555555555555556
+2026-11-18 03:42:20.936713,connectionist-vowel,SVC,local_set_cardinality_sampling,0,1,1,0.49444444444444446
+2026-11-18 03:42:24.010633,connectionist-vowel,SVC,local_set_cardinality_sampling,0,1,2,0.5555555555555556
+2026-11-18 03:42:24.141630,connectionist-vowel,SVC,local_set_cardinality_sampling,0,2,0,0.4833333333333333
+2026-11-18 03:42:26.889421,connectionist-vowel,SVC,local_set_cardinality_sampling,0,2,1,0.4833333333333333
+2026-11-18 03:42:28.772317,connectionist-vowel,SVC,local_set_cardinality_sampling,0,2,2,0.5333333333333332
+2026-11-18 03:42:28.895902,connectionist-vowel,SVC,local_set_cardinality_sampling,0,3,0,0.4388888888888889
+2026-11-18 03:42:31.697657,connectionist-vowel,SVC,local_set_cardinality_sampling,0,3,1,0.4444444444444444
+2026-11-18 03:42:34.413180,connectionist-vowel,SVC,local_set_cardinality_sampling,0,3,2,0.5166666666666666
+2026-11-18 03:42:34.730010,connectionist-vowel,SVC,local_set_cardinality_sampling,0,4,0,0.3944444444444445
+2026-11-18 03:42:37.887421,connectionist-vowel,SVC,local_set_cardinality_sampling,0,4,1,0.3944444444444445
+2026-11-18 03:42:41.344219,connectionist-vowel,SVC,local_set_cardinality_sampling,0,4,2,0.48888888888888893

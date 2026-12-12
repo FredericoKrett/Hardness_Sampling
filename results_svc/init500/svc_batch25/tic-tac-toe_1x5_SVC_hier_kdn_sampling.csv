@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:46:42.658995,tic-tac-toe,SVC,hier_kdn_sampling,0,0,0,0.942070963070239
+2026-11-20 12:46:47.814269,tic-tac-toe,SVC,hier_kdn_sampling,0,0,1,0.9654924514737598
+2026-11-20 12:46:49.456895,tic-tac-toe,SVC,hier_kdn_sampling,0,0,2,0.9652425778421434
+2026-11-20 12:46:50.844276,tic-tac-toe,SVC,hier_kdn_sampling,0,1,0,0.9535052669814748
+2026-11-20 12:46:55.738092,tic-tac-toe,SVC,hier_kdn_sampling,0,1,1,0.9654924514737598
+2026-11-20 12:46:57.338120,tic-tac-toe,SVC,hier_kdn_sampling,0,1,2,0.9654924514737598
+2026-11-20 12:46:58.455721,tic-tac-toe,SVC,hier_kdn_sampling,0,2,0,0.7290570878768441
+2026-11-20 12:47:02.822807,tic-tac-toe,SVC,hier_kdn_sampling,0,2,1,0.8072531057849166
+2026-11-20 12:47:04.843294,tic-tac-toe,SVC,hier_kdn_sampling,0,2,2,0.8450844091360477
+2026-11-20 12:47:06.014099,tic-tac-toe,SVC,hier_kdn_sampling,0,3,0,0.8684325881395203
+2026-11-20 12:47:10.848107,tic-tac-toe,SVC,hier_kdn_sampling,0,3,1,0.9053635575374706
+2026-11-20 12:47:12.495119,tic-tac-toe,SVC,hier_kdn_sampling,0,3,2,0.9419135089106502
+2026-11-20 12:47:13.437229,tic-tac-toe,SVC,hier_kdn_sampling,0,4,0,0.7789920287991772
+2026-11-20 12:47:17.103023,tic-tac-toe,SVC,hier_kdn_sampling,0,4,1,0.8433537316257649
+2026-11-20 12:47:18.037436,tic-tac-toe,SVC,hier_kdn_sampling,0,4,2,0.8684325881395203

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:24:13.144568,mammographic-mass,SVC,usefulness_sampling,0,0,0,0.0
+2026-09-27 04:24:13.212199,mammographic-mass,SVC,usefulness_sampling,0,0,1,0.0
+2026-09-27 04:24:13.268932,mammographic-mass,SVC,usefulness_sampling,0,0,2,0.44802551974480254
+2026-09-27 04:24:13.327269,mammographic-mass,SVC,usefulness_sampling,0,0,3,0.5722008974428285
+2026-09-27 04:24:13.386356,mammographic-mass,SVC,usefulness_sampling,0,0,4,0.5822962882804892
+2026-09-27 04:24:13.400968,mammographic-mass,SVC,usefulness_sampling,0,1,0,0.0
+2026-09-27 04:24:13.463426,mammographic-mass,SVC,usefulness_sampling,0,1,1,0.0
+2026-09-27 04:24:13.524645,mammographic-mass,SVC,usefulness_sampling,0,1,2,-0.01040813939890084
+2026-09-27 04:24:13.582358,mammographic-mass,SVC,usefulness_sampling,0,1,3,0.6292243321532025
+2026-09-27 04:24:13.638168,mammographic-mass,SVC,usefulness_sampling,0,1,4,0.5965048114146665
+2026-09-27 04:24:13.656844,mammographic-mass,SVC,usefulness_sampling,0,2,0,0.0
+2026-09-27 04:24:13.715549,mammographic-mass,SVC,usefulness_sampling,0,2,1,0.009735744089012566
+2026-09-27 04:24:13.771771,mammographic-mass,SVC,usefulness_sampling,0,2,2,0.6169111302847282
+2026-09-27 04:24:13.831261,mammographic-mass,SVC,usefulness_sampling,0,2,3,0.6381649795390911
+2026-09-27 04:24:13.889241,mammographic-mass,SVC,usefulness_sampling,0,2,4,0.42213800022294057
+2026-09-27 04:24:13.896222,mammographic-mass,SVC,usefulness_sampling,0,3,0,0.4979722518676628
+2026-09-27 04:24:13.953935,mammographic-mass,SVC,usefulness_sampling,0,3,1,0.036077057793345024
+2026-09-27 04:24:14.013377,mammographic-mass,SVC,usefulness_sampling,0,3,2,0.6653959263696765
+2026-09-27 04:24:14.073373,mammographic-mass,SVC,usefulness_sampling,0,3,3,0.29982905982905983
+2026-09-27 04:24:14.139307,mammographic-mass,SVC,usefulness_sampling,0,3,4,0.631498135556043
+2026-09-27 04:24:14.147629,mammographic-mass,SVC,usefulness_sampling,0,4,0,0.0
+2026-09-27 04:24:14.213508,mammographic-mass,SVC,usefulness_sampling,0,4,1,0.5378050114892221
+2026-09-27 04:24:14.287726,mammographic-mass,SVC,usefulness_sampling,0,4,2,0.5440906637884512
+2026-09-27 04:24:14.357091,mammographic-mass,SVC,usefulness_sampling,0,4,3,0.5634946411172459
+2026-09-27 04:24:14.423039,mammographic-mass,SVC,usefulness_sampling,0,4,4,0.609841827768014

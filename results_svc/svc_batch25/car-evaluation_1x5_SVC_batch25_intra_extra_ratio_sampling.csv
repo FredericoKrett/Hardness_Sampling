@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:56.023646,car-evaluation,SVC,intra_extra_ratio_sampling,0,0,0,0.0
+2026-09-27 02:05:56.043040,car-evaluation,SVC,intra_extra_ratio_sampling,0,0,1,0.05390259089801552
+2026-09-27 02:05:57.165887,car-evaluation,SVC,intra_extra_ratio_sampling,0,0,2,0.1634216487236264
+2026-09-27 02:05:58.225792,car-evaluation,SVC,intra_extra_ratio_sampling,0,0,3,0.23644655861510921
+2026-09-27 02:05:59.244485,car-evaluation,SVC,intra_extra_ratio_sampling,0,0,4,0.36591797966253203
+2026-09-27 02:05:59.250627,car-evaluation,SVC,intra_extra_ratio_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:06:00.355006,car-evaluation,SVC,intra_extra_ratio_sampling,0,1,1,0.26520145052391153
+2026-09-27 02:06:01.426182,car-evaluation,SVC,intra_extra_ratio_sampling,0,1,2,0.38882310693557465
+2026-09-27 02:06:02.561872,car-evaluation,SVC,intra_extra_ratio_sampling,0,1,3,0.3997149761447426
+2026-09-27 02:06:03.588235,car-evaluation,SVC,intra_extra_ratio_sampling,0,1,4,0.40201978136387295
+2026-09-27 02:06:03.596427,car-evaluation,SVC,intra_extra_ratio_sampling,0,2,0,0.0
+2026-09-27 02:06:03.608504,car-evaluation,SVC,intra_extra_ratio_sampling,0,2,1,0.036262832586147375
+2026-09-27 02:06:04.663396,car-evaluation,SVC,intra_extra_ratio_sampling,0,2,2,0.08733612935559598
+2026-09-27 02:06:05.757672,car-evaluation,SVC,intra_extra_ratio_sampling,0,2,3,0.1379171490411235
+2026-09-27 02:06:06.992397,car-evaluation,SVC,intra_extra_ratio_sampling,0,2,4,0.41181161853593007
+2026-09-27 02:06:06.998476,car-evaluation,SVC,intra_extra_ratio_sampling,0,3,0,0.0
+2026-09-27 02:06:07.007109,car-evaluation,SVC,intra_extra_ratio_sampling,0,3,1,0.08554216867469877
+2026-09-27 02:06:08.317787,car-evaluation,SVC,intra_extra_ratio_sampling,0,3,2,0.016049658874846218
+2026-09-27 02:06:09.490011,car-evaluation,SVC,intra_extra_ratio_sampling,0,3,3,0.28500777165465585
+2026-09-27 02:06:10.617414,car-evaluation,SVC,intra_extra_ratio_sampling,0,3,4,0.34480169596325405
+2026-09-27 02:06:10.624277,car-evaluation,SVC,intra_extra_ratio_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:06:11.826855,car-evaluation,SVC,intra_extra_ratio_sampling,0,4,1,0.026744475481926044
+2026-09-27 02:06:12.990043,car-evaluation,SVC,intra_extra_ratio_sampling,0,4,2,0.0729833894256866
+2026-09-27 02:06:14.111609,car-evaluation,SVC,intra_extra_ratio_sampling,0,4,3,0.37134730339325794
+2026-09-27 02:06:15.228019,car-evaluation,SVC,intra_extra_ratio_sampling,0,4,4,0.3702960926585246

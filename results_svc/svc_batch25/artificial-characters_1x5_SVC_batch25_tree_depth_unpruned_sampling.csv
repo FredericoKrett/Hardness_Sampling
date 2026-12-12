@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:52:42.970265,artificial-characters,SVC,tree_depth_unpruned_sampling,0,0,0,0.09257016875044066
+2026-09-27 01:52:45.319816,artificial-characters,SVC,tree_depth_unpruned_sampling,0,0,1,0.032958560464382614
+2026-09-27 01:52:47.651247,artificial-characters,SVC,tree_depth_unpruned_sampling,0,0,2,0.09435960621193107
+2026-09-27 01:52:49.934250,artificial-characters,SVC,tree_depth_unpruned_sampling,0,0,3,0.12042533122083587
+2026-09-27 01:52:51.851870,artificial-characters,SVC,tree_depth_unpruned_sampling,0,0,4,0.1448085516817499
+2026-09-27 01:52:51.861610,artificial-characters,SVC,tree_depth_unpruned_sampling,0,1,0,0.147976297402156
+2026-09-27 01:52:53.915348,artificial-characters,SVC,tree_depth_unpruned_sampling,0,1,1,0.0004836559042092903
+2026-09-27 01:52:56.088974,artificial-characters,SVC,tree_depth_unpruned_sampling,0,1,2,0.08428425770144832
+2026-09-27 01:52:57.975538,artificial-characters,SVC,tree_depth_unpruned_sampling,0,1,3,0.1137477099741252
+2026-09-27 01:52:59.890833,artificial-characters,SVC,tree_depth_unpruned_sampling,0,1,4,0.17103894005493614
+2026-09-27 01:52:59.903441,artificial-characters,SVC,tree_depth_unpruned_sampling,0,2,0,0.14996104355164364
+2026-09-27 01:53:01.780831,artificial-characters,SVC,tree_depth_unpruned_sampling,0,2,1,0.032225705932909965
+2026-09-27 01:53:03.685768,artificial-characters,SVC,tree_depth_unpruned_sampling,0,2,2,0.11309664688014087
+2026-09-27 01:53:05.589278,artificial-characters,SVC,tree_depth_unpruned_sampling,0,2,3,0.14883991087025095
+2026-09-27 01:53:07.771799,artificial-characters,SVC,tree_depth_unpruned_sampling,0,2,4,0.1805129472891197
+2026-09-27 01:53:07.786165,artificial-characters,SVC,tree_depth_unpruned_sampling,0,3,0,0.09675183125230424
+2026-09-27 01:53:10.058099,artificial-characters,SVC,tree_depth_unpruned_sampling,0,3,1,0.05720997983421039
+2026-09-27 01:53:12.117476,artificial-characters,SVC,tree_depth_unpruned_sampling,0,3,2,0.09172609351432892
+2026-09-27 01:53:14.018842,artificial-characters,SVC,tree_depth_unpruned_sampling,0,3,3,0.095236296089794
+2026-09-27 01:53:15.940731,artificial-characters,SVC,tree_depth_unpruned_sampling,0,3,4,0.14791806118992468
+2026-09-27 01:53:15.949992,artificial-characters,SVC,tree_depth_unpruned_sampling,0,4,0,0.1523614400437897
+2026-09-27 01:53:17.824258,artificial-characters,SVC,tree_depth_unpruned_sampling,0,4,1,0.07924762542065189
+2026-09-27 01:53:19.737671,artificial-characters,SVC,tree_depth_unpruned_sampling,0,4,2,0.11338265436279982
+2026-09-27 01:53:22.009472,artificial-characters,SVC,tree_depth_unpruned_sampling,0,4,3,0.1724217090734157
+2026-09-27 01:53:24.189240,artificial-characters,SVC,tree_depth_unpruned_sampling,0,4,4,0.1530830898369444

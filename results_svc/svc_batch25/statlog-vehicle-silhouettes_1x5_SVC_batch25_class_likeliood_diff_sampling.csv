@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:48:34.344643,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,0,0,0.03149606299212604
+2026-09-27 12:48:34.468810,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,0,1,0.12484927186717365
+2026-09-27 12:48:34.640373,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,0,2,0.24789160790819853
+2026-09-27 12:48:34.875266,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,0,3,0.20933873641554612
+2026-09-27 12:48:35.066879,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,0,4,0.3491397204668112
+2026-09-27 12:48:35.079817,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,1,0,0.11654609101516922
+2026-09-27 12:48:35.123063,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,1,1,0.12939156263052864
+2026-09-27 12:48:35.141290,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,1,2,0.3861127928095748
+2026-09-27 12:48:35.343567,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,1,3,0.4945321992709599
+2026-09-27 12:48:35.615938,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,1,4,0.5184285514084177
+2026-09-27 12:48:35.634038,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,2,0,0.11006629366683907
+2026-09-27 12:48:35.878510,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,2,1,0.0844813898099287
+2026-09-27 12:48:35.992949,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,2,2,0.062293094605306076
+2026-09-27 12:48:36.114501,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,2,3,0.19550100340691656
+2026-09-27 12:48:36.318774,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,2,4,0.2185062356952684
+2026-09-27 12:48:36.337092,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,3,0,0.11975109472228629
+2026-09-27 12:48:36.505783,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,3,1,0.19404574497638682
+2026-09-27 12:48:36.657592,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,3,2,0.4023822817792667
+2026-09-27 12:48:36.819588,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,3,3,0.3883630289532294
+2026-09-27 12:48:37.031690,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,3,4,0.4655380894800484
+2026-09-27 12:48:37.052755,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,4,0,0.1456408842318122
+2026-09-27 12:48:37.189613,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,4,1,0.2113859076061596
+2026-09-27 12:48:37.362696,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,4,2,0.3704014156654559
+2026-09-27 12:48:37.528056,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,4,3,0.41715990119774427
+2026-09-27 12:48:37.723122,statlog-vehicle-silhouettes,SVC,class_likeliood_diff_sampling,0,4,4,0.4723917804389357

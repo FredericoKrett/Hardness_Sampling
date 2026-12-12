@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:53:47.936767,phoneme,SVC,disjunct_size_sampling,0,0,0,0.5357986357705584
+2026-11-19 13:53:48.815497,phoneme,SVC,disjunct_size_sampling,0,0,1,0.5497709287796751
+2026-11-19 13:53:50.091611,phoneme,SVC,disjunct_size_sampling,0,0,2,0.5644624044103861
+2026-11-19 13:53:50.305937,phoneme,SVC,disjunct_size_sampling,0,1,0,0.5003493459169523
+2026-11-19 13:53:51.055159,phoneme,SVC,disjunct_size_sampling,0,1,1,0.49195216056290114
+2026-11-19 13:53:52.419973,phoneme,SVC,disjunct_size_sampling,0,1,2,0.5253270486813049
+2026-11-19 13:53:52.975102,phoneme,SVC,disjunct_size_sampling,0,2,0,0.46441332689521975
+2026-11-19 13:53:54.013583,phoneme,SVC,disjunct_size_sampling,0,2,1,0.4994012489111298
+2026-11-19 13:53:55.113505,phoneme,SVC,disjunct_size_sampling,0,2,2,0.5196715557277898
+2026-11-19 13:53:55.446955,phoneme,SVC,disjunct_size_sampling,0,3,0,0.46540294065745413
+2026-11-19 13:53:56.141584,phoneme,SVC,disjunct_size_sampling,0,3,1,0.5006378226725829
+2026-11-19 13:53:56.586836,phoneme,SVC,disjunct_size_sampling,0,3,2,0.5251793918475851
+2026-11-19 13:53:56.665286,phoneme,SVC,disjunct_size_sampling,0,4,0,0.5168795334350634
+2026-11-19 13:53:57.267047,phoneme,SVC,disjunct_size_sampling,0,4,1,0.5394552561717427
+2026-11-19 13:53:58.248598,phoneme,SVC,disjunct_size_sampling,0,4,2,0.5390203361310049

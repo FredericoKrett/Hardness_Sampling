@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 14:20:55.808839,wilt,SVC,harmfulness_sampling,0,0,0,0.0
+2026-11-19 14:21:06.076008,wilt,SVC,harmfulness_sampling,0,0,1,0.0
+2026-11-19 14:21:16.030841,wilt,SVC,harmfulness_sampling,0,0,2,0.0
+2026-11-19 14:21:16.287332,wilt,SVC,harmfulness_sampling,0,1,0,0.0
+2026-11-19 14:21:27.440611,wilt,SVC,harmfulness_sampling,0,1,1,0.0
+2026-11-19 14:21:39.176397,wilt,SVC,harmfulness_sampling,0,1,2,0.0
+2026-11-19 14:21:39.378447,wilt,SVC,harmfulness_sampling,0,2,0,0.0
+2026-11-19 14:21:49.707299,wilt,SVC,harmfulness_sampling,0,2,1,0.0
+2026-11-19 14:22:01.802054,wilt,SVC,harmfulness_sampling,0,2,2,0.0
+2026-11-19 14:22:02.004046,wilt,SVC,harmfulness_sampling,0,3,0,0.0
+2026-11-19 14:22:13.865522,wilt,SVC,harmfulness_sampling,0,3,1,0.0
+2026-11-19 14:22:22.273160,wilt,SVC,harmfulness_sampling,0,3,2,0.0
+2026-11-19 14:22:22.502106,wilt,SVC,harmfulness_sampling,0,4,0,0.0
+2026-11-19 14:22:32.396882,wilt,SVC,harmfulness_sampling,0,4,1,0.2559977617682031
+2026-11-19 14:22:41.788765,wilt,SVC,harmfulness_sampling,0,4,2,0.7363993924997079

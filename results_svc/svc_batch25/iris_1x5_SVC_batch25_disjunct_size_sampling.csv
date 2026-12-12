@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:15:22.945964,iris,SVC,disjunct_size_sampling,0,0,0,0.8
+2026-09-27 03:15:22.965477,iris,SVC,disjunct_size_sampling,0,0,1,0.5
+2026-09-27 03:15:22.977555,iris,SVC,disjunct_size_sampling,0,0,2,0.5
+2026-09-27 03:15:22.990758,iris,SVC,disjunct_size_sampling,0,0,3,1.0
+2026-09-27 03:15:23.004724,iris,SVC,disjunct_size_sampling,0,0,4,1.0
+2026-09-27 03:15:23.010322,iris,SVC,disjunct_size_sampling,0,1,0,0.5
+2026-09-27 03:15:23.023298,iris,SVC,disjunct_size_sampling,0,1,1,0.44999999999999996
+2026-09-27 03:15:23.035038,iris,SVC,disjunct_size_sampling,0,1,2,0.5
+2026-09-27 03:15:23.048387,iris,SVC,disjunct_size_sampling,0,1,3,0.5
+2026-09-27 03:15:23.067691,iris,SVC,disjunct_size_sampling,0,1,4,0.9
+2026-09-27 03:15:23.075140,iris,SVC,disjunct_size_sampling,0,2,0,0.5
+2026-09-27 03:15:23.088452,iris,SVC,disjunct_size_sampling,0,2,1,0.75
+2026-09-27 03:15:23.101928,iris,SVC,disjunct_size_sampling,0,2,2,0.5
+2026-09-27 03:15:23.115162,iris,SVC,disjunct_size_sampling,0,2,3,0.9
+2026-09-27 03:15:23.129290,iris,SVC,disjunct_size_sampling,0,2,4,0.9
+2026-09-27 03:15:23.135046,iris,SVC,disjunct_size_sampling,0,3,0,0.5
+2026-09-27 03:15:23.183818,iris,SVC,disjunct_size_sampling,0,3,1,0.95
+2026-09-27 03:15:23.200840,iris,SVC,disjunct_size_sampling,0,3,2,1.0
+2026-09-27 03:15:23.214605,iris,SVC,disjunct_size_sampling,0,3,3,1.0
+2026-09-27 03:15:23.228859,iris,SVC,disjunct_size_sampling,0,3,4,1.0
+2026-09-27 03:15:23.243158,iris,SVC,disjunct_size_sampling,0,4,0,0.5
+2026-09-27 03:15:23.262282,iris,SVC,disjunct_size_sampling,0,4,1,0.6
+2026-09-27 03:15:23.290319,iris,SVC,disjunct_size_sampling,0,4,2,0.75
+2026-09-27 03:15:23.318034,iris,SVC,disjunct_size_sampling,0,4,3,0.85
+2026-09-27 03:15:23.346425,iris,SVC,disjunct_size_sampling,0,4,4,0.85

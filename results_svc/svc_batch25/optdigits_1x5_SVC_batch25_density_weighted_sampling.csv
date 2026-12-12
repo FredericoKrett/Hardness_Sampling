@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 08:49:59.745417,optdigits,SVC,density_weighted_sampling,0,0,0,0.6165718013507977
+2026-09-27 08:50:00.127506,optdigits,SVC,density_weighted_sampling,0,0,1,0.19405308864636672
+2026-09-27 08:50:00.501995,optdigits,SVC,density_weighted_sampling,0,0,2,0.1783113772770395
+2026-09-27 08:50:00.844729,optdigits,SVC,density_weighted_sampling,0,0,3,0.17338797790229799
+2026-09-27 08:50:01.255733,optdigits,SVC,density_weighted_sampling,0,0,4,0.1615716538556382
+2026-09-27 08:50:01.269802,optdigits,SVC,density_weighted_sampling,0,1,0,0.48785909246441295
+2026-09-27 08:50:01.667305,optdigits,SVC,density_weighted_sampling,0,1,1,0.21717051509613094
+2026-09-27 08:50:02.080891,optdigits,SVC,density_weighted_sampling,0,1,2,0.2161833404619522
+2026-09-27 08:50:02.483970,optdigits,SVC,density_weighted_sampling,0,1,3,0.21420692077990522
+2026-09-27 08:50:02.905907,optdigits,SVC,density_weighted_sampling,0,1,4,0.2211048479600065
+2026-09-27 08:50:02.921151,optdigits,SVC,density_weighted_sampling,0,2,0,0.5748252043534408
+2026-09-27 08:50:03.273818,optdigits,SVC,density_weighted_sampling,0,2,1,0.05819817699230079
+2026-09-27 08:50:03.682210,optdigits,SVC,density_weighted_sampling,0,2,2,0.048328548053200526
+2026-09-27 08:50:04.105863,optdigits,SVC,density_weighted_sampling,0,2,3,0.03946389597614586
+2026-09-27 08:50:04.535138,optdigits,SVC,density_weighted_sampling,0,2,4,0.02763298533378178
+2026-09-27 08:50:04.564640,optdigits,SVC,density_weighted_sampling,0,3,0,0.6145540236353404
+2026-09-27 08:50:04.972790,optdigits,SVC,density_weighted_sampling,0,3,1,0.32709720871061887
+2026-09-27 08:50:05.381033,optdigits,SVC,density_weighted_sampling,0,3,2,0.31212840598495306
+2026-09-27 08:50:05.783437,optdigits,SVC,density_weighted_sampling,0,3,3,0.3050857757333807
+2026-09-27 08:50:06.219097,optdigits,SVC,density_weighted_sampling,0,3,4,0.29211786819718455
+2026-09-27 08:50:06.232901,optdigits,SVC,density_weighted_sampling,0,4,0,0.40594578337621856
+2026-09-27 08:50:06.607937,optdigits,SVC,density_weighted_sampling,0,4,1,0.16533723277146928
+2026-09-27 08:50:07.012674,optdigits,SVC,density_weighted_sampling,0,4,2,0.03650959578065227
+2026-09-27 08:50:07.393845,optdigits,SVC,density_weighted_sampling,0,4,3,0.018745373439277513
+2026-09-27 08:50:07.763448,optdigits,SVC,density_weighted_sampling,0,4,4,0.014801347559131539

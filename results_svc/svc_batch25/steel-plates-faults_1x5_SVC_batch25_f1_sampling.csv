@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:56:54.521023,steel-plates-faults,SVC,f1_sampling,0,0,0,0.24841003622702273
+2026-09-27 12:56:54.601271,steel-plates-faults,SVC,f1_sampling,0,0,1,0.0
+2026-09-27 12:56:54.625259,steel-plates-faults,SVC,f1_sampling,0,0,2,0.12804964371667205
+2026-09-27 12:56:54.689114,steel-plates-faults,SVC,f1_sampling,0,0,3,0.3510741691689514
+2026-09-27 12:56:54.791347,steel-plates-faults,SVC,f1_sampling,0,0,4,0.3848055397749083
+2026-09-27 12:56:54.815025,steel-plates-faults,SVC,f1_sampling,0,1,0,0.0
+2026-09-27 12:56:54.839874,steel-plates-faults,SVC,f1_sampling,0,1,1,0.18980908608803249
+2026-09-27 12:56:54.918435,steel-plates-faults,SVC,f1_sampling,0,1,2,0.2626092498179169
+2026-09-27 12:56:54.965241,steel-plates-faults,SVC,f1_sampling,0,1,3,0.37666603198781423
+2026-09-27 12:56:55.044645,steel-plates-faults,SVC,f1_sampling,0,1,4,0.6578576079878447
+2026-09-27 12:56:55.065674,steel-plates-faults,SVC,f1_sampling,0,2,0,0.18980908608803249
+2026-09-27 12:56:55.105136,steel-plates-faults,SVC,f1_sampling,0,2,1,0.2027279189621468
+2026-09-27 12:56:55.193099,steel-plates-faults,SVC,f1_sampling,0,2,2,0.537525241193628
+2026-09-27 12:56:55.244189,steel-plates-faults,SVC,f1_sampling,0,2,3,0.5680532271584241
+2026-09-27 12:56:55.294832,steel-plates-faults,SVC,f1_sampling,0,2,4,0.5836463139821869
+2026-09-27 12:56:55.302002,steel-plates-faults,SVC,f1_sampling,0,3,0,0.4221616654520105
+2026-09-27 12:56:55.331455,steel-plates-faults,SVC,f1_sampling,0,3,1,0.18487394957983205
+2026-09-27 12:56:55.364006,steel-plates-faults,SVC,f1_sampling,0,3,2,0.07639039169011042
+2026-09-27 12:56:55.398147,steel-plates-faults,SVC,f1_sampling,0,3,3,0.4738052418998202
+2026-09-27 12:56:55.443122,steel-plates-faults,SVC,f1_sampling,0,3,4,0.5429008567931457
+2026-09-27 12:56:55.453559,steel-plates-faults,SVC,f1_sampling,0,4,0,0.0
+2026-09-27 12:56:55.467370,steel-plates-faults,SVC,f1_sampling,0,4,1,0.0027538094363870336
+2026-09-27 12:56:55.508018,steel-plates-faults,SVC,f1_sampling,0,4,2,0.24211824910901947
+2026-09-27 12:56:55.546502,steel-plates-faults,SVC,f1_sampling,0,4,3,0.668050318451155
+2026-09-27 12:56:55.587906,steel-plates-faults,SVC,f1_sampling,0,4,4,0.6455954651693845

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:45:03.753288,molecular-splice-junction,SVC,borderline_points_sampling,0,0,0,0.40956969395395126
+2026-11-18 03:47:07.960063,molecular-splice-junction,SVC,borderline_points_sampling,0,0,1,0.7977281544487875
+2026-11-18 03:49:32.134823,molecular-splice-junction,SVC,borderline_points_sampling,0,0,2,0.7248590947907771
+2026-11-18 03:49:32.204301,molecular-splice-junction,SVC,borderline_points_sampling,0,1,0,0.38204939267127314
+2026-11-18 03:51:55.211076,molecular-splice-junction,SVC,borderline_points_sampling,0,1,1,0.34292679239578205
+2026-11-18 03:54:15.580930,molecular-splice-junction,SVC,borderline_points_sampling,0,1,2,0.5654008625456154
+2026-11-18 03:54:15.851355,molecular-splice-junction,SVC,borderline_points_sampling,0,2,0,0.049406036607539616
+2026-11-18 03:56:23.719239,molecular-splice-junction,SVC,borderline_points_sampling,0,2,1,0.11371682076866785
+2026-11-18 03:58:46.405544,molecular-splice-junction,SVC,borderline_points_sampling,0,2,2,0.348491661982387
+2026-11-18 03:58:46.796545,molecular-splice-junction,SVC,borderline_points_sampling,0,3,0,0.20880243161094225
+2026-11-18 04:00:59.740146,molecular-splice-junction,SVC,borderline_points_sampling,0,3,1,0.5286790746403642
+2026-11-18 04:03:10.528138,molecular-splice-junction,SVC,borderline_points_sampling,0,3,2,0.5505038794256666
+2026-11-18 04:03:10.952422,molecular-splice-junction,SVC,borderline_points_sampling,0,4,0,0.3527253939550504
+2026-11-18 04:05:22.433136,molecular-splice-junction,SVC,borderline_points_sampling,0,4,1,0.6770922691555434
+2026-11-18 04:07:34.787569,molecular-splice-junction,SVC,borderline_points_sampling,0,4,2,0.7606243277720803

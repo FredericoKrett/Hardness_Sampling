@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 20:46:17.076093,voting,SVC,expected_error_reduction,0,0,0,0.7706905640484977
+2026-09-27 20:46:18.555728,voting,SVC,expected_error_reduction,0,0,1,0.9054347826086957
+2026-09-27 20:46:20.358735,voting,SVC,expected_error_reduction,0,0,2,0.9054347826086957
+2026-09-27 20:46:22.342683,voting,SVC,expected_error_reduction,0,0,3,0.9054347826086957
+2026-09-27 20:46:25.260764,voting,SVC,expected_error_reduction,0,0,4,0.9054347826086957
+2026-09-27 20:46:25.267662,voting,SVC,expected_error_reduction,0,1,0,0.10547263681592056
+2026-09-27 20:46:26.750298,voting,SVC,expected_error_reduction,0,1,1,0.39924670433145004
+2026-09-27 20:46:28.386767,voting,SVC,expected_error_reduction,0,1,2,0.5492227979274612
+2026-09-27 20:46:30.245031,voting,SVC,expected_error_reduction,0,1,3,0.8760330578512396
+2026-09-27 20:46:32.340636,voting,SVC,expected_error_reduction,0,1,4,0.8504297994269341
+2026-09-27 20:46:32.349600,voting,SVC,expected_error_reduction,0,2,0,0.10547263681592056
+2026-09-27 20:46:33.759859,voting,SVC,expected_error_reduction,0,2,1,0.8108695652173913
+2026-09-27 20:46:35.516438,voting,SVC,expected_error_reduction,0,2,2,0.7861240098333788
+2026-09-27 20:46:37.603146,voting,SVC,expected_error_reduction,0,2,3,0.8336520076481836
+2026-09-27 20:46:39.955972,voting,SVC,expected_error_reduction,0,2,4,0.8108695652173913
+2026-09-27 20:46:39.964727,voting,SVC,expected_error_reduction,0,3,0,0.8742411101474414
+2026-09-27 20:46:41.369994,voting,SVC,expected_error_reduction,0,3,1,0.9011925042589438
+2026-09-27 20:46:43.182004,voting,SVC,expected_error_reduction,0,3,2,0.9263336155800169
+2026-09-27 20:46:45.157002,voting,SVC,expected_error_reduction,0,3,3,0.9754445385266723
+2026-09-27 20:46:47.359272,voting,SVC,expected_error_reduction,0,3,4,0.9754445385266723
+2026-09-27 20:46:47.367024,voting,SVC,expected_error_reduction,0,4,0,0.5055596738324686
+2026-09-27 20:46:48.785499,voting,SVC,expected_error_reduction,0,4,1,0.7615131578947368
+2026-09-27 20:46:50.820800,voting,SVC,expected_error_reduction,0,4,2,0.8535353535353536
+2026-09-27 20:46:53.326918,voting,SVC,expected_error_reduction,0,4,3,0.8535353535353536
+2026-09-27 20:46:55.895844,voting,SVC,expected_error_reduction,0,4,4,0.8535353535353536

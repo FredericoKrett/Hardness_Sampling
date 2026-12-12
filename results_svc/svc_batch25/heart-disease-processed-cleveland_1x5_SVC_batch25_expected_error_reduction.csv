@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:03:38.450287,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,0,0.332116788321168
+2026-09-27 03:03:41.001080,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,1,0.2711397058823529
+2026-09-27 03:03:44.716577,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,2,0.3558310376492193
+2026-09-27 03:03:50.969190,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,3,0.33333333333333337
+2026-09-27 03:03:56.634182,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,4,0.44846292947558763
+2026-09-27 03:03:56.650834,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,0,-0.044967880085653
+2026-09-27 03:03:59.200133,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,1,0.09507754551584635
+2026-09-27 03:04:02.789137,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,2,0.30807622504537213
+2026-09-27 03:04:07.565212,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,3,0.300705467372134
+2026-09-27 03:04:13.484510,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,4,0.2129032258064515
+2026-09-27 03:04:13.490655,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,0,0.01984877126654061
+2026-09-27 03:04:15.964583,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,1,0.24466268146883008
+2026-09-27 03:04:19.542457,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,2,0.21407333994053512
+2026-09-27 03:04:24.468627,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,3,0.1664979757085021
+2026-09-27 03:04:30.105554,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,4,0.18946850393700787
+2026-09-27 03:04:30.113425,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,0,0.2142857142857143
+2026-09-27 03:04:32.586391,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,1,0.3068391866913125
+2026-09-27 03:04:36.498969,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,2,0.2948090107737512
+2026-09-27 03:04:40.904440,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,3,0.2668621700879764
+2026-09-27 03:04:46.101362,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,4,0.2944785276073618
+2026-09-27 03:04:46.109468,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,0,0.1863618752421542
+2026-09-27 03:04:48.761751,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,1,0.24860853432282015
+2026-09-27 03:04:52.536716,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,2,0.3248532289628179
+2026-09-27 03:04:57.122517,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,3,0.2603550295857987
+2026-09-27 03:05:02.776329,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,4,0.26650366748166265

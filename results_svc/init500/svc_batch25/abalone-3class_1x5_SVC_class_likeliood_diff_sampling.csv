@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:28.682446,abalone-3class,SVC,class_likeliood_diff_sampling,0,0,0,0.48181558859927376
+2026-11-19 13:34:34.043430,abalone-3class,SVC,class_likeliood_diff_sampling,0,0,1,0.47957943905171996
+2026-11-19 13:34:35.474420,abalone-3class,SVC,class_likeliood_diff_sampling,0,0,2,0.4830953137478853
+2026-11-19 13:34:36.327781,abalone-3class,SVC,class_likeliood_diff_sampling,0,1,0,0.5019181064967018
+2026-11-19 13:34:37.886985,abalone-3class,SVC,class_likeliood_diff_sampling,0,1,1,0.5125197228510667
+2026-11-19 13:34:39.242242,abalone-3class,SVC,class_likeliood_diff_sampling,0,1,2,0.5174235580152229
+2026-11-19 13:34:39.771989,abalone-3class,SVC,class_likeliood_diff_sampling,0,2,0,0.44604435866893843
+2026-11-19 13:34:40.992297,abalone-3class,SVC,class_likeliood_diff_sampling,0,2,1,0.44101110293136336
+2026-11-19 13:34:41.930205,abalone-3class,SVC,class_likeliood_diff_sampling,0,2,2,0.45542071685019847
+2026-11-19 13:34:42.428763,abalone-3class,SVC,class_likeliood_diff_sampling,0,3,0,0.4645124373812404
+2026-11-19 13:34:43.685818,abalone-3class,SVC,class_likeliood_diff_sampling,0,3,1,0.46801158463761294
+2026-11-19 13:34:44.419958,abalone-3class,SVC,class_likeliood_diff_sampling,0,3,2,0.46446271354439983
+2026-11-19 13:34:45.267771,abalone-3class,SVC,class_likeliood_diff_sampling,0,4,0,0.4453556611277114
+2026-11-19 13:34:46.206303,abalone-3class,SVC,class_likeliood_diff_sampling,0,4,1,0.42882771260050856
+2026-11-19 13:34:47.699558,abalone-3class,SVC,class_likeliood_diff_sampling,0,4,2,0.4418137265438601

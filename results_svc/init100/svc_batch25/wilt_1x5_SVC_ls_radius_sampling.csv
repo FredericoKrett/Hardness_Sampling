@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:24:40.303507,wilt,SVC,ls_radius_sampling,0,0,0,0.0
+2026-11-18 04:25:03.653138,wilt,SVC,ls_radius_sampling,0,0,1,0.0
+2026-11-18 04:25:23.293586,wilt,SVC,ls_radius_sampling,0,0,2,0.0
+2026-11-18 04:25:23.442814,wilt,SVC,ls_radius_sampling,0,1,0,0.0
+2026-11-18 04:25:47.146101,wilt,SVC,ls_radius_sampling,0,1,1,0.0
+2026-11-18 04:26:09.516236,wilt,SVC,ls_radius_sampling,0,1,2,0.0
+2026-11-18 04:26:09.589077,wilt,SVC,ls_radius_sampling,0,2,0,0.0
+2026-11-18 04:26:30.038989,wilt,SVC,ls_radius_sampling,0,2,1,0.0
+2026-11-18 04:26:48.768881,wilt,SVC,ls_radius_sampling,0,2,2,0.0
+2026-11-18 04:26:48.899232,wilt,SVC,ls_radius_sampling,0,3,0,0.0
+2026-11-18 04:27:09.152066,wilt,SVC,ls_radius_sampling,0,3,1,0.0
+2026-11-18 04:27:30.986389,wilt,SVC,ls_radius_sampling,0,3,2,0.0
+2026-11-18 04:27:31.370130,wilt,SVC,ls_radius_sampling,0,4,0,0.0
+2026-11-18 04:27:52.613531,wilt,SVC,ls_radius_sampling,0,4,1,0.0
+2026-11-18 04:28:12.802277,wilt,SVC,ls_radius_sampling,0,4,2,0.0

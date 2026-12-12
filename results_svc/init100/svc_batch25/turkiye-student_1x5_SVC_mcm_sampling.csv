@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:16:17.906315,turkiye-student,SVC,mcm_sampling,0,0,0,0.0801735457757442
+2026-11-18 04:16:20.369046,turkiye-student,SVC,mcm_sampling,0,0,1,0.10069229127062385
+2026-11-18 04:16:22.746821,turkiye-student,SVC,mcm_sampling,0,0,2,0.1339256687234177
+2026-11-18 04:16:22.963718,turkiye-student,SVC,mcm_sampling,0,1,0,0.08600743338742611
+2026-11-18 04:16:24.109203,turkiye-student,SVC,mcm_sampling,0,1,1,0.07865737959018337
+2026-11-18 04:16:26.523908,turkiye-student,SVC,mcm_sampling,0,1,2,0.11533920510678375
+2026-11-18 04:16:26.765413,turkiye-student,SVC,mcm_sampling,0,2,0,0.05092137336768987
+2026-11-18 04:16:29.113975,turkiye-student,SVC,mcm_sampling,0,2,1,0.06514499304030008
+2026-11-18 04:16:30.989043,turkiye-student,SVC,mcm_sampling,0,2,2,0.1266910509961061
+2026-11-18 04:16:31.352113,turkiye-student,SVC,mcm_sampling,0,3,0,0.04734080701846921
+2026-11-18 04:16:33.561250,turkiye-student,SVC,mcm_sampling,0,3,1,0.07134817329264675
+2026-11-18 04:16:36.126641,turkiye-student,SVC,mcm_sampling,0,3,2,0.08814355408588137
+2026-11-18 04:16:36.383450,turkiye-student,SVC,mcm_sampling,0,4,0,0.08304190552746815
+2026-11-18 04:16:38.719136,turkiye-student,SVC,mcm_sampling,0,4,1,0.11852542057024762
+2026-11-18 04:16:40.738368,turkiye-student,SVC,mcm_sampling,0,4,2,0.12780820481247057

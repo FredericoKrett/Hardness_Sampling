@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:12:54.142407,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 03:12:54.243387,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.533678756476684
+2026-09-27 03:12:54.331773,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.38524590163934425
+2026-09-27 03:12:54.417592,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.6341463414634146
+2026-09-27 03:12:54.506257,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.7361809045226131
+2026-09-27 03:12:54.515014,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 03:12:54.605939,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.2647058823529411
+2026-09-27 03:12:54.695597,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.5522388059701493
+2026-09-27 03:12:54.797427,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.6608040201005025
+2026-09-27 03:12:54.908050,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.7073170731707317
+2026-09-27 03:12:54.922836,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-09-27 03:12:55.033716,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.14206642066420683
+2026-09-27 03:12:55.138323,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.4565217391304348
+2026-09-27 03:12:55.235866,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.5465116279069768
+2026-09-27 03:12:55.322197,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.5609756097560976
+2026-09-27 03:12:55.329520,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0
+2026-09-27 03:12:55.437152,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.4776119402985075
+2026-09-27 03:12:55.529558,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.3220338983050848
+2026-09-27 03:12:55.622521,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.5522388059701493
+2026-09-27 03:12:55.724285,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.5680628272251309
+2026-09-27 03:12:55.730554,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 03:12:55.825730,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.5189003436426117
+2026-09-27 03:12:55.920058,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.2543859649122806
+2026-09-27 03:12:56.010963,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.7348484848484849
+2026-09-27 03:12:56.099164,horse-colic-surgical,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.8106060606060606

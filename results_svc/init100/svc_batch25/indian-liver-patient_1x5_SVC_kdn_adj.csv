@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:44.718522,indian-liver-patient,SVC,kdn_adj,0,0,0,0.1934306569343066
+2026-11-18 03:43:45.072187,indian-liver-patient,SVC,kdn_adj,0,0,1,0.2401263823064771
+2026-11-18 03:43:45.236044,indian-liver-patient,SVC,kdn_adj,0,0,2,0.2262734584450402
+2026-11-18 03:43:45.506192,indian-liver-patient,SVC,kdn_adj,0,1,0,0.2137757244855102
+2026-11-18 03:43:45.618386,indian-liver-patient,SVC,kdn_adj,0,1,1,0.24368266405484817
+2026-11-18 03:43:45.728610,indian-liver-patient,SVC,kdn_adj,0,1,2,0.21348543491546135
+2026-11-18 03:43:45.852384,indian-liver-patient,SVC,kdn_adj,0,2,0,0.030310206014681373
+2026-11-18 03:43:46.005633,indian-liver-patient,SVC,kdn_adj,0,2,1,-0.10377358490566047
+2026-11-18 03:43:46.170846,indian-liver-patient,SVC,kdn_adj,0,2,2,-0.09014084507042264
+2026-11-18 03:43:46.227546,indian-liver-patient,SVC,kdn_adj,0,3,0,0.09221658206429784
+2026-11-18 03:43:46.359320,indian-liver-patient,SVC,kdn_adj,0,3,1,0.15690466011115867
+2026-11-18 03:43:46.621415,indian-liver-patient,SVC,kdn_adj,0,3,2,0.03296703296703296
+2026-11-18 03:43:46.903501,indian-liver-patient,SVC,kdn_adj,0,4,0,0.016472868217054182
+2026-11-18 03:43:47.093959,indian-liver-patient,SVC,kdn_adj,0,4,1,0.07267441860465107
+2026-11-18 03:43:47.469132,indian-liver-patient,SVC,kdn_adj,0,4,2,0.07267441860465107

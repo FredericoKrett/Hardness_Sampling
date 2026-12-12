@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:57:23.597794,autoUniv-au7-700,SVC,class_likelihood_sampling,0,0,0,0.020753266717909225
+2026-09-27 01:57:23.715468,autoUniv-au7-700,SVC,class_likelihood_sampling,0,0,1,0.04754457303722248
+2026-09-27 01:57:23.872549,autoUniv-au7-700,SVC,class_likelihood_sampling,0,0,2,0.10380996452259761
+2026-09-27 01:57:24.012785,autoUniv-au7-700,SVC,class_likelihood_sampling,0,0,3,-0.011183597390493905
+2026-09-27 01:57:24.256134,autoUniv-au7-700,SVC,class_likelihood_sampling,0,0,4,0.038431856768019856
+2026-09-27 01:57:24.261612,autoUniv-au7-700,SVC,class_likelihood_sampling,0,1,0,0.04271665642286404
+2026-09-27 01:57:24.449020,autoUniv-au7-700,SVC,class_likelihood_sampling,0,1,1,-0.02941176470588225
+2026-09-27 01:57:24.641447,autoUniv-au7-700,SVC,class_likelihood_sampling,0,1,2,-0.011497824735860807
+2026-09-27 01:57:24.738091,autoUniv-au7-700,SVC,class_likelihood_sampling,0,1,3,0.021283206462637816
+2026-09-27 01:57:24.844744,autoUniv-au7-700,SVC,class_likelihood_sampling,0,1,4,0.06281622168599665
+2026-09-27 01:57:24.851068,autoUniv-au7-700,SVC,class_likelihood_sampling,0,2,0,0.026790595954073404
+2026-09-27 01:57:24.899728,autoUniv-au7-700,SVC,class_likelihood_sampling,0,2,1,0.05066666666666664
+2026-09-27 01:57:25.103201,autoUniv-au7-700,SVC,class_likelihood_sampling,0,2,2,0.11097671605684911
+2026-09-27 01:57:25.329312,autoUniv-au7-700,SVC,class_likelihood_sampling,0,2,3,0.15522703273495253
+2026-09-27 01:57:25.517407,autoUniv-au7-700,SVC,class_likelihood_sampling,0,2,4,0.06418533991644504
+2026-09-27 01:57:25.540200,autoUniv-au7-700,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 01:57:25.572256,autoUniv-au7-700,SVC,class_likelihood_sampling,0,3,1,-0.01179941002949847
+2026-09-27 01:57:25.651442,autoUniv-au7-700,SVC,class_likelihood_sampling,0,3,2,-0.04166666666666674
+2026-09-27 01:57:25.731799,autoUniv-au7-700,SVC,class_likelihood_sampling,0,3,3,-0.07121212121212128
+2026-09-27 01:57:25.839291,autoUniv-au7-700,SVC,class_likelihood_sampling,0,3,4,-0.02306462662708375
+2026-09-27 01:57:25.845417,autoUniv-au7-700,SVC,class_likelihood_sampling,0,4,0,0.017250392054364738
+2026-09-27 01:57:25.880601,autoUniv-au7-700,SVC,class_likelihood_sampling,0,4,1,0.16398713826366573
+2026-09-27 01:57:26.004563,autoUniv-au7-700,SVC,class_likelihood_sampling,0,4,2,0.13653534808418788
+2026-09-27 01:57:26.122114,autoUniv-au7-700,SVC,class_likelihood_sampling,0,4,3,0.08704883227176219
+2026-09-27 01:57:26.254730,autoUniv-au7-700,SVC,class_likelihood_sampling,0,4,4,0.05167820990942984

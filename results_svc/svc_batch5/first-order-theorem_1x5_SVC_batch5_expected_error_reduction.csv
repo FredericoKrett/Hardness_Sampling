@@ -1,0 +1,21 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-01 19:41:18.060630,first-order-theorem,SVC,expected_error_reduction,0,0,0,0.07060658739234171
+2026-10-01 20:13:18.033454,first-order-theorem,SVC,expected_error_reduction,0,0,1,0.07780345976983538
+2026-10-01 20:50:58.938988,first-order-theorem,SVC,expected_error_reduction,0,0,2,0.004222190183922669
+2026-10-01 21:34:03.643219,first-order-theorem,SVC,expected_error_reduction,0,0,3,0.06359222712260437
+2026-10-01 22:22:04.884169,first-order-theorem,SVC,expected_error_reduction,0,0,4,0.030616648884546294
+2026-10-01 23:15:49.775968,first-order-theorem,SVC,expected_error_reduction,0,0,5,0.03253271528681223
+2026-10-02 00:16:13.355891,first-order-theorem,SVC,expected_error_reduction,0,0,6,0.03666097832378279
+2026-10-02 01:22:11.971326,first-order-theorem,SVC,expected_error_reduction,0,0,7,0.030159031323306218
+2026-10-02 02:32:54.844349,first-order-theorem,SVC,expected_error_reduction,0,0,8,0.002601095657053354
+2026-10-02 03:47:26.224167,first-order-theorem,SVC,expected_error_reduction,0,0,9,0.008986910274932258
+2026-10-02 05:05:20.982551,first-order-theorem,SVC,expected_error_reduction,0,0,10,0.012881174184036004
+2026-10-02 06:28:26.344009,first-order-theorem,SVC,expected_error_reduction,0,0,11,0.011673859650896068
+2026-10-02 07:53:56.578256,first-order-theorem,SVC,expected_error_reduction,0,0,12,0.029191915264686674
+2026-10-02 09:24:28.859519,first-order-theorem,SVC,expected_error_reduction,0,0,13,0.004234863225363261
+2026-10-02 10:58:19.497323,first-order-theorem,SVC,expected_error_reduction,0,0,14,0.0030538085098267276
+2026-10-02 12:33:03.185166,first-order-theorem,SVC,expected_error_reduction,0,0,15,0.008067240005127596
+2026-10-02 14:09:01.436311,first-order-theorem,SVC,expected_error_reduction,0,0,16,0.11167426628713173
+2026-10-02 15:52:55.440134,first-order-theorem,SVC,expected_error_reduction,0,0,17,0.11802202047517873
+2026-10-02 17:40:04.796961,first-order-theorem,SVC,expected_error_reduction,0,0,18,0.08066355720816376
+2026-10-02 19:30:14.377715,first-order-theorem,SVC,expected_error_reduction,0,0,19,0.009878866416291099

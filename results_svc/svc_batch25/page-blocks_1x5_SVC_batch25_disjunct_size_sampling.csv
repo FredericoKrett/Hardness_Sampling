@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:30:14.365536,page-blocks,SVC,disjunct_size_sampling,0,0,0,0.23499876712130063
+2026-09-27 09:30:14.441084,page-blocks,SVC,disjunct_size_sampling,0,0,1,0.08694534062748416
+2026-09-27 09:30:14.484222,page-blocks,SVC,disjunct_size_sampling,0,0,2,0.19178926398612683
+2026-09-27 09:30:14.536055,page-blocks,SVC,disjunct_size_sampling,0,0,3,0.38259483211167933
+2026-09-27 09:30:14.598460,page-blocks,SVC,disjunct_size_sampling,0,0,4,0.4414813228885923
+2026-09-27 09:30:14.606503,page-blocks,SVC,disjunct_size_sampling,0,1,0,0.32768671252340675
+2026-09-27 09:30:14.669999,page-blocks,SVC,disjunct_size_sampling,0,1,1,0.36782752051112644
+2026-09-27 09:30:14.709768,page-blocks,SVC,disjunct_size_sampling,0,1,2,0.2934160404654358
+2026-09-27 09:30:14.770972,page-blocks,SVC,disjunct_size_sampling,0,1,3,0.5854213883440518
+2026-09-27 09:30:14.834719,page-blocks,SVC,disjunct_size_sampling,0,1,4,0.4924206691280517
+2026-09-27 09:30:14.845311,page-blocks,SVC,disjunct_size_sampling,0,2,0,0.4259765279443276
+2026-09-27 09:30:14.903412,page-blocks,SVC,disjunct_size_sampling,0,2,1,0.0
+2026-09-27 09:30:14.942830,page-blocks,SVC,disjunct_size_sampling,0,2,2,0.2146343962469901
+2026-09-27 09:30:14.992986,page-blocks,SVC,disjunct_size_sampling,0,2,3,0.29005469606781487
+2026-09-27 09:30:15.057440,page-blocks,SVC,disjunct_size_sampling,0,2,4,0.32171835434421536
+2026-09-27 09:30:15.067352,page-blocks,SVC,disjunct_size_sampling,0,3,0,0.17800751364247125
+2026-09-27 09:30:15.117871,page-blocks,SVC,disjunct_size_sampling,0,3,1,0.05641147378832834
+2026-09-27 09:30:15.150150,page-blocks,SVC,disjunct_size_sampling,0,3,2,0.2042363141739042
+2026-09-27 09:30:15.210500,page-blocks,SVC,disjunct_size_sampling,0,3,3,0.3451062556120922
+2026-09-27 09:30:15.264066,page-blocks,SVC,disjunct_size_sampling,0,3,4,0.5319200004174254
+2026-09-27 09:30:15.276911,page-blocks,SVC,disjunct_size_sampling,0,4,0,0.18465829342885243
+2026-09-27 09:30:15.336647,page-blocks,SVC,disjunct_size_sampling,0,4,1,0.0
+2026-09-27 09:30:15.359732,page-blocks,SVC,disjunct_size_sampling,0,4,2,0.18365447130445056
+2026-09-27 09:30:15.400944,page-blocks,SVC,disjunct_size_sampling,0,4,3,0.3363912705661046
+2026-09-27 09:30:15.459086,page-blocks,SVC,disjunct_size_sampling,0,4,4,0.3813216997899498

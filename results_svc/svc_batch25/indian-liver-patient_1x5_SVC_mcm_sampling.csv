@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 01:17:38.861400,indian-liver-patient,SVC,mcm_sampling,0,0,0,0.0
+2026-10-22 01:17:40.286804,indian-liver-patient,SVC,mcm_sampling,0,0,1,0.0
+2026-10-22 01:17:41.488339,indian-liver-patient,SVC,mcm_sampling,0,0,2,0.0
+2026-10-22 01:17:43.096942,indian-liver-patient,SVC,mcm_sampling,0,0,3,0.0014224751066855834
+2026-10-22 01:17:44.460838,indian-liver-patient,SVC,mcm_sampling,0,0,4,0.0014224751066855834
+2026-10-22 01:17:44.838611,indian-liver-patient,SVC,mcm_sampling,0,1,0,0.09197266303718299
+2026-10-22 01:17:46.405380,indian-liver-patient,SVC,mcm_sampling,0,1,1,0.052302707706549434
+2026-10-22 01:17:47.995589,indian-liver-patient,SVC,mcm_sampling,0,1,2,0.0
+2026-10-22 01:17:49.464565,indian-liver-patient,SVC,mcm_sampling,0,1,3,0.0
+2026-10-22 01:17:50.908224,indian-liver-patient,SVC,mcm_sampling,0,1,4,0.0
+2026-10-22 01:17:51.234123,indian-liver-patient,SVC,mcm_sampling,0,2,0,0.0
+2026-10-22 01:17:53.245720,indian-liver-patient,SVC,mcm_sampling,0,2,1,-0.02510063935590834
+2026-10-22 01:17:54.866655,indian-liver-patient,SVC,mcm_sampling,0,2,2,0.0
+2026-10-22 01:17:56.057553,indian-liver-patient,SVC,mcm_sampling,0,2,3,0.0
+2026-10-22 01:17:57.528265,indian-liver-patient,SVC,mcm_sampling,0,2,4,0.0
+2026-10-22 01:17:57.898084,indian-liver-patient,SVC,mcm_sampling,0,3,0,0.0
+2026-10-22 01:17:59.213693,indian-liver-patient,SVC,mcm_sampling,0,3,1,0.0
+2026-10-22 01:18:00.592222,indian-liver-patient,SVC,mcm_sampling,0,3,2,0.0
+2026-10-22 01:18:01.802624,indian-liver-patient,SVC,mcm_sampling,0,3,3,0.0
+2026-10-22 01:18:02.838270,indian-liver-patient,SVC,mcm_sampling,0,3,4,0.0
+2026-10-22 01:18:03.336065,indian-liver-patient,SVC,mcm_sampling,0,4,0,0.042805569881382066
+2026-10-22 01:18:05.244542,indian-liver-patient,SVC,mcm_sampling,0,4,1,0.0
+2026-10-22 01:18:06.495017,indian-liver-patient,SVC,mcm_sampling,0,4,2,0.0
+2026-10-22 01:18:08.413141,indian-liver-patient,SVC,mcm_sampling,0,4,3,0.0
+2026-10-22 01:18:09.947788,indian-liver-patient,SVC,mcm_sampling,0,4,4,0.0

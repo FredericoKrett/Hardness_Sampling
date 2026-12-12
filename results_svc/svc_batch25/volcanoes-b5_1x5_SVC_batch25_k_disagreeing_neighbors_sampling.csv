@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:49:53.127649,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.017402551590334436
+2026-09-27 16:49:58.969803,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.10976597097322827
+2026-09-27 16:50:04.970466,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.2297375442583368
+2026-09-27 16:50:10.513408,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.32111026930229347
+2026-09-27 16:50:16.515736,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.29376389070466735
+2026-09-27 16:50:16.529325,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.029943162787474664
+2026-09-27 16:50:22.227372,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.0
+2026-09-27 16:50:28.506500,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.0
+2026-09-27 16:50:34.077944,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.0
+2026-09-27 16:50:39.849912,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.0
+2026-09-27 16:50:39.858090,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.05497128744615409
+2026-09-27 16:50:45.661941,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.23987257657072714
+2026-09-27 16:50:51.396425,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.07199256850905711
+2026-09-27 16:50:57.216934,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.1671963736779034
+2026-09-27 16:51:02.862323,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.1368717563305185
+2026-09-27 16:51:02.871542,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.05618193714613795
+2026-09-27 16:51:08.911595,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.17159537870213692
+2026-09-27 16:51:14.614887,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.2342301099766846
+2026-09-27 16:51:20.596502,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.23738160049017143
+2026-09-27 16:51:26.354910,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.3351713647383183
+2026-09-27 16:51:26.364187,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.010820362441775644
+2026-09-27 16:51:32.253849,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.025065200354587147
+2026-09-27 16:51:38.312507,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.2732039880052285
+2026-09-27 16:51:44.019438,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.2804385059995953
+2026-09-27 16:51:50.084729,volcanoes-b5,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.20154804316067354

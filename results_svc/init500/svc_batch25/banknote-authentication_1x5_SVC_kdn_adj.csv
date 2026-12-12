@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:58.061922,banknote-authentication,SVC,kdn_adj,0,0,0,0.9852917580360485
+2026-11-19 13:34:58.631574,banknote-authentication,SVC,kdn_adj,0,0,1,1.0
+2026-11-19 13:34:59.041287,banknote-authentication,SVC,kdn_adj,0,0,2,1.0
+2026-11-19 13:34:59.322758,banknote-authentication,SVC,kdn_adj,0,1,0,1.0
+2026-11-19 13:34:59.545773,banknote-authentication,SVC,kdn_adj,0,1,1,1.0
+2026-11-19 13:34:59.912468,banknote-authentication,SVC,kdn_adj,0,1,2,1.0
+2026-11-19 13:35:00.118794,banknote-authentication,SVC,kdn_adj,0,2,0,1.0
+2026-11-19 13:35:00.755468,banknote-authentication,SVC,kdn_adj,0,2,1,1.0
+2026-11-19 13:35:01.181573,banknote-authentication,SVC,kdn_adj,0,2,2,1.0
+2026-11-19 13:35:02.162721,banknote-authentication,SVC,kdn_adj,0,3,0,0.9926181367530578
+2026-11-19 13:35:02.466230,banknote-authentication,SVC,kdn_adj,0,3,1,1.0
+2026-11-19 13:35:02.696934,banknote-authentication,SVC,kdn_adj,0,3,2,1.0
+2026-11-19 13:35:02.990045,banknote-authentication,SVC,kdn_adj,0,4,0,1.0
+2026-11-19 13:35:03.236990,banknote-authentication,SVC,kdn_adj,0,4,1,1.0
+2026-11-19 13:35:03.725343,banknote-authentication,SVC,kdn_adj,0,4,2,1.0

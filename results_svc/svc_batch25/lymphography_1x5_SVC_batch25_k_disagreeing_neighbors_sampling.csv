@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:23:07.648597,lymphography,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.15662650602409645
+2026-09-27 03:23:07.723372,lymphography,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.0
+2026-09-27 03:23:07.790182,lymphography,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.6696035242290749
+2026-09-27 03:23:07.867778,lymphography,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.8642533936651584
+2026-09-27 03:23:07.935985,lymphography,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.7982062780269058
+2026-09-27 03:23:07.942692,lymphography,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 03:23:08.001949,lymphography,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.6449704142011834
+2026-09-27 03:23:08.064522,lymphography,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.6842105263157894
+2026-09-27 03:23:08.130751,lymphography,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.6788008565310493
+2026-09-27 03:23:08.205304,lymphography,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.7452229299363058
+2026-09-27 03:23:08.212658,lymphography,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-09-27 03:23:08.281078,lymphography,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.5550847457627119
+2026-09-27 03:23:08.348616,lymphography,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.6848739495798319
+2026-09-27 03:23:08.422968,lymphography,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.5512820512820513
+2026-09-27 03:23:08.502559,lymphography,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.5512820512820513
+2026-09-27 03:23:08.510221,lymphography,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.0
+2026-09-27 03:23:08.588724,lymphography,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.26327944572748263
+2026-09-27 03:23:08.661522,lymphography,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.7967289719626168
+2026-09-27 03:23:08.740278,lymphography,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.7264150943396226
+2026-09-27 03:23:08.822844,lymphography,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.6547619047619048
+2026-09-27 03:23:08.830132,lymphography,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 03:23:08.930865,lymphography,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.4592074592074592
+2026-09-27 03:23:09.013606,lymphography,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.6045454545454545
+2026-09-27 03:23:09.132633,lymphography,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.5427927927927929
+2026-09-27 03:23:09.203942,lymphography,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.6734234234234234

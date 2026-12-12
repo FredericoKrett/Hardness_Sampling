@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:38:00.063868,molecular-splice-junction,SVC,harmfulness_sampling,0,0,0,0.912985226101223
+2026-11-19 13:39:34.511391,molecular-splice-junction,SVC,harmfulness_sampling,0,0,1,0.9207189728501164
+2026-11-19 13:41:07.292585,molecular-splice-junction,SVC,harmfulness_sampling,0,0,2,0.9258341751246653
+2026-11-19 13:41:08.488204,molecular-splice-junction,SVC,harmfulness_sampling,0,1,0,0.8919768763756863
+2026-11-19 13:42:50.382842,molecular-splice-junction,SVC,harmfulness_sampling,0,1,1,0.8975602315331443
+2026-11-19 13:44:29.753849,molecular-splice-junction,SVC,harmfulness_sampling,0,1,2,0.9027505345030225
+2026-11-19 13:44:32.530415,molecular-splice-junction,SVC,harmfulness_sampling,0,2,0,0.9285962675321664
+2026-11-19 13:46:08.496835,molecular-splice-junction,SVC,harmfulness_sampling,0,2,1,0.9389695126568909
+2026-11-19 13:47:47.708295,molecular-splice-junction,SVC,harmfulness_sampling,0,2,2,0.9312911331817638
+2026-11-19 13:47:50.444172,molecular-splice-junction,SVC,harmfulness_sampling,0,3,0,0.9104913156934819
+2026-11-19 13:49:23.485329,molecular-splice-junction,SVC,harmfulness_sampling,0,3,1,0.9132344294359758
+2026-11-19 13:51:04.522424,molecular-splice-junction,SVC,harmfulness_sampling,0,3,2,0.9259416403154145
+2026-11-19 13:51:06.525843,molecular-splice-junction,SVC,harmfulness_sampling,0,4,0,0.9030945471696605
+2026-11-19 13:52:42.115800,molecular-splice-junction,SVC,harmfulness_sampling,0,4,1,0.91661617061724
+2026-11-19 13:54:13.943332,molecular-splice-junction,SVC,harmfulness_sampling,0,4,2,0.9212264113368966

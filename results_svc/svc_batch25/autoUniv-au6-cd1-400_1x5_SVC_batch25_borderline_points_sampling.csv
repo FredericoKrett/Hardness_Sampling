@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:55:07.988490,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,0,0,-0.004953998584571684
+2026-09-27 01:55:08.151652,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,0,1,0.0
+2026-09-27 01:55:08.273580,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,0,2,0.0
+2026-09-27 01:55:08.424740,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,0,3,0.0
+2026-09-27 01:55:08.538131,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,0,4,-0.014207650273224015
+2026-09-27 01:55:08.545389,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,1,0,-0.03933597979068937
+2026-09-27 01:55:08.664119,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,1,1,0.0
+2026-09-27 01:55:08.754278,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,1,2,0.0
+2026-09-27 01:55:08.845155,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,1,3,0.0
+2026-09-27 01:55:08.932469,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,1,4,0.0
+2026-09-27 01:55:08.946133,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,2,0,0.01443695861405192
+2026-09-27 01:55:09.110985,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,2,1,0.0
+2026-09-27 01:55:09.244594,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,2,2,0.0
+2026-09-27 01:55:09.354188,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,2,3,0.0008613264427217437
+2026-09-27 01:55:09.565078,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,2,4,0.0008613264427217437
+2026-09-27 01:55:09.578010,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,3,0,0.03598099117447395
+2026-09-27 01:55:09.716894,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,3,1,0.0
+2026-09-27 01:55:09.858739,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,3,2,0.0077780113516923155
+2026-09-27 01:55:09.975578,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,3,3,0.003436426116838587
+2026-09-27 01:55:10.097231,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,3,4,-0.03918228279386704
+2026-09-27 01:55:10.111553,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,4,0,0.05848787446504988
+2026-09-27 01:55:10.314076,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,4,1,0.0
+2026-09-27 01:55:10.409618,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,4,2,0.0
+2026-09-27 01:55:10.513642,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,4,3,0.0008613264427217437
+2026-09-27 01:55:10.626287,autoUniv-au6-cd1-400,SVC,borderline_points_sampling,0,4,4,0.0008613264427217437

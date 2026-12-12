@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:05:17.352816,car-evaluation,SVC,density_weighted_sampling,0,0,0,0.0
+2026-09-27 02:05:17.403281,car-evaluation,SVC,density_weighted_sampling,0,0,1,0.2917684900891868
+2026-09-27 02:05:17.443169,car-evaluation,SVC,density_weighted_sampling,0,0,2,0.2680428441000289
+2026-09-27 02:05:17.482466,car-evaluation,SVC,density_weighted_sampling,0,0,3,0.26113723619346185
+2026-09-27 02:05:17.558803,car-evaluation,SVC,density_weighted_sampling,0,0,4,0.24052963251433834
+2026-09-27 02:05:17.575946,car-evaluation,SVC,density_weighted_sampling,0,1,0,0.024718126626192438
+2026-09-27 02:05:17.631290,car-evaluation,SVC,density_weighted_sampling,0,1,1,0.25096215522771015
+2026-09-27 02:05:17.708422,car-evaluation,SVC,density_weighted_sampling,0,1,2,0.3847386419149975
+2026-09-27 02:05:17.754264,car-evaluation,SVC,density_weighted_sampling,0,1,3,0.36925258254000404
+2026-09-27 02:05:17.829675,car-evaluation,SVC,density_weighted_sampling,0,1,4,0.35711368833714474
+2026-09-27 02:05:17.843203,car-evaluation,SVC,density_weighted_sampling,0,2,0,0.0
+2026-09-27 02:05:17.908600,car-evaluation,SVC,density_weighted_sampling,0,2,1,0.18150926627806674
+2026-09-27 02:05:17.970359,car-evaluation,SVC,density_weighted_sampling,0,2,2,0.20534657137558665
+2026-09-27 02:05:18.042961,car-evaluation,SVC,density_weighted_sampling,0,2,3,0.22256208051259008
+2026-09-27 02:05:18.129967,car-evaluation,SVC,density_weighted_sampling,0,2,4,0.27286213184164165
+2026-09-27 02:05:18.138995,car-evaluation,SVC,density_weighted_sampling,0,3,0,0.0
+2026-09-27 02:05:18.200625,car-evaluation,SVC,density_weighted_sampling,0,3,1,0.26127792106671854
+2026-09-27 02:05:18.268506,car-evaluation,SVC,density_weighted_sampling,0,3,2,0.37203406357667557
+2026-09-27 02:05:18.379150,car-evaluation,SVC,density_weighted_sampling,0,3,3,0.36227818371607523
+2026-09-27 02:05:18.455991,car-evaluation,SVC,density_weighted_sampling,0,3,4,0.3482464328577144
+2026-09-27 02:05:18.471376,car-evaluation,SVC,density_weighted_sampling,0,4,0,0.00048816206980717425
+2026-09-27 02:05:18.543172,car-evaluation,SVC,density_weighted_sampling,0,4,1,0.019006843761149694
+2026-09-27 02:05:18.624243,car-evaluation,SVC,density_weighted_sampling,0,4,2,0.09849987528654403
+2026-09-27 02:05:18.712906,car-evaluation,SVC,density_weighted_sampling,0,4,3,0.18895224241164787
+2026-09-27 02:05:18.819280,car-evaluation,SVC,density_weighted_sampling,0,4,4,0.3552506579869492

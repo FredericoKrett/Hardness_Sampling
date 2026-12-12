@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:45.273302,ozone-eighthr,SVC,hierarchical_sampling,0,0,0,0.0
+2026-10-22 02:03:47.370668,ozone-eighthr,SVC,hierarchical_sampling,0,0,1,0.0
+2026-10-22 02:03:47.949349,ozone-eighthr,SVC,hierarchical_sampling,0,0,2,0.0
+2026-10-22 02:03:48.321894,ozone-eighthr,SVC,hierarchical_sampling,0,0,3,0.0
+2026-10-22 02:03:48.829842,ozone-eighthr,SVC,hierarchical_sampling,0,0,4,0.11104617182933951
+2026-10-22 02:03:49.008256,ozone-eighthr,SVC,hierarchical_sampling,0,1,0,0.0
+2026-10-22 02:03:50.748236,ozone-eighthr,SVC,hierarchical_sampling,0,1,1,0.0
+2026-10-22 02:03:51.160509,ozone-eighthr,SVC,hierarchical_sampling,0,1,2,0.0
+2026-10-22 02:03:51.421995,ozone-eighthr,SVC,hierarchical_sampling,0,1,3,0.0
+2026-10-22 02:03:51.859911,ozone-eighthr,SVC,hierarchical_sampling,0,1,4,0.0
+2026-10-22 02:03:52.158507,ozone-eighthr,SVC,hierarchical_sampling,0,2,0,0.0
+2026-10-22 02:03:54.044121,ozone-eighthr,SVC,hierarchical_sampling,0,2,1,0.0
+2026-10-22 02:03:54.788071,ozone-eighthr,SVC,hierarchical_sampling,0,2,2,0.0
+2026-10-22 02:03:55.222871,ozone-eighthr,SVC,hierarchical_sampling,0,2,3,0.0
+2026-10-22 02:03:55.862982,ozone-eighthr,SVC,hierarchical_sampling,0,2,4,0.0
+2026-10-22 02:03:56.310419,ozone-eighthr,SVC,hierarchical_sampling,0,3,0,0.0
+2026-10-22 02:03:58.622183,ozone-eighthr,SVC,hierarchical_sampling,0,3,1,0.0
+2026-10-22 02:03:58.970416,ozone-eighthr,SVC,hierarchical_sampling,0,3,2,0.0
+2026-10-22 02:03:59.275186,ozone-eighthr,SVC,hierarchical_sampling,0,3,3,0.0
+2026-10-22 02:03:59.650791,ozone-eighthr,SVC,hierarchical_sampling,0,3,4,0.0
+2026-10-22 02:03:59.987836,ozone-eighthr,SVC,hierarchical_sampling,0,4,0,0.0
+2026-10-22 02:04:01.910099,ozone-eighthr,SVC,hierarchical_sampling,0,4,1,0.0
+2026-10-22 02:04:02.469853,ozone-eighthr,SVC,hierarchical_sampling,0,4,2,0.0
+2026-10-22 02:04:03.272933,ozone-eighthr,SVC,hierarchical_sampling,0,4,3,0.0
+2026-10-22 02:04:03.945000,ozone-eighthr,SVC,hierarchical_sampling,0,4,4,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:22:39.216343,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 04:22:41.034321,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,0,1,0.0
+2026-09-27 04:22:42.788897,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,0,2,0.44802551974480254
+2026-09-27 04:22:44.991395,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,0,3,0.547664468305445
+2026-09-27 04:22:47.357200,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,0,4,0.5585448208256181
+2026-09-27 04:22:47.368175,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,1,0,0.0
+2026-09-27 04:22:48.911093,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,1,1,0.0
+2026-09-27 04:22:50.551668,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,1,2,0.6780614452617915
+2026-09-27 04:22:52.321572,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,1,3,0.5886448848419925
+2026-09-27 04:22:54.060523,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,1,4,0.619781631342325
+2026-09-27 04:22:54.067304,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,2,0,0.0
+2026-09-27 04:22:55.550027,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,2,1,0.009735744089012566
+2026-09-27 04:22:57.388382,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,2,2,0.36092311106179964
+2026-09-27 04:22:59.446855,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,2,3,0.6492962286451058
+2026-09-27 04:23:01.402663,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,2,4,0.5399193987583052
+2026-09-27 04:23:01.410285,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,3,0,0.4979722518676628
+2026-09-27 04:23:03.214878,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,3,1,0.6946698837464356
+2026-09-27 04:23:05.024069,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,3,2,0.609841827768014
+2026-09-27 04:23:06.856618,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,3,3,0.19169550173010386
+2026-09-27 04:23:08.757177,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,3,4,0.5726210350584306
+2026-09-27 04:23:08.762447,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,4,0,0.0
+2026-09-27 04:23:10.256317,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,4,1,0.5378050114892221
+2026-09-27 04:23:12.225954,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,4,2,0.488806781134536
+2026-09-27 04:23:14.095178,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,4,3,0.43853453983668067
+2026-09-27 04:23:15.842631,mammographic-mass,SVC,disjunct_class_percentage_sampling,0,4,4,0.40352823699101303

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:44:09.735352,volcanoes-e1,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-20 12:44:11.920925,volcanoes-e1,SVC,hier_kdn_sampling,0,0,1,0.0
+2026-11-20 12:44:14.447515,volcanoes-e1,SVC,hier_kdn_sampling,0,0,2,0.0
+2026-11-20 12:44:14.583160,volcanoes-e1,SVC,hier_kdn_sampling,0,1,0,0.0
+2026-11-20 12:44:17.972904,volcanoes-e1,SVC,hier_kdn_sampling,0,1,1,0.0
+2026-11-20 12:44:19.921313,volcanoes-e1,SVC,hier_kdn_sampling,0,1,2,0.0
+2026-11-20 12:44:20.442906,volcanoes-e1,SVC,hier_kdn_sampling,0,2,0,-0.006064281382656134
+2026-11-20 12:44:25.044557,volcanoes-e1,SVC,hier_kdn_sampling,0,2,1,0.0
+2026-11-20 12:44:28.015912,volcanoes-e1,SVC,hier_kdn_sampling,0,2,2,0.0
+2026-11-20 12:44:28.556927,volcanoes-e1,SVC,hier_kdn_sampling,0,3,0,0.0
+2026-11-20 12:44:31.352783,volcanoes-e1,SVC,hier_kdn_sampling,0,3,1,0.0
+2026-11-20 12:44:35.234491,volcanoes-e1,SVC,hier_kdn_sampling,0,3,2,0.0
+2026-11-20 12:44:36.109501,volcanoes-e1,SVC,hier_kdn_sampling,0,4,0,0.0
+2026-11-20 12:44:54.434926,volcanoes-e1,SVC,hier_kdn_sampling,0,4,1,0.0
+2026-11-20 12:45:00.489789,volcanoes-e1,SVC,hier_kdn_sampling,0,4,2,0.0

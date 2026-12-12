@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:07:34.988964,statlog-australian-credit,SVC,kdn_adj,0,0,0,0.7964172813487882
+2026-11-18 04:07:35.137952,statlog-australian-credit,SVC,kdn_adj,0,0,1,0.7851359767490139
+2026-11-18 04:07:35.220947,statlog-australian-credit,SVC,kdn_adj,0,0,2,0.7704304429195259
+2026-11-18 04:07:35.341342,statlog-australian-credit,SVC,kdn_adj,0,1,0,0.6723505288150227
+2026-11-18 04:07:35.533463,statlog-australian-credit,SVC,kdn_adj,0,1,1,0.6358454718176061
+2026-11-18 04:07:35.670082,statlog-australian-credit,SVC,kdn_adj,0,1,2,0.666105617504734
+2026-11-18 04:07:35.752228,statlog-australian-credit,SVC,kdn_adj,0,2,0,0.7011046133853152
+2026-11-18 04:07:35.942109,statlog-australian-credit,SVC,kdn_adj,0,2,1,0.7091675447839831
+2026-11-18 04:07:36.142907,statlog-australian-credit,SVC,kdn_adj,0,2,2,0.7091675447839831
+2026-11-18 04:07:36.234876,statlog-australian-credit,SVC,kdn_adj,0,3,0,0.5759694850603942
+2026-11-18 04:07:36.388119,statlog-australian-credit,SVC,kdn_adj,0,3,1,0.5947986577181208
+2026-11-18 04:07:36.526400,statlog-australian-credit,SVC,kdn_adj,0,3,2,0.623741610738255
+2026-11-18 04:07:36.675617,statlog-australian-credit,SVC,kdn_adj,0,4,0,0.7097181320992849
+2026-11-18 04:07:36.897227,statlog-australian-credit,SVC,kdn_adj,0,4,1,0.7262476508665692
+2026-11-18 04:07:37.065660,statlog-australian-credit,SVC,kdn_adj,0,4,2,0.7262476508665692

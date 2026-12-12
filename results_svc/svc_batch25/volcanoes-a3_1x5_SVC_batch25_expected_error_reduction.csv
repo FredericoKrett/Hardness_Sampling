@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:13:49.102222,volcanoes-a3,SVC,expected_error_reduction,0,0,0,0.06500871764412841
+2026-09-27 16:14:17.905046,volcanoes-a3,SVC,expected_error_reduction,0,0,1,0.2287792733214037
+2026-09-27 16:14:57.590750,volcanoes-a3,SVC,expected_error_reduction,0,0,2,0.23624526007011515
+2026-09-27 16:15:40.356107,volcanoes-a3,SVC,expected_error_reduction,0,0,3,0.26756526454411644
+2026-09-27 16:16:26.553549,volcanoes-a3,SVC,expected_error_reduction,0,0,4,0.21794871794871784
+2026-09-27 16:16:26.564885,volcanoes-a3,SVC,expected_error_reduction,0,1,0,0.05085820245019568
+2026-09-27 16:16:57.015069,volcanoes-a3,SVC,expected_error_reduction,0,1,1,0.1680683486850888
+2026-09-27 16:17:30.259431,volcanoes-a3,SVC,expected_error_reduction,0,1,2,0.0
+2026-09-27 16:18:10.457520,volcanoes-a3,SVC,expected_error_reduction,0,1,3,0.0
+2026-09-27 16:18:49.662672,volcanoes-a3,SVC,expected_error_reduction,0,1,4,0.0
+2026-09-27 16:18:49.671985,volcanoes-a3,SVC,expected_error_reduction,0,2,0,0.01962284777261547
+2026-09-27 16:19:18.191204,volcanoes-a3,SVC,expected_error_reduction,0,2,1,0.06175496219950727
+2026-09-27 16:20:03.002473,volcanoes-a3,SVC,expected_error_reduction,0,2,2,0.38702407780808923
+2026-09-27 16:21:01.217155,volcanoes-a3,SVC,expected_error_reduction,0,2,3,0.36482208433582364
+2026-09-27 16:22:06.650126,volcanoes-a3,SVC,expected_error_reduction,0,2,4,0.3917161341959582
+2026-09-27 16:22:06.660227,volcanoes-a3,SVC,expected_error_reduction,0,3,0,0.37431003835718957
+2026-09-27 16:22:35.440911,volcanoes-a3,SVC,expected_error_reduction,0,3,1,0.23547163971214113
+2026-09-27 16:23:20.687873,volcanoes-a3,SVC,expected_error_reduction,0,3,2,0.40987849593788184
+2026-09-27 16:24:13.055577,volcanoes-a3,SVC,expected_error_reduction,0,3,3,0.42095238095238086
+2026-09-27 16:25:11.487345,volcanoes-a3,SVC,expected_error_reduction,0,3,4,0.42095238095238086
+2026-09-27 16:25:11.497144,volcanoes-a3,SVC,expected_error_reduction,0,4,0,0.020968101717599663
+2026-09-27 16:25:41.831721,volcanoes-a3,SVC,expected_error_reduction,0,4,1,0.25140996107713076
+2026-09-27 16:26:29.687128,volcanoes-a3,SVC,expected_error_reduction,0,4,2,0.2434674408958939
+2026-09-27 16:27:23.869912,volcanoes-a3,SVC,expected_error_reduction,0,4,3,0.2522476675148432
+2026-09-27 16:28:21.195038,volcanoes-a3,SVC,expected_error_reduction,0,4,4,0.2522476675148432

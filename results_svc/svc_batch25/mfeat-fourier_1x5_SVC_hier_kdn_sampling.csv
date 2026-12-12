@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:07:59.604514,mfeat-fourier,SVC,hier_kdn_sampling,0,0,0,0.38888888888888884
+2026-11-11 09:08:24.381375,mfeat-fourier,SVC,hier_kdn_sampling,0,0,1,0.3222222222222222
+2026-11-11 09:08:27.816890,mfeat-fourier,SVC,hier_kdn_sampling,0,0,2,0.3277777777777776
+2026-11-11 09:08:31.240298,mfeat-fourier,SVC,hier_kdn_sampling,0,0,3,0.48611111111111094
+2026-11-11 09:08:34.877054,mfeat-fourier,SVC,hier_kdn_sampling,0,0,4,0.6111111111111112
+2026-11-11 09:08:35.057161,mfeat-fourier,SVC,hier_kdn_sampling,0,1,0,0.2916666666666665
+2026-11-11 09:09:13.816046,mfeat-fourier,SVC,hier_kdn_sampling,0,1,1,0.1611111111111111
+2026-11-11 09:09:18.683633,mfeat-fourier,SVC,hier_kdn_sampling,0,1,2,0.36944444444444446
+2026-11-11 09:09:22.565611,mfeat-fourier,SVC,hier_kdn_sampling,0,1,3,0.4722222222222221
+2026-11-11 09:09:23.576613,mfeat-fourier,SVC,hier_kdn_sampling,0,1,4,0.5555555555555556
+2026-11-11 09:09:23.835379,mfeat-fourier,SVC,hier_kdn_sampling,0,2,0,0.43333333333333346
+2026-11-11 09:09:58.531851,mfeat-fourier,SVC,hier_kdn_sampling,0,2,1,0.2416666666666667
+2026-11-11 09:10:03.104412,mfeat-fourier,SVC,hier_kdn_sampling,0,2,2,0.3944444444444445
+2026-11-11 09:10:05.805554,mfeat-fourier,SVC,hier_kdn_sampling,0,2,3,0.5111111111111111
+2026-11-11 09:10:07.931313,mfeat-fourier,SVC,hier_kdn_sampling,0,2,4,0.6555555555555554
+2026-11-11 09:10:08.092275,mfeat-fourier,SVC,hier_kdn_sampling,0,3,0,0.36388888888888904
+2026-11-11 09:10:33.039624,mfeat-fourier,SVC,hier_kdn_sampling,0,3,1,0.2222222222222222
+2026-11-11 09:10:36.921310,mfeat-fourier,SVC,hier_kdn_sampling,0,3,2,0.5083333333333334
+2026-11-11 09:10:38.099178,mfeat-fourier,SVC,hier_kdn_sampling,0,3,3,0.4750000000000001
+2026-11-11 09:10:39.948939,mfeat-fourier,SVC,hier_kdn_sampling,0,3,4,0.588888888888889
+2026-11-11 09:10:40.075160,mfeat-fourier,SVC,hier_kdn_sampling,0,4,0,0.3833333333333332
+2026-11-11 09:11:07.196332,mfeat-fourier,SVC,hier_kdn_sampling,0,4,1,0.19722222222222208
+2026-11-11 09:11:10.822890,mfeat-fourier,SVC,hier_kdn_sampling,0,4,2,0.39722222222222237
+2026-11-11 09:11:14.012693,mfeat-fourier,SVC,hier_kdn_sampling,0,4,3,0.4472222222222222
+2026-11-11 09:11:17.171635,mfeat-fourier,SVC,hier_kdn_sampling,0,4,4,0.5944444444444446

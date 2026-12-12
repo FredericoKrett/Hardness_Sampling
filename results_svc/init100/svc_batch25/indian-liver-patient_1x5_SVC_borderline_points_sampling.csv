@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:43:41.555397,indian-liver-patient,SVC,borderline_points_sampling,0,0,0,0.1934306569343066
+2026-11-18 03:43:42.461737,indian-liver-patient,SVC,borderline_points_sampling,0,0,1,0.22575155984117978
+2026-11-18 03:43:43.132395,indian-liver-patient,SVC,borderline_points_sampling,0,0,2,0.20897357098955127
+2026-11-18 03:43:43.456473,indian-liver-patient,SVC,borderline_points_sampling,0,1,0,0.2137757244855102
+2026-11-18 03:43:44.478237,indian-liver-patient,SVC,borderline_points_sampling,0,1,1,0.1432494279176202
+2026-11-18 03:43:45.138280,indian-liver-patient,SVC,borderline_points_sampling,0,1,2,0.0
+2026-11-18 03:43:45.303992,indian-liver-patient,SVC,borderline_points_sampling,0,2,0,0.030310206014681373
+2026-11-18 03:43:46.055927,indian-liver-patient,SVC,borderline_points_sampling,0,2,1,0.08970251716247146
+2026-11-18 03:43:46.633730,indian-liver-patient,SVC,borderline_points_sampling,0,2,2,0.06400000000000017
+2026-11-18 03:43:46.950771,indian-liver-patient,SVC,borderline_points_sampling,0,3,0,0.09221658206429784
+2026-11-18 03:43:47.701885,indian-liver-patient,SVC,borderline_points_sampling,0,3,1,-0.013543031891655843
+2026-11-18 03:43:48.184918,indian-liver-patient,SVC,borderline_points_sampling,0,3,2,-0.05505026328386786
+2026-11-18 03:43:48.400007,indian-liver-patient,SVC,borderline_points_sampling,0,4,0,0.016472868217054182
+2026-11-18 03:43:49.113357,indian-liver-patient,SVC,borderline_points_sampling,0,4,1,0.025458248472504996
+2026-11-18 03:43:49.633280,indian-liver-patient,SVC,borderline_points_sampling,0,4,2,0.04965243296921551

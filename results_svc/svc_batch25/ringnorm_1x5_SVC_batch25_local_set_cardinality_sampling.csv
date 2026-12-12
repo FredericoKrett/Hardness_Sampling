@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:12:17.046429,ringnorm,SVC,local_set_cardinality_sampling,0,0,0,0.0
+2026-09-27 11:12:29.121533,ringnorm,SVC,local_set_cardinality_sampling,0,0,1,0.8890885262921242
+2026-09-27 11:12:40.534958,ringnorm,SVC,local_set_cardinality_sampling,0,0,2,0.843425379899569
+2026-09-27 11:12:52.510769,ringnorm,SVC,local_set_cardinality_sampling,0,0,3,0.9445903447671297
+2026-09-27 11:13:03.598253,ringnorm,SVC,local_set_cardinality_sampling,0,0,4,0.949983376505705
+2026-09-27 11:13:03.608139,ringnorm,SVC,local_set_cardinality_sampling,0,1,0,0.015146627538954238
+2026-09-27 11:13:15.366931,ringnorm,SVC,local_set_cardinality_sampling,0,1,1,0.2006133512650371
+2026-09-27 11:13:26.987016,ringnorm,SVC,local_set_cardinality_sampling,0,1,2,0.917529615527964
+2026-09-27 11:13:38.878665,ringnorm,SVC,local_set_cardinality_sampling,0,1,3,0.9351027813354722
+2026-09-27 11:13:50.014323,ringnorm,SVC,local_set_cardinality_sampling,0,1,4,0.9337600748259055
+2026-09-27 11:13:50.026841,ringnorm,SVC,local_set_cardinality_sampling,0,2,0,0.10087496921672867
+2026-09-27 11:14:01.947631,ringnorm,SVC,local_set_cardinality_sampling,0,2,1,0.9242865782247176
+2026-09-27 11:14:13.423867,ringnorm,SVC,local_set_cardinality_sampling,0,2,2,0.9310828430244661
+2026-09-27 11:14:25.254427,ringnorm,SVC,local_set_cardinality_sampling,0,2,3,0.9351475703161374
+2026-09-27 11:14:36.400820,ringnorm,SVC,local_set_cardinality_sampling,0,2,4,0.9378465774534991
+2026-09-27 11:14:36.409279,ringnorm,SVC,local_set_cardinality_sampling,0,3,0,0.18730393462765937
+2026-09-27 11:14:48.410660,ringnorm,SVC,local_set_cardinality_sampling,0,3,1,0.9229453931648289
+2026-09-27 11:15:00.462737,ringnorm,SVC,local_set_cardinality_sampling,0,3,2,0.9472919071344038
+2026-09-27 11:15:12.680460,ringnorm,SVC,local_set_cardinality_sampling,0,3,3,0.9608088068783649
+2026-09-27 11:15:23.945641,ringnorm,SVC,local_set_cardinality_sampling,0,3,4,0.9499974432586035
+2026-09-27 11:15:23.954743,ringnorm,SVC,local_set_cardinality_sampling,0,4,0,0.6658898922225459
+2026-09-27 11:15:35.892971,ringnorm,SVC,local_set_cardinality_sampling,0,4,1,0.9013354958430135
+2026-09-27 11:15:48.141365,ringnorm,SVC,local_set_cardinality_sampling,0,4,2,0.9201944870951232
+2026-09-27 11:16:00.642156,ringnorm,SVC,local_set_cardinality_sampling,0,4,3,0.924313267095266
+2026-09-27 11:16:11.879336,ringnorm,SVC,local_set_cardinality_sampling,0,4,4,0.9418689621910761

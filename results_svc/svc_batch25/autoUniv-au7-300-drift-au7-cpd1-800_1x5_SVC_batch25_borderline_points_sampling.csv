@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:56:12.411962,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,0,0,0.0598050003838575
+2026-09-27 01:56:12.764925,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,0,1,-0.04207136964794178
+2026-09-27 01:56:13.046846,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,0,2,-0.03069183059600178
+2026-09-27 01:56:13.308116,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,0,3,-0.03266880681971451
+2026-09-27 01:56:13.570960,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,0,4,0.020465091328487506
+2026-09-27 01:56:13.577303,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,1,0,0.06273119212224787
+2026-09-27 01:56:13.905306,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,1,1,0.011657662780779177
+2026-09-27 01:56:14.180192,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,1,2,0.017438056495889365
+2026-09-27 01:56:14.454962,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,1,3,0.03745401850406871
+2026-09-27 01:56:14.725362,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,1,4,0.06992066324429669
+2026-09-27 01:56:14.730377,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,2,0,0.03322797008711742
+2026-09-27 01:56:15.074352,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,2,1,0.015381449663048552
+2026-09-27 01:56:15.368097,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,2,2,0.05062146308690152
+2026-09-27 01:56:15.661431,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,2,3,0.10059608587856728
+2026-09-27 01:56:15.905320,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,2,4,0.10954583683767871
+2026-09-27 01:56:15.940157,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,3,0,0.02612027233425651
+2026-09-27 01:56:16.340287,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,3,1,0.05581811214714527
+2026-09-27 01:56:16.642950,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,3,2,0.055671175858480915
+2026-09-27 01:56:16.920416,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,3,3,0.06018048806536025
+2026-09-27 01:56:17.192356,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,3,4,0.08463010734792376
+2026-09-27 01:56:17.197413,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,4,0,-0.006282694986987858
+2026-09-27 01:56:17.529127,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,4,1,0.04180166781749617
+2026-09-27 01:56:17.827418,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,4,2,0.013713080168776481
+2026-09-27 01:56:18.110473,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,4,3,0.0590703679793414
+2026-09-27 01:56:18.368064,autoUniv-au7-300-drift-au7-cpd1-800,SVC,borderline_points_sampling,0,4,4,0.01985819456140825

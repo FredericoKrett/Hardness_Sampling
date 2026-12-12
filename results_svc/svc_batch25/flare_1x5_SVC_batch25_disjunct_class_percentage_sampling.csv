@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:59:20.759084,flare,SVC,disjunct_class_percentage_sampling,0,0,0,0.20541070508666104
+2026-09-27 02:59:23.017451,flare,SVC,disjunct_class_percentage_sampling,0,0,1,0.10168820891585328
+2026-09-27 02:59:25.450156,flare,SVC,disjunct_class_percentage_sampling,0,0,2,0.3231979297899146
+2026-09-27 02:59:27.769933,flare,SVC,disjunct_class_percentage_sampling,0,0,3,0.29972443407550164
+2026-09-27 02:59:30.148794,flare,SVC,disjunct_class_percentage_sampling,0,0,4,0.4098666893096714
+2026-09-27 02:59:30.157316,flare,SVC,disjunct_class_percentage_sampling,0,1,0,0.3546214869934198
+2026-09-27 02:59:32.793472,flare,SVC,disjunct_class_percentage_sampling,0,1,1,0.09662905299242963
+2026-09-27 02:59:35.601606,flare,SVC,disjunct_class_percentage_sampling,0,1,2,0.3408926914751057
+2026-09-27 02:59:38.472856,flare,SVC,disjunct_class_percentage_sampling,0,1,3,0.3780348353524138
+2026-09-27 02:59:41.298587,flare,SVC,disjunct_class_percentage_sampling,0,1,4,0.3955808740498542
+2026-09-27 02:59:41.307419,flare,SVC,disjunct_class_percentage_sampling,0,2,0,0.18419579784900697
+2026-09-27 02:59:44.206030,flare,SVC,disjunct_class_percentage_sampling,0,2,1,0.34230440108055504
+2026-09-27 02:59:46.585523,flare,SVC,disjunct_class_percentage_sampling,0,2,2,0.3731839218810924
+2026-09-27 02:59:48.885394,flare,SVC,disjunct_class_percentage_sampling,0,2,3,0.3523072023600008
+2026-09-27 02:59:51.130802,flare,SVC,disjunct_class_percentage_sampling,0,2,4,0.384075260753971
+2026-09-27 02:59:51.137479,flare,SVC,disjunct_class_percentage_sampling,0,3,0,0.26939984709480125
+2026-09-27 02:59:53.369898,flare,SVC,disjunct_class_percentage_sampling,0,3,1,0.21876862811887932
+2026-09-27 02:59:55.520365,flare,SVC,disjunct_class_percentage_sampling,0,3,2,0.29478863408073275
+2026-09-27 02:59:58.146893,flare,SVC,disjunct_class_percentage_sampling,0,3,3,0.3513129639336502
+2026-09-27 03:00:00.391650,flare,SVC,disjunct_class_percentage_sampling,0,3,4,0.41567410669602645
+2026-09-27 03:00:00.399010,flare,SVC,disjunct_class_percentage_sampling,0,4,0,0.2071997583120001
+2026-09-27 03:00:02.597505,flare,SVC,disjunct_class_percentage_sampling,0,4,1,0.24746612796489142
+2026-09-27 03:00:04.893638,flare,SVC,disjunct_class_percentage_sampling,0,4,2,0.2889519370419158
+2026-09-27 03:00:07.086432,flare,SVC,disjunct_class_percentage_sampling,0,4,3,0.30886346663045694
+2026-09-27 03:00:09.387525,flare,SVC,disjunct_class_percentage_sampling,0,4,4,0.34340040927694426

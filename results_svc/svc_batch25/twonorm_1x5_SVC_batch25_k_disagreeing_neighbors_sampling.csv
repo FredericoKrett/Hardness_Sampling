@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 15:29:06.581960,twonorm,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.6581081081081082
+2026-09-27 15:29:16.774179,twonorm,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.6743243243243243
+2026-09-27 15:29:26.721901,twonorm,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.95
+2026-09-27 15:29:37.151791,twonorm,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.9216216216216216
+2026-09-27 15:29:46.432643,twonorm,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.9418918918918919
+2026-09-27 15:29:46.444928,twonorm,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 15:29:56.555625,twonorm,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.8986486486486487
+2026-09-27 15:30:06.815810,twonorm,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.8283783783783784
+2026-09-27 15:30:17.136689,twonorm,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.9256756756756757
+2026-09-27 15:30:26.322644,twonorm,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.927027027027027
+2026-09-27 15:30:26.332963,twonorm,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.09483846196039714
+2026-09-27 15:30:36.727756,twonorm,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.056607903001652304
+2026-09-27 15:30:46.868185,twonorm,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.9040610620115405
+2026-09-27 15:30:57.019341,twonorm,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.8202295625744325
+2026-09-27 15:31:06.286802,twonorm,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.9486489299729914
+2026-09-27 15:31:06.304276,twonorm,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.38056865887960645
+2026-09-27 15:31:17.136370,twonorm,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.15771501742903893
+2026-09-27 15:31:27.449838,twonorm,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.9081163299850816
+2026-09-27 15:31:37.937663,twonorm,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.920262698430092
+2026-09-27 15:31:47.757119,twonorm,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.9378393135298103
+2026-09-27 15:31:47.773678,twonorm,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 15:31:58.258901,twonorm,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.8851472999572726
+2026-09-27 15:32:08.882264,twonorm,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.8797134747938911
+2026-09-27 15:32:19.316301,twonorm,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.9418931652337786
+2026-09-27 15:32:28.536534,twonorm,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.9310793190476017

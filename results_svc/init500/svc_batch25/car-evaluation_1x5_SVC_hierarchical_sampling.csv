@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:34:58.225849,car-evaluation,SVC,hierarchical_sampling,0,0,0,0.7763660874222083
+2026-11-19 13:34:59.748394,car-evaluation,SVC,hierarchical_sampling,0,0,1,0.799951507917265
+2026-11-19 13:35:00.846633,car-evaluation,SVC,hierarchical_sampling,0,0,2,0.828287841191067
+2026-11-19 13:35:01.534858,car-evaluation,SVC,hierarchical_sampling,0,1,0,0.8615370623010459
+2026-11-19 13:35:03.372334,car-evaluation,SVC,hierarchical_sampling,0,1,1,0.8135608441850022
+2026-11-19 13:35:03.979167,car-evaluation,SVC,hierarchical_sampling,0,1,2,0.8212809917355371
+2026-11-19 13:35:04.599469,car-evaluation,SVC,hierarchical_sampling,0,2,0,0.8293573959741352
+2026-11-19 13:35:05.953709,car-evaluation,SVC,hierarchical_sampling,0,2,1,0.8740994105232516
+2026-11-19 13:35:06.282596,car-evaluation,SVC,hierarchical_sampling,0,2,2,0.8690433278062144
+2026-11-19 13:35:06.622050,car-evaluation,SVC,hierarchical_sampling,0,3,0,0.8245199731148614
+2026-11-19 13:35:07.869272,car-evaluation,SVC,hierarchical_sampling,0,3,1,0.8192150627010227
+2026-11-19 13:35:08.741752,car-evaluation,SVC,hierarchical_sampling,0,3,2,0.8191268191268192
+2026-11-19 13:35:09.193936,car-evaluation,SVC,hierarchical_sampling,0,4,0,0.7530995532001314
+2026-11-19 13:35:10.632457,car-evaluation,SVC,hierarchical_sampling,0,4,1,0.7723876976811875
+2026-11-19 13:35:11.539448,car-evaluation,SVC,hierarchical_sampling,0,4,2,0.8018000765990042

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:45.058633,page-blocks,SVC,hierarchical_sampling,0,0,0,0.23499876712130063
+2026-10-22 02:03:48.759927,page-blocks,SVC,hierarchical_sampling,0,0,1,0.04941860465116299
+2026-10-22 02:03:49.152116,page-blocks,SVC,hierarchical_sampling,0,0,2,0.2680193464669104
+2026-10-22 02:03:49.546982,page-blocks,SVC,hierarchical_sampling,0,0,3,0.2842303510406957
+2026-10-22 02:03:49.979795,page-blocks,SVC,hierarchical_sampling,0,0,4,0.3687081467027362
+2026-10-22 02:03:50.178624,page-blocks,SVC,hierarchical_sampling,0,1,0,0.32768671252340675
+2026-10-22 02:03:56.231893,page-blocks,SVC,hierarchical_sampling,0,1,1,0.11807345360824739
+2026-10-22 02:03:56.861568,page-blocks,SVC,hierarchical_sampling,0,1,2,0.06371726256452481
+2026-10-22 02:03:57.790083,page-blocks,SVC,hierarchical_sampling,0,1,3,0.40678246047528765
+2026-10-22 02:03:58.456824,page-blocks,SVC,hierarchical_sampling,0,1,4,0.562469235891942
+2026-10-22 02:03:58.713485,page-blocks,SVC,hierarchical_sampling,0,2,0,0.4259765279443276
+2026-10-22 02:04:04.979330,page-blocks,SVC,hierarchical_sampling,0,2,1,0.13840124673419807
+2026-10-22 02:04:05.868224,page-blocks,SVC,hierarchical_sampling,0,2,2,0.01629194386442001
+2026-10-22 02:04:06.651517,page-blocks,SVC,hierarchical_sampling,0,2,3,0.16711224912452471
+2026-10-22 02:04:07.052935,page-blocks,SVC,hierarchical_sampling,0,2,4,0.5222301999337235
+2026-10-22 02:04:07.244658,page-blocks,SVC,hierarchical_sampling,0,3,0,0.17800751364247125
+2026-10-22 02:04:12.799314,page-blocks,SVC,hierarchical_sampling,0,3,1,0.13833236472639399
+2026-10-22 02:04:13.329980,page-blocks,SVC,hierarchical_sampling,0,3,2,0.18064709406830448
+2026-10-22 02:04:13.775850,page-blocks,SVC,hierarchical_sampling,0,3,3,0.49208979783732953
+2026-10-22 02:04:14.196178,page-blocks,SVC,hierarchical_sampling,0,3,4,0.3502861462045135
+2026-10-22 02:04:14.306665,page-blocks,SVC,hierarchical_sampling,0,4,0,0.18465829342885243
+2026-10-22 02:04:20.142717,page-blocks,SVC,hierarchical_sampling,0,4,1,0.0
+2026-10-22 02:04:20.499566,page-blocks,SVC,hierarchical_sampling,0,4,2,0.033071929035161096
+2026-10-22 02:04:20.808639,page-blocks,SVC,hierarchical_sampling,0,4,3,0.26987958650460064
+2026-10-22 02:04:21.177997,page-blocks,SVC,hierarchical_sampling,0,4,4,0.23226403900970904

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:51.640666,pima-indians-diabetes,SVC,hierarchical_sampling,0,0,0,0.2242663162505476
+2026-10-22 02:03:52.008464,pima-indians-diabetes,SVC,hierarchical_sampling,0,0,1,0.21609195402298853
+2026-10-22 02:03:52.435683,pima-indians-diabetes,SVC,hierarchical_sampling,0,0,2,0.27553763440860224
+2026-10-22 02:03:52.832006,pima-indians-diabetes,SVC,hierarchical_sampling,0,0,3,0.3430034129692833
+2026-10-22 02:03:53.442108,pima-indians-diabetes,SVC,hierarchical_sampling,0,0,4,0.4275611967361741
+2026-10-22 02:03:54.045363,pima-indians-diabetes,SVC,hierarchical_sampling,0,1,0,-0.13382416630576
+2026-10-22 02:03:54.838883,pima-indians-diabetes,SVC,hierarchical_sampling,0,1,1,0.3264348197141028
+2026-10-22 02:03:55.238468,pima-indians-diabetes,SVC,hierarchical_sampling,0,1,2,0.28546177640300485
+2026-10-22 02:03:55.750013,pima-indians-diabetes,SVC,hierarchical_sampling,0,1,3,0.4819175777964676
+2026-10-22 02:03:56.409284,pima-indians-diabetes,SVC,hierarchical_sampling,0,1,4,0.5099568877027304
+2026-10-22 02:03:56.661118,pima-indians-diabetes,SVC,hierarchical_sampling,0,2,0,0.0
+2026-10-22 02:03:57.469477,pima-indians-diabetes,SVC,hierarchical_sampling,0,2,1,0.0345398627868464
+2026-10-22 02:03:57.775117,pima-indians-diabetes,SVC,hierarchical_sampling,0,2,2,0.11331183786273613
+2026-10-22 02:03:58.184296,pima-indians-diabetes,SVC,hierarchical_sampling,0,2,3,0.4340425531914893
+2026-10-22 02:03:58.485005,pima-indians-diabetes,SVC,hierarchical_sampling,0,2,4,0.46382978723404256
+2026-10-22 02:03:58.719271,pima-indians-diabetes,SVC,hierarchical_sampling,0,3,0,-0.014222007954682425
+2026-10-22 02:03:59.193158,pima-indians-diabetes,SVC,hierarchical_sampling,0,3,1,0.30885597226599437
+2026-10-22 02:03:59.496352,pima-indians-diabetes,SVC,hierarchical_sampling,0,3,2,0.1843346319458683
+2026-10-22 02:03:59.885216,pima-indians-diabetes,SVC,hierarchical_sampling,0,3,3,0.2662993572084481
+2026-10-22 02:04:00.163838,pima-indians-diabetes,SVC,hierarchical_sampling,0,3,4,0.3599632690541782
+2026-10-22 02:04:00.304950,pima-indians-diabetes,SVC,hierarchical_sampling,0,4,0,0.01579957115449715
+2026-10-22 02:04:00.702815,pima-indians-diabetes,SVC,hierarchical_sampling,0,4,1,0.14656020999671882
+2026-10-22 02:04:00.919827,pima-indians-diabetes,SVC,hierarchical_sampling,0,4,2,0.34748172217709183
+2026-10-22 02:04:01.250179,pima-indians-diabetes,SVC,hierarchical_sampling,0,4,3,0.2892736486486486
+2026-10-22 02:04:01.389906,pima-indians-diabetes,SVC,hierarchical_sampling,0,4,4,0.3417152691461899

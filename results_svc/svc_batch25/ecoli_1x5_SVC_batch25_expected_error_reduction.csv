@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:13:16.859281,ecoli,SVC,expected_error_reduction,0,0,0,0.6407396536542413
+2026-09-27 02:13:23.302207,ecoli,SVC,expected_error_reduction,0,0,1,0.08774474256707754
+2026-09-27 02:13:30.936903,ecoli,SVC,expected_error_reduction,0,0,2,0.567979669631512
+2026-09-27 02:13:39.528105,ecoli,SVC,expected_error_reduction,0,0,3,0.689592209373098
+2026-09-27 02:13:49.340986,ecoli,SVC,expected_error_reduction,0,0,4,0.6670746634026927
+2026-09-27 02:13:49.346931,ecoli,SVC,expected_error_reduction,0,1,0,0.5813689292814541
+2026-09-27 02:13:55.615814,ecoli,SVC,expected_error_reduction,0,1,1,0.49812734082397003
+2026-09-27 02:14:03.508865,ecoli,SVC,expected_error_reduction,0,1,2,0.7904285267438224
+2026-09-27 02:14:12.711431,ecoli,SVC,expected_error_reduction,0,1,3,0.8149739183798711
+2026-09-27 02:14:22.500281,ecoli,SVC,expected_error_reduction,0,1,4,0.8351276530298369
+2026-09-27 02:14:22.511651,ecoli,SVC,expected_error_reduction,0,2,0,0.5872689938398358
+2026-09-27 02:14:29.369345,ecoli,SVC,expected_error_reduction,0,2,1,0.11938663745892664
+2026-09-27 02:14:40.471165,ecoli,SVC,expected_error_reduction,0,2,2,0.5845300261096606
+2026-09-27 02:14:49.637329,ecoli,SVC,expected_error_reduction,0,2,3,0.7041009463722397
+2026-09-27 02:15:00.102758,ecoli,SVC,expected_error_reduction,0,2,4,0.7462922057431367
+2026-09-27 02:15:00.109261,ecoli,SVC,expected_error_reduction,0,3,0,0.5557797636206399
+2026-09-27 02:15:06.685870,ecoli,SVC,expected_error_reduction,0,3,1,0.4895238095238096
+2026-09-27 02:15:14.407041,ecoli,SVC,expected_error_reduction,0,3,2,0.7481203007518797
+2026-09-27 02:15:23.920068,ecoli,SVC,expected_error_reduction,0,3,3,0.7897049591964846
+2026-09-27 02:15:34.524635,ecoli,SVC,expected_error_reduction,0,3,4,0.8130232558139535
+2026-09-27 02:15:34.531272,ecoli,SVC,expected_error_reduction,0,4,0,0.5156159629843841
+2026-09-27 02:15:40.797943,ecoli,SVC,expected_error_reduction,0,4,1,0.2891854893908282
+2026-09-27 02:15:49.115784,ecoli,SVC,expected_error_reduction,0,4,2,0.7450047573739296
+2026-09-27 02:15:59.155925,ecoli,SVC,expected_error_reduction,0,4,3,0.7222576530612245
+2026-09-27 02:16:09.552211,ecoli,SVC,expected_error_reduction,0,4,4,0.7450047573739296

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:52:49.394143,volcanoes-a3,SVC,local_set_cardinality_sampling,0,0,0,0.1643097047905251
+2026-11-20 13:52:52.638016,volcanoes-a3,SVC,local_set_cardinality_sampling,0,0,1,0.1643097047905251
+2026-11-20 13:52:55.998956,volcanoes-a3,SVC,local_set_cardinality_sampling,0,0,2,0.1643097047905251
+2026-11-20 13:52:58.273575,volcanoes-a3,SVC,local_set_cardinality_sampling,0,1,0,0.299984119421947
+2026-11-20 13:53:03.185259,volcanoes-a3,SVC,local_set_cardinality_sampling,0,1,1,0.33799968890962817
+2026-11-20 13:53:06.976147,volcanoes-a3,SVC,local_set_cardinality_sampling,0,1,2,0.3343065693430657
+2026-11-20 13:53:09.404653,volcanoes-a3,SVC,local_set_cardinality_sampling,0,2,0,0.3848548525177057
+2026-11-20 13:53:13.639493,volcanoes-a3,SVC,local_set_cardinality_sampling,0,2,1,0.299594820052435
+2026-11-20 13:53:17.459681,volcanoes-a3,SVC,local_set_cardinality_sampling,0,2,2,0.3238004448681283
+2026-11-20 13:53:19.664534,volcanoes-a3,SVC,local_set_cardinality_sampling,0,3,0,0.23368499673233123
+2026-11-20 13:53:21.955314,volcanoes-a3,SVC,local_set_cardinality_sampling,0,3,1,0.18506462422211578
+2026-11-20 13:53:25.448727,volcanoes-a3,SVC,local_set_cardinality_sampling,0,3,2,0.18506462422211578
+2026-11-20 13:53:26.227036,volcanoes-a3,SVC,local_set_cardinality_sampling,0,4,0,0.26014776184267707
+2026-11-20 13:53:29.802978,volcanoes-a3,SVC,local_set_cardinality_sampling,0,4,1,0.2509770603228546
+2026-11-20 13:53:32.196143,volcanoes-a3,SVC,local_set_cardinality_sampling,0,4,2,0.21565836298932384

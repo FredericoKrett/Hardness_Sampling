@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:39:00.351866,mushroom,SVC,local_set_cardinality_sampling,0,0,0,0.9926043694144026
+2026-11-19 13:44:43.146344,mushroom,SVC,local_set_cardinality_sampling,0,0,1,0.9975352160743348
+2026-11-19 13:50:13.377766,mushroom,SVC,local_set_cardinality_sampling,0,0,2,0.9987676613093428
+2026-11-19 13:50:14.306269,mushroom,SVC,local_set_cardinality_sampling,0,1,0,0.9482626091412578
+2026-11-19 13:56:09.408101,mushroom,SVC,local_set_cardinality_sampling,0,1,1,0.9753388817055477
+2026-11-19 14:01:39.978308,mushroom,SVC,local_set_cardinality_sampling,0,1,2,0.9802675717273768
+2026-11-19 14:01:40.764129,mushroom,SVC,local_set_cardinality_sampling,0,2,0,0.993836651932788
+2026-11-19 14:09:31.654644,mushroom,SVC,local_set_cardinality_sampling,0,2,1,0.993836651932788
+2026-11-19 14:16:40.083358,mushroom,SVC,local_set_cardinality_sampling,0,2,2,0.993836651932788
+2026-11-19 14:16:40.830500,mushroom,SVC,local_set_cardinality_sampling,0,3,0,0.996302322141695
+2026-11-19 14:24:14.966206,mushroom,SVC,local_set_cardinality_sampling,0,3,1,0.9950695422107869
+2026-11-19 14:29:40.140522,mushroom,SVC,local_set_cardinality_sampling,0,3,2,1.0
+2026-11-19 14:29:40.693585,mushroom,SVC,local_set_cardinality_sampling,0,4,0,0.9802686632900243
+2026-11-19 14:32:33.461559,mushroom,SVC,local_set_cardinality_sampling,0,4,1,0.9852041040996962
+2026-11-19 14:34:55.294926,mushroom,SVC,local_set_cardinality_sampling,0,4,2,0.9889045438534695

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:03:18.100542,banknote-authentication,SVC,expected_error_reduction,0,0,0,0.3856332703213611
+2026-09-27 02:03:23.981756,banknote-authentication,SVC,expected_error_reduction,0,0,1,0.1779074006562159
+2026-09-27 02:03:31.168248,banknote-authentication,SVC,expected_error_reduction,0,0,2,0.12968376295508888
+2026-09-27 02:03:38.603034,banknote-authentication,SVC,expected_error_reduction,0,0,3,0.9124761298535964
+2026-09-27 02:03:49.635144,banknote-authentication,SVC,expected_error_reduction,0,0,4,0.9560211098672637
+2026-09-27 02:03:49.641884,banknote-authentication,SVC,expected_error_reduction,0,1,0,0.5243276420042406
+2026-09-27 02:03:55.270415,banknote-authentication,SVC,expected_error_reduction,0,1,1,0.9269433080070134
+2026-09-27 02:04:03.973281,banknote-authentication,SVC,expected_error_reduction,0,1,2,0.9487336546912035
+2026-09-27 02:04:13.929448,banknote-authentication,SVC,expected_error_reduction,0,1,3,0.9341947834410146
+2026-09-27 02:04:24.298630,banknote-authentication,SVC,expected_error_reduction,0,1,4,0.9633206178141756
+2026-09-27 02:04:24.305398,banknote-authentication,SVC,expected_error_reduction,0,2,0,0.35907238794707985
+2026-09-27 02:04:29.876530,banknote-authentication,SVC,expected_error_reduction,0,2,1,0.897235319331333
+2026-09-27 02:04:38.468262,banknote-authentication,SVC,expected_error_reduction,0,2,2,0.9339900422934847
+2026-09-27 02:04:48.001492,banknote-authentication,SVC,expected_error_reduction,0,2,3,0.9485763311705722
+2026-09-27 02:05:00.253759,banknote-authentication,SVC,expected_error_reduction,0,2,4,0.9705439690389164
+2026-09-27 02:05:00.261537,banknote-authentication,SVC,expected_error_reduction,0,3,0,0.5218419274938078
+2026-09-27 02:05:05.797019,banknote-authentication,SVC,expected_error_reduction,0,3,1,0.8350662142935318
+2026-09-27 02:05:14.102010,banknote-authentication,SVC,expected_error_reduction,0,3,2,0.9334556640941227
+2026-09-27 02:05:24.589532,banknote-authentication,SVC,expected_error_reduction,0,3,3,0.9778901500887621
+2026-09-27 02:05:36.271026,banknote-authentication,SVC,expected_error_reduction,0,3,4,0.9852481964035749
+2026-09-27 02:05:36.283530,banknote-authentication,SVC,expected_error_reduction,0,4,0,0.3110006358749061
+2026-09-27 02:05:42.147619,banknote-authentication,SVC,expected_error_reduction,0,4,1,0.62454108278608
+2026-09-27 02:05:48.920983,banknote-authentication,SVC,expected_error_reduction,0,4,2,0.9484934744078629
+2026-09-27 02:05:57.615688,banknote-authentication,SVC,expected_error_reduction,0,4,3,0.9705439690389164
+2026-09-27 02:06:07.064362,banknote-authentication,SVC,expected_error_reduction,0,4,4,0.9852481964035749

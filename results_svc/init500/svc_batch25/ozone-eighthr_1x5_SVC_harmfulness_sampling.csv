@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:44:55.031970,ozone-eighthr,SVC,harmfulness_sampling,0,0,0,0.0
+2026-11-19 13:45:09.683990,ozone-eighthr,SVC,harmfulness_sampling,0,0,1,0.0
+2026-11-19 13:45:19.819407,ozone-eighthr,SVC,harmfulness_sampling,0,0,2,0.0
+2026-11-19 13:45:20.109624,ozone-eighthr,SVC,harmfulness_sampling,0,1,0,0.0
+2026-11-19 13:45:33.908025,ozone-eighthr,SVC,harmfulness_sampling,0,1,1,0.0
+2026-11-19 13:45:45.607710,ozone-eighthr,SVC,harmfulness_sampling,0,1,2,0.0
+2026-11-19 13:45:45.725608,ozone-eighthr,SVC,harmfulness_sampling,0,2,0,0.0
+2026-11-19 13:45:55.624696,ozone-eighthr,SVC,harmfulness_sampling,0,2,1,0.0
+2026-11-19 13:46:06.857492,ozone-eighthr,SVC,harmfulness_sampling,0,2,2,0.0
+2026-11-19 13:46:07.150662,ozone-eighthr,SVC,harmfulness_sampling,0,3,0,0.0
+2026-11-19 13:46:16.807450,ozone-eighthr,SVC,harmfulness_sampling,0,3,1,0.0
+2026-11-19 13:46:29.951241,ozone-eighthr,SVC,harmfulness_sampling,0,3,2,0.0
+2026-11-19 13:46:30.393108,ozone-eighthr,SVC,harmfulness_sampling,0,4,0,0.0
+2026-11-19 13:46:45.187055,ozone-eighthr,SVC,harmfulness_sampling,0,4,1,0.0
+2026-11-19 13:46:57.904190,ozone-eighthr,SVC,harmfulness_sampling,0,4,2,0.0

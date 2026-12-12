@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:59:16.657039,flare,SVC,class_likeliood_diff_sampling,0,0,0,0.20541070508666104
+2026-09-27 02:59:17.075996,flare,SVC,class_likeliood_diff_sampling,0,0,1,0.0671596813865224
+2026-09-27 02:59:17.275468,flare,SVC,class_likeliood_diff_sampling,0,0,2,0.0609050469915382
+2026-09-27 02:59:17.413664,flare,SVC,class_likeliood_diff_sampling,0,0,3,0.29835345020002413
+2026-09-27 02:59:17.611761,flare,SVC,class_likeliood_diff_sampling,0,0,4,0.30320997044130604
+2026-09-27 02:59:17.618319,flare,SVC,class_likeliood_diff_sampling,0,1,0,0.3546214869934198
+2026-09-27 02:59:17.831772,flare,SVC,class_likeliood_diff_sampling,0,1,1,0.08155343013363725
+2026-09-27 02:59:17.951641,flare,SVC,class_likeliood_diff_sampling,0,1,2,0.1939388975346057
+2026-09-27 02:59:18.133797,flare,SVC,class_likeliood_diff_sampling,0,1,3,0.3800383243028942
+2026-09-27 02:59:18.394724,flare,SVC,class_likeliood_diff_sampling,0,1,4,0.5405955798891633
+2026-09-27 02:59:18.402489,flare,SVC,class_likeliood_diff_sampling,0,2,0,0.18419579784900697
+2026-09-27 02:59:18.608685,flare,SVC,class_likeliood_diff_sampling,0,2,1,0.26837199946359136
+2026-09-27 02:59:18.630933,flare,SVC,class_likeliood_diff_sampling,0,2,2,0.40575474691471414
+2026-09-27 02:59:18.838009,flare,SVC,class_likeliood_diff_sampling,0,2,3,0.5318840823749306
+2026-09-27 02:59:19.129405,flare,SVC,class_likeliood_diff_sampling,0,2,4,0.5408443583045421
+2026-09-27 02:59:19.171602,flare,SVC,class_likeliood_diff_sampling,0,3,0,0.26939984709480125
+2026-09-27 02:59:19.412912,flare,SVC,class_likeliood_diff_sampling,0,3,1,0.06589423156500873
+2026-09-27 02:59:19.665682,flare,SVC,class_likeliood_diff_sampling,0,3,2,0.2249987328298444
+2026-09-27 02:59:19.813954,flare,SVC,class_likeliood_diff_sampling,0,3,3,0.14004236575770834
+2026-09-27 02:59:20.069325,flare,SVC,class_likeliood_diff_sampling,0,3,4,0.1493325263122499
+2026-09-27 02:59:20.083625,flare,SVC,class_likeliood_diff_sampling,0,4,0,0.2071997583120001
+2026-09-27 02:59:20.301579,flare,SVC,class_likeliood_diff_sampling,0,4,1,0.016451142741960467
+2026-09-27 02:59:20.413415,flare,SVC,class_likeliood_diff_sampling,0,4,2,0.21802193523265612
+2026-09-27 02:59:20.546893,flare,SVC,class_likeliood_diff_sampling,0,4,3,0.4628193125585127
+2026-09-27 02:59:20.724750,flare,SVC,class_likeliood_diff_sampling,0,4,4,0.47350804009957603

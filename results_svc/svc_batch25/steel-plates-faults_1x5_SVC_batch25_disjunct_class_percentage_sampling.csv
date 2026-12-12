@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:52:29.999747,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,0,0,0.24841003622702273
+2026-09-27 12:52:49.793086,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,0,1,0.030462475768485042
+2026-09-27 12:52:57.639140,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,0,2,0.06696886127576851
+2026-09-27 12:53:11.603323,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,0,3,0.13001466008924456
+2026-09-27 12:53:18.032611,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,0,4,0.13001466008924456
+2026-09-27 12:53:18.045862,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,1,0,0.0
+2026-09-27 12:53:20.720044,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,1,1,0.36216182364729466
+2026-09-27 12:53:36.226252,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,1,2,0.7601977750309024
+2026-09-27 12:53:52.069342,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,1,3,0.5860242698477993
+2026-09-27 12:54:05.115725,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,1,4,0.8204509759928202
+2026-09-27 12:54:05.126214,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,2,0,0.18980908608803249
+2026-09-27 12:54:14.456780,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,2,1,0.3040304467182431
+2026-09-27 12:54:28.852027,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,2,2,0.581942756105647
+2026-09-27 12:54:46.118810,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,2,3,0.8871961856029771
+2026-09-27 12:54:59.602496,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,2,4,0.9604496738117427
+2026-09-27 12:54:59.612943,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,3,0,0.4221616654520105
+2026-09-27 12:55:16.380544,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,3,1,0.41098085519102645
+2026-09-27 12:55:33.963273,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,3,2,0.6398127219890216
+2026-09-27 12:55:51.107063,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,3,3,0.7971972650731762
+2026-09-27 12:56:04.690857,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,3,4,0.9207539462550696
+2026-09-27 12:56:04.701552,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,4,0,0.0
+2026-09-27 12:56:07.239184,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,4,1,0.45188542016336575
+2026-09-27 12:56:23.820605,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,4,2,0.7606134500690425
+2026-09-27 12:56:40.176920,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,4,3,0.8500085905732776
+2026-09-27 12:56:53.237252,steel-plates-faults,SVC,disjunct_class_percentage_sampling,0,4,4,0.918509406222809

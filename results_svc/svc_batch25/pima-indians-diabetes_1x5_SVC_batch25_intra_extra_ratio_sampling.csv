@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:40:42.414459,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,0,0,0.2242663162505476
+2026-09-27 10:40:42.803595,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,0,1,0.4200836820083682
+2026-09-27 10:40:43.170642,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,0,2,0.32170542635658905
+2026-09-27 10:40:43.529624,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,0,3,0.34468085106382973
+2026-09-27 10:40:43.881017,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,0,4,0.3974040847489979
+2026-09-27 10:40:43.889857,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,1,0,-0.13382416630576
+2026-09-27 10:40:44.277371,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,1,1,0.46092715231788084
+2026-09-27 10:40:44.643949,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,1,2,0.5357950263752825
+2026-09-27 10:40:44.985176,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,1,3,0.6031685436151937
+2026-09-27 10:40:45.323810,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,1,4,0.5774834437086094
+2026-09-27 10:40:45.330266,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,2,0,0.0
+2026-09-27 10:40:45.364426,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,2,1,0.0345398627868464
+2026-09-27 10:40:45.735529,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,2,2,0.33261105092091003
+2026-09-27 10:40:46.092765,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,2,3,0.34534412955465577
+2026-09-27 10:40:46.437077,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,2,4,0.28407517309594466
+2026-09-27 10:40:46.447134,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,3,0,-0.014222007954682425
+2026-09-27 10:40:46.853294,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,3,1,0.37048812418178423
+2026-09-27 10:40:47.233442,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,3,2,0.32287266143633075
+2026-09-27 10:40:47.591539,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,3,3,0.35354230126756403
+2026-09-27 10:40:47.925909,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,3,4,0.29071803852889666
+2026-09-27 10:40:47.931928,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,4,0,0.01579957115449715
+2026-09-27 10:40:48.321079,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,4,1,0.33777051857901186
+2026-09-27 10:40:48.703505,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,4,2,0.31679164209284694
+2026-09-27 10:40:49.058944,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,4,3,0.3365853658536586
+2026-09-27 10:40:49.401851,pima-indians-diabetes,SVC,intra_extra_ratio_sampling,0,4,4,0.2970042271641242

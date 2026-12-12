@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:12:26.585021,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 14:12:53.805664,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,0,1,0.0
+2026-09-27 14:13:36.504312,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,0,2,0.0
+2026-09-27 14:14:26.985429,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,0,3,0.023449552607220037
+2026-09-27 14:15:28.114972,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,0,4,0.02683899210464591
+2026-09-27 14:15:28.125149,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,1,0,0.069668984578937
+2026-09-27 14:15:56.548353,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,1,1,0.0
+2026-09-27 14:16:42.529677,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,1,2,0.0
+2026-09-27 14:17:30.753367,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,1,3,0.02683899210464591
+2026-09-27 14:18:24.660532,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,1,4,0.05600123418697944
+2026-09-27 14:18:24.671943,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 14:18:51.424749,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,2,1,0.0
+2026-09-27 14:19:36.645504,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,2,2,0.0
+2026-09-27 14:20:33.705991,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,2,3,0.0
+2026-09-27 14:21:46.686323,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,2,4,0.0
+2026-09-27 14:21:46.702850,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,3,0,0.0
+2026-09-27 14:22:17.834451,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,3,1,0.0
+2026-09-27 14:22:54.917104,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,3,2,0.0
+2026-09-27 14:23:46.071117,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,3,3,0.0
+2026-09-27 14:24:46.716035,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,3,4,0.0
+2026-09-27 14:24:46.727662,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,4,0,0.0
+2026-09-27 14:25:14.210744,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,4,1,0.0
+2026-09-27 14:25:54.050028,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,4,2,0.0
+2026-09-27 14:26:40.097529,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,4,3,0.0
+2026-09-27 14:27:36.576044,thyroid-sick-euthyroid,SVC,expected_error_reduction,0,4,4,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:25:17.893547,spect-heart,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 12:25:19.831470,spect-heart,SVC,disjunct_class_percentage_sampling,0,0,1,0.08760951188986243
+2026-09-27 12:25:21.891936,spect-heart,SVC,disjunct_class_percentage_sampling,0,0,2,0.25688073394495414
+2026-09-27 12:25:23.778487,spect-heart,SVC,disjunct_class_percentage_sampling,0,0,3,0.35905044510385753
+2026-09-27 12:25:25.717146,spect-heart,SVC,disjunct_class_percentage_sampling,0,0,4,0.3946188340807175
+2026-09-27 12:25:25.741004,spect-heart,SVC,disjunct_class_percentage_sampling,0,1,0,0.15967523680649542
+2026-09-27 12:25:27.990119,spect-heart,SVC,disjunct_class_percentage_sampling,0,1,1,0.06309148264984221
+2026-09-27 12:25:29.844776,spect-heart,SVC,disjunct_class_percentage_sampling,0,1,2,0.05342237061769606
+2026-09-27 12:25:31.553503,spect-heart,SVC,disjunct_class_percentage_sampling,0,1,3,0.1844197138314786
+2026-09-27 12:25:33.267607,spect-heart,SVC,disjunct_class_percentage_sampling,0,1,4,0.19718309859154926
+2026-09-27 12:25:33.276353,spect-heart,SVC,disjunct_class_percentage_sampling,0,2,0,0.0
+2026-09-27 12:25:35.137443,spect-heart,SVC,disjunct_class_percentage_sampling,0,2,1,0.3436532507739938
+2026-09-27 12:25:37.045455,spect-heart,SVC,disjunct_class_percentage_sampling,0,2,2,0.3248407643312101
+2026-09-27 12:25:38.961511,spect-heart,SVC,disjunct_class_percentage_sampling,0,2,3,0.36246992782678433
+2026-09-27 12:25:40.989192,spect-heart,SVC,disjunct_class_percentage_sampling,0,2,4,0.2877470355731224
+2026-09-27 12:25:41.003991,spect-heart,SVC,disjunct_class_percentage_sampling,0,3,0,-0.12620734063103667
+2026-09-27 12:25:42.725633,spect-heart,SVC,disjunct_class_percentage_sampling,0,3,1,0.0
+2026-09-27 12:25:44.197607,spect-heart,SVC,disjunct_class_percentage_sampling,0,3,2,0.1468126207340632
+2026-09-27 12:25:46.046138,spect-heart,SVC,disjunct_class_percentage_sampling,0,3,3,0.3605393896380412
+2026-09-27 12:25:47.707043,spect-heart,SVC,disjunct_class_percentage_sampling,0,3,4,0.39428571428571424
+2026-09-27 12:25:47.714995,spect-heart,SVC,disjunct_class_percentage_sampling,0,4,0,0.0
+2026-09-27 12:25:49.273264,spect-heart,SVC,disjunct_class_percentage_sampling,0,4,1,0.3686054660126139
+2026-09-27 12:25:51.140137,spect-heart,SVC,disjunct_class_percentage_sampling,0,4,2,0.19246190858059353
+2026-09-27 12:25:53.139113,spect-heart,SVC,disjunct_class_percentage_sampling,0,4,3,0.5274888558692422
+2026-09-27 12:25:54.924335,spect-heart,SVC,disjunct_class_percentage_sampling,0,4,4,0.433587786259542

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:11:28.358147,user-knowledge,SVC,ls_radius_sampling,0,0,0,0.28061224489795933
+2026-09-27 16:11:28.584518,user-knowledge,SVC,ls_radius_sampling,0,0,1,0.3627622377622377
+2026-09-27 16:11:28.779288,user-knowledge,SVC,ls_radius_sampling,0,0,2,0.43356643356643365
+2026-09-27 16:11:28.910673,user-knowledge,SVC,ls_radius_sampling,0,0,3,0.5960537727666955
+2026-09-27 16:11:29.039349,user-knowledge,SVC,ls_radius_sampling,0,0,4,0.6844155844155844
+2026-09-27 16:11:29.049664,user-knowledge,SVC,ls_radius_sampling,0,1,0,0.1767976989453498
+2026-09-27 16:11:29.223974,user-knowledge,SVC,ls_radius_sampling,0,1,1,0.30372492836676224
+2026-09-27 16:11:29.387318,user-knowledge,SVC,ls_radius_sampling,0,1,2,0.4305799648506151
+2026-09-27 16:11:29.520302,user-knowledge,SVC,ls_radius_sampling,0,1,3,0.5413763066202091
+2026-09-27 16:11:29.670638,user-knowledge,SVC,ls_radius_sampling,0,1,4,0.6122715404699739
+2026-09-27 16:11:29.682268,user-knowledge,SVC,ls_radius_sampling,0,2,0,0.3399658897100626
+2026-09-27 16:11:29.839819,user-knowledge,SVC,ls_radius_sampling,0,2,1,0.5033939128530764
+2026-09-27 16:11:29.994020,user-knowledge,SVC,ls_radius_sampling,0,2,2,0.629976071350881
+2026-09-27 16:11:30.138622,user-knowledge,SVC,ls_radius_sampling,0,2,3,0.6125244618395304
+2026-09-27 16:11:30.278459,user-knowledge,SVC,ls_radius_sampling,0,2,4,0.6832500543124049
+2026-09-27 16:11:30.289133,user-knowledge,SVC,ls_radius_sampling,0,3,0,0.1657186196435343
+2026-09-27 16:11:30.449634,user-knowledge,SVC,ls_radius_sampling,0,3,1,0.3183856502242153
+2026-09-27 16:11:30.589635,user-knowledge,SVC,ls_radius_sampling,0,3,2,0.4572591587516961
+2026-09-27 16:11:30.714891,user-knowledge,SVC,ls_radius_sampling,0,3,3,0.6961572832886507
+2026-09-27 16:11:30.848418,user-knowledge,SVC,ls_radius_sampling,0,3,4,0.7685803293279929
+2026-09-27 16:11:30.859626,user-knowledge,SVC,ls_radius_sampling,0,4,0,0.30835734870317
+2026-09-27 16:11:30.997689,user-knowledge,SVC,ls_radius_sampling,0,4,1,0.21604375569735634
+2026-09-27 16:11:31.137528,user-knowledge,SVC,ls_radius_sampling,0,4,2,0.4566447815259226
+2026-09-27 16:11:31.266079,user-knowledge,SVC,ls_radius_sampling,0,4,3,0.5663956639566397
+2026-09-27 16:11:31.377473,user-knowledge,SVC,ls_radius_sampling,0,4,4,0.7124887690925427

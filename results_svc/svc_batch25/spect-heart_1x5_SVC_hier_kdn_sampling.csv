@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-11 09:08:24.281382,spect-heart,SVC,hier_kdn_sampling,0,0,0,0.0
+2026-11-11 09:08:26.121496,spect-heart,SVC,hier_kdn_sampling,0,0,1,0.14448669201520914
+2026-11-11 09:08:27.487531,spect-heart,SVC,hier_kdn_sampling,0,0,2,0.2894736842105263
+2026-11-11 09:08:28.113620,spect-heart,SVC,hier_kdn_sampling,0,0,3,0.4444444444444444
+2026-11-11 09:08:29.246672,spect-heart,SVC,hier_kdn_sampling,0,0,4,0.4553314121037464
+2026-11-11 09:08:29.321423,spect-heart,SVC,hier_kdn_sampling,0,1,0,0.15967523680649542
+2026-11-11 09:08:32.017113,spect-heart,SVC,hier_kdn_sampling,0,1,1,0.10596026490066235
+2026-11-11 09:08:33.446638,spect-heart,SVC,hier_kdn_sampling,0,1,2,0.33944954128440363
+2026-11-11 09:08:34.552308,spect-heart,SVC,hier_kdn_sampling,0,1,3,0.2680722891566266
+2026-11-11 09:08:35.012813,spect-heart,SVC,hier_kdn_sampling,0,1,4,0.27893175074183973
+2026-11-11 09:08:35.137805,spect-heart,SVC,hier_kdn_sampling,0,2,0,0.0
+2026-11-11 09:08:37.382605,spect-heart,SVC,hier_kdn_sampling,0,2,1,0.39727065959059893
+2026-11-11 09:08:38.203146,spect-heart,SVC,hier_kdn_sampling,0,2,2,0.3248407643312101
+2026-11-11 09:08:38.879097,spect-heart,SVC,hier_kdn_sampling,0,2,3,0.47763457164518575
+2026-11-11 09:08:39.620451,spect-heart,SVC,hier_kdn_sampling,0,2,4,0.5455962587685113
+2026-11-11 09:08:39.755089,spect-heart,SVC,hier_kdn_sampling,0,3,0,-0.12620734063103667
+2026-11-11 09:08:42.692400,spect-heart,SVC,hier_kdn_sampling,0,3,1,0.0
+2026-11-11 09:08:43.806114,spect-heart,SVC,hier_kdn_sampling,0,3,2,0.26183844011142055
+2026-11-11 09:08:44.378814,spect-heart,SVC,hier_kdn_sampling,0,3,3,0.3522645578720345
+2026-11-11 09:08:45.029827,spect-heart,SVC,hier_kdn_sampling,0,3,4,0.3863965267727931
+2026-11-11 09:08:45.200487,spect-heart,SVC,hier_kdn_sampling,0,4,0,0.0
+2026-11-11 09:08:48.726676,spect-heart,SVC,hier_kdn_sampling,0,4,1,0.08092485549132944
+2026-11-11 09:08:50.142380,spect-heart,SVC,hier_kdn_sampling,0,4,2,0.0847723704866562
+2026-11-11 09:08:50.823018,spect-heart,SVC,hier_kdn_sampling,0,4,3,0.21512081060015587
+2026-11-11 09:08:51.198144,spect-heart,SVC,hier_kdn_sampling,0,4,4,0.28162650602409645

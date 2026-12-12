@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:56:25.988189,spambase,SVC,density_weighted_sampling,0,0,0,0.0
+2026-09-27 11:56:26.235730,spambase,SVC,density_weighted_sampling,0,0,1,0.023271609351540712
+2026-09-27 11:56:26.516753,spambase,SVC,density_weighted_sampling,0,0,2,0.019958687662633645
+2026-09-27 11:56:26.791923,spambase,SVC,density_weighted_sampling,0,0,3,0.009996775233795496
+2026-09-27 11:56:27.049958,spambase,SVC,density_weighted_sampling,0,0,4,0.009996775233795496
+2026-09-27 11:56:27.060009,spambase,SVC,density_weighted_sampling,0,1,0,0.0033337922035948653
+2026-09-27 11:56:27.326752,spambase,SVC,density_weighted_sampling,0,1,1,0.0
+2026-09-27 11:56:27.601529,spambase,SVC,density_weighted_sampling,0,1,2,0.0
+2026-09-27 11:56:27.878856,spambase,SVC,density_weighted_sampling,0,1,3,0.0
+2026-09-27 11:56:28.164907,spambase,SVC,density_weighted_sampling,0,1,4,0.0
+2026-09-27 11:56:28.175951,spambase,SVC,density_weighted_sampling,0,2,0,0.03428014083166819
+2026-09-27 11:56:28.462637,spambase,SVC,density_weighted_sampling,0,2,1,0.019944856232319896
+2026-09-27 11:56:28.756044,spambase,SVC,density_weighted_sampling,0,2,2,0.009989777068350136
+2026-09-27 11:56:28.965289,spambase,SVC,density_weighted_sampling,0,2,3,0.009989777068350136
+2026-09-27 11:56:29.255946,spambase,SVC,density_weighted_sampling,0,2,4,0.009989777068350136
+2026-09-27 11:56:29.278912,spambase,SVC,density_weighted_sampling,0,3,0,0.0
+2026-09-27 11:56:29.602782,spambase,SVC,density_weighted_sampling,0,3,1,0.27354765933446135
+2026-09-27 11:56:29.931894,spambase,SVC,density_weighted_sampling,0,3,2,0.19511460288766824
+2026-09-27 11:56:30.193869,spambase,SVC,density_weighted_sampling,0,3,3,0.13195339787618088
+2026-09-27 11:56:30.571287,spambase,SVC,density_weighted_sampling,0,3,4,0.0705914418097574
+2026-09-27 11:56:30.597508,spambase,SVC,density_weighted_sampling,0,4,0,0.02699181376511861
+2026-09-27 11:56:30.901349,spambase,SVC,density_weighted_sampling,0,4,1,0.08311475220410669
+2026-09-27 11:56:31.232962,spambase,SVC,density_weighted_sampling,0,4,2,0.01581701371920341
+2026-09-27 11:56:31.573101,spambase,SVC,density_weighted_sampling,0,4,3,0.002348542944785148
+2026-09-27 11:56:31.890980,spambase,SVC,density_weighted_sampling,0,4,4,0.004520004316184489

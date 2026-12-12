@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-10-22 02:03:44.900416,heart-disease-processed-va,SVC,hierarchical_sampling,0,0,0,0.016897081413210335
+2026-10-22 02:03:45.500838,heart-disease-processed-va,SVC,hierarchical_sampling,0,0,1,0.10669975186104219
+2026-10-22 02:03:46.180068,heart-disease-processed-va,SVC,hierarchical_sampling,0,0,2,0.2660550458715596
+2026-10-22 02:03:46.707867,heart-disease-processed-va,SVC,hierarchical_sampling,0,0,3,0.18166939443535202
+2026-10-22 02:03:47.088334,heart-disease-processed-va,SVC,hierarchical_sampling,0,0,4,0.21182266009852213
+2026-10-22 02:03:47.288824,heart-disease-processed-va,SVC,hierarchical_sampling,0,1,0,0.055597867479055485
+2026-10-22 02:03:47.577707,heart-disease-processed-va,SVC,hierarchical_sampling,0,1,1,0.0
+2026-10-22 02:03:47.965349,heart-disease-processed-va,SVC,hierarchical_sampling,0,1,2,0.1863303498779496
+2026-10-22 02:03:48.176776,heart-disease-processed-va,SVC,hierarchical_sampling,0,1,3,0.21887713588283164
+2026-10-22 02:03:48.502317,heart-disease-processed-va,SVC,hierarchical_sampling,0,1,4,0.26970954356846466
+2026-10-22 02:03:48.676489,heart-disease-processed-va,SVC,hierarchical_sampling,0,2,0,0.05198776758409773
+2026-10-22 02:03:48.883093,heart-disease-processed-va,SVC,hierarchical_sampling,0,2,1,-0.007874015748031482
+2026-10-22 02:03:49.034293,heart-disease-processed-va,SVC,hierarchical_sampling,0,2,2,0.03494176372712132
+2026-10-22 02:03:49.221652,heart-disease-processed-va,SVC,hierarchical_sampling,0,2,3,-0.04026845637583909
+2026-10-22 02:03:49.425956,heart-disease-processed-va,SVC,hierarchical_sampling,0,2,4,-0.15843270868824533
+2026-10-22 02:03:49.584589,heart-disease-processed-va,SVC,hierarchical_sampling,0,3,0,0.010819165378670781
+2026-10-22 02:03:49.811947,heart-disease-processed-va,SVC,hierarchical_sampling,0,3,1,0.0558615263571991
+2026-10-22 02:03:50.048851,heart-disease-processed-va,SVC,hierarchical_sampling,0,3,2,0.10040160642570273
+2026-10-22 02:03:50.275127,heart-disease-processed-va,SVC,hierarchical_sampling,0,3,3,0.19799498746867183
+2026-10-22 02:03:50.517514,heart-disease-processed-va,SVC,hierarchical_sampling,0,3,4,0.20133111480865218
+2026-10-22 02:03:50.673222,heart-disease-processed-va,SVC,hierarchical_sampling,0,4,0,-0.06302201974183763
+2026-10-22 02:03:50.880887,heart-disease-processed-va,SVC,hierarchical_sampling,0,4,1,0.09243697478991597
+2026-10-22 02:03:51.083412,heart-disease-processed-va,SVC,hierarchical_sampling,0,4,2,0.016115351993214677
+2026-10-22 02:03:51.317997,heart-disease-processed-va,SVC,hierarchical_sampling,0,4,3,0.09395973154362414
+2026-10-22 02:03:51.621398,heart-disease-processed-va,SVC,hierarchical_sampling,0,4,4,0.06197654941373543

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 03:42:03.095987,climate-simulation-craches,SVC,harmfulness_sampling,0,0,0,0.0
+2026-11-18 03:42:03.657340,climate-simulation-craches,SVC,harmfulness_sampling,0,0,1,0.0
+2026-11-18 03:42:04.652811,climate-simulation-craches,SVC,harmfulness_sampling,0,0,2,0.0
+2026-11-18 03:42:04.806128,climate-simulation-craches,SVC,harmfulness_sampling,0,1,0,0.0
+2026-11-18 03:42:05.428281,climate-simulation-craches,SVC,harmfulness_sampling,0,1,1,0.0
+2026-11-18 03:42:06.008438,climate-simulation-craches,SVC,harmfulness_sampling,0,1,2,0.0
+2026-11-18 03:42:06.289402,climate-simulation-craches,SVC,harmfulness_sampling,0,2,0,0.0
+2026-11-18 03:42:06.789331,climate-simulation-craches,SVC,harmfulness_sampling,0,2,1,0.0
+2026-11-18 03:42:07.263659,climate-simulation-craches,SVC,harmfulness_sampling,0,2,2,0.0
+2026-11-18 03:42:07.455432,climate-simulation-craches,SVC,harmfulness_sampling,0,3,0,0.0
+2026-11-18 03:42:08.328290,climate-simulation-craches,SVC,harmfulness_sampling,0,3,1,0.0
+2026-11-18 03:42:08.947100,climate-simulation-craches,SVC,harmfulness_sampling,0,3,2,0.0
+2026-11-18 03:42:09.209628,climate-simulation-craches,SVC,harmfulness_sampling,0,4,0,0.0
+2026-11-18 03:42:09.809871,climate-simulation-craches,SVC,harmfulness_sampling,0,4,1,0.0
+2026-11-18 03:42:10.244716,climate-simulation-craches,SVC,harmfulness_sampling,0,4,2,0.0

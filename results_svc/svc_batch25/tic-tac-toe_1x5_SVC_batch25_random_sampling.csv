@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:18:27.954354,tic-tac-toe,SVC,random_sampling,0,0,0,0.0
+2026-09-27 14:18:27.978733,tic-tac-toe,SVC,random_sampling,0,0,1,0.01979264844486328
+2026-09-27 14:18:27.994502,tic-tac-toe,SVC,random_sampling,0,0,2,0.048327137546468446
+2026-09-27 14:18:28.006361,tic-tac-toe,SVC,random_sampling,0,0,3,0.18644067796610164
+2026-09-27 14:18:28.020750,tic-tac-toe,SVC,random_sampling,0,0,4,0.4797779540047581
+2026-09-27 14:18:28.030854,tic-tac-toe,SVC,random_sampling,0,1,0,0.0
+2026-09-27 14:18:28.041037,tic-tac-toe,SVC,random_sampling,0,1,1,0.0
+2026-09-27 14:18:28.054178,tic-tac-toe,SVC,random_sampling,0,1,2,0.1752332987705526
+2026-09-27 14:18:28.068444,tic-tac-toe,SVC,random_sampling,0,1,3,0.26374094588836816
+2026-09-27 14:18:28.088466,tic-tac-toe,SVC,random_sampling,0,1,4,0.3453938213192319
+2026-09-27 14:18:28.103371,tic-tac-toe,SVC,random_sampling,0,2,0,0.005596859076100524
+2026-09-27 14:18:28.117547,tic-tac-toe,SVC,random_sampling,0,2,1,0.06455542021924487
+2026-09-27 14:18:28.131166,tic-tac-toe,SVC,random_sampling,0,2,2,0.04314192204700973
+2026-09-27 14:18:28.144499,tic-tac-toe,SVC,random_sampling,0,2,3,0.08745247148288982
+2026-09-27 14:18:28.160363,tic-tac-toe,SVC,random_sampling,0,2,4,0.16191515482198882
+2026-09-27 14:18:28.174617,tic-tac-toe,SVC,random_sampling,0,3,0,0.0345529988683515
+2026-09-27 14:18:28.183182,tic-tac-toe,SVC,random_sampling,0,3,1,0.05510676936564585
+2026-09-27 14:18:28.192214,tic-tac-toe,SVC,random_sampling,0,3,2,0.23072497123130042
+2026-09-27 14:18:28.203782,tic-tac-toe,SVC,random_sampling,0,3,3,0.3027857829010566
+2026-09-27 14:18:28.217904,tic-tac-toe,SVC,random_sampling,0,3,4,0.40718483787888793
+2026-09-27 14:18:28.229488,tic-tac-toe,SVC,random_sampling,0,4,0,0.0
+2026-09-27 14:18:28.241159,tic-tac-toe,SVC,random_sampling,0,4,1,0.40416770651360123
+2026-09-27 14:18:28.254929,tic-tac-toe,SVC,random_sampling,0,4,2,0.3813965539577666
+2026-09-27 14:18:28.270153,tic-tac-toe,SVC,random_sampling,0,4,3,0.3423512051155928
+2026-09-27 14:18:28.287049,tic-tac-toe,SVC,random_sampling,0,4,4,0.3907107311471226

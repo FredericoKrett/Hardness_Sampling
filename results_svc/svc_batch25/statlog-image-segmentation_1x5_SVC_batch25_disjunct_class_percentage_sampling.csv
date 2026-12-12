@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:37:36.064117,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,0,0,0.6111111111111112
+2026-09-27 12:37:49.755558,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,0,1,0.5606060606060606
+2026-09-27 12:38:06.386887,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,0,2,0.7525252525252525
+2026-09-27 12:38:20.510159,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,0,3,0.8131313131313131
+2026-09-27 12:38:33.924106,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,0,4,0.803030303030303
+2026-09-27 12:38:33.932550,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,1,0,0.5934343434343434
+2026-09-27 12:38:48.460029,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,1,1,0.44191919191919193
+2026-09-27 12:39:03.696906,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,1,2,0.6262626262626263
+2026-09-27 12:39:19.004512,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,1,3,0.7601010101010102
+2026-09-27 12:39:31.881244,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,1,4,0.7651515151515151
+2026-09-27 12:39:31.894497,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,2,0,0.4696969696969697
+2026-09-27 12:39:44.981412,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,2,1,0.3207070707070707
+2026-09-27 12:40:01.997395,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,2,2,0.5227272727272727
+2026-09-27 12:40:15.587976,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,2,3,0.5984848484848485
+2026-09-27 12:40:28.358034,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,2,4,0.7424242424242424
+2026-09-27 12:40:28.368836,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,3,0,0.5707070707070707
+2026-09-27 12:40:43.507490,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,3,1,0.29292929292929293
+2026-09-27 12:40:53.964755,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,3,2,0.3282828282828283
+2026-09-27 12:41:07.134430,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,3,3,0.39141414141414144
+2026-09-27 12:41:20.173462,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,3,4,0.43434343434343436
+2026-09-27 12:41:20.182486,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,4,0,0.4696969696969696
+2026-09-27 12:41:36.020477,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,4,1,0.45959595959595956
+2026-09-27 12:41:48.505743,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,4,2,0.43434343434343436
+2026-09-27 12:42:02.916092,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,4,3,0.505050505050505
+2026-09-27 12:42:18.202197,statlog-image-segmentation,SVC,disjunct_class_percentage_sampling,0,4,4,0.7929292929292929

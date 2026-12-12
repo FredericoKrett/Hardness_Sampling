@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:31:16.402671,cardiotocography-3class,SVC,random_sampling,0,0,0,0.9872060545995135
+2026-11-20 03:31:17.958358,cardiotocography-3class,SVC,random_sampling,0,0,1,0.9872060545995135
+2026-11-20 03:31:18.653839,cardiotocography-3class,SVC,random_sampling,0,0,2,0.9872060545995135
+2026-11-20 03:31:19.912044,cardiotocography-3class,SVC,random_sampling,0,1,0,0.9673066863595803
+2026-11-20 03:31:21.217404,cardiotocography-3class,SVC,random_sampling,0,1,1,0.9673066863595803
+2026-11-20 03:31:22.386641,cardiotocography-3class,SVC,random_sampling,0,1,2,0.9609315152443696
+2026-11-20 03:31:23.610360,cardiotocography-3class,SVC,random_sampling,0,2,0,0.9742572458281595
+2026-11-20 03:31:25.105324,cardiotocography-3class,SVC,random_sampling,0,2,1,0.9742572458281595
+2026-11-20 03:31:26.649526,cardiotocography-3class,SVC,random_sampling,0,2,2,0.9742572458281595
+2026-11-20 03:31:27.713546,cardiotocography-3class,SVC,random_sampling,0,3,0,0.9337820572746253
+2026-11-20 03:31:29.447023,cardiotocography-3class,SVC,random_sampling,0,3,1,0.9337820572746253
+2026-11-20 03:31:30.914849,cardiotocography-3class,SVC,random_sampling,0,3,2,0.9337820572746253
+2026-11-20 03:31:32.527278,cardiotocography-3class,SVC,random_sampling,0,4,0,0.9742852821055816
+2026-11-20 03:31:34.201962,cardiotocography-3class,SVC,random_sampling,0,4,1,0.9742852821055816
+2026-11-20 03:31:36.288324,cardiotocography-3class,SVC,random_sampling,0,4,2,0.9742852821055816

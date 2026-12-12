@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 05:26:44.137605,monks1,SVC,class_likelihood_sampling,0,0,0,-0.017857142857142794
+2026-09-27 05:26:44.195788,monks1,SVC,class_likelihood_sampling,0,0,1,0.2678571428571429
+2026-09-27 05:26:44.303532,monks1,SVC,class_likelihood_sampling,0,0,2,0.4464285714285714
+2026-09-27 05:26:44.409642,monks1,SVC,class_likelihood_sampling,0,0,3,0.4642857142857143
+2026-09-27 05:26:44.506993,monks1,SVC,class_likelihood_sampling,0,0,4,0.6428571428571428
+2026-09-27 05:26:44.522024,monks1,SVC,class_likelihood_sampling,0,1,0,0.05531914893617018
+2026-09-27 05:26:44.629413,monks1,SVC,class_likelihood_sampling,0,1,1,0.2754569190600522
+2026-09-27 05:26:44.735954,monks1,SVC,class_likelihood_sampling,0,1,2,0.01389113228880623
+2026-09-27 05:26:44.834810,monks1,SVC,class_likelihood_sampling,0,1,3,-0.01834862385321112
+2026-09-27 05:26:44.909972,monks1,SVC,class_likelihood_sampling,0,1,4,0.017066494928352993
+2026-09-27 05:26:44.923219,monks1,SVC,class_likelihood_sampling,0,2,0,0.017699115044247815
+2026-09-27 05:26:44.935214,monks1,SVC,class_likelihood_sampling,0,2,1,0.31769653833710765
+2026-09-27 05:26:45.007602,monks1,SVC,class_likelihood_sampling,0,2,2,0.6038286826735886
+2026-09-27 05:26:45.068796,monks1,SVC,class_likelihood_sampling,0,2,3,0.4402147388970229
+2026-09-27 05:26:45.159228,monks1,SVC,class_likelihood_sampling,0,2,4,0.6756493506493506
+2026-09-27 05:26:45.171552,monks1,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 05:26:45.220450,monks1,SVC,class_likelihood_sampling,0,3,1,0.2035225048923679
+2026-09-27 05:26:45.310371,monks1,SVC,class_likelihood_sampling,0,3,2,0.5301204819277108
+2026-09-27 05:26:45.371180,monks1,SVC,class_likelihood_sampling,0,3,3,0.4959455076224456
+2026-09-27 05:26:45.460246,monks1,SVC,class_likelihood_sampling,0,3,4,0.6936190940087676
+2026-09-27 05:26:45.485799,monks1,SVC,class_likelihood_sampling,0,4,0,-0.016683022571148287
+2026-09-27 05:26:45.540467,monks1,SVC,class_likelihood_sampling,0,4,1,0.24318181818181817
+2026-09-27 05:26:45.613879,monks1,SVC,class_likelihood_sampling,0,4,2,0.46011673151750965
+2026-09-27 05:26:45.721798,monks1,SVC,class_likelihood_sampling,0,4,3,0.5495861061515988
+2026-09-27 05:26:45.814156,monks1,SVC,class_likelihood_sampling,0,4,4,0.765480253534861

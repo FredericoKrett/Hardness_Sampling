@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:12:20.574139,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-09-27 16:12:22.116101,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,0,1,0.0
+2026-09-27 16:12:23.719152,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,0,2,0.27696793002915465
+2026-09-27 16:12:25.360056,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,0,3,0.6210268948655256
+2026-09-27 16:12:27.008078,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,0,4,0.6210268948655256
+2026-09-27 16:12:27.015102,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,1,0,0.0
+2026-09-27 16:12:28.488097,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,1,1,0.36877828054298645
+2026-09-27 16:12:30.212341,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,1,2,0.6093928980526919
+2026-09-27 16:12:32.092783,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,1,3,0.6403712296983759
+2026-09-27 16:12:33.813835,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,1,4,0.6093928980526919
+2026-09-27 16:12:33.820033,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,2,0,-0.11190817790530838
+2026-09-27 16:12:35.695438,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,2,1,0.0
+2026-09-27 16:12:37.092933,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,2,2,0.5053191489361701
+2026-09-27 16:12:38.844052,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,2,3,0.5877659574468085
+2026-09-27 16:12:40.537530,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,2,4,0.5053191489361701
+2026-09-27 16:12:40.546640,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,3,0,0.18628281117696865
+2026-09-27 16:12:42.267673,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,3,1,0.0
+2026-09-27 16:12:43.766975,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,3,2,0.2530120481927711
+2026-09-27 16:12:45.342137,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,3,3,0.5656050955414014
+2026-09-27 16:12:47.094176,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,3,4,0.42180774748923966
+2026-09-27 16:12:47.105970,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,4,0,0.0
+2026-09-27 16:12:48.761670,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,4,1,0.0
+2026-09-27 16:12:50.350535,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,4,2,0.5053191489361701
+2026-09-27 16:12:51.943599,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,4,3,0.6634499396863691
+2026-09-27 16:12:53.754757,vertebra-column-2c,SVC,tree_depth_pruned_sampling,0,4,4,0.5656050955414014

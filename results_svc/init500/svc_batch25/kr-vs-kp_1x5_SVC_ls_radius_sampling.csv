@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-19 13:36:40.094782,kr-vs-kp,SVC,ls_radius_sampling,0,0,0,0.8841056361465124
+2026-11-19 13:37:10.354371,kr-vs-kp,SVC,ls_radius_sampling,0,0,1,0.8903401413828891
+2026-11-19 13:37:39.041853,kr-vs-kp,SVC,ls_radius_sampling,0,0,2,0.8903401413828891
+2026-11-19 13:37:39.613834,kr-vs-kp,SVC,ls_radius_sampling,0,1,0,0.8617644745122719
+2026-11-19 13:38:13.533607,kr-vs-kp,SVC,ls_radius_sampling,0,1,1,0.8680102688187907
+2026-11-19 13:38:42.285137,kr-vs-kp,SVC,ls_radius_sampling,0,1,2,0.8680102688187907
+2026-11-19 13:38:42.860477,kr-vs-kp,SVC,ls_radius_sampling,0,2,0,0.9247061596017321
+2026-11-19 13:39:17.067064,kr-vs-kp,SVC,ls_radius_sampling,0,2,1,0.9247061596017321
+2026-11-19 13:39:47.899803,kr-vs-kp,SVC,ls_radius_sampling,0,2,2,0.9215577477375733
+2026-11-19 13:39:48.489264,kr-vs-kp,SVC,ls_radius_sampling,0,3,0,0.8807168191151764
+2026-11-19 13:40:23.718790,kr-vs-kp,SVC,ls_radius_sampling,0,3,1,0.8712813886418685
+2026-11-19 13:40:50.555441,kr-vs-kp,SVC,ls_radius_sampling,0,3,2,0.8744387569633436
+2026-11-19 13:40:51.354845,kr-vs-kp,SVC,ls_radius_sampling,0,4,0,0.8649772234752996
+2026-11-19 13:41:25.481543,kr-vs-kp,SVC,ls_radius_sampling,0,4,1,0.8774724545333864
+2026-11-19 13:41:49.300482,kr-vs-kp,SVC,ls_radius_sampling,0,4,2,0.8837250475811091

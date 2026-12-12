@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:15:21.684476,ecoli,SVC,minority_value_sampling,0,0,0,0.6407396536542413
+2026-09-27 02:15:21.700293,ecoli,SVC,minority_value_sampling,0,0,1,0.17835566062516428
+2026-09-27 02:15:21.716773,ecoli,SVC,minority_value_sampling,0,0,2,0.6490588949605343
+2026-09-27 02:15:21.732295,ecoli,SVC,minority_value_sampling,0,0,3,0.6475609756097561
+2026-09-27 02:15:21.746221,ecoli,SVC,minority_value_sampling,0,0,4,0.647130647130647
+2026-09-27 02:15:21.752926,ecoli,SVC,minority_value_sampling,0,1,0,0.5813689292814541
+2026-09-27 02:15:21.765968,ecoli,SVC,minority_value_sampling,0,1,1,0.06177924217462949
+2026-09-27 02:15:21.789498,ecoli,SVC,minority_value_sampling,0,1,2,0.4542606516290726
+2026-09-27 02:15:21.802285,ecoli,SVC,minority_value_sampling,0,1,3,0.6577524038461539
+2026-09-27 02:15:21.816980,ecoli,SVC,minority_value_sampling,0,1,4,0.7584134615384616
+2026-09-27 02:15:21.823673,ecoli,SVC,minority_value_sampling,0,2,0,0.5872689938398358
+2026-09-27 02:15:21.833817,ecoli,SVC,minority_value_sampling,0,2,1,0.4530612244897958
+2026-09-27 02:15:21.845098,ecoli,SVC,minority_value_sampling,0,2,2,0.6317557251908397
+2026-09-27 02:15:21.857628,ecoli,SVC,minority_value_sampling,0,2,3,0.724976318282286
+2026-09-27 02:15:21.872332,ecoli,SVC,minority_value_sampling,0,2,4,0.7696875000000001
+2026-09-27 02:15:21.879069,ecoli,SVC,minority_value_sampling,0,3,0,0.5557797636206399
+2026-09-27 02:15:21.891124,ecoli,SVC,minority_value_sampling,0,3,1,0.593939393939394
+2026-09-27 02:15:21.903838,ecoli,SVC,minority_value_sampling,0,3,2,0.7120933087783916
+2026-09-27 02:15:21.917573,ecoli,SVC,minority_value_sampling,0,3,3,0.7452471482889734
+2026-09-27 02:15:21.932316,ecoli,SVC,minority_value_sampling,0,3,4,0.75
+2026-09-27 02:15:21.938986,ecoli,SVC,minority_value_sampling,0,4,0,0.5156159629843841
+2026-09-27 02:15:21.949771,ecoli,SVC,minority_value_sampling,0,4,1,0.13250688705234148
+2026-09-27 02:15:21.962281,ecoli,SVC,minority_value_sampling,0,4,2,0.6214689265536724
+2026-09-27 02:15:21.975952,ecoli,SVC,minority_value_sampling,0,4,3,0.8373292867981791
+2026-09-27 02:15:21.991504,ecoli,SVC,minority_value_sampling,0,4,4,0.8577494692144374

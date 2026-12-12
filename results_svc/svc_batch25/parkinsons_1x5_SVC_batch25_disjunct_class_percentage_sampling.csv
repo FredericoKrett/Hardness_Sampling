@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 09:37:24.291894,parkinsons,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 09:37:25.845224,parkinsons,SVC,disjunct_class_percentage_sampling,0,0,1,0.4276729559748428
+2026-09-27 09:37:27.608534,parkinsons,SVC,disjunct_class_percentage_sampling,0,0,2,0.5517241379310345
+2026-09-27 09:37:29.102211,parkinsons,SVC,disjunct_class_percentage_sampling,0,0,3,0.5517241379310345
+2026-09-27 09:37:30.718502,parkinsons,SVC,disjunct_class_percentage_sampling,0,0,4,0.5517241379310345
+2026-09-27 09:37:30.735318,parkinsons,SVC,disjunct_class_percentage_sampling,0,1,0,0.30534351145038163
+2026-09-27 09:37:32.311581,parkinsons,SVC,disjunct_class_percentage_sampling,0,1,1,0.6578947368421053
+2026-09-27 09:37:33.874114,parkinsons,SVC,disjunct_class_percentage_sampling,0,1,2,0.6578947368421053
+2026-09-27 09:37:35.361644,parkinsons,SVC,disjunct_class_percentage_sampling,0,1,3,0.7547169811320754
+2026-09-27 09:37:36.744435,parkinsons,SVC,disjunct_class_percentage_sampling,0,1,4,0.6578947368421053
+2026-09-27 09:37:36.750697,parkinsons,SVC,disjunct_class_percentage_sampling,0,2,0,0.030592734225621254
+2026-09-27 09:37:38.611409,parkinsons,SVC,disjunct_class_percentage_sampling,0,2,1,0.08878504672897192
+2026-09-27 09:37:40.036955,parkinsons,SVC,disjunct_class_percentage_sampling,0,2,2,0.49785407725321884
+2026-09-27 09:37:41.563644,parkinsons,SVC,disjunct_class_percentage_sampling,0,2,3,0.7762906309751434
+2026-09-27 09:37:43.184096,parkinsons,SVC,disjunct_class_percentage_sampling,0,2,4,0.6904761904761905
+2026-09-27 09:37:43.195959,parkinsons,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 09:37:44.738356,parkinsons,SVC,disjunct_class_percentage_sampling,0,3,1,0.0
+2026-09-27 09:37:46.074395,parkinsons,SVC,disjunct_class_percentage_sampling,0,3,2,0.2710280373831776
+2026-09-27 09:37:47.562980,parkinsons,SVC,disjunct_class_percentage_sampling,0,3,3,0.2710280373831776
+2026-09-27 09:37:48.973729,parkinsons,SVC,disjunct_class_percentage_sampling,0,3,4,0.2710280373831776
+2026-09-27 09:37:48.981274,parkinsons,SVC,disjunct_class_percentage_sampling,0,4,0,0.33047210300429186
+2026-09-27 09:37:50.609429,parkinsons,SVC,disjunct_class_percentage_sampling,0,4,1,0.38095238095238093
+2026-09-27 09:37:52.355489,parkinsons,SVC,disjunct_class_percentage_sampling,0,4,2,0.38095238095238093
+2026-09-27 09:37:53.797352,parkinsons,SVC,disjunct_class_percentage_sampling,0,4,3,0.43711340206185556
+2026-09-27 09:37:55.133770,parkinsons,SVC,disjunct_class_percentage_sampling,0,4,4,0.43711340206185556

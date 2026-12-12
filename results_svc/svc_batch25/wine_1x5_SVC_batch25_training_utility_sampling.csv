@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 22:48:16.551190,wine,SVC,training_utility_sampling,0,0,0,0.5285714285714287
+2026-09-27 22:48:16.563430,wine,SVC,training_utility_sampling,0,0,1,0.5102040816326531
+2026-09-27 22:48:16.571690,wine,SVC,training_utility_sampling,0,0,2,0.47651006711409405
+2026-09-27 22:48:16.580160,wine,SVC,training_utility_sampling,0,0,3,0.9164733178654292
+2026-09-27 22:48:16.590838,wine,SVC,training_utility_sampling,0,0,4,0.958139534883721
+2026-09-27 22:48:16.596642,wine,SVC,training_utility_sampling,0,1,0,0.704225352112676
+2026-09-27 22:48:16.604783,wine,SVC,training_utility_sampling,0,1,1,0.4757281553398057
+2026-09-27 22:48:16.613739,wine,SVC,training_utility_sampling,0,1,2,0.4757281553398057
+2026-09-27 22:48:16.622829,wine,SVC,training_utility_sampling,0,1,3,0.5620437956204379
+2026-09-27 22:48:16.632171,wine,SVC,training_utility_sampling,0,1,4,0.9577464788732395
+2026-09-27 22:48:16.637209,wine,SVC,training_utility_sampling,0,2,0,0.6651162790697673
+2026-09-27 22:48:16.645335,wine,SVC,training_utility_sampling,0,2,1,0.6712328767123288
+2026-09-27 22:48:16.653544,wine,SVC,training_utility_sampling,0,2,2,0.6712328767123288
+2026-09-27 22:48:16.662314,wine,SVC,training_utility_sampling,0,2,3,0.8337182448036952
+2026-09-27 22:48:16.672519,wine,SVC,training_utility_sampling,0,2,4,1.0
+2026-09-27 22:48:16.681424,wine,SVC,training_utility_sampling,0,3,0,0.15999999999999992
+2026-09-27 22:48:16.690377,wine,SVC,training_utility_sampling,0,3,1,0.9567367119901112
+2026-09-27 22:48:16.698266,wine,SVC,training_utility_sampling,0,3,2,1.0
+2026-09-27 22:48:16.707054,wine,SVC,training_utility_sampling,0,3,3,1.0
+2026-09-27 22:48:16.715723,wine,SVC,training_utility_sampling,0,3,4,1.0
+2026-09-27 22:48:16.719934,wine,SVC,training_utility_sampling,0,4,0,0.5777479892761395
+2026-09-27 22:48:16.727270,wine,SVC,training_utility_sampling,0,4,1,0.866412213740458
+2026-09-27 22:48:16.750418,wine,SVC,training_utility_sampling,0,4,2,1.0
+2026-09-27 22:48:16.758590,wine,SVC,training_utility_sampling,0,4,3,1.0
+2026-09-27 22:48:16.768599,wine,SVC,training_utility_sampling,0,4,4,1.0

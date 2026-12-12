@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 16:13:35.410161,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,0,0.05320197044334973
+2026-09-27 16:13:35.600090,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,1,0.0561569688768605
+2026-09-27 16:13:35.743585,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,2,0.06978367062107471
+2026-09-27 16:13:35.883293,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,3,0.422672064777328
+2026-09-27 16:13:36.017948,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,4,0.40533778148457045
+2026-09-27 16:13:36.027619,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,0,0.3975708502024292
+2026-09-27 16:13:36.218121,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,1,0.0
+2026-09-27 16:13:36.366386,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,2,0.3211678832116789
+2026-09-27 16:13:36.517131,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,3,0.47287449392712555
+2026-09-27 16:13:36.648438,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,4,0.46900489396411094
+2026-09-27 16:13:36.660511,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,0,0.25
+2026-09-27 16:13:36.848872,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,1,0.27591240875912415
+2026-09-27 16:13:37.021072,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,2,0.3493253373313343
+2026-09-27 16:13:37.171461,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,3,0.435430463576159
+2026-09-27 16:13:37.302113,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,4,0.4750211685012702
+2026-09-27 16:13:37.310836,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,0,0.04851485148514845
+2026-09-27 16:13:37.500823,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,1,0.02872062663185382
+2026-09-27 16:13:37.665097,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,2,0.134785568413887
+2026-09-27 16:13:37.788101,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,3,0.44296875
+2026-09-27 16:13:37.900007,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,4,0.48415213946117275
+2026-09-27 16:13:37.909375,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,0,0.38332058148431514
+2026-09-27 16:13:38.079241,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,1,0.04333552199606039
+2026-09-27 16:13:38.246903,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,2,0.28530259365994237
+2026-09-27 16:13:38.409566,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,3,0.42681047765793534
+2026-09-27 16:13:38.542737,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,4,0.44296875

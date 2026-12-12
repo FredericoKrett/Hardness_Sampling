@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 04:00:01.604790,abalone-3class,SVC,hier_kdn_sampling,0,0,0,0.3643994160989851
+2026-11-20 04:00:20.464062,abalone-3class,SVC,hier_kdn_sampling,0,0,1,0.45388149369772646
+2026-11-20 04:00:32.152559,abalone-3class,SVC,hier_kdn_sampling,0,0,2,0.42252761426795804
+2026-11-20 04:00:32.997139,abalone-3class,SVC,hier_kdn_sampling,0,1,0,0.40520087087131995
+2026-11-20 04:01:18.590062,abalone-3class,SVC,hier_kdn_sampling,0,1,1,0.42844896130922405
+2026-11-20 04:01:29.120650,abalone-3class,SVC,hier_kdn_sampling,0,1,2,0.4537556662231841
+2026-11-20 04:01:29.492640,abalone-3class,SVC,hier_kdn_sampling,0,2,0,0.41201727795000376
+2026-11-20 04:01:57.732626,abalone-3class,SVC,hier_kdn_sampling,0,2,1,0.411913213451395
+2026-11-20 04:02:05.613997,abalone-3class,SVC,hier_kdn_sampling,0,2,2,0.44638659514194445
+2026-11-20 04:02:05.930747,abalone-3class,SVC,hier_kdn_sampling,0,3,0,0.3942789121796444
+2026-11-20 04:02:41.220435,abalone-3class,SVC,hier_kdn_sampling,0,3,1,0.32709527220630374
+2026-11-20 04:02:46.550884,abalone-3class,SVC,hier_kdn_sampling,0,3,2,0.3696900360323757
+2026-11-20 04:02:46.675804,abalone-3class,SVC,hier_kdn_sampling,0,4,0,0.34428907051101776
+2026-11-20 04:03:15.927415,abalone-3class,SVC,hier_kdn_sampling,0,4,1,0.3459435415626967
+2026-11-20 04:03:22.873134,abalone-3class,SVC,hier_kdn_sampling,0,4,2,0.41304272594745883

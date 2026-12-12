@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:03:16.185909,banknote-authentication,SVC,density_weighted_sampling,0,0,0,0.3856332703213611
+2026-09-27 02:03:16.255067,banknote-authentication,SVC,density_weighted_sampling,0,0,1,0.3659446073268623
+2026-09-27 02:03:16.287434,banknote-authentication,SVC,density_weighted_sampling,0,0,2,0.31777534183349687
+2026-09-27 02:03:16.329148,banknote-authentication,SVC,density_weighted_sampling,0,0,3,0.24893950839676915
+2026-09-27 02:03:16.367316,banknote-authentication,SVC,density_weighted_sampling,0,0,4,0.21414824750685257
+2026-09-27 02:03:16.400363,banknote-authentication,SVC,density_weighted_sampling,0,1,0,0.5243276420042406
+2026-09-27 02:03:16.456127,banknote-authentication,SVC,density_weighted_sampling,0,1,1,0.5316191418053953
+2026-09-27 02:03:16.510017,banknote-authentication,SVC,density_weighted_sampling,0,1,2,0.5733126454615982
+2026-09-27 02:03:16.552906,banknote-authentication,SVC,density_weighted_sampling,0,1,3,0.5485154576063667
+2026-09-27 02:03:16.591097,banknote-authentication,SVC,density_weighted_sampling,0,1,4,0.5072788353863382
+2026-09-27 02:03:16.601472,banknote-authentication,SVC,density_weighted_sampling,0,2,0,0.35907238794707985
+2026-09-27 02:03:16.656621,banknote-authentication,SVC,density_weighted_sampling,0,2,1,0.4448946515397083
+2026-09-27 02:03:16.693211,banknote-authentication,SVC,density_weighted_sampling,0,2,2,0.6083300633443578
+2026-09-27 02:03:16.735603,banknote-authentication,SVC,density_weighted_sampling,0,2,3,0.600314183123878
+2026-09-27 02:03:16.780913,banknote-authentication,SVC,density_weighted_sampling,0,2,4,0.5922847998203156
+2026-09-27 02:03:16.793966,banknote-authentication,SVC,density_weighted_sampling,0,3,0,0.5218419274938078
+2026-09-27 02:03:16.830434,banknote-authentication,SVC,density_weighted_sampling,0,3,1,0.5089055673798588
+2026-09-27 02:03:16.869906,banknote-authentication,SVC,density_weighted_sampling,0,3,2,0.48020839232119594
+2026-09-27 02:03:16.918409,banknote-authentication,SVC,density_weighted_sampling,0,3,3,0.48020839232119594
+2026-09-27 02:03:16.959527,banknote-authentication,SVC,density_weighted_sampling,0,3,4,0.48020839232119594
+2026-09-27 02:03:16.964932,banknote-authentication,SVC,density_weighted_sampling,0,4,0,0.3110006358749061
+2026-09-27 02:03:17.015980,banknote-authentication,SVC,density_weighted_sampling,0,4,1,0.4103950562789671
+2026-09-27 02:03:17.052990,banknote-authentication,SVC,density_weighted_sampling,0,4,2,0.40035459028201004
+2026-09-27 02:03:17.083591,banknote-authentication,SVC,density_weighted_sampling,0,4,3,0.45747113614813983
+2026-09-27 02:03:17.130876,banknote-authentication,SVC,density_weighted_sampling,0,4,4,0.4528938635468811

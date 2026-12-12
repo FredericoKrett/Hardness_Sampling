@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:12:33.148800,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 14:12:39.382682,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,0,1,0.5458851930719564
+2026-09-27 14:12:45.372954,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,0,2,0.5730535756603533
+2026-09-27 14:12:51.546508,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,0,3,0.6552348156086933
+2026-09-27 14:12:57.134759,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,0,4,0.6838416549857411
+2026-09-27 14:12:57.144069,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,1,0,0.069668984578937
+2026-09-27 14:13:03.454912,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,1,1,0.40216592859991185
+2026-09-27 14:13:08.957398,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,1,2,0.4754581719373301
+2026-09-27 14:13:14.973473,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,1,3,0.6318634326571106
+2026-09-27 14:13:20.482094,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,1,4,0.6763580084845302
+2026-09-27 14:13:20.496246,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,2,0,0.0
+2026-09-27 14:13:26.344021,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,2,1,0.6420448119431494
+2026-09-27 14:13:32.531387,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,2,2,0.5385542347917938
+2026-09-27 14:13:38.424274,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,2,3,0.5499753905609129
+2026-09-27 14:13:44.336845,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,2,4,0.8237724735153193
+2026-09-27 14:13:44.346053,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 14:13:50.228433,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,3,1,0.45637608199630575
+2026-09-27 14:13:56.223131,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,3,2,0.7168321627512715
+2026-09-27 14:14:01.773369,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,3,3,0.6261239943208707
+2026-09-27 14:14:07.523150,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,3,4,0.6670518659506492
+2026-09-27 14:14:07.535633,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,4,0,0.0
+2026-09-27 14:14:13.624812,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,4,1,0.43873120671714083
+2026-09-27 14:14:19.474619,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,4,2,0.5173235973474406
+2026-09-27 14:14:25.462968,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,4,3,0.6094595497361213
+2026-09-27 14:14:31.084773,thyroid-sick-euthyroid,SVC,borderline_points_sampling,0,4,4,0.6529167683670978

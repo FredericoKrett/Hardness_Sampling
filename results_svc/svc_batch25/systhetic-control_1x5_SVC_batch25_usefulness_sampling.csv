@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 13:03:30.648502,systhetic-control,SVC,usefulness_sampling,0,0,0,0.65
+2026-09-27 13:03:30.918042,systhetic-control,SVC,usefulness_sampling,0,0,1,0.2300000000000001
+2026-09-27 13:03:31.160501,systhetic-control,SVC,usefulness_sampling,0,0,2,0.3900000000000001
+2026-09-27 13:03:31.405212,systhetic-control,SVC,usefulness_sampling,0,0,3,0.52
+2026-09-27 13:03:31.627149,systhetic-control,SVC,usefulness_sampling,0,0,4,0.91
+2026-09-27 13:03:31.635386,systhetic-control,SVC,usefulness_sampling,0,1,0,0.5700000000000001
+2026-09-27 13:03:31.845629,systhetic-control,SVC,usefulness_sampling,0,1,1,0.3800000000000001
+2026-09-27 13:03:32.019936,systhetic-control,SVC,usefulness_sampling,0,1,2,0.7
+2026-09-27 13:03:32.195163,systhetic-control,SVC,usefulness_sampling,0,1,3,0.86
+2026-09-27 13:03:32.363233,systhetic-control,SVC,usefulness_sampling,0,1,4,0.9299999999999999
+2026-09-27 13:03:32.371274,systhetic-control,SVC,usefulness_sampling,0,2,0,0.74
+2026-09-27 13:03:32.604858,systhetic-control,SVC,usefulness_sampling,0,2,1,0.20000000000000007
+2026-09-27 13:03:32.828105,systhetic-control,SVC,usefulness_sampling,0,2,2,0.5700000000000001
+2026-09-27 13:03:33.025948,systhetic-control,SVC,usefulness_sampling,0,2,3,0.6000000000000001
+2026-09-27 13:03:33.196132,systhetic-control,SVC,usefulness_sampling,0,2,4,0.74
+2026-09-27 13:03:33.203311,systhetic-control,SVC,usefulness_sampling,0,3,0,0.6799999999999999
+2026-09-27 13:03:33.410297,systhetic-control,SVC,usefulness_sampling,0,3,1,0.49
+2026-09-27 13:03:33.637908,systhetic-control,SVC,usefulness_sampling,0,3,2,0.94
+2026-09-27 13:03:33.838119,systhetic-control,SVC,usefulness_sampling,0,3,3,0.97
+2026-09-27 13:03:34.040794,systhetic-control,SVC,usefulness_sampling,0,3,4,1.0
+2026-09-27 13:03:34.051151,systhetic-control,SVC,usefulness_sampling,0,4,0,0.6200000000000001
+2026-09-27 13:03:34.253624,systhetic-control,SVC,usefulness_sampling,0,4,1,0.20000000000000007
+2026-09-27 13:03:34.413620,systhetic-control,SVC,usefulness_sampling,0,4,2,0.54
+2026-09-27 13:03:34.629422,systhetic-control,SVC,usefulness_sampling,0,4,3,0.5999999999999999
+2026-09-27 13:03:34.873249,systhetic-control,SVC,usefulness_sampling,0,4,4,0.5900000000000001

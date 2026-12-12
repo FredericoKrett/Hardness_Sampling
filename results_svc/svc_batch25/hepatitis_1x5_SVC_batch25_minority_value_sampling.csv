@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:07:17.953800,hepatitis,SVC,minority_value_sampling,0,0,0,-0.05156037991858886
+2026-09-27 03:07:17.979511,hepatitis,SVC,minority_value_sampling,0,0,1,0.24390243902439024
+2026-09-27 03:07:17.990387,hepatitis,SVC,minority_value_sampling,0,0,2,0.0
+2026-09-27 03:07:17.999419,hepatitis,SVC,minority_value_sampling,0,0,3,0.6172839506172839
+2026-09-27 03:07:18.012602,hepatitis,SVC,minority_value_sampling,0,0,4,0.7633587786259541
+2026-09-27 03:07:18.018425,hepatitis,SVC,minority_value_sampling,0,1,0,0.36734693877551017
+2026-09-27 03:07:18.055139,hepatitis,SVC,minority_value_sampling,0,1,1,0.10699588477366251
+2026-09-27 03:07:18.069678,hepatitis,SVC,minority_value_sampling,0,1,2,0.4483985765124555
+2026-09-27 03:07:18.084077,hepatitis,SVC,minority_value_sampling,0,1,3,0.2900763358778625
+2026-09-27 03:07:18.094781,hepatitis,SVC,minority_value_sampling,0,1,4,0.5866666666666667
+2026-09-27 03:07:18.100221,hepatitis,SVC,minority_value_sampling,0,2,0,0.0
+2026-09-27 03:07:18.108558,hepatitis,SVC,minority_value_sampling,0,2,1,0.0
+2026-09-27 03:07:18.117536,hepatitis,SVC,minority_value_sampling,0,2,2,0.0
+2026-09-27 03:07:18.127350,hepatitis,SVC,minority_value_sampling,0,2,3,0.0
+2026-09-27 03:07:18.137987,hepatitis,SVC,minority_value_sampling,0,2,4,0.4464285714285715
+2026-09-27 03:07:18.143654,hepatitis,SVC,minority_value_sampling,0,3,0,0.0
+2026-09-27 03:07:18.152875,hepatitis,SVC,minority_value_sampling,0,3,1,0.0
+2026-09-27 03:07:18.161923,hepatitis,SVC,minority_value_sampling,0,3,2,0.0
+2026-09-27 03:07:18.171630,hepatitis,SVC,minority_value_sampling,0,3,3,0.1354581673306774
+2026-09-27 03:07:18.183532,hepatitis,SVC,minority_value_sampling,0,3,4,0.30597014925373134
+2026-09-27 03:07:18.189424,hepatitis,SVC,minority_value_sampling,0,4,0,0.021052631578947323
+2026-09-27 03:07:18.201924,hepatitis,SVC,minority_value_sampling,0,4,1,0.0
+2026-09-27 03:07:18.212949,hepatitis,SVC,minority_value_sampling,0,4,2,-0.05982905982905984
+2026-09-27 03:07:18.222103,hepatitis,SVC,minority_value_sampling,0,4,3,0.0
+2026-09-27 03:07:18.232421,hepatitis,SVC,minority_value_sampling,0,4,4,0.3841059602649006

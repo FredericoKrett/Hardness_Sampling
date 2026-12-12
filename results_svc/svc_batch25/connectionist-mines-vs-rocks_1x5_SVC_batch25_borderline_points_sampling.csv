@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:10:21.055719,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 02:10:21.178289,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,0,1,0.0
+2026-09-27 02:10:21.271150,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,0,2,0.0
+2026-09-27 02:10:21.372079,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,0,3,0.0
+2026-09-27 02:10:21.460172,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,0,4,0.1746724890829695
+2026-09-27 02:10:21.468579,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,1,0,0.0
+2026-09-27 02:10:21.580321,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,1,1,0.0
+2026-09-27 02:10:21.682236,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,1,2,0.0
+2026-09-27 02:10:21.770923,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,1,3,0.0
+2026-09-27 02:10:21.857074,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,1,4,0.1746724890829695
+2026-09-27 02:10:21.863004,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,2,0,0.17037037037037028
+2026-09-27 02:10:21.956622,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,2,1,0.0
+2026-09-27 02:10:22.059228,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,2,2,0.0
+2026-09-27 02:10:22.147695,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,2,3,0.0
+2026-09-27 02:10:22.233909,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,2,4,0.23554603854389733
+2026-09-27 02:10:22.239405,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,3,0,0.0
+2026-09-27 02:10:22.330061,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,3,1,0.0
+2026-09-27 02:10:22.444328,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,3,2,0.0
+2026-09-27 02:10:22.538451,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,3,3,0.0
+2026-09-27 02:10:22.621586,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,3,4,0.3462414578587699
+2026-09-27 02:10:22.627453,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,4,0,0.02931228861330326
+2026-09-27 02:10:22.721605,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,4,1,0.135831381733021
+2026-09-27 02:10:22.808730,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,4,2,0.4279069767441861
+2026-09-27 02:10:22.892801,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,4,3,0.46245530393325396
+2026-09-27 02:10:22.974280,connectionist-mines-vs-rocks,SVC,borderline_points_sampling,0,4,4,0.4662721893491124

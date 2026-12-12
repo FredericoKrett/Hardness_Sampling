@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 21:54:37.083526,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,0,0,0.0
+2026-09-27 21:54:43.196042,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,0,1,0.3935120729936602
+2026-09-27 21:54:49.731782,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,0,2,0.6482109656384447
+2026-09-27 21:54:55.728789,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,0,3,0.6645943388315905
+2026-09-27 21:55:01.570525,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,0,4,0.7136891083439388
+2026-09-27 21:55:01.578431,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,1,0,0.0
+2026-09-27 21:55:07.674549,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,1,1,0.5703727876818243
+2026-09-27 21:55:14.013894,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,1,2,0.6179351718392752
+2026-09-27 21:55:19.964967,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,1,3,0.6914560279906299
+2026-09-27 21:55:25.883397,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,1,4,0.6838728719475379
+2026-09-27 21:55:25.895489,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,2,0,0.0
+2026-09-27 21:55:32.086541,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,2,1,0.5250303036659569
+2026-09-27 21:55:38.126479,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,2,2,0.6163196057683948
+2026-09-27 21:55:44.427637,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,2,3,0.7044358625821803
+2026-09-27 21:55:50.094464,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,2,4,0.6838894481998179
+2026-09-27 21:55:50.102262,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,3,0,0.32137518684603883
+2026-09-27 21:55:56.502900,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,3,1,0.22250047463633804
+2026-09-27 21:56:02.463973,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,3,2,0.6835443037974683
+2026-09-27 21:56:08.767337,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,3,3,0.6181794676760357
+2026-09-27 21:56:14.410114,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,3,4,0.7163282367473505
+2026-09-27 21:56:14.419110,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,4,0,0.0
+2026-09-27 21:56:20.881574,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,4,1,0.34589239929968485
+2026-09-27 21:56:26.842286,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,4,2,0.6777684189070504
+2026-09-27 21:56:33.079350,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,4,3,0.6657328170928948
+2026-09-27 21:56:38.734279,waveform-v2,SVC,k_disagreeing_neighbors_sampling,0,4,4,0.7223289546360558

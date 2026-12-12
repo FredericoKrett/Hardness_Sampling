@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 13:56:18.903851,volcanoes-d1,SVC,mcm_sampling,0,0,0,0.0
+2026-11-20 13:56:25.781108,volcanoes-d1,SVC,mcm_sampling,0,0,1,0.0
+2026-11-20 13:56:31.563771,volcanoes-d1,SVC,mcm_sampling,0,0,2,0.0
+2026-11-20 13:56:33.129400,volcanoes-d1,SVC,mcm_sampling,0,1,0,0.0
+2026-11-20 13:56:39.470643,volcanoes-d1,SVC,mcm_sampling,0,1,1,0.0
+2026-11-20 13:56:46.914974,volcanoes-d1,SVC,mcm_sampling,0,1,2,0.0
+2026-11-20 13:56:49.055562,volcanoes-d1,SVC,mcm_sampling,0,2,0,0.0
+2026-11-20 13:56:55.885533,volcanoes-d1,SVC,mcm_sampling,0,2,1,0.0
+2026-11-20 13:57:02.306241,volcanoes-d1,SVC,mcm_sampling,0,2,2,0.0
+2026-11-20 13:57:03.492547,volcanoes-d1,SVC,mcm_sampling,0,3,0,0.0
+2026-11-20 13:57:07.462640,volcanoes-d1,SVC,mcm_sampling,0,3,1,0.0
+2026-11-20 13:57:12.253913,volcanoes-d1,SVC,mcm_sampling,0,3,2,0.0
+2026-11-20 13:57:13.738101,volcanoes-d1,SVC,mcm_sampling,0,4,0,0.0
+2026-11-20 13:57:20.055803,volcanoes-d1,SVC,mcm_sampling,0,4,1,0.0
+2026-11-20 13:57:25.303930,volcanoes-d1,SVC,mcm_sampling,0,4,2,0.0

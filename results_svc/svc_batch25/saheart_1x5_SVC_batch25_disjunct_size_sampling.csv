@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:53:22.549862,saheart,SVC,disjunct_size_sampling,0,0,0,0.09410034920051458
+2026-09-27 11:53:22.579291,saheart,SVC,disjunct_size_sampling,0,0,1,0.01911667765326308
+2026-09-27 11:53:22.596990,saheart,SVC,disjunct_size_sampling,0,0,2,0.0960548885077186
+2026-09-27 11:53:22.615291,saheart,SVC,disjunct_size_sampling,0,0,3,0.13888888888888895
+2026-09-27 11:53:22.641398,saheart,SVC,disjunct_size_sampling,0,0,4,0.02438332860788195
+2026-09-27 11:53:22.652435,saheart,SVC,disjunct_size_sampling,0,1,0,0.0
+2026-09-27 11:53:22.670322,saheart,SVC,disjunct_size_sampling,0,1,1,0.020604395604395642
+2026-09-27 11:53:22.687427,saheart,SVC,disjunct_size_sampling,0,1,2,0.27127803296406383
+2026-09-27 11:53:22.708498,saheart,SVC,disjunct_size_sampling,0,1,3,0.14574402939375375
+2026-09-27 11:53:22.730735,saheart,SVC,disjunct_size_sampling,0,1,4,0.17504435245416916
+2026-09-27 11:53:22.739051,saheart,SVC,disjunct_size_sampling,0,2,0,0.0
+2026-09-27 11:53:22.755457,saheart,SVC,disjunct_size_sampling,0,2,1,0.0
+2026-09-27 11:53:22.772528,saheart,SVC,disjunct_size_sampling,0,2,2,0.04037685060565266
+2026-09-27 11:53:22.834227,saheart,SVC,disjunct_size_sampling,0,2,3,0.15219976218787168
+2026-09-27 11:53:22.855300,saheart,SVC,disjunct_size_sampling,0,2,4,0.32808988764044944
+2026-09-27 11:53:22.867846,saheart,SVC,disjunct_size_sampling,0,3,0,0.05398457583547567
+2026-09-27 11:53:22.884055,saheart,SVC,disjunct_size_sampling,0,3,1,0.26808100289296055
+2026-09-27 11:53:22.908652,saheart,SVC,disjunct_size_sampling,0,3,2,0.5213082259663033
+2026-09-27 11:53:22.934165,saheart,SVC,disjunct_size_sampling,0,3,3,0.4931794333683106
+2026-09-27 11:53:22.959641,saheart,SVC,disjunct_size_sampling,0,3,4,0.5277207392197125
+2026-09-27 11:53:22.969275,saheart,SVC,disjunct_size_sampling,0,4,0,0.30434782608695654
+2026-09-27 11:53:22.988244,saheart,SVC,disjunct_size_sampling,0,4,1,0.15853658536585358
+2026-09-27 11:53:23.009019,saheart,SVC,disjunct_size_sampling,0,4,2,0.3389494549058474
+2026-09-27 11:53:23.029461,saheart,SVC,disjunct_size_sampling,0,4,3,0.19252548131370328
+2026-09-27 11:53:23.052517,saheart,SVC,disjunct_size_sampling,0,4,4,0.3090128755364807

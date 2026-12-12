@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 02:04:34.675470,bupa,SVC,expected_error_reduction,0,0,0,0.0
+2026-09-27 02:04:35.627679,bupa,SVC,expected_error_reduction,0,0,1,0.23545706371191133
+2026-09-27 02:04:36.792949,bupa,SVC,expected_error_reduction,0,0,2,0.3456896551724138
+2026-09-27 02:04:38.173884,bupa,SVC,expected_error_reduction,0,0,3,0.3456896551724138
+2026-09-27 02:04:39.809387,bupa,SVC,expected_error_reduction,0,0,4,0.46465517241379306
+2026-09-27 02:04:39.819868,bupa,SVC,expected_error_reduction,0,1,0,0.08488063660477452
+2026-09-27 02:04:40.743742,bupa,SVC,expected_error_reduction,0,1,1,0.22230858919549157
+2026-09-27 02:04:41.878541,bupa,SVC,expected_error_reduction,0,1,2,0.40381991814461116
+2026-09-27 02:04:43.246501,bupa,SVC,expected_error_reduction,0,1,3,0.2724077328646749
+2026-09-27 02:04:44.971667,bupa,SVC,expected_error_reduction,0,1,4,0.33942558746736284
+2026-09-27 02:04:44.977479,bupa,SVC,expected_error_reduction,0,2,0,0.0
+2026-09-27 02:04:46.188266,bupa,SVC,expected_error_reduction,0,2,1,0.0
+2026-09-27 02:04:47.531428,bupa,SVC,expected_error_reduction,0,2,2,0.14036544850498334
+2026-09-27 02:04:48.971792,bupa,SVC,expected_error_reduction,0,2,3,0.052108005684509795
+2026-09-27 02:04:51.628127,bupa,SVC,expected_error_reduction,0,2,4,0.391647331786543
+2026-09-27 02:04:51.639993,bupa,SVC,expected_error_reduction,0,3,0,0.06380638063806376
+2026-09-27 02:04:52.903009,bupa,SVC,expected_error_reduction,0,3,1,0.12743190661478587
+2026-09-27 02:04:54.018619,bupa,SVC,expected_error_reduction,0,3,2,0.052108005684509795
+2026-09-27 02:04:55.390095,bupa,SVC,expected_error_reduction,0,3,3,0.08899755501222495
+2026-09-27 02:04:56.939263,bupa,SVC,expected_error_reduction,0,3,4,0.20307988450433112
+2026-09-27 02:04:56.945041,bupa,SVC,expected_error_reduction,0,4,0,0.07718761941154006
+2026-09-27 02:04:57.984424,bupa,SVC,expected_error_reduction,0,4,1,-0.054416697726425545
+2026-09-27 02:04:59.280602,bupa,SVC,expected_error_reduction,0,4,2,-0.014705882352941124
+2026-09-27 02:05:00.803174,bupa,SVC,expected_error_reduction,0,4,3,0.027285129604365577
+2026-09-27 02:05:02.391864,bupa,SVC,expected_error_reduction,0,4,4,0.13339107838891295

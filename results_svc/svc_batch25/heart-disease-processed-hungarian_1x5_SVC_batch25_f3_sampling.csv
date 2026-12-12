@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:05:30.913629,heart-disease-processed-hungarian,SVC,f3_sampling,0,0,0,0.6910994764397906
+2026-09-27 03:05:30.938946,heart-disease-processed-hungarian,SVC,f3_sampling,0,0,1,0.17674418604651165
+2026-09-27 03:05:30.958001,heart-disease-processed-hungarian,SVC,f3_sampling,0,0,2,0.632016632016632
+2026-09-27 03:05:30.979209,heart-disease-processed-hungarian,SVC,f3_sampling,0,0,3,0.6840696117804551
+2026-09-27 03:05:30.999793,heart-disease-processed-hungarian,SVC,f3_sampling,0,0,4,0.6485771012574454
+2026-09-27 03:05:31.006154,heart-disease-processed-hungarian,SVC,f3_sampling,0,1,0,0.0
+2026-09-27 03:05:31.014396,heart-disease-processed-hungarian,SVC,f3_sampling,0,1,1,0.018876404494382215
+2026-09-27 03:05:31.046559,heart-disease-processed-hungarian,SVC,f3_sampling,0,1,2,0.3683083511777301
+2026-09-27 03:05:31.074865,heart-disease-processed-hungarian,SVC,f3_sampling,0,1,3,0.5527696793002916
+2026-09-27 03:05:31.103359,heart-disease-processed-hungarian,SVC,f3_sampling,0,1,4,0.6707997520148791
+2026-09-27 03:05:31.111081,heart-disease-processed-hungarian,SVC,f3_sampling,0,2,0,0.11775700934579436
+2026-09-27 03:05:31.137867,heart-disease-processed-hungarian,SVC,f3_sampling,0,2,1,0.0852713178294574
+2026-09-27 03:05:31.160025,heart-disease-processed-hungarian,SVC,f3_sampling,0,2,2,0.23706896551724144
+2026-09-27 03:05:31.189333,heart-disease-processed-hungarian,SVC,f3_sampling,0,2,3,0.4271844660194174
+2026-09-27 03:05:31.214782,heart-disease-processed-hungarian,SVC,f3_sampling,0,2,4,0.5142495250158328
+2026-09-27 03:05:31.225495,heart-disease-processed-hungarian,SVC,f3_sampling,0,3,0,0.056359482102056324
+2026-09-27 03:05:31.243629,heart-disease-processed-hungarian,SVC,f3_sampling,0,3,1,0.46293888166449937
+2026-09-27 03:05:31.261600,heart-disease-processed-hungarian,SVC,f3_sampling,0,3,2,0.3281982585398526
+2026-09-27 03:05:31.280543,heart-disease-processed-hungarian,SVC,f3_sampling,0,3,3,0.4926289926289926
+2026-09-27 03:05:31.314102,heart-disease-processed-hungarian,SVC,f3_sampling,0,3,4,0.5331710286062081
+2026-09-27 03:05:31.319950,heart-disease-processed-hungarian,SVC,f3_sampling,0,4,0,0.0
+2026-09-27 03:05:31.328306,heart-disease-processed-hungarian,SVC,f3_sampling,0,4,1,0.019718309859154792
+2026-09-27 03:05:31.346770,heart-disease-processed-hungarian,SVC,f3_sampling,0,4,2,0.7414012738853504
+2026-09-27 03:05:31.366136,heart-disease-processed-hungarian,SVC,f3_sampling,0,4,3,0.695137976346912
+2026-09-27 03:05:31.387949,heart-disease-processed-hungarian,SVC,f3_sampling,0,4,4,0.667515923566879

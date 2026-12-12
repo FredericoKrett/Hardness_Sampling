@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:13:36.812981,indian-liver-patient,SVC,class_likelihood_sampling,0,0,0,0.0
+2026-09-27 03:13:36.836600,indian-liver-patient,SVC,class_likelihood_sampling,0,0,1,0.0
+2026-09-27 03:13:36.872304,indian-liver-patient,SVC,class_likelihood_sampling,0,0,2,0.0
+2026-09-27 03:13:36.914578,indian-liver-patient,SVC,class_likelihood_sampling,0,0,3,0.0
+2026-09-27 03:13:36.960794,indian-liver-patient,SVC,class_likelihood_sampling,0,0,4,0.05018450184501844
+2026-09-27 03:13:36.970057,indian-liver-patient,SVC,class_likelihood_sampling,0,1,0,0.09197266303718299
+2026-09-27 03:13:37.080555,indian-liver-patient,SVC,class_likelihood_sampling,0,1,1,0.24800125411506513
+2026-09-27 03:13:37.210990,indian-liver-patient,SVC,class_likelihood_sampling,0,1,2,0.10966875559534461
+2026-09-27 03:13:37.321340,indian-liver-patient,SVC,class_likelihood_sampling,0,1,3,0.04122175316612864
+2026-09-27 03:13:37.371917,indian-liver-patient,SVC,class_likelihood_sampling,0,1,4,0.0
+2026-09-27 03:13:37.391304,indian-liver-patient,SVC,class_likelihood_sampling,0,2,0,0.0
+2026-09-27 03:13:37.430411,indian-liver-patient,SVC,class_likelihood_sampling,0,2,1,0.0
+2026-09-27 03:13:37.470148,indian-liver-patient,SVC,class_likelihood_sampling,0,2,2,0.0
+2026-09-27 03:13:37.494757,indian-liver-patient,SVC,class_likelihood_sampling,0,2,3,0.0
+2026-09-27 03:13:37.521522,indian-liver-patient,SVC,class_likelihood_sampling,0,2,4,0.0
+2026-09-27 03:13:37.534896,indian-liver-patient,SVC,class_likelihood_sampling,0,3,0,0.0
+2026-09-27 03:13:37.559697,indian-liver-patient,SVC,class_likelihood_sampling,0,3,1,0.0
+2026-09-27 03:13:37.585015,indian-liver-patient,SVC,class_likelihood_sampling,0,3,2,-0.017019082001031416
+2026-09-27 03:13:37.598524,indian-liver-patient,SVC,class_likelihood_sampling,0,3,3,0.0
+2026-09-27 03:13:37.625669,indian-liver-patient,SVC,class_likelihood_sampling,0,3,4,-0.03038803179055627
+2026-09-27 03:13:37.636302,indian-liver-patient,SVC,class_likelihood_sampling,0,4,0,0.042805569881382066
+2026-09-27 03:13:37.693690,indian-liver-patient,SVC,class_likelihood_sampling,0,4,1,0.22299049265341397
+2026-09-27 03:13:37.792286,indian-liver-patient,SVC,class_likelihood_sampling,0,4,2,0.0
+2026-09-27 03:13:37.877188,indian-liver-patient,SVC,class_likelihood_sampling,0,4,3,0.025458248472504996
+2026-09-27 03:13:37.975489,indian-liver-patient,SVC,class_likelihood_sampling,0,4,4,0.08974987739087792

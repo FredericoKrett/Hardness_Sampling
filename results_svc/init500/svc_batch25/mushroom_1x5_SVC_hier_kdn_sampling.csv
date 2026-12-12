@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 12:45:12.015583,mushroom,SVC,hier_kdn_sampling,0,0,0,0.9926043694144026
+2026-11-20 12:58:32.849168,mushroom,SVC,hier_kdn_sampling,0,0,1,0.9987676613093428
+2026-11-20 12:58:50.153954,mushroom,SVC,hier_kdn_sampling,0,0,2,0.9987676613093428
+2026-11-20 12:58:51.331216,mushroom,SVC,hier_kdn_sampling,0,1,0,0.9482626091412578
+2026-11-20 13:12:19.679633,mushroom,SVC,hier_kdn_sampling,0,1,1,0.9716435224700901
+2026-11-20 13:12:35.330281,mushroom,SVC,hier_kdn_sampling,0,1,2,1.0
+2026-11-20 13:12:36.683427,mushroom,SVC,hier_kdn_sampling,0,2,0,0.993836651932788
+2026-11-20 13:27:06.170922,mushroom,SVC,hier_kdn_sampling,0,2,1,0.9987675510214916
+2026-11-20 13:27:22.017929,mushroom,SVC,hier_kdn_sampling,0,2,2,1.0
+2026-11-20 13:27:23.505868,mushroom,SVC,hier_kdn_sampling,0,3,0,0.996302322141695
+2026-11-20 13:42:19.510917,mushroom,SVC,hier_kdn_sampling,0,3,1,0.996302322141695
+2026-11-20 13:42:32.770918,mushroom,SVC,hier_kdn_sampling,0,3,2,0.996302322141695
+2026-11-20 13:42:34.180126,mushroom,SVC,hier_kdn_sampling,0,4,0,0.9802686632900243
+2026-11-20 13:56:03.489121,mushroom,SVC,hier_kdn_sampling,0,4,1,0.9889045438534695
+2026-11-20 13:56:17.422738,mushroom,SVC,hier_kdn_sampling,0,4,2,0.997533582911253

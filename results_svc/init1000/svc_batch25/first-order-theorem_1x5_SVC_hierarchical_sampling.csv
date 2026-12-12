@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:32:08.111915,first-order-theorem,SVC,hierarchical_sampling,0,0,0,0.21006696222453813
+2026-11-20 03:32:29.020872,first-order-theorem,SVC,hierarchical_sampling,0,0,1,0.24221214491321474
+2026-11-20 03:32:36.821025,first-order-theorem,SVC,hierarchical_sampling,0,0,2,0.1984504703929164
+2026-11-20 03:32:43.263041,first-order-theorem,SVC,hierarchical_sampling,0,1,0,0.22313439850098982
+2026-11-20 03:33:07.757007,first-order-theorem,SVC,hierarchical_sampling,0,1,1,0.23088201411725284
+2026-11-20 03:33:15.986525,first-order-theorem,SVC,hierarchical_sampling,0,1,2,0.23090925385618832
+2026-11-20 03:33:22.212331,first-order-theorem,SVC,hierarchical_sampling,0,2,0,0.29871928989427665
+2026-11-20 03:33:45.718117,first-order-theorem,SVC,hierarchical_sampling,0,2,1,0.29733661337862427
+2026-11-20 03:33:51.964824,first-order-theorem,SVC,hierarchical_sampling,0,2,2,0.29488245751913256
+2026-11-20 03:33:58.608338,first-order-theorem,SVC,hierarchical_sampling,0,3,0,0.20547587251126054
+2026-11-20 03:34:25.041627,first-order-theorem,SVC,hierarchical_sampling,0,3,1,0.2006921067570483
+2026-11-20 03:34:34.310902,first-order-theorem,SVC,hierarchical_sampling,0,3,2,0.17639054460617987
+2026-11-20 03:34:41.200106,first-order-theorem,SVC,hierarchical_sampling,0,4,0,0.1840128633086966
+2026-11-20 03:35:08.285677,first-order-theorem,SVC,hierarchical_sampling,0,4,1,0.18262449318679597
+2026-11-20 03:35:16.556670,first-order-theorem,SVC,hierarchical_sampling,0,4,2,0.16955477123066687

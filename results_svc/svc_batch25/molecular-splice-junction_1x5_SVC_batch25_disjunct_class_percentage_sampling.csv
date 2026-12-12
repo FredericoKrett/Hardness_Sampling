@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 04:58:49.770562,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,0,0,0.0
+2026-09-27 04:58:57.789231,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,0,1,0.03304913778246377
+2026-09-27 04:59:13.066447,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,0,2,0.21074845244794604
+2026-09-27 04:59:35.718005,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,0,3,0.1441816424358392
+2026-09-27 04:59:58.005074,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,0,4,0.5382116691676229
+2026-09-27 04:59:58.020755,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,1,0,0.22387714955555638
+2026-09-27 05:00:32.126315,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,1,1,0.015958626266842413
+2026-09-27 05:00:53.289563,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,1,2,0.40861864929197844
+2026-09-27 05:01:18.204499,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,1,3,0.06563663814796172
+2026-09-27 05:01:37.724683,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,1,4,0.3619673564694007
+2026-09-27 05:01:37.738976,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,2,0,0.225986770120282
+2026-09-27 05:02:13.432873,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,2,1,0.162507678877429
+2026-09-27 05:02:43.449439,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,2,2,0.05587379096628786
+2026-09-27 05:03:04.748821,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,2,3,0.48191857947163275
+2026-09-27 05:03:34.456723,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,2,4,0.5958729402962233
+2026-09-27 05:03:34.489238,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,3,0,0.0
+2026-09-27 05:03:47.698288,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,3,1,0.020736343491430942
+2026-09-27 05:03:58.794466,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,3,2,0.10343246691117836
+2026-09-27 05:04:17.055275,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,3,3,0.2857693863535876
+2026-09-27 05:04:39.070055,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,3,4,0.2899377030780621
+2026-09-27 05:04:39.083115,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,4,0,0.11387616819075785
+2026-09-27 05:05:16.645287,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,4,1,0.004269182872545629
+2026-09-27 05:05:42.044499,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,4,2,0.36647905230774935
+2026-09-27 05:06:07.460948,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,4,3,0.04124712858863189
+2026-09-27 05:06:24.245901,molecular-splice-junction,SVC,disjunct_class_percentage_sampling,0,4,4,0.37639031079034047

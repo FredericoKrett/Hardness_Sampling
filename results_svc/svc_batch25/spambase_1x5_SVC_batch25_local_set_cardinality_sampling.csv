@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:16:50.100756,spambase,SVC,local_set_cardinality_sampling,0,0,0,0.0
+2026-09-27 12:17:03.250271,spambase,SVC,local_set_cardinality_sampling,0,0,1,0.24766507291827322
+2026-09-27 12:17:15.610541,spambase,SVC,local_set_cardinality_sampling,0,0,2,0.542817836273898
+2026-09-27 12:17:28.239820,spambase,SVC,local_set_cardinality_sampling,0,0,3,0.719418045637943
+2026-09-27 12:17:39.962860,spambase,SVC,local_set_cardinality_sampling,0,0,4,0.6986468935938868
+2026-09-27 12:17:39.977667,spambase,SVC,local_set_cardinality_sampling,0,1,0,0.0033337922035948653
+2026-09-27 12:17:51.687195,spambase,SVC,local_set_cardinality_sampling,0,1,1,0.49744918136518235
+2026-09-27 12:18:03.530936,spambase,SVC,local_set_cardinality_sampling,0,1,2,0.20760934691431998
+2026-09-27 12:18:15.133573,spambase,SVC,local_set_cardinality_sampling,0,1,3,0.6427354538712846
+2026-09-27 12:18:26.846539,spambase,SVC,local_set_cardinality_sampling,0,1,4,0.7062122250607514
+2026-09-27 12:18:26.863438,spambase,SVC,local_set_cardinality_sampling,0,2,0,0.03428014083166819
+2026-09-27 12:18:38.716879,spambase,SVC,local_set_cardinality_sampling,0,2,1,0.2023965705977221
+2026-09-27 12:18:50.965131,spambase,SVC,local_set_cardinality_sampling,0,2,2,0.5475224394442395
+2026-09-27 12:19:03.126839,spambase,SVC,local_set_cardinality_sampling,0,2,3,0.5739208836904521
+2026-09-27 12:19:15.820850,spambase,SVC,local_set_cardinality_sampling,0,2,4,0.7291359466386929
+2026-09-27 12:19:15.842791,spambase,SVC,local_set_cardinality_sampling,0,3,0,0.0
+2026-09-27 12:19:27.263774,spambase,SVC,local_set_cardinality_sampling,0,3,1,0.3437399384929667
+2026-09-27 12:19:39.381879,spambase,SVC,local_set_cardinality_sampling,0,3,2,0.4609042498509366
+2026-09-27 12:19:50.749232,spambase,SVC,local_set_cardinality_sampling,0,3,3,0.742404159345684
+2026-09-27 12:20:02.601356,spambase,SVC,local_set_cardinality_sampling,0,3,4,0.6844146867359255
+2026-09-27 12:20:02.613528,spambase,SVC,local_set_cardinality_sampling,0,4,0,0.02699181376511861
+2026-09-27 12:20:14.412475,spambase,SVC,local_set_cardinality_sampling,0,4,1,0.013372315950920144
+2026-09-27 12:20:26.421421,spambase,SVC,local_set_cardinality_sampling,0,4,2,0.05968481852107144
+2026-09-27 12:20:38.239262,spambase,SVC,local_set_cardinality_sampling,0,4,3,0.47098771488058255
+2026-09-27 12:20:49.565078,spambase,SVC,local_set_cardinality_sampling,0,4,4,0.6464606653003311

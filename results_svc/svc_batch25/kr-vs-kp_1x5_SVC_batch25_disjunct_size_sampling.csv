@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:17:09.416594,kr-vs-kp,SVC,disjunct_size_sampling,0,0,0,0.0
+2026-09-27 03:17:09.454292,kr-vs-kp,SVC,disjunct_size_sampling,0,0,1,0.3296001879625641
+2026-09-27 03:17:09.491511,kr-vs-kp,SVC,disjunct_size_sampling,0,0,2,0.3843117908238777
+2026-09-27 03:17:09.534848,kr-vs-kp,SVC,disjunct_size_sampling,0,0,3,0.4929128346716961
+2026-09-27 03:17:09.586766,kr-vs-kp,SVC,disjunct_size_sampling,0,0,4,0.7244726233806895
+2026-09-27 03:17:09.596861,kr-vs-kp,SVC,disjunct_size_sampling,0,1,0,0.013701791181010226
+2026-09-27 03:17:09.616217,kr-vs-kp,SVC,disjunct_size_sampling,0,1,1,0.22233209097132411
+2026-09-27 03:17:09.642967,kr-vs-kp,SVC,disjunct_size_sampling,0,1,2,0.4369315324913252
+2026-09-27 03:17:09.682088,kr-vs-kp,SVC,disjunct_size_sampling,0,1,3,0.45933533856650277
+2026-09-27 03:17:09.726649,kr-vs-kp,SVC,disjunct_size_sampling,0,1,4,0.7728897225787343
+2026-09-27 03:17:09.734894,kr-vs-kp,SVC,disjunct_size_sampling,0,2,0,0.0362286608279524
+2026-09-27 03:17:09.758501,kr-vs-kp,SVC,disjunct_size_sampling,0,2,1,0.48826931632804393
+2026-09-27 03:17:09.793729,kr-vs-kp,SVC,disjunct_size_sampling,0,2,2,0.4682351469788876
+2026-09-27 03:17:09.836976,kr-vs-kp,SVC,disjunct_size_sampling,0,2,3,0.7437305355719386
+2026-09-27 03:17:09.916616,kr-vs-kp,SVC,disjunct_size_sampling,0,2,4,0.7346565899842206
+2026-09-27 03:17:09.929642,kr-vs-kp,SVC,disjunct_size_sampling,0,3,0,0.0
+2026-09-27 03:17:09.949648,kr-vs-kp,SVC,disjunct_size_sampling,0,3,1,0.09351526779882424
+2026-09-27 03:17:09.980241,kr-vs-kp,SVC,disjunct_size_sampling,0,3,2,0.4030664445751512
+2026-09-27 03:17:10.019381,kr-vs-kp,SVC,disjunct_size_sampling,0,3,3,0.366358271317307
+2026-09-27 03:17:10.069160,kr-vs-kp,SVC,disjunct_size_sampling,0,3,4,0.4893955001877328
+2026-09-27 03:17:10.079540,kr-vs-kp,SVC,disjunct_size_sampling,0,4,0,0.0
+2026-09-27 03:17:10.096778,kr-vs-kp,SVC,disjunct_size_sampling,0,4,1,0.17453152783476944
+2026-09-27 03:17:10.126611,kr-vs-kp,SVC,disjunct_size_sampling,0,4,2,0.4808275370073123
+2026-09-27 03:17:10.170035,kr-vs-kp,SVC,disjunct_size_sampling,0,4,3,0.5496828752642706
+2026-09-27 03:17:10.255154,kr-vs-kp,SVC,disjunct_size_sampling,0,4,4,0.7669859854532552

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:08:27.395571,statlog-image-segmentation,SVC,ls_radius_sampling,0,0,0,0.7575757575757576
+2026-11-18 04:08:36.615210,statlog-image-segmentation,SVC,ls_radius_sampling,0,0,1,0.7752525252525253
+2026-11-18 04:08:43.146825,statlog-image-segmentation,SVC,ls_radius_sampling,0,0,2,0.845959595959596
+2026-11-18 04:08:43.303152,statlog-image-segmentation,SVC,ls_radius_sampling,0,1,0,0.8484848484848485
+2026-11-18 04:08:55.420220,statlog-image-segmentation,SVC,ls_radius_sampling,0,1,1,0.8636363636363636
+2026-11-18 04:09:07.286682,statlog-image-segmentation,SVC,ls_radius_sampling,0,1,2,0.8712121212121212
+2026-11-18 04:09:07.457545,statlog-image-segmentation,SVC,ls_radius_sampling,0,2,0,0.7171717171717171
+2026-11-18 04:09:17.987191,statlog-image-segmentation,SVC,ls_radius_sampling,0,2,1,0.7954545454545454
+2026-11-18 04:09:27.716686,statlog-image-segmentation,SVC,ls_radius_sampling,0,2,2,0.8282828282828283
+2026-11-18 04:09:27.904563,statlog-image-segmentation,SVC,ls_radius_sampling,0,3,0,0.8282828282828283
+2026-11-18 04:09:37.750271,statlog-image-segmentation,SVC,ls_radius_sampling,0,3,1,0.8232323232323232
+2026-11-18 04:09:46.579548,statlog-image-segmentation,SVC,ls_radius_sampling,0,3,2,0.8636363636363636
+2026-11-18 04:09:46.727172,statlog-image-segmentation,SVC,ls_radius_sampling,0,4,0,0.7323232323232323
+2026-11-18 04:09:56.277970,statlog-image-segmentation,SVC,ls_radius_sampling,0,4,1,0.8156565656565656
+2026-11-18 04:10:05.556772,statlog-image-segmentation,SVC,ls_radius_sampling,0,4,2,0.8686868686868687

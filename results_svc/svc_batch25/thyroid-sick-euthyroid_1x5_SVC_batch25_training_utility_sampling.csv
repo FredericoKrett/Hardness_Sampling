@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 14:12:22.339798,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,0,0,0.0
+2026-09-27 14:12:22.517242,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,0,1,-0.003116581268818308
+2026-09-27 14:12:22.688327,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,0,2,-0.003116581268818308
+2026-09-27 14:12:22.899899,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,0,3,-0.003116581268818308
+2026-09-27 14:12:23.126002,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,0,4,-0.003116581268818308
+2026-09-27 14:12:23.152494,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,1,0,0.069668984578937
+2026-09-27 14:12:23.344722,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,1,1,0.0
+2026-09-27 14:12:23.566669,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,1,2,0.0
+2026-09-27 14:12:23.788296,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,1,3,0.0
+2026-09-27 14:12:23.945669,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,1,4,0.41362319411869053
+2026-09-27 14:12:23.981066,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,2,0,0.0
+2026-09-27 14:12:24.194786,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,2,1,0.0
+2026-09-27 14:12:24.382917,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,2,2,0.0
+2026-09-27 14:12:24.591977,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,2,3,0.0
+2026-09-27 14:12:24.785187,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,2,4,0.0
+2026-09-27 14:12:24.824585,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,3,0,0.0
+2026-09-27 14:12:25.001608,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,3,1,0.05706208773950383
+2026-09-27 14:12:25.208004,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,3,2,0.23300970873786409
+2026-09-27 14:12:25.430642,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,3,3,0.33971791746473967
+2026-09-27 14:12:25.612579,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,3,4,0.3479322833319296
+2026-09-27 14:12:25.631104,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,4,0,0.0
+2026-09-27 14:12:25.810534,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,4,1,0.0
+2026-09-27 14:12:26.030660,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,4,2,0.0
+2026-09-27 14:12:26.272155,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,4,3,0.0
+2026-09-27 14:12:26.491519,thyroid-sick-euthyroid,SVC,training_utility_sampling,0,4,4,0.0

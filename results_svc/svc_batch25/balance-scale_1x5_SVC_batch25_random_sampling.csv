@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 01:59:18.614283,balance-scale,SVC,random_sampling,0,0,0,0.14581885568681963
+2026-09-27 01:59:18.640021,balance-scale,SVC,random_sampling,0,0,1,0.7335386072951209
+2026-09-27 01:59:18.646692,balance-scale,SVC,random_sampling,0,0,2,0.7482823975361289
+2026-09-27 01:59:18.654388,balance-scale,SVC,random_sampling,0,0,3,0.7630050953904491
+2026-09-27 01:59:18.662124,balance-scale,SVC,random_sampling,0,0,4,0.7630331753554502
+2026-09-27 01:59:18.667130,balance-scale,SVC,random_sampling,0,1,0,0.021289698249318145
+2026-09-27 01:59:18.674079,balance-scale,SVC,random_sampling,0,1,1,0.5094541562611488
+2026-09-27 01:59:18.680731,balance-scale,SVC,random_sampling,0,1,2,0.6884272997032641
+2026-09-27 01:59:18.701247,balance-scale,SVC,random_sampling,0,1,3,0.7628645956841357
+2026-09-27 01:59:18.713042,balance-scale,SVC,random_sampling,0,1,4,0.7628083491461101
+2026-09-27 01:59:18.721047,balance-scale,SVC,random_sampling,0,2,0,0.04272092499436886
+2026-09-27 01:59:18.728529,balance-scale,SVC,random_sampling,0,2,1,0.4804038004750594
+2026-09-27 01:59:18.735522,balance-scale,SVC,random_sampling,0,2,2,0.6592794501066603
+2026-09-27 01:59:18.743400,balance-scale,SVC,random_sampling,0,2,3,0.7184350918790753
+2026-09-27 01:59:18.753836,balance-scale,SVC,random_sampling,0,2,4,0.7053276756247053
+2026-09-27 01:59:18.759751,balance-scale,SVC,random_sampling,0,3,0,0.06015037593984962
+2026-09-27 01:59:18.767672,balance-scale,SVC,random_sampling,0,3,1,0.45389066005431566
+2026-09-27 01:59:18.782163,balance-scale,SVC,random_sampling,0,3,2,0.6672838791806504
+2026-09-27 01:59:18.798412,balance-scale,SVC,random_sampling,0,3,3,0.8085758039816233
+2026-09-27 01:59:18.813591,balance-scale,SVC,random_sampling,0,3,4,0.764345469541652
+2026-09-27 01:59:18.822926,balance-scale,SVC,random_sampling,0,4,0,0.42795118516780095
+2026-09-27 01:59:18.831923,balance-scale,SVC,random_sampling,0,4,1,0.6720657009239193
+2026-09-27 01:59:18.838989,balance-scale,SVC,random_sampling,0,4,2,0.7313432835820896
+2026-09-27 01:59:18.847239,balance-scale,SVC,random_sampling,0,4,3,0.7313432835820896
+2026-09-27 01:59:18.855663,balance-scale,SVC,random_sampling,0,4,4,0.7462686567164178

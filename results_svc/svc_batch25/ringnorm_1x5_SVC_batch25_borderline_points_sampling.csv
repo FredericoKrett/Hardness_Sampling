@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 10:46:02.127139,ringnorm,SVC,borderline_points_sampling,0,0,0,0.0
+2026-09-27 10:46:25.035894,ringnorm,SVC,borderline_points_sampling,0,0,1,0.8890885262921242
+2026-09-27 10:46:48.144069,ringnorm,SVC,borderline_points_sampling,0,0,2,0.9027362725428951
+2026-09-27 10:47:11.284919,ringnorm,SVC,borderline_points_sampling,0,0,3,0.9297360170474154
+2026-09-27 10:47:33.021006,ringnorm,SVC,borderline_points_sampling,0,0,4,0.8555568122530437
+2026-09-27 10:47:33.033342,ringnorm,SVC,borderline_points_sampling,0,1,0,0.015146627538954238
+2026-09-27 10:47:56.296939,ringnorm,SVC,borderline_points_sampling,0,1,1,0.5920528355439114
+2026-09-27 10:48:19.010039,ringnorm,SVC,borderline_points_sampling,0,1,2,0.89857604420988
+2026-09-27 10:48:41.950458,ringnorm,SVC,borderline_points_sampling,0,1,3,0.9202580381212604
+2026-09-27 10:49:03.795002,ringnorm,SVC,borderline_points_sampling,0,1,4,0.9121801238607151
+2026-09-27 10:49:03.805087,ringnorm,SVC,borderline_points_sampling,0,2,0,0.10087496921672867
+2026-09-27 10:49:26.915012,ringnorm,SVC,borderline_points_sampling,0,2,1,0.9337617688859337
+2026-09-27 10:49:49.742139,ringnorm,SVC,borderline_points_sampling,0,2,2,0.925683275632879
+2026-09-27 10:50:12.075625,ringnorm,SVC,borderline_points_sampling,0,2,3,0.9391954073359919
+2026-09-27 10:50:33.832059,ringnorm,SVC,borderline_points_sampling,0,2,4,0.9378465774534991
+2026-09-27 10:50:33.844841,ringnorm,SVC,borderline_points_sampling,0,3,0,0.18730393462765937
+2026-09-27 10:50:56.893737,ringnorm,SVC,borderline_points_sampling,0,3,1,0.9135256729787813
+2026-09-27 10:51:19.515202,ringnorm,SVC,borderline_points_sampling,0,3,2,0.8568683659746692
+2026-09-27 10:51:42.047899,ringnorm,SVC,borderline_points_sampling,0,3,3,0.8272368289057299
+2026-09-27 10:52:04.512655,ringnorm,SVC,borderline_points_sampling,0,3,4,0.9553997041258013
+2026-09-27 10:52:04.523402,ringnorm,SVC,borderline_points_sampling,0,4,0,0.6658898922225459
+2026-09-27 10:52:27.820640,ringnorm,SVC,borderline_points_sampling,0,4,1,0.8959505061867267
+2026-09-27 10:52:50.272943,ringnorm,SVC,borderline_points_sampling,0,4,2,0.8218974269210573
+2026-09-27 10:53:12.931123,ringnorm,SVC,borderline_points_sampling,0,4,3,0.780188940562448
+2026-09-27 10:53:35.001911,ringnorm,SVC,borderline_points_sampling,0,4,4,0.847477783776685

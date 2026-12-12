@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-20 03:31:05.276057,cardiotocography-3class,SVC,hierarchical_sampling,0,0,0,0.9872060545995135
+2026-11-20 03:31:08.555636,cardiotocography-3class,SVC,hierarchical_sampling,0,0,1,0.9872060545995135
+2026-11-20 03:31:10.224993,cardiotocography-3class,SVC,hierarchical_sampling,0,0,2,0.9872060545995135
+2026-11-20 03:31:11.782825,cardiotocography-3class,SVC,hierarchical_sampling,0,1,0,0.9673066863595803
+2026-11-20 03:31:13.399035,cardiotocography-3class,SVC,hierarchical_sampling,0,1,1,0.9739543434962463
+2026-11-20 03:31:15.742488,cardiotocography-3class,SVC,hierarchical_sampling,0,1,2,0.9739543434962463
+2026-11-20 03:31:17.024971,cardiotocography-3class,SVC,hierarchical_sampling,0,2,0,0.9742572458281595
+2026-11-20 03:31:20.114955,cardiotocography-3class,SVC,hierarchical_sampling,0,2,1,0.9676884712465408
+2026-11-20 03:31:21.909379,cardiotocography-3class,SVC,hierarchical_sampling,0,2,2,0.9676884712465408
+2026-11-20 03:31:23.758609,cardiotocography-3class,SVC,hierarchical_sampling,0,3,0,0.9337820572746253
+2026-11-20 03:31:25.822962,cardiotocography-3class,SVC,hierarchical_sampling,0,3,1,0.9542293609034124
+2026-11-20 03:31:28.062691,cardiotocography-3class,SVC,hierarchical_sampling,0,3,2,0.9542293609034124
+2026-11-20 03:31:29.318730,cardiotocography-3class,SVC,hierarchical_sampling,0,4,0,0.9742852821055816
+2026-11-20 03:31:32.923729,cardiotocography-3class,SVC,hierarchical_sampling,0,4,1,0.9742852821055816
+2026-11-20 03:31:34.589890,cardiotocography-3class,SVC,hierarchical_sampling,0,4,2,0.9807929860504354

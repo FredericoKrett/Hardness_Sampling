@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 03:00:31.617081,flare,SVC,intra_extra_ratio_sampling,0,0,0,0.20541070508666104
+2026-09-27 03:00:32.582673,flare,SVC,intra_extra_ratio_sampling,0,0,1,0.35238095238095224
+2026-09-27 03:00:32.596800,flare,SVC,intra_extra_ratio_sampling,0,0,2,0.4577127930250704
+2026-09-27 03:00:33.444070,flare,SVC,intra_extra_ratio_sampling,0,0,3,0.5022589605434891
+2026-09-27 03:00:33.466030,flare,SVC,intra_extra_ratio_sampling,0,0,4,0.5217809258790792
+2026-09-27 03:00:33.473436,flare,SVC,intra_extra_ratio_sampling,0,1,0,0.3546214869934198
+2026-09-27 03:00:34.415871,flare,SVC,intra_extra_ratio_sampling,0,1,1,0.31145510835913315
+2026-09-27 03:00:35.271407,flare,SVC,intra_extra_ratio_sampling,0,1,2,0.47271598099937895
+2026-09-27 03:00:36.145458,flare,SVC,intra_extra_ratio_sampling,0,1,3,0.5063903917988577
+2026-09-27 03:00:37.059088,flare,SVC,intra_extra_ratio_sampling,0,1,4,0.5133458928660742
+2026-09-27 03:00:37.065907,flare,SVC,intra_extra_ratio_sampling,0,2,0,0.18419579784900697
+2026-09-27 03:00:38.238480,flare,SVC,intra_extra_ratio_sampling,0,2,1,0.43851728644410126
+2026-09-27 03:00:39.170273,flare,SVC,intra_extra_ratio_sampling,0,2,2,0.47997101400428044
+2026-09-27 03:00:39.188333,flare,SVC,intra_extra_ratio_sampling,0,2,3,0.4926837435124728
+2026-09-27 03:00:40.010526,flare,SVC,intra_extra_ratio_sampling,0,2,4,0.5146468800886368
+2026-09-27 03:00:40.018284,flare,SVC,intra_extra_ratio_sampling,0,3,0,0.26939984709480125
+2026-09-27 03:00:41.000026,flare,SVC,intra_extra_ratio_sampling,0,3,1,0.39294061449750073
+2026-09-27 03:00:41.872425,flare,SVC,intra_extra_ratio_sampling,0,3,2,0.44352841391009323
+2026-09-27 03:00:42.709553,flare,SVC,intra_extra_ratio_sampling,0,3,3,0.47703623360336234
+2026-09-27 03:00:43.525608,flare,SVC,intra_extra_ratio_sampling,0,3,4,0.4720023990803526
+2026-09-27 03:00:43.532478,flare,SVC,intra_extra_ratio_sampling,0,4,0,0.2071997583120001
+2026-09-27 03:00:44.464161,flare,SVC,intra_extra_ratio_sampling,0,4,1,0.24746612796489142
+2026-09-27 03:00:45.330009,flare,SVC,intra_extra_ratio_sampling,0,4,2,0.43801892421788424
+2026-09-27 03:00:46.154994,flare,SVC,intra_extra_ratio_sampling,0,4,3,0.4749039364699855
+2026-09-27 03:00:47.000730,flare,SVC,intra_extra_ratio_sampling,0,4,4,0.5114969816183952

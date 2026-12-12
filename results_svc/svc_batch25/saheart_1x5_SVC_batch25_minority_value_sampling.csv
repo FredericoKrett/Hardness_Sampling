@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 11:53:39.293743,saheart,SVC,minority_value_sampling,0,0,0,0.09410034920051458
+2026-09-27 11:53:39.316203,saheart,SVC,minority_value_sampling,0,0,1,-0.03026209132666846
+2026-09-27 11:53:39.333363,saheart,SVC,minority_value_sampling,0,0,2,0.17504435245416916
+2026-09-27 11:53:39.351547,saheart,SVC,minority_value_sampling,0,0,3,0.19596541786743527
+2026-09-27 11:53:39.369277,saheart,SVC,minority_value_sampling,0,0,4,0.2354932301740813
+2026-09-27 11:53:39.375646,saheart,SVC,minority_value_sampling,0,1,0,0.0
+2026-09-27 11:53:39.389924,saheart,SVC,minority_value_sampling,0,1,1,0.03751617076326008
+2026-09-27 11:53:39.404849,saheart,SVC,minority_value_sampling,0,1,2,0.04059900166389352
+2026-09-27 11:53:39.418032,saheart,SVC,minority_value_sampling,0,1,3,0.297093023255814
+2026-09-27 11:53:39.436939,saheart,SVC,minority_value_sampling,0,1,4,0.3309352517985611
+2026-09-27 11:53:39.443494,saheart,SVC,minority_value_sampling,0,2,0,0.0
+2026-09-27 11:53:39.457550,saheart,SVC,minority_value_sampling,0,2,1,0.0
+2026-09-27 11:53:39.473068,saheart,SVC,minority_value_sampling,0,2,2,0.04037685060565266
+2026-09-27 11:53:39.491470,saheart,SVC,minority_value_sampling,0,2,3,0.24909310761789605
+2026-09-27 11:53:39.508664,saheart,SVC,minority_value_sampling,0,2,4,0.23616236162361626
+2026-09-27 11:53:39.515856,saheart,SVC,minority_value_sampling,0,3,0,0.05398457583547567
+2026-09-27 11:53:39.529600,saheart,SVC,minority_value_sampling,0,3,1,0.2764044943820225
+2026-09-27 11:53:39.543440,saheart,SVC,minority_value_sampling,0,3,2,0.3076923076923077
+2026-09-27 11:53:39.558946,saheart,SVC,minority_value_sampling,0,3,3,0.41025641025641024
+2026-09-27 11:53:39.580051,saheart,SVC,minority_value_sampling,0,3,4,0.43326488706365507
+2026-09-27 11:53:39.587314,saheart,SVC,minority_value_sampling,0,4,0,0.30434782608695654
+2026-09-27 11:53:39.600661,saheart,SVC,minority_value_sampling,0,4,1,0.30673758865248224
+2026-09-27 11:53:39.617158,saheart,SVC,minority_value_sampling,0,4,2,0.3076923076923077
+2026-09-27 11:53:39.634147,saheart,SVC,minority_value_sampling,0,4,3,0.22918918918918918
+2026-09-27 11:53:39.653610,saheart,SVC,minority_value_sampling,0,4,4,0.4449108079748163

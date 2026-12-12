@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-09-27 12:44:40.899392,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,0,0,0.03149606299212604
+2026-09-27 12:44:50.723074,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,0,1,0.24618937644341798
+2026-09-27 12:45:05.989397,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,0,2,0.27652881857711176
+2026-09-27 12:45:25.791416,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,0,3,0.43498130452845873
+2026-09-27 12:45:50.223615,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,0,4,0.5220757673518297
+2026-09-27 12:45:50.233008,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,1,0,0.11654609101516922
+2026-09-27 12:45:59.404152,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,1,1,0.14793893842491002
+2026-09-27 12:46:13.898536,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,1,2,0.098455779129621
+2026-09-27 12:46:33.369992,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,1,3,0.2515849338057058
+2026-09-27 12:46:58.761880,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,1,4,0.3300531666822125
+2026-09-27 12:46:58.770203,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,2,0,0.11006629366683907
+2026-09-27 12:47:08.881014,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,2,1,0.22317073170731705
+2026-09-27 12:47:22.426143,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,2,2,0.31902731574755183
+2026-09-27 12:47:41.621127,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,2,3,0.4400056004106967
+2026-09-27 12:48:06.086548,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,2,4,0.5039370078740157
+2026-09-27 12:48:06.093807,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,3,0,0.11975109472228629
+2026-09-27 12:48:15.042780,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,3,1,0.05729412876997253
+2026-09-27 12:48:28.510063,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,3,2,0.41843377976190466
+2026-09-27 12:48:50.697758,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,3,3,0.519237047054983
+2026-09-27 12:49:13.743283,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,3,4,0.5822879261297393
+2026-09-27 12:49:13.751129,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,4,0,0.1456408842318122
+2026-09-27 12:49:24.018835,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,4,1,0.08072404808703193
+2026-09-27 12:49:38.361514,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,4,2,0.2629674306393245
+2026-09-27 12:49:58.157774,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,4,3,0.33204687064075145
+2026-09-27 12:50:23.200501,statlog-vehicle-silhouettes,SVC,expected_error_reduction,0,4,4,0.5201991994787303

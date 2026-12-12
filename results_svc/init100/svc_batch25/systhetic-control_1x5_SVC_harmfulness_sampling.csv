@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-11-18 04:09:53.330829,systhetic-control,SVC,harmfulness_sampling,0,0,0,0.97
+2026-11-18 04:09:54.634303,systhetic-control,SVC,harmfulness_sampling,0,0,1,0.98
+2026-11-18 04:09:56.174154,systhetic-control,SVC,harmfulness_sampling,0,0,2,0.98
+2026-11-18 04:09:56.285416,systhetic-control,SVC,harmfulness_sampling,0,1,0,0.99
+2026-11-18 04:09:57.787204,systhetic-control,SVC,harmfulness_sampling,0,1,1,0.98
+2026-11-18 04:09:59.372359,systhetic-control,SVC,harmfulness_sampling,0,1,2,0.99
+2026-11-18 04:09:59.579612,systhetic-control,SVC,harmfulness_sampling,0,2,0,0.9299999999999999
+2026-11-18 04:10:00.557762,systhetic-control,SVC,harmfulness_sampling,0,2,1,0.99
+2026-11-18 04:10:00.828288,systhetic-control,SVC,harmfulness_sampling,0,2,2,0.99
+2026-11-18 04:10:00.933468,systhetic-control,SVC,harmfulness_sampling,0,3,0,0.98
+2026-11-18 04:10:02.098452,systhetic-control,SVC,harmfulness_sampling,0,3,1,0.99
+2026-11-18 04:10:03.514721,systhetic-control,SVC,harmfulness_sampling,0,3,2,0.99
+2026-11-18 04:10:03.719264,systhetic-control,SVC,harmfulness_sampling,0,4,0,0.89
+2026-11-18 04:10:05.529476,systhetic-control,SVC,harmfulness_sampling,0,4,1,0.96
+2026-11-18 04:10:07.002862,systhetic-control,SVC,harmfulness_sampling,0,4,2,0.96
