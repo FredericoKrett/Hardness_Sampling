@@ -4,10 +4,11 @@ from modAL.uncertainty import classifier_margin
 from modAL.utils.selection import multi_argmax
 
 def density_weighted(learner, X):
-    margin = classifier_margin(learner, X)
+    # classifier_margin is large for confident instances; use its complement as the uncertainty
+    uncertainty = 1 - classifier_margin(learner, X)
     id = information_density(X, 'euclidean')
 
-    dw_margin = margin*id
+    dw_margin = uncertainty*id
 
     return dw_margin
 
