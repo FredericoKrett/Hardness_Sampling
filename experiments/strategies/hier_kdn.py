@@ -8,12 +8,14 @@ from .hierarchical import _HierTreeSampler
 
 
 def _compute_kdn_scores_cached(
-    learner: ActiveLearner, X_pool: np.ndarray, pool_leaves: np.ndarray, k: int = 10
+    learner: ActiveLearner, X_pool: np.ndarray, pool_leaves: np.ndarray, k: int = 10,
+    weighted: bool = False,
 ) -> dict:
     """
     Calcula a medida de dificuldade k-Disagreeing Neighbors (kDN) para cada instância
     disponível no pool de busca, utilizando as predições atuais do classificador.
     Mantém a matriz de distâncias de Gower completa em cache por fold para eficiência.
+    Com weighted=True, o vizinho j tem peso 1 - d_j / d_k, em que d_k é a distância ao k-ésimo vizinho.
     """
     n_pool = len(X_pool)
     if n_pool <= 1:
@@ -33,7 +35,15 @@ def _compute_kdn_scores_cached(
 
     # Proporção dos k vizinhos mais próximos cuja classe predita diverge da instância avaliada
     neighbor_preds = y_pred[indices_gower]
-    kdn_scores = np.mean(neighbor_preds != y_pred[:, None], axis=1)
+    disagree = neighbor_preds != y_pred[:, None]
+    if weighted:
+        dist = np.take_along_axis(dist_sub, indices_gower, axis=1)
+        d_k = dist[:, -1:]
+        w = 1.0 - np.divide(dist, d_k, out=np.zeros_like(dist), where=d_k > 0)
+        w[(d_k[:, 0] <= 0) | (w.sum(axis=1) <= 1e-9)] = 1.0  # vizinhos equidistantes: pesos iguais
+        kdn_scores = (w * disagree).sum(axis=1) / w.sum(axis=1)
+    else:
+        kdn_scores = np.mean(disagree, axis=1)
 
     return {int(leaf): float(score) for leaf, score in zip(pool_leaves, kdn_scores)}
 
@@ -51,6 +61,7 @@ class _HierKDNTreeSampler(_HierTreeSampler):
         available_leaves: np.ndarray,
         batch_size: int,
         leaf_kdn_scores: dict,
+        probabilistic: bool = False,
     ) -> list:
         p_lb, best_label = self._update_tree(labeled_leaves, y_labeled)
         avail_set = set(map(int, available_leaves))
@@ -82,15 +93,21 @@ class _HierKDNTreeSampler(_HierTreeSampler):
             c_idx = self.rng.choice(len(valid_clusters), p=probs)
             candidates = cluster_leaves[c_idx]
 
-            # Passo 2 (Explotação - kDN): Seleciona no cluster a folha não rotulada de maior kDN
             cand_scores = np.array([leaf_kdn_scores.get(leaf, 0.0) for leaf in candidates])
-            max_score = cand_scores.max()
-            best_candidates = [
-                candidates[i]
-                for i in range(len(candidates))
-                if np.isclose(cand_scores[i], max_score, atol=1e-9)
-            ]
-            leaf = int(self.rng.choice(best_candidates))
+            if probabilistic:
+                # Passo 2 (Hier+kDN+): Sorteia no cluster uma folha não rotulada com
+                # probabilidade proporcional ao kDN (uniforme se todos os kDN forem nulos)
+                total = cand_scores.sum()
+                leaf = int(self.rng.choice(candidates, p=cand_scores / total if total > 0 else None))
+            else:
+                # Passo 2 (Explotação - kDN): Seleciona no cluster a folha não rotulada de maior kDN
+                max_score = cand_scores.max()
+                best_candidates = [
+                    candidates[i]
+                    for i in range(len(candidates))
+                    if np.isclose(cand_scores[i], max_score, atol=1e-9)
+                ]
+                leaf = int(self.rng.choice(best_candidates))
 
             chosen_leaves.append(leaf)
             avail_set.remove(leaf)
@@ -99,12 +116,15 @@ class _HierKDNTreeSampler(_HierTreeSampler):
 
 
 def hier_kdn_sampling(
-    learner: ActiveLearner, X: np.ndarray, n_instances: int = 1, k: int = 10
+    learner: ActiveLearner, X: np.ndarray, n_instances: int = 1, k: int = 10,
+    probabilistic: bool = False, weighted: bool = False,
 ) -> np.ndarray:
     """
     Estratégia híbrida de Aprendizado Ativo Hier+kDN compatível com modAL.
     Combina a amostragem hierárquica guiada por poda (Dasgupta & Hsu, 2008) para seleção
     de sub-regiões com a medida k-Disagreeing Neighbors (kDN) para escolha da instância.
+    Com probabilistic=True, a instância é sorteada no cluster com probabilidade proporcional ao kDN.
+    Com weighted=True, o kDN é ponderado pela distância.
     """
     if len(X) <= n_instances:
         return np.arange(len(X), dtype=int)
@@ -146,6 +166,7 @@ def hier_kdn_sampling(
         X_pool=X,
         pool_leaves=learner._hier_kdn_pool_leaves,
         k=k,
+        weighted=weighted,
     )
 
     chosen_leaves = learner._hier_kdn_sampler.select_leaves_kdn(
@@ -154,6 +175,7 @@ def hier_kdn_sampling(
         available_leaves=learner._hier_kdn_pool_leaves,
         batch_size=n_instances,
         leaf_kdn_scores=leaf_kdn_scores,
+        probabilistic=probabilistic,
     )
 
     leaf_to_local = {int(leaf): idx for idx, leaf in enumerate(learner._hier_kdn_pool_leaves)}
@@ -163,3 +185,16 @@ def hier_kdn_sampling(
     learner._hier_kdn_pending_local = local_indices
 
     return local_indices
+
+
+def hier_kdn_plus_sampling(
+    learner: ActiveLearner, X: np.ndarray, n_instances: int = 1, k: int = 30
+) -> np.ndarray:
+    """
+    Estratégia Hier+kDN+. Difere de Hier+kDN em dois pontos: a instância é sorteada no cluster com
+    probabilidade proporcional ao kDN, em vez de se escolher sempre a de maior kDN; e o kDN é
+    ponderado pela distância, com k maior, para que as probabilidades tenham maior resolução.
+    """
+    return hier_kdn_sampling(
+        learner, X, n_instances=n_instances, k=k, probabilistic=True, weighted=True
+    )
