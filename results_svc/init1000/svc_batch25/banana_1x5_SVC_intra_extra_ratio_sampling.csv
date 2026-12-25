@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,0,0,0.7814393459820217
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,0,1,0.7775164202869705
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,0,2,0.7870638482698711
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,1,0,0.7767979267151393
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,1,1,0.7805264484534227
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,1,2,0.7764438676184295
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,2,0,0.7665661835051174
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,2,1,0.7683415814759961
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,2,2,0.7797412546978896
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,3,0,0.7777088879973741
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,3,1,0.777976103744718
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,3,2,0.7759107725392284
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,4,0,0.8215436528337956
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,4,1,0.8216831031264245
+2026-12-25 18:46:41.739282,banana,SVC,intra_extra_ratio_sampling,0,4,2,0.8274015428927067

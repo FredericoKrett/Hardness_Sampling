@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,0,0.25397988148652
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,1,0.2427825813962614
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,0,2,0.2497716504905407
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,0,0.0370971736797203
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,1,0.0993568031978753
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,1,2,0.1018970479236641
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,0,-0.0002716558813993
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,1,-0.0053372115748049
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,2,2,0.0254696927954561
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,0,0.2313321129763329
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,1,0.2371597993289805
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,3,2,0.2485602651359222
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,0,0.2971291414847961
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,1,0.3010279375442557
+2026-12-25 18:12:59.355122,eeg-eye-state,SVC,intra_extra_ratio_sampling,0,4,2,0.2882325874085175

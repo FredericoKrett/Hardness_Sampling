@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,0,0,0.7748074309016765
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,0,1,0.8766290182450044
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,0,2,0.8766290182450044
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,1,0,0.8028169014084507
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,1,1,0.8064516129032258
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,1,2,0.8064516129032258
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,2,0,0.8064516129032258
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,2,1,0.8064516129032258
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,2,2,0.772093023255814
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,3,0,0.8733031674208145
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,3,1,0.9041095890410958
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,3,2,0.9041095890410958
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,4,0,0.8733031674208145
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,4,1,0.8755555555555555
+2026-12-25 18:52:23.891252,ionosphere,SVC,intra_extra_ratio_sampling,0,4,2,0.8133333333333334

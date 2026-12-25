@@ -105,7 +105,8 @@ ALL_SAMPLING_METHODS = [
     mcm_sampling,
 ]
 
-# Top 10 consolidado via Friedman-Nemenyi + kdn_adj + hier_kdn (para L0 = 100, 500, 1000)
+# Dez melhores pelo posto consolidado (média dos postos médios da AULC em B = 1, 10 e 25) + kdn_adj + hier_kdn
+# (para L0 = 100, 500, 1000). Com N2I corrigida, intra_extra_ratio_sampling entrou no lugar de ls_radius_sampling.
 TOP_SAMPLING_METHODS = [
     hierarchical_sampling,
     random_sampling,
@@ -116,7 +117,7 @@ TOP_SAMPLING_METHODS = [
     local_set_cardinality_sampling,
     class_likeliood_diff_sampling,
     borderline_points_sampling,
-    ls_radius_sampling,
+    intra_extra_ratio_sampling,
     kdn_adj,
     hier_kdn_sampling,
 ]

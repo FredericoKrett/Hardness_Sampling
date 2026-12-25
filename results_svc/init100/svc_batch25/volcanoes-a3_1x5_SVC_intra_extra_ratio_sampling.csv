@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,0,0,0.0
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,0,1,0.0841757581823641
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,0,2,0.2363809030475696
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,1,0,0.320444659255679
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,1,1,0.3309632639241577
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,1,2,0.3418931024186323
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,2,0,0.2774193548387097
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,2,1,0.368421052631579
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,2,2,0.3135560227361209
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,3,0,0.2058960723948129
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,3,1,0.2262662255026722
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,3,2,0.1896934695690804
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,4,0,0.0
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,4,1,0.0
+2026-12-25 18:50:24.062454,volcanoes-a3,SVC,intra_extra_ratio_sampling,0,4,2,0.0

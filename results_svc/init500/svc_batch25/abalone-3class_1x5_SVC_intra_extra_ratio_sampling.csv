@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,0,0,0.4818155885992737
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,0,1,0.4802221126428402
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,0,2,0.486098230177582
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,1,0,0.5019181064967018
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,1,1,0.5320012354364351
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,1,2,0.5231523375347917
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,2,0,0.4460443586689384
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,2,1,0.4659573231001802
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,2,2,0.4529428245080925
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,3,0,0.4645124373812404
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,3,1,0.4749400257555463
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,3,2,0.4624860866214119
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,4,0,0.4453556611277114
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,4,1,0.4398262627131399
+2026-12-25 18:44:52.838354,abalone-3class,SVC,intra_extra_ratio_sampling,0,4,2,0.4366133627858405
