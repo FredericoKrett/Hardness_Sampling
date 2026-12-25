@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,0,0,0.5801097455897692
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,0,1,0.5903359249404623
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,0,2,0.5881326702494586
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,1,0,0.5553739229479324
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,1,1,0.548875285692354
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,1,2,0.5412989676065834
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,2,0,0.546539470488707
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,2,1,0.5407713806595864
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,2,2,0.5485935992345676
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,3,0,0.5878308832971475
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,3,1,0.59388062593675
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,3,2,0.5960323710942523
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,4,0,0.5769361992494029
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,4,1,0.5707744409540036
+2026-12-25 18:43:36.026485,phoneme,SVC,intra_extra_ratio_sampling,0,4,2,0.6004321924517673

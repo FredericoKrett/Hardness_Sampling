@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,0,0.4789579158316633
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,1,0.468746090655102
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,0,2,0.4872433621888689
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,0,0.4294034480575661
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,1,0.4234789770447489
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,1,2,0.4401756311745334
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,0,0.4163613646470849
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,1,0.4238075137188687
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,2,2,0.4238926287800452
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,0,0.4299207286220272
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,1,0.4193494016517782
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,3,2,0.4254083178986361
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,0,0.5435740360005035
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,1,0.5327263573046908
+2026-12-25 18:50:27.682079,yeast-4class,SVC,intra_extra_ratio_sampling,0,4,2,0.5330202524214851
