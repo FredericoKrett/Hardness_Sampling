@@ -13,6 +13,24 @@ Below is an overview of the main folders and files in the repository:
 - [results](results/): Results generated after running the experiments.
 - [scripts](scripts/): Helper scripts for data processing.
 
+## Journal extension
+
+The files below belong to the extended journal version, which proposes HierKDN (hierarchical sampling combined with k-Disagreeing Neighbors) and compares 28 strategies on the 90 datasets listed in [datasets/datasets.txt](datasets/datasets.txt).
+
+- [results_svc](results_svc/): Cohen's kappa of each strategy per query and fold, one CSV per dataset and strategy.
+  - `svc_batch{1,10,25}`: cold start, L0 = max(5, c) labeled instances, where c is the number of classes, and a budget of 100 labels.
+  - `init{100,500,1000}/svc_batch{1,10,25}`: larger initial labeled sets and a budget of 50 labels.
+  - `n2i_seeds`: N2I in the cold start with two other seeds for the queries drawn at random when the measure cannot be computed.
+  - `svc_batch5` is not used in the paper.
+- [scripts/reexecucao](scripts/reexecucao/): scripts of the runs that were repeated.
+- [scripts/tabelas_artigo.py](scripts/tabelas_artigo.py): tables of mean AULC ranks, with the Friedman test and the Wilcoxon signed-rank test with Holm's correction. It requires pandas and SciPy:
+
+```bash
+python scripts/tabelas_artigo.py
+```
+
+The sections below describe the conference version.
+
 ## Requirements
 
 - **Python Version**: 3.8.19.
