@@ -332,7 +332,7 @@ def intra_extra_ratio_sampling(learner, X, n_instances):
         extra = nn.ne(label)
         assert np.all(np.diff(distances[i, intra]) >= 0)
         assert np.all(np.diff(distances[i, extra]) >= 0)
-    N2[i] = distances[i, intra][1] / max(distances[i, extra][0], 1e-15)
+        N2[i] = distances[i, intra][1] / max(distances[i, extra][0], 1e-15)
 
     return 1 - 1 / (N2 + 1)
 
