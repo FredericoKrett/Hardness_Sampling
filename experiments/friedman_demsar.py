@@ -28,6 +28,7 @@ ABBR = {
     "hier_kdn_sampling": "Hier+kDN",
     "hierarchical_sampling": "Hier",
     "mcm_sampling": "MCM",
+    "max_herding_sampling": "MH",
     "ls_radius_sampling": "LSR",
     "local_set_cardinality_sampling": "LSCI",
     "class_likeliood_diff_sampling": "CLD",
@@ -68,6 +69,7 @@ TOP_METHODS_INIT = [
     "class_likeliood_diff_sampling",
     "ls_radius_sampling",
     "kdn_adj",
+    "max_herding_sampling",
 ]
 
 

@@ -41,6 +41,7 @@ ABREV_DICT = {
     "expected_error_reduction": r"EER$_{ent}$",
     "hierarchical_sampling": "Hier",
     "mcm_sampling": "MCM",
+    "max_herding_sampling": "MH",
     "borderline_points_sampling": "N1I",
     "k_disagreeing_neighbors_sampling": "kDN",
     "local_set_cardinality_sampling": "LSCI",
@@ -80,6 +81,7 @@ TOP_METHODS_INIT = [
     "class_likeliood_diff_sampling",
     "ls_radius_sampling",
     "kdn_adj",
+    "max_herding_sampling",
 ]
 
 CLASSIC = {
@@ -90,6 +92,7 @@ CLASSIC = {
     "hierarchical_sampling",
     "hier_kdn_sampling",
     "mcm_sampling",
+    "max_herding_sampling",
     "random_sampling"
 }
 

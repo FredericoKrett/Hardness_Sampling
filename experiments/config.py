@@ -32,6 +32,7 @@ from strategies.information_density import (
     training_utility_sampling,
 )
 from strategies.kdn_adj import kdn_adj
+from strategies.max_herding import max_herding_sampling
 from strategies.mcm import mcm_sampling
 from strategies.random import random_sampling
 
@@ -103,6 +104,7 @@ ALL_SAMPLING_METHODS = [
     class_balance_sampling,
     hierarchical_sampling,
     mcm_sampling,
+    max_herding_sampling,
 ]
 
 # Top 10 consolidado via Friedman-Nemenyi + kdn_adj + hier_kdn (para L0 = 100, 500, 1000)
@@ -119,6 +121,7 @@ TOP_SAMPLING_METHODS = [
     ls_radius_sampling,
     kdn_adj,
     hier_kdn_sampling,
+    max_herding_sampling,
 ]
 
 SAMPLING_METHODS = ALL_SAMPLING_METHODS
