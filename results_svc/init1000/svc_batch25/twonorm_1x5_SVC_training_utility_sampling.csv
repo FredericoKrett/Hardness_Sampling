@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,0,0,0.9567567567567568
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,0,1,0.9554054054054054
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,0,2,0.9513513513513514
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,1,0,0.95
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,1,1,0.95
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,1,2,0.9459459459459459
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,2,0,0.9540532989037438
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,2,1,0.9540532989037438
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,2,2,0.9567558880839462
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,3,0,0.9594589412209433
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,3,1,0.9635132469923082
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,3,2,0.9635137800308252
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,4,0,0.9418918918918919
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,4,1,0.9445943922366408
+2026-12-27 11:47:11.872625,twonorm,SVC,training_utility_sampling,0,4,2,0.9500003652274271

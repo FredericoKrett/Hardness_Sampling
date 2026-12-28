@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,0,0,0.632873349802527
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,0,1,0.7075533801627931
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,0,2,0.7226567627460216
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,1,0,0.7291402121820342
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,1,1,0.7651471495152306
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,1,2,0.7811020831751335
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,2,0,0.6731022605844943
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,2,1,0.6990831358813228
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,2,2,0.6486216404283929
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,3,0,0.6638971232933906
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,3,1,0.6888592894753272
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,3,2,0.6995628696322962
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,4,0,0.6812361665597915
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,4,1,0.7045919258551422
+2026-12-27 17:39:27.866691,spambase,SVC,class_likelihood_sampling,0,4,2,0.7288128581180315

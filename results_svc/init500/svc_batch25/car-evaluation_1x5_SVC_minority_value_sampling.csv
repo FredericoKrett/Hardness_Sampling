@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,0,0,0.7763660874222083
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,0,1,0.8187925523269464
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,0,2,0.8670983318700615
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,1,0,0.8615370623010459
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,1,1,0.8554142441860465
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,1,2,0.8432715478973021
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,2,0,0.8293573959741352
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,2,1,0.8937922068542126
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,2,2,0.9257908847184987
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,3,0,0.8245199731148614
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,3,1,0.8452998044948254
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,3,2,0.8645755272454769
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,4,0,0.7530995532001314
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,4,1,0.8187651263578545
+2026-12-27 23:33:07.377079,car-evaluation,SVC,minority_value_sampling,0,4,2,0.8521740750400537

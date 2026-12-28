@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,0,0,0.057226065995902964
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,0,1,0.06178568824920072
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,0,2,0.06124499805074024
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,1,0,0.02107187934526622
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,1,1,0.03417841747643746
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,1,2,0.06921708879460775
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,2,0,0.0572338777542879
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,2,1,0.07256623855281219
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,2,2,0.059685616357404436
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,3,0,0.06140809616373455
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,3,1,0.045383894179176876
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,3,2,0.052384706301751294
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,4,0,0.07891357564474477
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,4,1,0.07939651412602777
+2026-12-27 17:37:46.889994,first-order-theorem,SVC,disjunct_class_percentage_sampling,0,4,2,0.11484269990318552

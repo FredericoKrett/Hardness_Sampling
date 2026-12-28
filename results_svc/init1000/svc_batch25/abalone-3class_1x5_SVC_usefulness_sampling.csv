@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,0,0,0.4673222100479818
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,0,1,0.47649706912727996
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,0,2,0.48561040413928125
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,1,0,0.5126179381770326
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,1,1,0.5038309907439149
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,1,2,0.5003973362407065
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,2,0,0.44940309442744475
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,2,1,0.4387812254956872
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,2,2,0.4565512544771969
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,3,0,0.4650268809716148
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,3,1,0.46862123715183823
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,3,2,0.47734302820358376
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,4,0,0.43290845037019143
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,4,1,0.4366839239758771
+2026-12-27 11:56:04.604800,abalone-3class,SVC,usefulness_sampling,0,4,2,0.4351568996643558

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,0,0,0.9285970398183897
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,0,1,0.9291847592826467
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,0,2,0.9425302521172585
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,1,0,0.9085836013017667
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,1,1,0.9080795995002564
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,1,2,0.9064046480618544
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,2,0,0.9109230079874802
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,2,1,0.9166264595194442
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,2,2,0.9178106082025562
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,3,0,0.9200412661807476
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,3,1,0.9235336284011914
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,3,2,0.9304563537879937
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,4,0,0.911463490259243
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,4,1,0.9137349201083956
+2026-12-27 18:41:04.068449,nursery,SVC,expected_error_reduction,0,4,2,0.9182807779835025

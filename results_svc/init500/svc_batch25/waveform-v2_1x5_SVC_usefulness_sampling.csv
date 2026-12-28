@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,0,0,0.7676604304727586
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,0,1,0.757188421784695
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,0,2,0.7691718515565162
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,1,0,0.7586387826999474
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,1,1,0.7481232936477594
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,1,2,0.7586308220944249
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,2,0,0.7435762860548987
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,2,1,0.743565519009893
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,2,2,0.7480088196913108
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,3,0,0.7660401241187136
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,3,1,0.763040638530492
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,3,2,0.7645379093965872
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,4,0,0.7615809432697599
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,4,1,0.7645675691076661
+2026-12-27 11:44:48.832640,waveform-v2,SVC,usefulness_sampling,0,4,2,0.7675667083547022

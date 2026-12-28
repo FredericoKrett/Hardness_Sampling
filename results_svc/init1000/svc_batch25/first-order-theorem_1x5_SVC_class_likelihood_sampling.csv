@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,0,0,0.21006696222453813
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,0,1,0.22016480579910291
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,0,2,0.2193415691508832
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,1,0,0.22313439850098982
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,1,1,0.24240391829846186
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,1,2,0.22402521397619446
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,2,0,0.29871928989427665
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,2,1,0.2988403008703424
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,2,2,0.29889195309862404
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,3,0,0.20547587251126054
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,3,1,0.18394472202896728
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,3,2,0.18824150139027396
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,4,0,0.1840128633086966
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,4,1,0.20331617762467458
+2026-12-27 17:44:59.568599,first-order-theorem,SVC,class_likelihood_sampling,0,4,2,0.19907081847753216

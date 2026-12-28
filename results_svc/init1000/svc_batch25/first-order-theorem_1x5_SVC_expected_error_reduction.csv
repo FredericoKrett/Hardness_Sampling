@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,0,0,0.21006696222453813
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,0,1,0.23671174119737481
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,0,2,0.24846877197769945
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,1,0,0.22313439850098982
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,1,1,0.20762264604184877
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,1,2,0.2124295539865365
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,2,0,0.29871928989427665
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,2,1,0.30203361238940407
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,2,2,0.3016562927369113
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,3,0,0.20547587251126054
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,3,1,0.18392009514487495
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,3,2,0.21317503612456856
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,4,0,0.1840128633086966
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,4,1,0.18145574655035268
+2026-12-27 12:26:13.122004,first-order-theorem,SVC,expected_error_reduction,0,4,2,0.18452337878490288

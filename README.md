@@ -19,7 +19,7 @@ The files below belong to the extended journal version, which proposes HierKDN (
 
 - [results_svc](results_svc/): Cohen's kappa of each strategy per query and fold, one CSV per dataset and strategy.
   - `svc_batch{1,10,25}`: cold start, L0 = max(5, c) labeled instances, where c is the number of classes, and a budget of 100 labels.
-  - `init{100,500,1000}/svc_batch{1,10,25}`: larger initial labeled sets and a budget of 50 labels.
+  - `init{100,500,1000}/svc_batch{1,10,25}`: larger initial labeled sets, a budget of 50 labels, and all 28 strategies.
   - `n2i_seeds`: N2I in the cold start with two other seeds for the queries drawn at random when the measure cannot be computed.
   - `svc_batch5` is not used in the paper.
 - [scripts/reexecucao](scripts/reexecucao/): scripts of the runs that were repeated.

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,0,0,0.3592191809887544
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,0,1,0.4660246994178773
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,0,2,0.4660246994178773
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,1,0,0.3120728929384965
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,1,1,0.3120728929384965
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,1,2,0.3668159725531307
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,2,0,0.32657192759606224
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,2,1,0.3954642638973733
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,2,2,0.40298620013573627
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,3,0,0.257635428387719
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,3,1,0.35248091603053433
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,3,2,0.34655890276757295
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,4,0,0.22080069445879746
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,4,1,0.3201748368254963
+2026-12-27 11:47:32.163822,thyroid-ann,SVC,density_weighted_sampling,0,4,2,0.3434343434343434

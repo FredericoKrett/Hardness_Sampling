@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,0,0,0.7833333333333333
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,0,1,0.7749999999999999
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,0,2,0.7888888888888889
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,1,0,0.75
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,1,1,0.7472222222222222
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,1,2,0.7611111111111112
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,2,0,0.7833333333333333
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,2,1,0.7833333333333333
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,2,2,0.7944444444444445
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,3,0,0.7416666666666667
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,3,1,0.7583333333333333
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,3,2,0.763888888888889
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,4,0,0.7749999999999999
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,4,1,0.7833333333333332
+2026-12-27 17:49:38.497145,mfeat-fourier,SVC,tree_depth_unpruned_sampling,0,4,2,0.7805555555555556

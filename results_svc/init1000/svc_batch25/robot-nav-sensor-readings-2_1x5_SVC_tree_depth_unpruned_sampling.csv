@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,0,0,0.909940772545258
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,0,1,0.9167184634098908
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,0,2,0.9192642306736266
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,1,0,0.9268427225443545
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,1,1,0.9405742558956424
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,1,2,0.9433648599030147
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,2,0,0.917213224637223
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,2,1,0.9238114948716711
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,2,2,0.9318326719644187
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,3,0,0.9127993940754894
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,3,1,0.9099680701821206
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,3,2,0.9171465819484349
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,4,0,0.9003995328850687
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,4,1,0.9087339410470386
+2026-12-27 23:22:01.120742,robot-nav-sensor-readings-2,SVC,tree_depth_unpruned_sampling,0,4,2,0.9130296695954975

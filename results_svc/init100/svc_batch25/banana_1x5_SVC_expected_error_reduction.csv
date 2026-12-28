@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,0,0,0.7197980725103259
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,0,1,0.7433555274308039
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,0,2,0.7306275072153345
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,1,0,0.7524350943259587
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,1,1,0.7335009428032684
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,1,2,0.7497927853255972
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,2,0,0.6432590877015216
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,2,1,0.6600471099836926
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,2,2,0.6662746304304558
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,3,0,0.5780483833028751
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,3,1,0.5795411124656562
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,3,2,0.6380901573753001
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,4,0,0.6892518018533349
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,4,1,0.7237849106173968
+2026-12-27 19:01:11.595892,banana,SVC,expected_error_reduction,0,4,2,0.7754592063879594

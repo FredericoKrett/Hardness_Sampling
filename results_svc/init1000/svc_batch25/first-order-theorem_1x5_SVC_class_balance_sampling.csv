@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,0,0,0.21006696222453813
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,0,1,0.20300688857155424
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,0,2,0.2051509133340016
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,1,0,0.22313439850098982
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,1,1,0.22006524456549348
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,1,2,0.20974718919766455
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,2,0,0.29871928989427665
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,2,1,0.3012446480135418
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,2,2,0.2996094303233773
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,3,0,0.20547587251126054
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,3,1,0.2018024927693477
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,3,2,0.18588056924585628
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,4,0,0.1840128633086966
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,4,1,0.1824662968858819
+2026-12-27 17:49:37.298640,first-order-theorem,SVC,class_balance_sampling,0,4,2,0.17018218827821818

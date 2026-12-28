@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,0,0,0.7575757575757576
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,0,1,0.8207070707070707
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,0,2,0.845959595959596
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,1,0,0.8484848484848485
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,1,1,0.8484848484848485
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,1,2,0.8611111111111112
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,2,0,0.7171717171717171
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,2,1,0.702020202020202
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,2,2,0.7222222222222222
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,3,0,0.8282828282828283
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,3,1,0.8409090909090909
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,3,2,0.8358585858585859
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,4,0,0.7323232323232323
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,4,1,0.7601010101010102
+2026-12-27 17:57:45.798815,statlog-image-segmentation,SVC,tree_depth_unpruned_sampling,0,4,2,0.7853535353535354

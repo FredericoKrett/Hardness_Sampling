@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,0,0,0.6416806160026782
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,0,1,0.641386473672748
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,0,2,0.6561706110442573
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,1,0,0.6567385827034423
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,1,1,0.6603059823909478
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,1,2,0.6558945537267497
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,2,0,0.6420640759815397
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,2,1,0.6468720228644014
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,2,2,0.6421299005266238
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,3,0,0.6635219604397062
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,3,1,0.6635219604397062
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,3,2,0.668675097662716
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,4,0,0.6738490521606029
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,4,1,0.683726240848949
+2026-12-27 15:28:39.807057,flare,SVC,expected_error_reduction,0,4,2,0.7022505878401075

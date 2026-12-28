@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,0,0,0.6184626143939848
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,0,1,0.6386550455939787
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,0,2,0.6367820378863103
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,1,0,0.6305690412709519
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,1,1,0.6368352011807913
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,1,2,0.6478229548100023
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,2,0,0.6526985561986922
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,2,1,0.6614522167113239
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,2,2,0.6645872900482989
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,3,0,0.6193145778864153
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,3,1,0.632342380054457
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,3,2,0.6405551490727723
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,4,0,0.6148162665360117
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,4,1,0.6340413662724255
+2026-12-27 17:40:27.418816,magic,SVC,disjunct_class_percentage_sampling,0,4,2,0.6363650455938832

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,0,0,0.057226065995902964
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,0,1,0.10577952345221764
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,0,2,0.11131763134202655
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,1,0,0.02107187934526622
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,1,1,0.038965312755024795
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,1,2,0.03807322868577623
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,2,0,0.0572338777542879
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,2,1,0.06777306115503179
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,2,2,0.023096939937343963
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,3,0,0.06140809616373455
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,3,1,0.06781806130215484
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,3,2,0.06663245770718085
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,4,0,0.07891357564474477
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,4,1,0.1444891584835909
+2026-12-27 17:41:06.734943,first-order-theorem,SVC,f2_sampling,0,4,2,0.1390643701945511

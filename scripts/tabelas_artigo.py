@@ -3,8 +3,7 @@
 Uso: python tabelas_artigo.py [--semente {0,1,2}]
 
 Cold start (L0 = max(5, c), 28 estratégias): para cada B, são descartados os 10 datasets de menor AULC máxima.
-L0 = 100, 500 e 1000 (12 estratégias): HierKDN, as dez outras de menor posto consolidado no cold start e kDN_adj;
-são descartados os folds em que alguma estratégia não completou o orçamento.
+L0 = 100, 500 e 1000 (todas as 28 estratégias): são descartados os folds em que alguma estratégia não completou o orçamento.
 A AULC é calculada pela regra do trapézio sobre o kappa médio dos folds. Cada dataset contribui com uma observação:
 Friedman e, depois, Wilcoxon com correção de Holm (alfa = 0.05), com HierKDN como controle.
 Marcas: + significativamente pior que HierKDN; * significativamente melhor.
@@ -96,19 +95,16 @@ def main():
     if semente:
         return
 
-    fora = [m for m in consolidado.index if m not in (CONTROLE, 'kDN_adj')]
-    doze = [CONTROLE, *fora[:10], 'kDN_adj']
     maior = {}
     for l0 in (100, 500, 1000):
         for b in LOTES:
             df = carrega(RES / f'init{l0}' / f'svc_batch{b}')
-            df = df[df.metodo.isin(doze)]
             n = df.groupby(['dataset', 'fold', 'metodo']).size().unstack()
             completos = n.index[(n == 50 // b + 1).all(axis=1)]
             area = aulc(df.set_index(['dataset', 'fold']).loc[completos].reset_index())
             maior[f'{l0}/B={b}'] = (*compara(area), len(area))
     ordem = pd.concat([b[0] for b in maior.values()], axis=1).mean(axis=1).sort_values().index
-    mostra('L0/B, 12 estratégias', maior, list(ordem))
+    mostra('L0/B, 28 estratégias', maior, list(ordem), media=True)
 
 
 if __name__ == '__main__':

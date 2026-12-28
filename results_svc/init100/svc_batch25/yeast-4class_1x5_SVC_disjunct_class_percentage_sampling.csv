@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,0,0,0.41684111590549844
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,0,1,0.4595741070671079
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,0,2,0.41114215561764456
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,1,0,0.42089856179203267
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,1,1,0.4453714068473187
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,1,2,0.436601939705047
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,2,0,0.36865462309769526
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,2,1,0.35506732813607367
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,2,2,0.3732726554869812
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,3,0,0.3603664743807261
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,3,1,0.3792633015006821
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,3,2,0.34123460926375737
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,4,0,0.494268077601411
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,4,1,0.5106152604984926
+2026-12-27 23:23:11.245805,yeast-4class,SVC,disjunct_class_percentage_sampling,0,4,2,0.5269456049377532

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,0,0,0.4120495033614495
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,0,1,0.4912530758783902
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,0,2,0.5186315101329265
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,1,0,0.5341180470986415
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,1,1,0.5213622985733091
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,1,2,0.5161663412141689
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,2,0,0.28374053969157675
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,2,1,0.2478441617161301
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,2,2,0.4300368173682031
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,3,0,0.3368795106226462
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,3,1,0.35831397053300795
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,3,2,0.35304858443073295
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,4,0,0.5048152882424397
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,4,1,0.5185677511073986
+2026-12-27 15:24:56.015875,phoneme,SVC,expected_error_reduction,0,4,2,0.5270891453208217

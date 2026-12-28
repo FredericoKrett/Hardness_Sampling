@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,0,0,0.6186440677966101
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,0,1,0.6610878661087867
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,0,2,0.6186440677966101
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,1,0,0.7341772151898733
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,1,1,0.7364016736401674
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,1,2,0.7731092436974789
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,2,0,0.6218487394957983
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,2,1,0.55
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,2,2,0.47058823529411764
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,3,0,0.475
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,3,1,0.475
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,3,2,0.475
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,4,0,0.6666666666666667
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,4,1,0.6666666666666667
+2026-12-27 23:41:48.638543,statlog-heart,SVC,f3_sampling,0,4,2,0.7385892116182573

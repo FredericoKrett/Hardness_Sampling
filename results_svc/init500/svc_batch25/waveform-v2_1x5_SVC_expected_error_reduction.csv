@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,0,0,0.7676604304727586
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,0,1,0.7811612841335935
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,0,2,0.7691718515565162
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,1,0,0.7586387826999474
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,1,1,0.7601505055577625
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,1,2,0.7601695601209945
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,2,0,0.7435762860548987
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,2,1,0.7301256265208546
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,2,2,0.7480908132618191
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,3,0,0.7660401241187136
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,3,1,0.7825760983655721
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,3,2,0.7885651219424417
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,4,0,0.7615809432697599
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,4,1,0.755567585562592
+2026-12-27 14:56:11.642549,waveform-v2,SVC,expected_error_reduction,0,4,2,0.7525658174925469

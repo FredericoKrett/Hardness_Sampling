@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,0,0,0.11676646706586824
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,0,1,0.12650602409638567
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,0,2,0.24285714285714288
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,1,0,0.08385093167701874
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,1,1,0.0
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,1,2,0.0
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,2,0,0.013157894736842035
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,2,1,0.023178807947019986
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,2,2,0.08064516129032262
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,3,0,0.0
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,3,1,0.1346153846153847
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,3,2,0.14556962025316456
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,4,0,0.246987951807229
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,4,1,0.24731182795698925
+2026-12-27 17:58:48.058323,statlog-german-credit,SVC,tree_depth_unpruned_sampling,0,4,2,0.27142857142857146

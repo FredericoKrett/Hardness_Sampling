@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,0,0,0.48181558859927376
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,0,1,0.48348232386615964
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,0,2,0.48882433458770824
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,1,0,0.5019181064967018
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,1,1,0.5054876519793482
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,1,2,0.5091731127729326
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,2,0,0.44604435866893843
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,2,1,0.444321206743567
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,2,2,0.4496758491460079
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,3,0,0.4645124373812404
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,3,1,0.4616829240946294
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,3,2,0.46538629852309976
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,4,0,0.4453556611277114
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,4,1,0.4467795851814885
+2026-12-27 18:47:04.381053,abalone-3class,SVC,expected_error_reduction,0,4,2,0.43413822925765144

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,0,0,0.3012443549173137
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,0,1,0.33685993999885344
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,0,2,0.32828755853689406
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,1,0,0.11064640796230596
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,1,1,0.11028384682286596
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,1,2,0.10924058828970495
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,2,0,0.07087692163502568
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,2,1,0.06751661147916421
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,2,2,0.041711864582198666
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,3,0,0.2742521360652681
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,3,1,0.27908873702599934
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,3,2,0.2788862721487272
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,4,0,0.32240182341157275
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,4,1,0.32317398886201276
+2026-12-27 11:49:47.616401,eeg-eye-state,SVC,density_weighted_sampling,0,4,2,0.32391879250534816

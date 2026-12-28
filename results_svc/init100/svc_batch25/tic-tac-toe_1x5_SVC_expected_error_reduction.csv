@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,0,0,0.3261767134599505
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,0,1,0.5305313243457573
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,0,2,0.6018662519440124
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,1,0,0.39762651752830447
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,1,1,0.5285372975842846
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,1,2,0.6145062115698332
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,2,0,0.31622252241188753
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,2,1,0.4317380352644836
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,2,2,0.39877300613496935
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,3,0,0.4636796483945794
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,3,1,0.5762427295077053
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,3,2,0.6214542301498823
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,4,0,0.33636242148870776
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,4,1,0.39220365950676217
+2026-12-27 19:05:42.946531,tic-tac-toe,SVC,expected_error_reduction,0,4,2,0.4618308105628727

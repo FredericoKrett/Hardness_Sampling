@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,0,0,0.1934306569343066
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,0,1,0.17639751552795035
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,0,2,0.1400778210116732
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,1,0,0.2137757244855102
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,1,1,0.12627291242362515
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,1,2,0.1792260692464358
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,2,0,0.030310206014681373
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,2,1,-0.016886019369257488
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,2,2,0.0
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,3,0,0.09221658206429784
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,3,1,0.1396526772793053
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,3,2,0.1648351648351648
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,4,0,0.016472868217054182
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,4,1,0.0
+2026-12-27 12:08:52.270831,indian-liver-patient,SVC,density_weighted_sampling,0,4,2,-0.017019082001031416

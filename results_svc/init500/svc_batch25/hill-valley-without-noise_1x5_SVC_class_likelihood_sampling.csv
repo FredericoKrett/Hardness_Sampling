@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,0,0,0.054668304668304524
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,0,1,0.06286474864339109
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,0,2,0.04666871354006752
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,1,0,-0.05978260869565233
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,1,1,-0.06868768254607716
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,1,2,0.0
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,2,0,0.03479576399394857
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,2,1,0.04278737015890499
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,2,2,0.05995187349604669
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,3,0,-0.08829385513216614
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,3,1,-0.07991212412467386
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,3,2,-0.09652615680351495
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,4,0,0.03545904343045625
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,4,1,0.035193841077811316
+2026-12-27 17:51:36.428780,hill-valley-without-noise,SVC,class_likelihood_sampling,0,4,2,0.026943432538318768

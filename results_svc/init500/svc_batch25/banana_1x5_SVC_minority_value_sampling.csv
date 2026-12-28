@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,0,0,0.7838296336401371
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,0,1,0.7782226791479537
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,0,2,0.7800909222109973
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,1,0,0.7700276617670988
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,1,1,0.7703017498239342
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,1,2,0.762927691502985
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,2,0,0.762927691502985
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,2,1,0.7558614484930275
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,2,2,0.7541001294777729
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,3,0,0.7709876543209877
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,3,1,0.7750163268267904
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,3,2,0.7771616013338407
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,4,0,0.8068722174518533
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,4,1,0.8011744845398012
+2026-12-27 23:27:11.141049,banana,SVC,minority_value_sampling,0,4,2,0.8071727556320829

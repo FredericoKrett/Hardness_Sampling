@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,0,0,0.1502765826674861
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,0,1,0.14163090128755362
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,0,2,0.15275011490730805
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,1,0,0.18103448275862066
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,1,1,0.17057782565207358
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,1,2,0.19311457772996232
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,2,0,0.14442639436837634
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,2,1,0.12822878228782286
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,2,2,0.15060287228323488
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,3,0,0.10869064968934561
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,3,1,0.11080501989592895
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,3,2,0.12936660268714006
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,4,0,0.2324324324324324
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,4,1,0.21505376344086025
+2026-12-27 11:58:48.334087,autoUniv-au7-700,SVC,density_weighted_sampling,0,4,2,0.13090128755364805

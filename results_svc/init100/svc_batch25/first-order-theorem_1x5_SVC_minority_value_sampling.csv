@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,0,0,0.057226065995902964
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,0,1,0.0669728305645968
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,0,2,0.06061751442538743
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,1,0,0.02107187934526622
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,1,1,0.022351256761056426
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,1,2,0.008331330522510672
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,2,0,0.0572338777542879
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,2,1,0.09958441475725677
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,2,2,0.08031637526379476
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,3,0,0.06140809616373455
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,3,1,0.04520355168369916
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,3,2,0.05484000139085343
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,4,0,0.07891357564474477
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,4,1,0.030581545757724315
+2026-12-27 17:41:39.385049,first-order-theorem,SVC,minority_value_sampling,0,4,2,0.026490996494920704

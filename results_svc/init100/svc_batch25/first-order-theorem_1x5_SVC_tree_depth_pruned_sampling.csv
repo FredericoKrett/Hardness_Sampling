@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,0,0.057226065995902964
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,1,0.07947103325758476
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,0,2,0.1378866258864937
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,0,0.02107187934526622
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,1,0.021598177171120225
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,1,2,0.02675487964702772
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,0,0.0572338777542879
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,1,0.004631314601834302
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,2,2,0.006011457989270941
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,0,0.06140809616373455
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,1,0.0446378752371388
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,3,2,0.05019942853679826
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,0,0.07891357564474477
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,1,0.027685802951526006
+2026-12-27 17:40:10.673866,first-order-theorem,SVC,tree_depth_pruned_sampling,0,4,2,0.02227597101183798

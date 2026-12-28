@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,0,0,0.1912411092463837
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,0,1,0.18825653004884257
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,0,2,0.18202581399054552
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,1,0,0.1987482126959289
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,1,1,0.21236103259845496
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,1,2,0.15681702446999546
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,2,0,0.14851590860559472
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,2,1,0.13318502238065888
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,2,2,0.15773801611145088
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,3,0,0.17666871608436463
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,3,1,0.18448479638981408
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,3,2,0.19510762164183093
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,4,0,0.14016172506738545
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,4,1,0.13905864693899428
+2026-12-27 23:19:47.155845,autoUniv-au7-300-drift-au7-cpd1-800,SVC,class_likelihood_sampling,0,4,2,0.13048122629920422

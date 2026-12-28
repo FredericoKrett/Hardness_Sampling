@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,0,0,0.5340557275541795
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,0,1,0.6042944785276074
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,0,2,0.4980544747081713
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,1,0,0.4158490566037736
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,1,1,0.3943661971830986
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,1,2,0.3833962264150943
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,2,0,0.5612244897959184
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,2,1,0.6058059587471353
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,2,2,0.6389312977099237
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,3,0,0.44070390206579957
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,3,1,0.3772865853658538
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,3,2,0.445371775417299
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,4,0,0.6277195809830782
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,4,1,0.7283751010509296
+2026-12-27 23:46:31.422269,glass,SVC,minority_value_sampling,0,4,2,0.625

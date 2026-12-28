@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,0,0,0.7676604304727586
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,0,1,0.7751525589887261
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,0,2,0.7766692846822109
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,1,0,0.7586387826999474
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,1,1,0.7496578407314188
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,1,2,0.7496773535949779
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,2,0,0.7435762860548987
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,2,1,0.739044753824719
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,2,2,0.7360674347704161
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,3,0,0.7660401241187136
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,3,1,0.7630381508577119
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,3,2,0.7600058798559435
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,4,0,0.7615809432697599
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,4,1,0.7780823314550301
+2026-12-27 17:38:40.290603,waveform-v2,SVC,disjunct_class_percentage_sampling,0,4,2,0.7870767588284423

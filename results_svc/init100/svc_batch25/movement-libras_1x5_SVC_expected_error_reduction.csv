@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,0,0,0.5682382133995038
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,0,1,0.7023563455973543
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,0,2,0.6872155564749689
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,1,0,0.43389199255121036
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,1,1,0.5234746639089969
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,1,2,0.5684167011161638
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,2,0,0.61282316442606
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,2,1,0.627637567232106
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,2,2,0.6576390324581352
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,3,0,0.5239669421487604
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,3,1,0.5982641041537508
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,3,2,0.6872802481902793
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,4,0,0.5826086956521739
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,4,1,0.6426059979317477
+2026-12-27 15:24:51.586755,movement-libras,SVC,expected_error_reduction,0,4,2,0.7474205530334297

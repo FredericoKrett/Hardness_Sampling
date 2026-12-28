@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,0,0,0.0
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,0,1,0.24436369642414735
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,0,2,0.2364532019704434
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,1,0,0.320444659255679
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,1,1,0.27913279132791324
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,1,2,0.26494724501758493
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,2,0,0.2774193548387097
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,2,1,0.4020848357700124
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,2,2,0.4006390645183221
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,3,0,0.2058960723948129
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,3,1,0.24359293356556355
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,3,2,0.16992809684172205
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,4,0,0.0
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,4,1,0.0
+2026-12-27 23:36:54.677434,volcanoes-a3,SVC,tree_depth_pruned_sampling,0,4,2,0.0

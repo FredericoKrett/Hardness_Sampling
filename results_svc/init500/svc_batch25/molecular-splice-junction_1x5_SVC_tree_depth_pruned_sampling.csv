@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,0,0,0.912985226101223
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,0,1,0.9211133004140175
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,0,2,0.9159648436564514
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,1,0,0.8919768763756863
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,1,1,0.9208917971937347
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,1,2,0.9161459142341654
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,2,0,0.9285962675321664
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,2,1,0.9159034171476503
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,2,2,0.9132930416986441
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,3,0,0.9104913156934819
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,3,1,0.9104266866699025
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,3,2,0.9079969877104997
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,4,0,0.9030945471696605
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,4,1,0.8982103042123862
+2026-12-27 17:45:49.028833,molecular-splice-junction,SVC,tree_depth_pruned_sampling,0,4,2,0.9087760549059481

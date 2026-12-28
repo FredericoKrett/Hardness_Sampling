@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,0,0,0.579575868945666
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,0,1,0.571947753459014
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,0,2,0.5939808119637272
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,1,0,0.5807415653616605
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,1,1,0.577997278623811
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,1,2,0.5076486013986015
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,2,0,0.6284218738590551
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,2,1,0.6223864498388014
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,2,2,0.6275383245969737
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,3,0,0.604669586202111
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,3,1,0.5765002190100745
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,3,2,0.5014303582706907
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,4,0,0.570991653418124
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,4,1,0.5162112155437312
+2026-12-27 17:49:43.615901,magic,SVC,minority_value_sampling,0,4,2,0.5253052277941659

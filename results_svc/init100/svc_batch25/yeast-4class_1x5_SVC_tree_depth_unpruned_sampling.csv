@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,0,0,0.41684111590549844
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,0,1,0.4091922483279026
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,0,2,0.4734710409072499
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,1,0,0.42089856179203267
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,1,1,0.42480300029497287
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,1,2,0.4284506446839992
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,2,0,0.36865462309769526
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,2,1,0.3985658107795511
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,2,2,0.380051064548121
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,3,0,0.3603664743807261
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,3,1,0.364748873969576
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,3,2,0.3436590792401164
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,4,0,0.494268077601411
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,4,1,0.4640738160089525
+2026-12-27 23:25:42.849550,yeast-4class,SVC,tree_depth_unpruned_sampling,0,4,2,0.4807647667081689

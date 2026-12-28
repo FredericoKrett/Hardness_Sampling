@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,0,0,0.40667061745707944
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,0,1,0.41807790218236984
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,0,2,0.41446980399779076
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,1,0,0.40583318023394654
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,1,1,0.42431836916791
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,1,2,0.4364402738226245
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,2,0,0.4309696596894973
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,2,1,0.44283399932893663
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,2,2,0.4503134945524969
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,3,0,0.4213996887084611
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,3,1,0.4150502128661606
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,3,2,0.4419515736143176
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,4,0,0.40992465045536564
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,4,1,0.41191441893574987
+2026-12-27 23:13:00.322121,artificial-characters,SVC,class_likelihood_sampling,0,4,2,0.40451155712128417
