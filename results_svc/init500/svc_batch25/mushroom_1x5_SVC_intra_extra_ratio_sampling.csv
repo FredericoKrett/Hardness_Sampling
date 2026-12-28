@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,0,0,0.9926043694144026
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,0,1,0.9975352160743348
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,0,2,0.9975352160743348
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,1,0,0.9482626091412578
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,1,1,0.97657088871267
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,1,2,0.9790333561278384
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,2,0,0.993836651932788
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,2,1,0.993836651932788
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,2,2,0.993836651932788
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,3,0,0.996302322141695
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,3,1,0.996302322141695
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,3,2,0.996302322141695
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,4,0,0.9802686632900244
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,4,1,0.9852041040996962
+2026-12-25 17:59:55.354979,mushroom,SVC,intra_extra_ratio_sampling,0,4,2,0.9852041040996962

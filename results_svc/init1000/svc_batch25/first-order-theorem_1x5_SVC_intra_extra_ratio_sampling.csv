@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,0,0,0.2100669622245381
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,0,1,0.2024170677098077
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,0,2,0.1985823621678183
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,1,0,0.2231343985009898
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,1,1,0.2355602024873945
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,1,2,0.2257332642768428
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,2,0,0.2987192898942766
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,2,1,0.2915130001401476
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,2,2,0.2953300149069684
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,3,0,0.2054758725112605
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,3,1,0.1839447220289672
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,3,2,0.1882415013902739
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,4,0,0.1840128633086966
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,4,1,0.1556986621006866
+2026-12-25 18:23:45.351731,first-order-theorem,SVC,intra_extra_ratio_sampling,0,4,2,0.1854874932238829

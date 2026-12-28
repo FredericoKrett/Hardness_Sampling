@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,0,0,0.6534162844274713
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,0,1,0.7119441493398088
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,0,2,0.7511652686809107
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,1,0,0.5681896756628275
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,1,1,0.5778765962991921
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,1,2,0.632086851628468
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,2,0,0.6106100281253031
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,2,1,0.6378833055082915
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,2,2,0.713924434249646
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,3,0,0.6779580280348321
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,3,1,0.7239180705269176
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,3,2,0.6984909467203311
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,4,0,0.6963672054378378
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,4,1,0.7060066873039416
+2026-12-25 18:41:05.310955,page-blocks,SVC,intra_extra_ratio_sampling,0,4,2,0.710353634985568

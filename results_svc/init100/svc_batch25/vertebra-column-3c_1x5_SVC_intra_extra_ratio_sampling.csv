@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,0,0.7350427350427351
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,1,0.743801652892562
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,0,2,0.7933333333333333
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,0,0.6850127011007621
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,1,0.7412353923205341
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,1,2,0.7394957983193278
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,0,0.788034188034188
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,1,0.8159457167090755
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,2,2,0.869418702611626
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,0,0.6672171758876961
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,1,0.5931091058244462
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,3,2,0.5931091058244462
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,0,0.7663316582914572
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,1,0.6894824707846411
+2026-12-25 18:53:28.399306,vertebra-column-3c,SVC,intra_extra_ratio_sampling,0,4,2,0.6935749588138386
