@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:44.826200,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,0,0,0.909940772545258
+2026-12-28 03:55:26.475730,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,0,1,0.9085615108817283
+2026-12-28 03:56:00.831461,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,0,2,0.9099897663766506
+2026-12-28 03:56:01.743876,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,1,0,0.9268427225443545
+2026-12-28 03:56:30.708060,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,1,1,0.9213671820173913
+2026-12-28 03:57:02.206493,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,1,2,0.9254891694079883
+2026-12-28 03:57:02.771500,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,2,0,0.917213224637223
+2026-12-28 03:57:35.383669,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,2,1,0.9075528968369398
+2026-12-28 03:58:03.789612,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,2,2,0.9102498550886048
+2026-12-28 03:58:04.300694,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,3,0,0.9127993940754894
+2026-12-28 03:58:32.095682,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,3,1,0.9086546329173659
+2026-12-28 03:58:57.814146,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,3,2,0.9060182141332451
+2026-12-28 03:58:58.219779,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,4,0,0.9003995328850687
+2026-12-28 03:59:25.541713,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,4,1,0.8963843094250072
+2026-12-28 03:59:48.056556,robot-nav-sensor-readings-2,SVC,max_herding_sampling,0,4,2,0.8922170250439818

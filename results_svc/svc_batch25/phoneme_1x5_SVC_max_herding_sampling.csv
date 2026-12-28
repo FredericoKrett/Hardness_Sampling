@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:07.238712,phoneme,SVC,max_herding_sampling,0,0,0,0.03705822711471607
+2026-12-27 22:09:00.692450,phoneme,SVC,max_herding_sampling,0,0,1,0.0
+2026-12-27 22:09:35.731833,phoneme,SVC,max_herding_sampling,0,0,2,0.34019216305741806
+2026-12-27 22:10:13.639375,phoneme,SVC,max_herding_sampling,0,0,3,0.33885888770092243
+2026-12-27 22:10:48.803084,phoneme,SVC,max_herding_sampling,0,0,4,0.39577268126560583
+2026-12-27 22:10:48.862910,phoneme,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:11:22.657904,phoneme,SVC,max_herding_sampling,0,1,1,0.3349400275156471
+2026-12-27 22:11:49.878716,phoneme,SVC,max_herding_sampling,0,1,2,0.3684612619090418
+2026-12-27 22:12:18.184157,phoneme,SVC,max_herding_sampling,0,1,3,0.3724279744204495
+2026-12-27 22:12:42.187882,phoneme,SVC,max_herding_sampling,0,1,4,0.39152891166418247
+2026-12-27 22:12:42.278245,phoneme,SVC,max_herding_sampling,0,2,0,0.07929712369660868
+2026-12-27 22:13:12.436349,phoneme,SVC,max_herding_sampling,0,2,1,0.2731292884277483
+2026-12-27 22:13:39.270550,phoneme,SVC,max_herding_sampling,0,2,2,0.4239925998235211
+2026-12-27 22:14:03.381747,phoneme,SVC,max_herding_sampling,0,2,3,0.4860314129258615
+2026-12-27 22:14:31.716484,phoneme,SVC,max_herding_sampling,0,2,4,0.45933963463739247
+2026-12-27 22:14:31.766743,phoneme,SVC,max_herding_sampling,0,3,0,0.062336720256354505
+2026-12-27 22:15:01.967254,phoneme,SVC,max_herding_sampling,0,3,1,0.32260381193335574
+2026-12-27 22:15:25.678637,phoneme,SVC,max_herding_sampling,0,3,2,0.4683527325295459
+2026-12-27 22:15:54.058028,phoneme,SVC,max_herding_sampling,0,3,3,0.4619579782957344
+2026-12-27 22:16:21.520094,phoneme,SVC,max_herding_sampling,0,3,4,0.26700410624305226
+2026-12-27 22:16:21.613534,phoneme,SVC,max_herding_sampling,0,4,0,0.21223880739324663
+2026-12-27 22:16:45.920367,phoneme,SVC,max_herding_sampling,0,4,1,0.5042909764140937
+2026-12-27 22:17:05.797492,phoneme,SVC,max_herding_sampling,0,4,2,0.44712247125658333
+2026-12-27 22:17:21.969155,phoneme,SVC,max_herding_sampling,0,4,3,0.42226771295348575
+2026-12-27 22:17:38.076340,phoneme,SVC,max_herding_sampling,0,4,4,0.393237530243411

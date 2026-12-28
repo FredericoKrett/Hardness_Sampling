@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:07:58.558776,parkinsons,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 22:07:59.531245,parkinsons,SVC,max_herding_sampling,0,0,1,0.2777777777777778
+2026-12-27 22:08:00.382703,parkinsons,SVC,max_herding_sampling,0,0,2,0.48684210526315785
+2026-12-27 22:08:01.158460,parkinsons,SVC,max_herding_sampling,0,0,3,0.5517241379310345
+2026-12-27 22:08:01.735023,parkinsons,SVC,max_herding_sampling,0,0,4,0.6578947368421053
+2026-12-27 22:08:02.236372,parkinsons,SVC,max_herding_sampling,0,1,0,0.30534351145038163
+2026-12-27 22:08:02.599652,parkinsons,SVC,max_herding_sampling,0,1,1,0.6242774566473989
+2026-12-27 22:08:03.085015,parkinsons,SVC,max_herding_sampling,0,1,2,0.7547169811320754
+2026-12-27 22:08:03.290058,parkinsons,SVC,max_herding_sampling,0,1,3,0.5517241379310345
+2026-12-27 22:08:03.597058,parkinsons,SVC,max_herding_sampling,0,1,4,0.8433734939759037
+2026-12-27 22:08:03.786280,parkinsons,SVC,max_herding_sampling,0,2,0,0.030592734225621254
+2026-12-27 22:08:04.039559,parkinsons,SVC,max_herding_sampling,0,2,1,0.5682656826568266
+2026-12-27 22:08:04.242317,parkinsons,SVC,max_herding_sampling,0,2,2,0.49785407725321884
+2026-12-27 22:08:04.460049,parkinsons,SVC,max_herding_sampling,0,2,3,0.7762906309751434
+2026-12-27 22:08:04.718625,parkinsons,SVC,max_herding_sampling,0,2,4,0.7762906309751434
+2026-12-27 22:08:04.808164,parkinsons,SVC,max_herding_sampling,0,3,0,0.0
+2026-12-27 22:08:05.033432,parkinsons,SVC,max_herding_sampling,0,3,1,0.2710280373831776
+2026-12-27 22:08:05.251708,parkinsons,SVC,max_herding_sampling,0,3,2,0.2710280373831776
+2026-12-27 22:08:05.529306,parkinsons,SVC,max_herding_sampling,0,3,3,0.2710280373831776
+2026-12-27 22:08:05.896214,parkinsons,SVC,max_herding_sampling,0,3,4,0.38926174496644284
+2026-12-27 22:08:06.099432,parkinsons,SVC,max_herding_sampling,0,4,0,0.33047210300429186
+2026-12-27 22:08:06.390830,parkinsons,SVC,max_herding_sampling,0,4,1,0.49785407725321884
+2026-12-27 22:08:06.774450,parkinsons,SVC,max_herding_sampling,0,4,2,0.49785407725321884
+2026-12-27 22:08:07.155794,parkinsons,SVC,max_herding_sampling,0,4,3,0.43711340206185556
+2026-12-27 22:08:07.487973,parkinsons,SVC,max_herding_sampling,0,4,4,0.43711340206185556

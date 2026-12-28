@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:45.239355,cardiotocography-3class,SVC,max_herding_sampling,0,0,0,0.9872060545995135
+2026-12-28 03:54:49.384708,cardiotocography-3class,SVC,max_herding_sampling,0,0,1,0.9872060545995135
+2026-12-28 03:54:51.912433,cardiotocography-3class,SVC,max_herding_sampling,0,0,2,0.9872060545995135
+2026-12-28 03:54:52.709499,cardiotocography-3class,SVC,max_herding_sampling,0,1,0,0.9673066863595803
+2026-12-28 03:54:56.334464,cardiotocography-3class,SVC,max_herding_sampling,0,1,1,0.9673066863595803
+2026-12-28 03:54:59.089902,cardiotocography-3class,SVC,max_herding_sampling,0,1,2,0.9673066863595803
+2026-12-28 03:55:00.367202,cardiotocography-3class,SVC,max_herding_sampling,0,2,0,0.9742572458281595
+2026-12-28 03:55:03.755756,cardiotocography-3class,SVC,max_herding_sampling,0,2,1,0.9742572458281595
+2026-12-28 03:55:08.095018,cardiotocography-3class,SVC,max_herding_sampling,0,2,2,0.9679535515005279
+2026-12-28 03:55:09.293576,cardiotocography-3class,SVC,max_herding_sampling,0,3,0,0.9337820572746253
+2026-12-28 03:55:12.761612,cardiotocography-3class,SVC,max_herding_sampling,0,3,1,0.9337820572746253
+2026-12-28 03:55:16.415888,cardiotocography-3class,SVC,max_herding_sampling,0,3,2,0.9337820572746253
+2026-12-28 03:55:17.590495,cardiotocography-3class,SVC,max_herding_sampling,0,4,0,0.9742852821055816
+2026-12-28 03:55:20.923331,cardiotocography-3class,SVC,max_herding_sampling,0,4,1,0.9679998795289583
+2026-12-28 03:55:23.690665,cardiotocography-3class,SVC,max_herding_sampling,0,4,2,0.9745043342631753

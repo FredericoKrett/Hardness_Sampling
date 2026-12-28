@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:11.648377,molecular-splice-junction,SVC,max_herding_sampling,0,0,0,0.40956969395395126
+2026-12-27 23:43:22.990522,molecular-splice-junction,SVC,max_herding_sampling,0,0,1,0.8352777912249277
+2026-12-27 23:43:40.754020,molecular-splice-junction,SVC,max_herding_sampling,0,0,2,0.815350920077439
+2026-12-27 23:43:41.923361,molecular-splice-junction,SVC,max_herding_sampling,0,1,0,0.38204939267127314
+2026-12-27 23:44:01.959087,molecular-splice-junction,SVC,max_herding_sampling,0,1,1,0.8240999026921829
+2026-12-27 23:44:20.495857,molecular-splice-junction,SVC,max_herding_sampling,0,1,2,0.8403016246744002
+2026-12-27 23:44:21.188450,molecular-splice-junction,SVC,max_herding_sampling,0,2,0,0.049406036607539616
+2026-12-27 23:44:41.153400,molecular-splice-junction,SVC,max_herding_sampling,0,2,1,0.7412316646874844
+2026-12-27 23:44:51.933382,molecular-splice-junction,SVC,max_herding_sampling,0,2,2,0.8537420209086777
+2026-12-27 23:44:52.115715,molecular-splice-junction,SVC,max_herding_sampling,0,3,0,0.20880243161094225
+2026-12-27 23:45:04.601865,molecular-splice-junction,SVC,max_herding_sampling,0,3,1,0.7535635964912281
+2026-12-27 23:45:15.917552,molecular-splice-junction,SVC,max_herding_sampling,0,3,2,0.7868469722581287
+2026-12-27 23:45:16.348350,molecular-splice-junction,SVC,max_herding_sampling,0,4,0,0.3527253939550504
+2026-12-27 23:45:27.102228,molecular-splice-junction,SVC,max_herding_sampling,0,4,1,0.8302350052613118
+2026-12-27 23:45:37.705323,molecular-splice-junction,SVC,max_herding_sampling,0,4,2,0.8549693116882099

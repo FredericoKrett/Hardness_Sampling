@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:11.931624,steel-plates-faults,SVC,max_herding_sampling,0,0,0,0.24841003622702273
+2026-12-27 22:08:13.762814,steel-plates-faults,SVC,max_herding_sampling,0,0,1,0.7196176747101222
+2026-12-27 22:08:18.352687,steel-plates-faults,SVC,max_herding_sampling,0,0,2,0.8781346500977131
+2026-12-27 22:08:22.607201,steel-plates-faults,SVC,max_herding_sampling,0,0,3,0.918900405051227
+2026-12-27 22:08:28.246544,steel-plates-faults,SVC,max_herding_sampling,0,0,4,0.9481402479669377
+2026-12-27 22:08:28.420836,steel-plates-faults,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:08:33.902196,steel-plates-faults,SVC,max_herding_sampling,0,1,1,0.5575753569539925
+2026-12-27 22:08:40.326597,steel-plates-faults,SVC,max_herding_sampling,0,1,2,0.9068315524072518
+2026-12-27 22:08:45.845936,steel-plates-faults,SVC,max_herding_sampling,0,1,3,0.9539137664805797
+2026-12-27 22:08:50.749141,steel-plates-faults,SVC,max_herding_sampling,0,1,4,0.9770387028050657
+2026-12-27 22:08:50.851996,steel-plates-faults,SVC,max_herding_sampling,0,2,0,0.18980908608803249
+2026-12-27 22:08:56.029992,steel-plates-faults,SVC,max_herding_sampling,0,2,1,0.7801935325820676
+2026-12-27 22:09:01.627887,steel-plates-faults,SVC,max_herding_sampling,0,2,2,0.8386981826820288
+2026-12-27 22:09:06.462787,steel-plates-faults,SVC,max_herding_sampling,0,2,3,0.9137419966801044
+2026-12-27 22:09:11.107215,steel-plates-faults,SVC,max_herding_sampling,0,2,4,0.9419787055867926
+2026-12-27 22:09:11.154516,steel-plates-faults,SVC,max_herding_sampling,0,3,0,0.4221616654520105
+2026-12-27 22:09:14.233968,steel-plates-faults,SVC,max_herding_sampling,0,3,1,0.7483711389961389
+2026-12-27 22:09:19.191520,steel-plates-faults,SVC,max_herding_sampling,0,3,2,0.9022583130816193
+2026-12-27 22:09:23.513736,steel-plates-faults,SVC,max_herding_sampling,0,3,3,0.9480728051391862
+2026-12-27 22:09:27.323650,steel-plates-faults,SVC,max_herding_sampling,0,3,4,0.9655631490192598
+2026-12-27 22:09:27.374757,steel-plates-faults,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:09:32.029086,steel-plates-faults,SVC,max_herding_sampling,0,4,1,0.756838905775076
+2026-12-27 22:09:36.150170,steel-plates-faults,SVC,max_herding_sampling,0,4,2,0.9022583130816193
+2026-12-27 22:09:40.611331,steel-plates-faults,SVC,max_herding_sampling,0,4,3,0.9539233441201793
+2026-12-27 22:09:42.862845,steel-plates-faults,SVC,max_herding_sampling,0,4,4,0.9828712696450644

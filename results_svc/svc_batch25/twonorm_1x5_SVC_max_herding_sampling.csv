@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:18.965366,twonorm,SVC,max_herding_sampling,0,0,0,0.6581081081081082
+2026-12-27 22:09:52.137789,twonorm,SVC,max_herding_sampling,0,0,1,0.9094594594594595
+2026-12-27 22:10:55.580803,twonorm,SVC,max_herding_sampling,0,0,2,0.9432432432432433
+2026-12-27 22:12:01.553601,twonorm,SVC,max_herding_sampling,0,0,3,0.9472972972972973
+2026-12-27 22:12:59.377755,twonorm,SVC,max_herding_sampling,0,0,4,0.9378378378378378
+2026-12-27 22:12:59.477866,twonorm,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:13:57.381874,twonorm,SVC,max_herding_sampling,0,1,1,0.8689189189189189
+2026-12-27 22:14:47.568781,twonorm,SVC,max_herding_sampling,0,1,2,0.8783783783783784
+2026-12-27 22:15:42.496759,twonorm,SVC,max_herding_sampling,0,1,3,0.9135135135135135
+2026-12-27 22:16:39.528750,twonorm,SVC,max_herding_sampling,0,1,4,0.9094594594594595
+2026-12-27 22:16:39.620480,twonorm,SVC,max_herding_sampling,0,2,0,0.09483846196039714
+2026-12-27 22:17:24.871860,twonorm,SVC,max_herding_sampling,0,2,1,0.9108060872471333
+2026-12-27 22:17:56.912004,twonorm,SVC,max_herding_sampling,0,2,2,0.9256737754434919
+2026-12-27 22:18:26.410079,twonorm,SVC,max_herding_sampling,0,2,3,0.9337818489948574
+2026-12-27 22:18:50.088217,twonorm,SVC,max_herding_sampling,0,2,4,0.9283765472455469
+2026-12-27 22:18:50.107076,twonorm,SVC,max_herding_sampling,0,3,0,0.38056865887960645
+2026-12-27 22:19:19.795254,twonorm,SVC,max_herding_sampling,0,3,1,0.9256737754434919
+2026-12-27 22:19:42.867666,twonorm,SVC,max_herding_sampling,0,3,2,0.9175630512993772
+2026-12-27 22:20:04.919191,twonorm,SVC,max_herding_sampling,0,3,3,0.9337818489948574
+2026-12-27 22:20:28.523942,twonorm,SVC,max_herding_sampling,0,3,4,0.9283757624456701
+2026-12-27 22:20:28.564620,twonorm,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:20:51.865501,twonorm,SVC,max_herding_sampling,0,4,1,0.7622259911966656
+2026-12-27 22:21:14.175825,twonorm,SVC,max_herding_sampling,0,4,2,0.7986971730700416
+2026-12-27 22:21:37.510813,twonorm,SVC,max_herding_sampling,0,4,3,0.8837954551679433
+2026-12-27 22:21:59.789788,twonorm,SVC,max_herding_sampling,0,4,4,0.8891986991620515

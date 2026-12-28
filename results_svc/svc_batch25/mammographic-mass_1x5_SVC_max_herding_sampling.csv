@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:07:58.487193,mammographic-mass,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 22:08:00.020145,mammographic-mass,SVC,max_herding_sampling,0,0,1,0.49986216022495455
+2026-12-27 22:08:01.642694,mammographic-mass,SVC,max_herding_sampling,0,0,2,0.5658638283864597
+2026-12-27 22:08:03.102294,mammographic-mass,SVC,max_herding_sampling,0,0,3,0.6095040192486465
+2026-12-27 22:08:04.426937,mammographic-mass,SVC,max_herding_sampling,0,0,4,0.6203693585400503
+2026-12-27 22:08:04.585476,mammographic-mass,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:08:05.888484,mammographic-mass,SVC,max_herding_sampling,0,1,1,0.4847366655484737
+2026-12-27 22:08:06.804378,mammographic-mass,SVC,max_herding_sampling,0,1,2,0.6552024379625598
+2026-12-27 22:08:07.699668,mammographic-mass,SVC,max_herding_sampling,0,1,3,0.65625
+2026-12-27 22:08:08.677002,mammographic-mass,SVC,max_herding_sampling,0,1,4,0.6359696641386783
+2026-12-27 22:08:09.055888,mammographic-mass,SVC,max_herding_sampling,0,2,0,0.0
+2026-12-27 22:08:10.823699,mammographic-mass,SVC,max_herding_sampling,0,2,1,0.5182720628340787
+2026-12-27 22:08:12.307932,mammographic-mass,SVC,max_herding_sampling,0,2,2,0.5500327011118378
+2026-12-27 22:08:13.693812,mammographic-mass,SVC,max_herding_sampling,0,2,3,0.6269832703723692
+2026-12-27 22:08:15.176356,mammographic-mass,SVC,max_herding_sampling,0,2,4,0.6269832703723692
+2026-12-27 22:08:15.600840,mammographic-mass,SVC,max_herding_sampling,0,3,0,0.4979722518676628
+2026-12-27 22:08:16.983714,mammographic-mass,SVC,max_herding_sampling,0,3,1,0.5912663755458516
+2026-12-27 22:08:18.710941,mammographic-mass,SVC,max_herding_sampling,0,3,2,0.6983748645720477
+2026-12-27 22:08:20.071410,mammographic-mass,SVC,max_herding_sampling,0,3,3,0.7191765980498375
+2026-12-27 22:08:20.632965,mammographic-mass,SVC,max_herding_sampling,0,3,4,0.7191765980498375
+2026-12-27 22:08:21.033497,mammographic-mass,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:08:22.689323,mammographic-mass,SVC,max_herding_sampling,0,4,1,0.5399193987583052
+2026-12-27 22:08:24.217837,mammographic-mass,SVC,max_herding_sampling,0,4,2,0.49423773460651954
+2026-12-27 22:08:25.773537,mammographic-mass,SVC,max_herding_sampling,0,4,3,0.5363845900559763
+2026-12-27 22:08:26.812860,mammographic-mass,SVC,max_herding_sampling,0,4,4,0.6104408861592454

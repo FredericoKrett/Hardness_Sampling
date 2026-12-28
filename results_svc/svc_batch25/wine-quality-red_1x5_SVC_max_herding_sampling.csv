@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:29.047806,wine-quality-red,SVC,max_herding_sampling,0,0,0,0.163659469374543
+2026-12-27 22:08:34.318787,wine-quality-red,SVC,max_herding_sampling,0,0,1,0.18359773633917797
+2026-12-27 22:08:36.955159,wine-quality-red,SVC,max_herding_sampling,0,0,2,0.20922570016474462
+2026-12-27 22:08:39.733976,wine-quality-red,SVC,max_herding_sampling,0,0,3,0.26612822813839854
+2026-12-27 22:08:41.462078,wine-quality-red,SVC,max_herding_sampling,0,0,4,0.2421614409606404
+2026-12-27 22:08:41.587823,wine-quality-red,SVC,max_herding_sampling,0,1,0,0.1914861036674067
+2026-12-27 22:08:46.061833,wine-quality-red,SVC,max_herding_sampling,0,1,1,0.13110938712179987
+2026-12-27 22:08:48.725369,wine-quality-red,SVC,max_herding_sampling,0,1,2,0.13735558408215665
+2026-12-27 22:08:49.590669,wine-quality-red,SVC,max_herding_sampling,0,1,3,0.20995254585096823
+2026-12-27 22:08:52.336671,wine-quality-red,SVC,max_herding_sampling,0,1,4,0.21938441388343155
+2026-12-27 22:08:52.401686,wine-quality-red,SVC,max_herding_sampling,0,2,0,0.07836268309312755
+2026-12-27 22:08:55.513614,wine-quality-red,SVC,max_herding_sampling,0,2,1,0.17062863180137355
+2026-12-27 22:08:58.338525,wine-quality-red,SVC,max_herding_sampling,0,2,2,0.14547837483617299
+2026-12-27 22:09:00.081450,wine-quality-red,SVC,max_herding_sampling,0,2,3,0.2637718729747246
+2026-12-27 22:09:01.017011,wine-quality-red,SVC,max_herding_sampling,0,2,4,0.3032942067398712
+2026-12-27 22:09:01.128768,wine-quality-red,SVC,max_herding_sampling,0,3,0,0.13334703599366426
+2026-12-27 22:09:05.062584,wine-quality-red,SVC,max_herding_sampling,0,3,1,0.2801773663683589
+2026-12-27 22:09:08.249679,wine-quality-red,SVC,max_herding_sampling,0,3,2,0.2759019129541662
+2026-12-27 22:09:11.298806,wine-quality-red,SVC,max_herding_sampling,0,3,3,0.28940011183001835
+2026-12-27 22:09:14.277915,wine-quality-red,SVC,max_herding_sampling,0,3,4,0.294882105059993
+2026-12-27 22:09:14.325718,wine-quality-red,SVC,max_herding_sampling,0,4,0,0.10943606923506422
+2026-12-27 22:09:18.437626,wine-quality-red,SVC,max_herding_sampling,0,4,1,0.18683006380721678
+2026-12-27 22:09:21.338841,wine-quality-red,SVC,max_herding_sampling,0,4,2,0.23943283912020585
+2026-12-27 22:09:23.903314,wine-quality-red,SVC,max_herding_sampling,0,4,3,0.2462656373905585
+2026-12-27 22:09:27.740172,wine-quality-red,SVC,max_herding_sampling,0,4,4,0.2140200009662303

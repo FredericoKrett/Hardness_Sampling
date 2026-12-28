@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:07:58.288611,autoUniv-au1-1000,SVC,max_herding_sampling,0,0,0,-0.009904835890464314
+2026-12-27 22:07:58.776059,autoUniv-au1-1000,SVC,max_herding_sampling,0,0,1,0.0
+2026-12-27 22:08:00.457392,autoUniv-au1-1000,SVC,max_herding_sampling,0,0,2,0.0
+2026-12-27 22:08:01.837634,autoUniv-au1-1000,SVC,max_herding_sampling,0,0,3,0.0
+2026-12-27 22:08:03.034727,autoUniv-au1-1000,SVC,max_herding_sampling,0,0,4,0.018853405155829228
+2026-12-27 22:08:03.287515,autoUniv-au1-1000,SVC,max_herding_sampling,0,1,0,0.007072905331882651
+2026-12-27 22:08:04.316438,autoUniv-au1-1000,SVC,max_herding_sampling,0,1,1,0.018126888217522508
+2026-12-27 22:08:05.243859,autoUniv-au1-1000,SVC,max_herding_sampling,0,1,2,-0.01963746223564966
+2026-12-27 22:08:06.138036,autoUniv-au1-1000,SVC,max_herding_sampling,0,1,3,0.035608308605341255
+2026-12-27 22:08:06.836476,autoUniv-au1-1000,SVC,max_herding_sampling,0,1,4,0.03980446927374304
+2026-12-27 22:08:07.117985,autoUniv-au1-1000,SVC,max_herding_sampling,0,2,0,0.0
+2026-12-27 22:08:08.765004,autoUniv-au1-1000,SVC,max_herding_sampling,0,2,1,0.0
+2026-12-27 22:08:10.360203,autoUniv-au1-1000,SVC,max_herding_sampling,0,2,2,-0.0014836795252224366
+2026-12-27 22:08:11.855772,autoUniv-au1-1000,SVC,max_herding_sampling,0,2,3,0.0033783783783783994
+2026-12-27 22:08:13.431049,autoUniv-au1-1000,SVC,max_herding_sampling,0,2,4,0.04929577464788726
+2026-12-27 22:08:13.900751,autoUniv-au1-1000,SVC,max_herding_sampling,0,3,0,0.0
+2026-12-27 22:08:15.681553,autoUniv-au1-1000,SVC,max_herding_sampling,0,3,1,0.0
+2026-12-27 22:08:16.997400,autoUniv-au1-1000,SVC,max_herding_sampling,0,3,2,0.07875722543352603
+2026-12-27 22:08:18.560133,autoUniv-au1-1000,SVC,max_herding_sampling,0,3,3,0.08892128279883371
+2026-12-27 22:08:19.889723,autoUniv-au1-1000,SVC,max_herding_sampling,0,3,4,0.02820121951219523
+2026-12-27 22:08:20.038416,autoUniv-au1-1000,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:08:21.145149,autoUniv-au1-1000,SVC,max_herding_sampling,0,4,1,0.0
+2026-12-27 22:08:22.501602,autoUniv-au1-1000,SVC,max_herding_sampling,0,4,2,0.0
+2026-12-27 22:08:24.052373,autoUniv-au1-1000,SVC,max_herding_sampling,0,4,3,0.0
+2026-12-27 22:08:25.845351,autoUniv-au1-1000,SVC,max_herding_sampling,0,4,4,0.0

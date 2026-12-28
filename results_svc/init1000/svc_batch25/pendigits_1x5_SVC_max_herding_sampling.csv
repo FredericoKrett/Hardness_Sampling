@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:46.756564,pendigits,SVC,max_herding_sampling,0,0,0,0.9691721509422168
+2026-12-28 03:58:15.196191,pendigits,SVC,max_herding_sampling,0,0,1,0.9752369588463908
+2026-12-28 04:00:26.581591,pendigits,SVC,max_herding_sampling,0,0,2,0.9757423270331992
+2026-12-28 04:00:27.140005,pendigits,SVC,max_herding_sampling,0,1,0,0.974226423862017
+2026-12-28 04:01:48.805803,pendigits,SVC,max_herding_sampling,0,1,1,0.973720860325366
+2026-12-28 04:02:57.346186,pendigits,SVC,max_herding_sampling,0,1,2,0.9767530634068159
+2026-12-28 04:02:57.719948,pendigits,SVC,max_herding_sampling,0,2,0,0.9757326115803268
+2026-12-28 04:03:58.200672,pendigits,SVC,max_herding_sampling,0,2,1,0.9812933416386118
+2026-12-28 04:04:50.057496,pendigits,SVC,max_herding_sampling,0,2,2,0.9833156101657605
+2026-12-28 04:04:50.270904,pendigits,SVC,max_herding_sampling,0,3,0,0.9762366407876556
+2026-12-28 04:05:34.176383,pendigits,SVC,max_herding_sampling,0,3,1,0.9762365478609074
+2026-12-28 04:06:16.859175,pendigits,SVC,max_herding_sampling,0,3,2,0.9772476643833821
+2026-12-28 04:06:17.048821,pendigits,SVC,max_herding_sampling,0,4,0,0.9807875087984027
+2026-12-28 04:06:51.451327,pendigits,SVC,max_herding_sampling,0,4,1,0.9838208590752109
+2026-12-28 04:07:24.487464,pendigits,SVC,max_herding_sampling,0,4,2,0.9843265257300721

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:29.166554,volcanoes-e1,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 23:43:32.466855,volcanoes-e1,SVC,max_herding_sampling,0,0,1,0.0
+2026-12-27 23:43:35.412248,volcanoes-e1,SVC,max_herding_sampling,0,0,2,0.0
+2026-12-27 23:43:35.969216,volcanoes-e1,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 23:43:39.621021,volcanoes-e1,SVC,max_herding_sampling,0,1,1,0.0
+2026-12-27 23:43:42.690800,volcanoes-e1,SVC,max_herding_sampling,0,1,2,0.0
+2026-12-27 23:43:42.853769,volcanoes-e1,SVC,max_herding_sampling,0,2,0,-0.006064281382656134
+2026-12-27 23:43:45.506764,volcanoes-e1,SVC,max_herding_sampling,0,2,1,0.0
+2026-12-27 23:43:47.712334,volcanoes-e1,SVC,max_herding_sampling,0,2,2,0.0
+2026-12-27 23:43:47.887513,volcanoes-e1,SVC,max_herding_sampling,0,3,0,0.0
+2026-12-27 23:43:51.316085,volcanoes-e1,SVC,max_herding_sampling,0,3,1,0.0
+2026-12-27 23:43:54.304042,volcanoes-e1,SVC,max_herding_sampling,0,3,2,0.0
+2026-12-27 23:43:54.408291,volcanoes-e1,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 23:43:58.187862,volcanoes-e1,SVC,max_herding_sampling,0,4,1,0.0
+2026-12-27 23:44:00.786372,volcanoes-e1,SVC,max_herding_sampling,0,4,2,0.0

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:27.186439,volcanoes-e1,SVC,max_herding_sampling,0,0,0,0.08055130168453295
+2026-12-27 22:08:29.801941,volcanoes-e1,SVC,max_herding_sampling,0,0,1,0.0
+2026-12-27 22:08:30.637183,volcanoes-e1,SVC,max_herding_sampling,0,0,2,0.0
+2026-12-27 22:08:32.541994,volcanoes-e1,SVC,max_herding_sampling,0,0,3,0.0
+2026-12-27 22:08:34.368934,volcanoes-e1,SVC,max_herding_sampling,0,0,4,0.0
+2026-12-27 22:08:34.528303,volcanoes-e1,SVC,max_herding_sampling,0,1,0,0.05506242542417261
+2026-12-27 22:08:36.600410,volcanoes-e1,SVC,max_herding_sampling,0,1,1,0.0
+2026-12-27 22:08:38.747017,volcanoes-e1,SVC,max_herding_sampling,0,1,2,0.0
+2026-12-27 22:08:40.391335,volcanoes-e1,SVC,max_herding_sampling,0,1,3,0.0
+2026-12-27 22:08:42.204616,volcanoes-e1,SVC,max_herding_sampling,0,1,4,0.0
+2026-12-27 22:08:42.246252,volcanoes-e1,SVC,max_herding_sampling,0,2,0,-0.0031317617583419555
+2026-12-27 22:08:44.409517,volcanoes-e1,SVC,max_herding_sampling,0,2,1,0.0
+2026-12-27 22:08:45.946283,volcanoes-e1,SVC,max_herding_sampling,0,2,2,0.0
+2026-12-27 22:08:47.726001,volcanoes-e1,SVC,max_herding_sampling,0,2,3,0.0
+2026-12-27 22:08:49.442722,volcanoes-e1,SVC,max_herding_sampling,0,2,4,-0.005048465266558999
+2026-12-27 22:08:49.520621,volcanoes-e1,SVC,max_herding_sampling,0,3,0,0.09954908081859182
+2026-12-27 22:08:51.816526,volcanoes-e1,SVC,max_herding_sampling,0,3,1,0.0
+2026-12-27 22:08:53.656403,volcanoes-e1,SVC,max_herding_sampling,0,3,2,0.0
+2026-12-27 22:08:55.143687,volcanoes-e1,SVC,max_herding_sampling,0,3,3,0.0
+2026-12-27 22:08:56.649290,volcanoes-e1,SVC,max_herding_sampling,0,3,4,0.0
+2026-12-27 22:08:56.692662,volcanoes-e1,SVC,max_herding_sampling,0,4,0,0.05651739368733277
+2026-12-27 22:08:58.840365,volcanoes-e1,SVC,max_herding_sampling,0,4,1,0.0
+2026-12-27 22:09:00.755927,volcanoes-e1,SVC,max_herding_sampling,0,4,2,0.0
+2026-12-27 22:09:02.740656,volcanoes-e1,SVC,max_herding_sampling,0,4,3,0.0
+2026-12-27 22:09:04.741919,volcanoes-e1,SVC,max_herding_sampling,0,4,4,0.0

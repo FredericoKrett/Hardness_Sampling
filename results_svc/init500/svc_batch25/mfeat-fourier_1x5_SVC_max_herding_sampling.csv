@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 01:46:49.818752,mfeat-fourier,SVC,max_herding_sampling,0,0,0,0.7833333333333333
+2026-12-28 01:46:57.479668,mfeat-fourier,SVC,max_herding_sampling,0,0,1,0.7749999999999999
+2026-12-28 01:47:04.299249,mfeat-fourier,SVC,max_herding_sampling,0,0,2,0.7833333333333332
+2026-12-28 01:47:06.107579,mfeat-fourier,SVC,max_herding_sampling,0,1,0,0.75
+2026-12-28 01:47:12.983377,mfeat-fourier,SVC,max_herding_sampling,0,1,1,0.7583333333333333
+2026-12-28 01:47:18.263412,mfeat-fourier,SVC,max_herding_sampling,0,1,2,0.7694444444444444
+2026-12-28 01:47:20.988824,mfeat-fourier,SVC,max_herding_sampling,0,2,0,0.7833333333333333
+2026-12-28 01:47:25.830567,mfeat-fourier,SVC,max_herding_sampling,0,2,1,0.8027777777777778
+2026-12-28 01:47:30.131924,mfeat-fourier,SVC,max_herding_sampling,0,2,2,0.788888888888889
+2026-12-28 01:47:32.402654,mfeat-fourier,SVC,max_herding_sampling,0,3,0,0.7416666666666667
+2026-12-28 01:47:39.092874,mfeat-fourier,SVC,max_herding_sampling,0,3,1,0.763888888888889
+2026-12-28 01:47:44.117805,mfeat-fourier,SVC,max_herding_sampling,0,3,2,0.75
+2026-12-28 01:47:45.855710,mfeat-fourier,SVC,max_herding_sampling,0,4,0,0.7749999999999999
+2026-12-28 01:47:51.491971,mfeat-fourier,SVC,max_herding_sampling,0,4,1,0.7833333333333333
+2026-12-28 01:47:56.630030,mfeat-fourier,SVC,max_herding_sampling,0,4,2,0.7777777777777777

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 01:46:50.092346,turkiye-student,SVC,max_herding_sampling,0,0,0,0.23097342082944228
+2026-12-28 01:47:55.397048,turkiye-student,SVC,max_herding_sampling,0,0,1,0.24490245802741906
+2026-12-28 01:48:37.333235,turkiye-student,SVC,max_herding_sampling,0,0,2,0.2521113346396985
+2026-12-28 01:48:39.125518,turkiye-student,SVC,max_herding_sampling,0,1,0,0.22325064230731406
+2026-12-28 01:49:19.890493,turkiye-student,SVC,max_herding_sampling,0,1,1,0.22684240491341567
+2026-12-28 01:49:55.274237,turkiye-student,SVC,max_herding_sampling,0,1,2,0.23099885497849315
+2026-12-28 01:49:56.611945,turkiye-student,SVC,max_herding_sampling,0,2,0,0.24159816363710795
+2026-12-28 01:50:35.544536,turkiye-student,SVC,max_herding_sampling,0,2,1,0.24928446234843382
+2026-12-28 01:51:14.642952,turkiye-student,SVC,max_herding_sampling,0,2,2,0.252407230700449
+2026-12-28 01:51:16.008729,turkiye-student,SVC,max_herding_sampling,0,3,0,0.24061490118863593
+2026-12-28 01:51:55.305418,turkiye-student,SVC,max_herding_sampling,0,3,1,0.2381731135658709
+2026-12-28 01:52:28.893871,turkiye-student,SVC,max_herding_sampling,0,3,2,0.2402587243777914
+2026-12-28 01:52:29.861931,turkiye-student,SVC,max_herding_sampling,0,4,0,0.23814475560600712
+2026-12-28 01:53:00.485983,turkiye-student,SVC,max_herding_sampling,0,4,1,0.2620621271150386
+2026-12-28 01:53:22.586435,turkiye-student,SVC,max_herding_sampling,0,4,2,0.258276949476552

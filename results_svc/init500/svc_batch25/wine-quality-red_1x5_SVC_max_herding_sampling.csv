@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 01:47:03.876605,wine-quality-red,SVC,max_herding_sampling,0,0,0,0.35669456066945615
+2026-12-28 01:47:07.444894,wine-quality-red,SVC,max_herding_sampling,0,0,1,0.3511462864244367
+2026-12-28 01:47:09.917772,wine-quality-red,SVC,max_herding_sampling,0,0,2,0.37624897624897624
+2026-12-28 01:47:10.572076,wine-quality-red,SVC,max_herding_sampling,0,1,0,0.32308487275545794
+2026-12-28 01:47:12.283580,wine-quality-red,SVC,max_herding_sampling,0,1,1,0.34366925064599485
+2026-12-28 01:47:14.338523,wine-quality-red,SVC,max_herding_sampling,0,1,2,0.3387138765946368
+2026-12-28 01:47:15.691711,wine-quality-red,SVC,max_herding_sampling,0,2,0,0.4183329005453128
+2026-12-28 01:47:17.606846,wine-quality-red,SVC,max_herding_sampling,0,2,1,0.41168814265260967
+2026-12-28 01:47:20.424087,wine-quality-red,SVC,max_herding_sampling,0,2,2,0.40990516332982085
+2026-12-28 01:47:21.340958,wine-quality-red,SVC,max_herding_sampling,0,3,0,0.3033956165377575
+2026-12-28 01:47:24.528627,wine-quality-red,SVC,max_herding_sampling,0,3,1,0.31704250285392854
+2026-12-28 01:47:27.677525,wine-quality-red,SVC,max_herding_sampling,0,3,2,0.30440554218866667
+2026-12-28 01:47:28.421720,wine-quality-red,SVC,max_herding_sampling,0,4,0,0.28279569892473133
+2026-12-28 01:47:32.563963,wine-quality-red,SVC,max_herding_sampling,0,4,1,0.3083757172665623
+2026-12-28 01:47:36.820794,wine-quality-red,SVC,max_herding_sampling,0,4,2,0.3178753897132037

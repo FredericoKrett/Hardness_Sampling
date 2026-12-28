@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:28.767663,waveform-v2,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 22:09:13.554668,waveform-v2,SVC,max_herding_sampling,0,0,1,0.6313568465725178
+2026-12-27 22:09:45.392499,waveform-v2,SVC,max_herding_sampling,0,0,2,0.6383341762197967
+2026-12-27 22:10:14.915521,waveform-v2,SVC,max_herding_sampling,0,0,3,0.6576314402454242
+2026-12-27 22:10:44.578442,waveform-v2,SVC,max_herding_sampling,0,0,4,0.6683086140703185
+2026-12-27 22:10:44.637831,waveform-v2,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:11:15.662406,waveform-v2,SVC,max_herding_sampling,0,1,1,0.5419744493589888
+2026-12-27 22:11:43.398100,waveform-v2,SVC,max_herding_sampling,0,1,2,0.5843967225855625
+2026-12-27 22:12:10.121938,waveform-v2,SVC,max_herding_sampling,0,1,3,0.668523534829027
+2026-12-27 22:12:34.162638,waveform-v2,SVC,max_herding_sampling,0,1,4,0.6579108857857472
+2026-12-27 22:12:34.228679,waveform-v2,SVC,max_herding_sampling,0,2,0,0.0
+2026-12-27 22:13:00.671251,waveform-v2,SVC,max_herding_sampling,0,2,1,0.6037725654525696
+2026-12-27 22:13:25.183001,waveform-v2,SVC,max_herding_sampling,0,2,2,0.6359675996182903
+2026-12-27 22:13:48.722856,waveform-v2,SVC,max_herding_sampling,0,2,3,0.6729049788963694
+2026-12-27 22:14:08.821059,waveform-v2,SVC,max_herding_sampling,0,2,4,0.6848621271806415
+2026-12-27 22:14:08.885274,waveform-v2,SVC,max_herding_sampling,0,3,0,0.32137518684603883
+2026-12-27 22:14:34.430071,waveform-v2,SVC,max_herding_sampling,0,3,1,0.5725598416221729
+2026-12-27 22:14:54.859995,waveform-v2,SVC,max_herding_sampling,0,3,2,0.6055966288259376
+2026-12-27 22:15:13.101772,waveform-v2,SVC,max_herding_sampling,0,3,3,0.6203976971793899
+2026-12-27 22:15:37.158396,waveform-v2,SVC,max_herding_sampling,0,3,4,0.6578287432860147
+2026-12-27 22:15:37.240612,waveform-v2,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:16:01.969352,waveform-v2,SVC,max_herding_sampling,0,4,1,0.612096014473761
+2026-12-27 22:16:20.548777,waveform-v2,SVC,max_herding_sampling,0,4,2,0.6357689846048693
+2026-12-27 22:16:40.839536,waveform-v2,SVC,max_herding_sampling,0,4,3,0.6833215516943798
+2026-12-27 22:17:01.029682,waveform-v2,SVC,max_herding_sampling,0,4,4,0.7042121984691105

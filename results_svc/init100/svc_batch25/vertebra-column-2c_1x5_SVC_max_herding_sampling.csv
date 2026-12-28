@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:24.510687,vertebra-column-2c,SVC,max_herding_sampling,0,0,0,0.5774473358116481
+2026-12-27 23:43:25.030875,vertebra-column-2c,SVC,max_herding_sampling,0,0,1,0.5774473358116481
+2026-12-27 23:43:25.711263,vertebra-column-2c,SVC,max_herding_sampling,0,0,2,0.6210268948655256
+2026-12-27 23:43:26.251543,vertebra-column-2c,SVC,max_herding_sampling,0,1,0,0.5894039735099338
+2026-12-27 23:43:26.691550,vertebra-column-2c,SVC,max_herding_sampling,0,1,1,0.5605234460196291
+2026-12-27 23:43:27.300036,vertebra-column-2c,SVC,max_herding_sampling,0,1,2,0.5894039735099338
+2026-12-27 23:43:27.659192,vertebra-column-2c,SVC,max_herding_sampling,0,2,0,0.5571428571428572
+2026-12-27 23:43:28.193697,vertebra-column-2c,SVC,max_herding_sampling,0,2,1,0.5886610373944512
+2026-12-27 23:43:28.633414,vertebra-column-2c,SVC,max_herding_sampling,0,2,2,0.5452322738386308
+2026-12-27 23:43:29.130043,vertebra-column-2c,SVC,max_herding_sampling,0,3,0,0.6093928980526919
+2026-12-27 23:43:29.782966,vertebra-column-2c,SVC,max_herding_sampling,0,3,1,0.6189944134078211
+2026-12-27 23:43:30.491198,vertebra-column-2c,SVC,max_herding_sampling,0,3,2,0.6189944134078211
+2026-12-27 23:43:30.994655,vertebra-column-2c,SVC,max_herding_sampling,0,4,0,0.654275092936803
+2026-12-27 23:43:31.594185,vertebra-column-2c,SVC,max_herding_sampling,0,4,1,0.6968215158924205
+2026-12-27 23:43:31.908250,vertebra-column-2c,SVC,max_herding_sampling,0,4,2,0.654275092936803

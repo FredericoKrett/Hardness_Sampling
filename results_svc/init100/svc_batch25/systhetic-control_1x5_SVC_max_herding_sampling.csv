@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:19.511702,systhetic-control,SVC,max_herding_sampling,0,0,0,0.97
+2026-12-27 23:43:20.532493,systhetic-control,SVC,max_herding_sampling,0,0,1,0.98
+2026-12-27 23:43:22.008696,systhetic-control,SVC,max_herding_sampling,0,0,2,0.98
+2026-12-27 23:43:22.596631,systhetic-control,SVC,max_herding_sampling,0,1,0,0.99
+2026-12-27 23:43:23.444626,systhetic-control,SVC,max_herding_sampling,0,1,1,1.0
+2026-12-27 23:43:24.411257,systhetic-control,SVC,max_herding_sampling,0,1,2,0.99
+2026-12-27 23:43:24.564011,systhetic-control,SVC,max_herding_sampling,0,2,0,0.9299999999999999
+2026-12-27 23:43:25.746501,systhetic-control,SVC,max_herding_sampling,0,2,1,0.97
+2026-12-27 23:43:26.983526,systhetic-control,SVC,max_herding_sampling,0,2,2,0.99
+2026-12-27 23:43:27.536841,systhetic-control,SVC,max_herding_sampling,0,3,0,0.98
+2026-12-27 23:43:28.684065,systhetic-control,SVC,max_herding_sampling,0,3,1,0.98
+2026-12-27 23:43:29.949607,systhetic-control,SVC,max_herding_sampling,0,3,2,0.99
+2026-12-27 23:43:30.642077,systhetic-control,SVC,max_herding_sampling,0,4,0,0.89
+2026-12-27 23:43:31.851044,systhetic-control,SVC,max_herding_sampling,0,4,1,0.96
+2026-12-27 23:43:32.336409,systhetic-control,SVC,max_herding_sampling,0,4,2,0.94

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:19.139210,user-knowledge,SVC,max_herding_sampling,0,0,0,0.28061224489795933
+2026-12-27 22:08:19.786375,user-knowledge,SVC,max_herding_sampling,0,0,1,0.5413763066202091
+2026-12-27 22:08:20.281770,user-knowledge,SVC,max_herding_sampling,0,0,2,0.540976460331299
+2026-12-27 22:08:20.685021,user-knowledge,SVC,max_herding_sampling,0,0,3,0.6663052905464008
+2026-12-27 22:08:21.256006,user-knowledge,SVC,max_herding_sampling,0,0,4,0.7543327556325823
+2026-12-27 22:08:21.518096,user-knowledge,SVC,max_herding_sampling,0,1,0,0.1767976989453498
+2026-12-27 22:08:22.102656,user-knowledge,SVC,max_herding_sampling,0,1,1,0.4698952879581152
+2026-12-27 22:08:22.547151,user-knowledge,SVC,max_herding_sampling,0,1,2,0.5945593035908596
+2026-12-27 22:08:23.209594,user-knowledge,SVC,max_herding_sampling,0,1,3,0.6309394662616621
+2026-12-27 22:08:23.705503,user-knowledge,SVC,max_herding_sampling,0,1,4,0.6848249027237354
+2026-12-27 22:08:23.772641,user-knowledge,SVC,max_herding_sampling,0,2,0,0.3399658897100626
+2026-12-27 22:08:24.145056,user-knowledge,SVC,max_herding_sampling,0,2,1,0.7186889515953983
+2026-12-27 22:08:24.600876,user-knowledge,SVC,max_herding_sampling,0,2,2,0.7364996746909565
+2026-12-27 22:08:25.277253,user-knowledge,SVC,max_herding_sampling,0,2,3,0.7555507652511317
+2026-12-27 22:08:25.780889,user-knowledge,SVC,max_herding_sampling,0,2,4,0.7569131832797428
+2026-12-27 22:08:25.882237,user-knowledge,SVC,max_herding_sampling,0,3,0,0.1657186196435343
+2026-12-27 22:08:26.364050,user-knowledge,SVC,max_herding_sampling,0,3,1,0.539211342490031
+2026-12-27 22:08:26.986673,user-knowledge,SVC,max_herding_sampling,0,3,2,0.5384956733969382
+2026-12-27 22:08:27.596071,user-knowledge,SVC,max_herding_sampling,0,3,3,0.7579948141745895
+2026-12-27 22:08:28.109914,user-knowledge,SVC,max_herding_sampling,0,3,4,0.8281786941580755
+2026-12-27 22:08:28.255317,user-knowledge,SVC,max_herding_sampling,0,4,0,0.30835734870317
+2026-12-27 22:08:28.763506,user-knowledge,SVC,max_herding_sampling,0,4,1,0.5496509795091196
+2026-12-27 22:08:29.108275,user-knowledge,SVC,max_herding_sampling,0,4,2,0.6966317198304707
+2026-12-27 22:08:29.925610,user-knowledge,SVC,max_herding_sampling,0,4,3,0.6967670011148273
+2026-12-27 22:08:30.827675,user-knowledge,SVC,max_herding_sampling,0,4,4,0.7684257403696282

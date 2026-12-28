@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:46.769799,mushroom,SVC,max_herding_sampling,0,0,0,0.9987676613093428
+2026-12-28 03:56:32.853708,mushroom,SVC,max_herding_sampling,0,0,1,1.0
+2026-12-28 03:57:46.884555,mushroom,SVC,max_herding_sampling,0,0,2,1.0
+2026-12-28 03:57:48.236372,mushroom,SVC,max_herding_sampling,0,1,0,0.9987675510214916
+2026-12-28 03:58:58.743958,mushroom,SVC,max_herding_sampling,0,1,1,0.9987675510214916
+2026-12-28 03:59:55.183017,mushroom,SVC,max_herding_sampling,0,1,2,0.9987675510214916
+2026-12-28 03:59:56.367821,mushroom,SVC,max_herding_sampling,0,2,0,0.9987675510214916
+2026-12-28 04:00:47.492008,mushroom,SVC,max_herding_sampling,0,2,1,0.9987675510214916
+2026-12-28 04:01:29.204064,mushroom,SVC,max_herding_sampling,0,2,2,0.9987675510214916
+2026-12-28 04:01:30.053996,mushroom,SVC,max_herding_sampling,0,3,0,0.996302322141695
+2026-12-28 04:02:08.768209,mushroom,SVC,max_herding_sampling,0,3,1,0.996302322141695
+2026-12-28 04:02:42.969836,mushroom,SVC,max_herding_sampling,0,3,2,0.996302322141695
+2026-12-28 04:02:43.454327,mushroom,SVC,max_herding_sampling,0,4,0,0.997533582911253
+2026-12-28 04:03:10.642304,mushroom,SVC,max_herding_sampling,0,4,1,0.997533582911253
+2026-12-28 04:03:37.022254,mushroom,SVC,max_herding_sampling,0,4,2,0.997533582911253

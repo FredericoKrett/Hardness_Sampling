@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:18.155310,spambase,SVC,max_herding_sampling,0,0,0,0.632873349802527
+2026-12-27 23:44:09.319427,spambase,SVC,max_herding_sampling,0,0,1,0.7429107028987177
+2026-12-27 23:44:50.210174,spambase,SVC,max_herding_sampling,0,0,2,0.7232124280463278
+2026-12-27 23:44:50.485645,spambase,SVC,max_herding_sampling,0,1,0,0.7291402121820342
+2026-12-27 23:45:20.778586,spambase,SVC,max_herding_sampling,0,1,1,0.7294089965114732
+2026-12-27 23:45:46.736668,spambase,SVC,max_herding_sampling,0,1,2,0.7539154447354208
+2026-12-27 23:45:46.889565,spambase,SVC,max_herding_sampling,0,2,0,0.6731022605844943
+2026-12-27 23:46:15.763247,spambase,SVC,max_herding_sampling,0,2,1,0.7177841969375496
+2026-12-27 23:46:42.931997,spambase,SVC,max_herding_sampling,0,2,2,0.7497228747800795
+2026-12-27 23:46:43.070363,spambase,SVC,max_herding_sampling,0,3,0,0.6638971232933906
+2026-12-27 23:47:09.502261,spambase,SVC,max_herding_sampling,0,3,1,0.692350763679348
+2026-12-27 23:47:36.533072,spambase,SVC,max_herding_sampling,0,3,2,0.7354475619274534
+2026-12-27 23:47:36.705027,spambase,SVC,max_herding_sampling,0,4,0,0.6812361665597915
+2026-12-27 23:48:03.442172,spambase,SVC,max_herding_sampling,0,4,1,0.7081429057783372
+2026-12-27 23:48:27.771146,spambase,SVC,max_herding_sampling,0,4,2,0.7184880431987657

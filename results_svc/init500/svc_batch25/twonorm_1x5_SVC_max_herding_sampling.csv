@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 01:46:49.276925,twonorm,SVC,max_herding_sampling,0,0,0,0.95
+2026-12-28 01:48:34.288799,twonorm,SVC,max_herding_sampling,0,0,1,0.95
+2026-12-28 01:50:04.733958,twonorm,SVC,max_herding_sampling,0,0,2,0.9486486486486486
+2026-12-28 01:50:05.005638,twonorm,SVC,max_herding_sampling,0,1,0,0.9418918918918919
+2026-12-28 01:51:22.278354,twonorm,SVC,max_herding_sampling,0,1,1,0.9418918918918919
+2026-12-28 01:52:25.716666,twonorm,SVC,max_herding_sampling,0,1,2,0.9459459459459459
+2026-12-28 01:52:25.841420,twonorm,SVC,max_herding_sampling,0,2,0,0.9581079551057528
+2026-12-28 01:53:13.445030,twonorm,SVC,max_herding_sampling,0,2,1,0.9513509071485313
+2026-12-28 01:53:49.408238,twonorm,SVC,max_herding_sampling,0,2,2,0.9499994521488548
+2026-12-28 01:53:49.638385,twonorm,SVC,max_herding_sampling,0,3,0,0.954053802340042
+2026-12-28 01:54:25.486358,twonorm,SVC,max_herding_sampling,0,3,1,0.954053802340042
+2026-12-28 01:55:02.359133,twonorm,SVC,max_herding_sampling,0,3,2,0.954053802340042
+2026-12-28 01:55:02.510984,twonorm,SVC,max_herding_sampling,0,4,0,0.9391891891891891
+2026-12-28 01:55:32.638140,twonorm,SVC,max_herding_sampling,0,4,1,0.9405404319584221
+2026-12-28 01:56:04.980790,twonorm,SVC,max_herding_sampling,0,4,2,0.9418918918918919

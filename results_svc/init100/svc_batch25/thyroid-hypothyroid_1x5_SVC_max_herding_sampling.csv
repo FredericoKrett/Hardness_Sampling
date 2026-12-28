@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:20.077871,thyroid-hypothyroid,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 23:43:30.618959,thyroid-hypothyroid,SVC,max_herding_sampling,0,0,1,0.4752694114396242
+2026-12-27 23:43:50.817405,thyroid-hypothyroid,SVC,max_herding_sampling,0,0,2,0.6115240368223662
+2026-12-27 23:43:50.978297,thyroid-hypothyroid,SVC,max_herding_sampling,0,1,0,0.5105543957318488
+2026-12-27 23:44:11.815580,thyroid-hypothyroid,SVC,max_herding_sampling,0,1,1,0.5105543957318488
+2026-12-27 23:44:29.451850,thyroid-hypothyroid,SVC,max_herding_sampling,0,1,2,0.6403153633070531
+2026-12-27 23:44:29.555602,thyroid-hypothyroid,SVC,max_herding_sampling,0,2,0,0.3970679587526401
+2026-12-27 23:44:44.031501,thyroid-hypothyroid,SVC,max_herding_sampling,0,2,1,0.6673891625615764
+2026-12-27 23:44:54.504035,thyroid-hypothyroid,SVC,max_herding_sampling,0,2,2,0.6939367565999419
+2026-12-27 23:44:54.610581,thyroid-hypothyroid,SVC,max_herding_sampling,0,3,0,0.3970466235274598
+2026-12-27 23:45:08.300759,thyroid-hypothyroid,SVC,max_herding_sampling,0,3,1,0.4375556214773064
+2026-12-27 23:45:16.950754,thyroid-hypothyroid,SVC,max_herding_sampling,0,3,2,0.5054069436539557
+2026-12-27 23:45:17.040259,thyroid-hypothyroid,SVC,max_herding_sampling,0,4,0,0.5781667161079799
+2026-12-27 23:45:28.288614,thyroid-hypothyroid,SVC,max_herding_sampling,0,4,1,0.6111566858080394
+2026-12-27 23:45:39.331857,thyroid-hypothyroid,SVC,max_herding_sampling,0,4,2,0.7195029165609941

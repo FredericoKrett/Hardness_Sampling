@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:17.440348,qsar-biodegradation,SVC,max_herding_sampling,0,0,0,0.5950516105607138
+2026-12-27 23:43:19.100869,qsar-biodegradation,SVC,max_herding_sampling,0,0,1,0.5797253380857532
+2026-12-27 23:43:20.741878,qsar-biodegradation,SVC,max_herding_sampling,0,0,2,0.551273406297007
+2026-12-27 23:43:21.809789,qsar-biodegradation,SVC,max_herding_sampling,0,1,0,0.5821782178217823
+2026-12-27 23:43:23.943855,qsar-biodegradation,SVC,max_herding_sampling,0,1,1,0.547949398082024
+2026-12-27 23:43:25.827886,qsar-biodegradation,SVC,max_herding_sampling,0,1,2,0.5602602551720632
+2026-12-27 23:43:26.609305,qsar-biodegradation,SVC,max_herding_sampling,0,2,0,0.5040179303558738
+2026-12-27 23:43:29.634234,qsar-biodegradation,SVC,max_herding_sampling,0,2,1,0.594631081572252
+2026-12-27 23:43:30.242511,qsar-biodegradation,SVC,max_herding_sampling,0,2,2,0.6234516061305899
+2026-12-27 23:43:30.766075,qsar-biodegradation,SVC,max_herding_sampling,0,3,0,0.46789044630813437
+2026-12-27 23:43:33.677595,qsar-biodegradation,SVC,max_herding_sampling,0,3,1,0.5288290867449185
+2026-12-27 23:43:36.689336,qsar-biodegradation,SVC,max_herding_sampling,0,3,2,0.6294995610184373
+2026-12-27 23:43:37.100830,qsar-biodegradation,SVC,max_herding_sampling,0,4,0,0.5994604855629933
+2026-12-27 23:43:40.550246,qsar-biodegradation,SVC,max_herding_sampling,0,4,1,0.5812661242309982
+2026-12-27 23:43:42.986721,qsar-biodegradation,SVC,max_herding_sampling,0,4,2,0.6113406680937921

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:10.886392,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,0,0,0.7384420519316023
+2026-12-27 23:43:11.637442,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,0,1,0.6978233034571062
+2026-12-27 23:43:12.660895,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,0,2,0.7326860841423948
+2026-12-27 23:43:13.191824,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,1,0,0.5366492146596858
+2026-12-27 23:43:13.569458,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,1,1,0.5799352750809061
+2026-12-27 23:43:14.021898,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,1,2,0.6138743455497382
+2026-12-27 23:43:14.332295,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,2,0,0.4923891462607545
+2026-12-27 23:43:14.807393,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,2,1,0.48070412999322953
+2026-12-27 23:43:15.184833,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,2,2,0.4923891462607545
+2026-12-27 23:43:15.509236,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,3,0,0.5244885306881587
+2026-12-27 23:43:15.914413,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,3,1,0.5415421398684996
+2026-12-27 23:43:16.305861,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,3,2,0.6375921375921376
+2026-12-27 23:43:16.604026,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,4,0,0.5007173601147776
+2026-12-27 23:43:16.975013,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,4,1,0.610738255033557
+2026-12-27 23:43:17.375302,heart-disease-processed-hungarian,SVC,max_herding_sampling,0,4,2,0.5671641791044777

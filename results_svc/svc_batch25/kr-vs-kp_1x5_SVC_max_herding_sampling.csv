@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:07:58.656993,kr-vs-kp,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 22:08:08.393850,kr-vs-kp,SVC,max_herding_sampling,0,0,1,0.48119119139032007
+2026-12-27 22:08:15.511511,kr-vs-kp,SVC,max_herding_sampling,0,0,2,0.45998841691130954
+2026-12-27 22:08:26.966353,kr-vs-kp,SVC,max_herding_sampling,0,0,3,0.6877648774910805
+2026-12-27 22:08:41.372707,kr-vs-kp,SVC,max_herding_sampling,0,0,4,0.7358386729038091
+2026-12-27 22:08:41.617319,kr-vs-kp,SVC,max_herding_sampling,0,1,0,0.013701791181010226
+2026-12-27 22:08:57.805877,kr-vs-kp,SVC,max_herding_sampling,0,1,1,0.4928420488705021
+2026-12-27 22:09:11.562495,kr-vs-kp,SVC,max_herding_sampling,0,1,2,0.6041066018820707
+2026-12-27 22:09:24.319609,kr-vs-kp,SVC,max_herding_sampling,0,1,3,0.6791026947436166
+2026-12-27 22:09:34.547481,kr-vs-kp,SVC,max_herding_sampling,0,1,4,0.7257965417361538
+2026-12-27 22:09:34.604222,kr-vs-kp,SVC,max_herding_sampling,0,2,0,0.0362286608279524
+2026-12-27 22:09:46.652260,kr-vs-kp,SVC,max_herding_sampling,0,2,1,0.3846832840162495
+2026-12-27 22:09:57.995287,kr-vs-kp,SVC,max_herding_sampling,0,2,2,0.5995730972966092
+2026-12-27 22:10:06.025850,kr-vs-kp,SVC,max_herding_sampling,0,2,3,0.7602724849442195
+2026-12-27 22:10:13.040839,kr-vs-kp,SVC,max_herding_sampling,0,2,4,0.8362571946700308
+2026-12-27 22:10:13.113490,kr-vs-kp,SVC,max_herding_sampling,0,3,0,0.0
+2026-12-27 22:10:20.568822,kr-vs-kp,SVC,max_herding_sampling,0,3,1,0.37459302906221914
+2026-12-27 22:10:29.966364,kr-vs-kp,SVC,max_herding_sampling,0,3,2,0.535078189628537
+2026-12-27 22:10:38.315793,kr-vs-kp,SVC,max_herding_sampling,0,3,3,0.6367864609848803
+2026-12-27 22:10:49.829067,kr-vs-kp,SVC,max_herding_sampling,0,3,4,0.6969259804551249
+2026-12-27 22:10:49.884038,kr-vs-kp,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:11:02.054898,kr-vs-kp,SVC,max_herding_sampling,0,4,1,0.2933405718422005
+2026-12-27 22:11:12.199201,kr-vs-kp,SVC,max_herding_sampling,0,4,2,0.442609637249594
+2026-12-27 22:11:23.365435,kr-vs-kp,SVC,max_herding_sampling,0,4,3,0.6401707121899173
+2026-12-27 22:11:33.559211,kr-vs-kp,SVC,max_herding_sampling,0,4,4,0.6778756338404057

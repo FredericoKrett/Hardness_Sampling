@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:17.889070,statlog-german-credit,SVC,max_herding_sampling,0,0,0,0.11676646706586824
+2026-12-27 23:43:19.265435,statlog-german-credit,SVC,max_herding_sampling,0,0,1,0.11764705882352944
+2026-12-27 23:43:19.962331,statlog-german-credit,SVC,max_herding_sampling,0,0,2,0.17630057803468213
+2026-12-27 23:43:20.032430,statlog-german-credit,SVC,max_herding_sampling,0,1,0,0.08385093167701874
+2026-12-27 23:43:20.939419,statlog-german-credit,SVC,max_herding_sampling,0,1,1,0.10493827160493818
+2026-12-27 23:43:22.991409,statlog-german-credit,SVC,max_herding_sampling,0,1,2,0.016129032258064502
+2026-12-27 23:43:23.456637,statlog-german-credit,SVC,max_herding_sampling,0,2,0,0.013157894736842035
+2026-12-27 23:43:24.123948,statlog-german-credit,SVC,max_herding_sampling,0,2,1,0.046052631578947345
+2026-12-27 23:43:24.685639,statlog-german-credit,SVC,max_herding_sampling,0,2,2,0.18674698795180733
+2026-12-27 23:43:25.109141,statlog-german-credit,SVC,max_herding_sampling,0,3,0,0.0
+2026-12-27 23:43:26.866505,statlog-german-credit,SVC,max_herding_sampling,0,3,1,0.0
+2026-12-27 23:43:28.867241,statlog-german-credit,SVC,max_herding_sampling,0,3,2,0.0757575757575758
+2026-12-27 23:43:29.226867,statlog-german-credit,SVC,max_herding_sampling,0,4,0,0.246987951807229
+2026-12-27 23:43:31.175853,statlog-german-credit,SVC,max_herding_sampling,0,4,1,0.1954022988505747
+2026-12-27 23:43:32.387836,statlog-german-credit,SVC,max_herding_sampling,0,4,2,0.14739884393063585

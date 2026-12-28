@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 01:46:48.881026,steel-plates-faults,SVC,max_herding_sampling,0,0,0,0.9713907479591086
+2026-12-28 01:46:53.794385,steel-plates-faults,SVC,max_herding_sampling,0,0,1,0.9828943318235785
+2026-12-28 01:46:57.869375,steel-plates-faults,SVC,max_herding_sampling,0,0,2,0.9886160779608439
+2026-12-28 01:46:58.504905,steel-plates-faults,SVC,max_herding_sampling,0,1,0,0.9771199433895507
+2026-12-28 01:47:05.340247,steel-plates-faults,SVC,max_herding_sampling,0,1,1,0.9942900871203202
+2026-12-28 01:47:09.659720,steel-plates-faults,SVC,max_herding_sampling,0,1,2,0.9886003055588201
+2026-12-28 01:47:10.263808,steel-plates-faults,SVC,max_herding_sampling,0,2,0,0.9770387028050657
+2026-12-28 01:47:15.837769,steel-plates-faults,SVC,max_herding_sampling,0,2,1,0.9942900871203202
+2026-12-28 01:47:19.962936,steel-plates-faults,SVC,max_herding_sampling,0,2,2,0.9942900871203202
+2026-12-28 01:47:20.597200,steel-plates-faults,SVC,max_herding_sampling,0,3,0,0.9828712696450644
+2026-12-28 01:47:24.559626,steel-plates-faults,SVC,max_herding_sampling,0,3,1,0.9828712696450644
+2026-12-28 01:47:28.066412,steel-plates-faults,SVC,max_herding_sampling,0,3,2,0.9828712696450644
+2026-12-28 01:47:28.524933,steel-plates-faults,SVC,max_herding_sampling,0,4,0,0.9886006404794783
+2026-12-28 01:47:30.727220,steel-plates-faults,SVC,max_herding_sampling,0,4,1,0.9943101830126702
+2026-12-28 01:47:31.729767,steel-plates-faults,SVC,max_herding_sampling,0,4,2,0.9943101830126702

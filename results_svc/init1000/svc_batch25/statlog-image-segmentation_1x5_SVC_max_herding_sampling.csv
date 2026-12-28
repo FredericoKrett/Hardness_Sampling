@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:45.047739,statlog-image-segmentation,SVC,max_herding_sampling,0,0,0,0.8964646464646464
+2026-12-28 03:54:50.026740,statlog-image-segmentation,SVC,max_herding_sampling,0,0,1,0.9015151515151515
+2026-12-28 03:54:53.737936,statlog-image-segmentation,SVC,max_herding_sampling,0,0,2,0.9141414141414141
+2026-12-28 03:54:54.273751,statlog-image-segmentation,SVC,max_herding_sampling,0,1,0,0.9217171717171717
+2026-12-28 03:54:58.388033,statlog-image-segmentation,SVC,max_herding_sampling,0,1,1,0.9217171717171717
+2026-12-28 03:55:03.426650,statlog-image-segmentation,SVC,max_herding_sampling,0,1,2,0.9343434343434344
+2026-12-28 03:55:04.738809,statlog-image-segmentation,SVC,max_herding_sampling,0,2,0,0.9116161616161617
+2026-12-28 03:55:09.572300,statlog-image-segmentation,SVC,max_herding_sampling,0,2,1,0.9141414141414141
+2026-12-28 03:55:10.561220,statlog-image-segmentation,SVC,max_herding_sampling,0,2,2,0.9166666666666666
+2026-12-28 03:55:11.679559,statlog-image-segmentation,SVC,max_herding_sampling,0,3,0,0.9166666666666666
+2026-12-28 03:55:15.928653,statlog-image-segmentation,SVC,max_herding_sampling,0,3,1,0.9191919191919192
+2026-12-28 03:55:20.177773,statlog-image-segmentation,SVC,max_herding_sampling,0,3,2,0.9166666666666667
+2026-12-28 03:55:21.760187,statlog-image-segmentation,SVC,max_herding_sampling,0,4,0,0.9242424242424242
+2026-12-28 03:55:27.407603,statlog-image-segmentation,SVC,max_herding_sampling,0,4,1,0.9217171717171717
+2026-12-28 03:55:30.968978,statlog-image-segmentation,SVC,max_herding_sampling,0,4,2,0.9242424242424242

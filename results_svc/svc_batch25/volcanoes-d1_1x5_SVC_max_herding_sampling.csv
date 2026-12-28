@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:27.130160,volcanoes-d1,SVC,max_herding_sampling,0,0,0,0.010456977703420023
+2026-12-27 22:10:16.907706,volcanoes-d1,SVC,max_herding_sampling,0,0,1,0.0
+2026-12-27 22:11:38.426133,volcanoes-d1,SVC,max_herding_sampling,0,0,2,0.0
+2026-12-27 22:12:50.807999,volcanoes-d1,SVC,max_herding_sampling,0,0,3,0.0
+2026-12-27 22:13:54.228947,volcanoes-d1,SVC,max_herding_sampling,0,0,4,0.0
+2026-12-27 22:13:54.268122,volcanoes-d1,SVC,max_herding_sampling,0,1,0,-0.003077717995664031
+2026-12-27 22:15:03.260181,volcanoes-d1,SVC,max_herding_sampling,0,1,1,0.0
+2026-12-27 22:15:59.532770,volcanoes-d1,SVC,max_herding_sampling,0,1,2,0.0
+2026-12-27 22:16:59.329364,volcanoes-d1,SVC,max_herding_sampling,0,1,3,0.0
+2026-12-27 22:17:44.344897,volcanoes-d1,SVC,max_herding_sampling,0,1,4,0.0
+2026-12-27 22:17:44.375226,volcanoes-d1,SVC,max_herding_sampling,0,2,0,0.043871399657286814
+2026-12-27 22:18:20.015607,volcanoes-d1,SVC,max_herding_sampling,0,2,1,0.0
+2026-12-27 22:18:51.447152,volcanoes-d1,SVC,max_herding_sampling,0,2,2,0.0
+2026-12-27 22:19:20.584025,volcanoes-d1,SVC,max_herding_sampling,0,2,3,0.0
+2026-12-27 22:19:51.100363,volcanoes-d1,SVC,max_herding_sampling,0,2,4,0.0
+2026-12-27 22:19:51.131648,volcanoes-d1,SVC,max_herding_sampling,0,3,0,0.0009574954089589527
+2026-12-27 22:20:25.397353,volcanoes-d1,SVC,max_herding_sampling,0,3,1,0.0
+2026-12-27 22:20:55.526970,volcanoes-d1,SVC,max_herding_sampling,0,3,2,0.0
+2026-12-27 22:21:26.434729,volcanoes-d1,SVC,max_herding_sampling,0,3,3,0.0
+2026-12-27 22:21:56.612969,volcanoes-d1,SVC,max_herding_sampling,0,3,4,0.0
+2026-12-27 22:21:56.655184,volcanoes-d1,SVC,max_herding_sampling,0,4,0,0.013005215326527542
+2026-12-27 22:22:23.714555,volcanoes-d1,SVC,max_herding_sampling,0,4,1,0.06270599868160831
+2026-12-27 22:22:45.919755,volcanoes-d1,SVC,max_herding_sampling,0,4,2,0.05046120455778613
+2026-12-27 22:23:04.847092,volcanoes-d1,SVC,max_herding_sampling,0,4,3,0.0
+2026-12-27 22:23:26.373955,volcanoes-d1,SVC,max_herding_sampling,0,4,4,0.0

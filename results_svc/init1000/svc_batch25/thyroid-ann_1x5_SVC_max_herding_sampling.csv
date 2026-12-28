@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:45.242383,thyroid-ann,SVC,max_herding_sampling,0,0,0,0.39703205675866415
+2026-12-28 03:55:01.413775,thyroid-ann,SVC,max_herding_sampling,0,0,1,0.36750314154068775
+2026-12-28 03:55:15.565554,thyroid-ann,SVC,max_herding_sampling,0,0,2,0.39724475965912254
+2026-12-28 03:55:16.523914,thyroid-ann,SVC,max_herding_sampling,0,1,0,0.389112599729038
+2026-12-28 03:55:32.185644,thyroid-ann,SVC,max_herding_sampling,0,1,1,0.3893309256437748
+2026-12-28 03:55:44.064607,thyroid-ann,SVC,max_herding_sampling,0,1,2,0.4390279262789728
+2026-12-28 03:55:44.947369,thyroid-ann,SVC,max_herding_sampling,0,2,0,0.3500509364469869
+2026-12-28 03:55:56.573653,thyroid-ann,SVC,max_herding_sampling,0,2,1,0.3500509364469869
+2026-12-28 03:56:05.553414,thyroid-ann,SVC,max_herding_sampling,0,2,2,0.3731729951279871
+2026-12-28 03:56:05.946451,thyroid-ann,SVC,max_herding_sampling,0,3,0,0.31482376597513595
+2026-12-28 03:56:16.699969,thyroid-ann,SVC,max_herding_sampling,0,3,1,0.26701716099593287
+2026-12-28 03:56:28.035790,thyroid-ann,SVC,max_herding_sampling,0,3,2,0.30986613782845807
+2026-12-28 03:56:28.854526,thyroid-ann,SVC,max_herding_sampling,0,4,0,0.3359428515510323
+2026-12-28 03:56:38.712226,thyroid-ann,SVC,max_herding_sampling,0,4,1,0.3359428515510323
+2026-12-28 03:56:48.477897,thyroid-ann,SVC,max_herding_sampling,0,4,2,0.31231659925450084

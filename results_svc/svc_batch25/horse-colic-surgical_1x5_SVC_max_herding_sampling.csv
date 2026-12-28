@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:07:58.500498,horse-colic-surgical,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 22:07:59.274003,horse-colic-surgical,SVC,max_herding_sampling,0,0,1,0.5935960591133005
+2026-12-27 22:08:00.389252,horse-colic-surgical,SVC,max_herding_sampling,0,0,2,0.6031746031746033
+2026-12-27 22:08:01.243140,horse-colic-surgical,SVC,max_herding_sampling,0,0,3,0.4672131147540983
+2026-12-27 22:08:01.816301,horse-colic-surgical,SVC,max_herding_sampling,0,0,4,0.4672131147540983
+2026-12-27 22:08:02.064338,horse-colic-surgical,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:08:02.565895,horse-colic-surgical,SVC,max_herding_sampling,0,1,1,0.5197044334975369
+2026-12-27 22:08:03.091781,horse-colic-surgical,SVC,max_herding_sampling,0,1,2,0.6608040201005025
+2026-12-27 22:08:03.322138,horse-colic-surgical,SVC,max_herding_sampling,0,1,3,0.6192893401015228
+2026-12-27 22:08:03.685874,horse-colic-surgical,SVC,max_herding_sampling,0,1,4,0.6192893401015228
+2026-12-27 22:08:03.833770,horse-colic-surgical,SVC,max_herding_sampling,0,2,0,0.0
+2026-12-27 22:08:04.134787,horse-colic-surgical,SVC,max_herding_sampling,0,2,1,0.39573459715639814
+2026-12-27 22:08:04.417252,horse-colic-surgical,SVC,max_herding_sampling,0,2,2,0.2957746478873239
+2026-12-27 22:08:04.741124,horse-colic-surgical,SVC,max_herding_sampling,0,2,3,0.3087557603686635
+2026-12-27 22:08:04.977675,horse-colic-surgical,SVC,max_herding_sampling,0,2,4,0.32464454976303314
+2026-12-27 22:08:05.143263,horse-colic-surgical,SVC,max_herding_sampling,0,3,0,0.0
+2026-12-27 22:08:05.561620,horse-colic-surgical,SVC,max_herding_sampling,0,3,1,0.32464454976303314
+2026-12-27 22:08:06.024701,horse-colic-surgical,SVC,max_herding_sampling,0,3,2,0.41463414634146334
+2026-12-27 22:08:06.384036,horse-colic-surgical,SVC,max_herding_sampling,0,3,3,0.4786096256684491
+2026-12-27 22:08:06.956609,horse-colic-surgical,SVC,max_herding_sampling,0,3,4,0.5238095238095238
+2026-12-27 22:08:07.242955,horse-colic-surgical,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:08:07.770926,horse-colic-surgical,SVC,max_herding_sampling,0,4,1,0.5289855072463768
+2026-12-27 22:08:07.984688,horse-colic-surgical,SVC,max_herding_sampling,0,4,2,0.6099290780141844
+2026-12-27 22:08:08.358606,horse-colic-surgical,SVC,max_herding_sampling,0,4,3,0.6341463414634146
+2026-12-27 22:08:08.934790,horse-colic-surgical,SVC,max_herding_sampling,0,4,4,0.7286821705426356

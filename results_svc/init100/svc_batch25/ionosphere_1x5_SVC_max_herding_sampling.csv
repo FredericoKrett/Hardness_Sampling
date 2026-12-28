@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:10.799647,ionosphere,SVC,max_herding_sampling,0,0,0,0.7748074309016765
+2026-12-27 23:43:11.152851,ionosphere,SVC,max_herding_sampling,0,0,1,0.7748074309016765
+2026-12-27 23:43:12.072153,ionosphere,SVC,max_herding_sampling,0,0,2,0.844502847130968
+2026-12-27 23:43:12.658045,ionosphere,SVC,max_herding_sampling,0,1,0,0.8028169014084507
+2026-12-27 23:43:13.133500,ionosphere,SVC,max_herding_sampling,0,1,1,0.8028169014084507
+2026-12-27 23:43:13.565609,ionosphere,SVC,max_herding_sampling,0,1,2,0.8401826484018264
+2026-12-27 23:43:13.978543,ionosphere,SVC,max_herding_sampling,0,2,0,0.8064516129032258
+2026-12-27 23:43:14.227020,ionosphere,SVC,max_herding_sampling,0,2,1,0.8064516129032258
+2026-12-27 23:43:14.527457,ionosphere,SVC,max_herding_sampling,0,2,2,0.8064516129032258
+2026-12-27 23:43:14.843674,ionosphere,SVC,max_herding_sampling,0,3,0,0.8733031674208145
+2026-12-27 23:43:15.422342,ionosphere,SVC,max_herding_sampling,0,3,1,0.9041095890410958
+2026-12-27 23:43:15.785242,ionosphere,SVC,max_herding_sampling,0,3,2,0.9041095890410958
+2026-12-27 23:43:16.041433,ionosphere,SVC,max_herding_sampling,0,4,0,0.8733031674208145
+2026-12-27 23:43:16.635970,ionosphere,SVC,max_herding_sampling,0,4,1,0.905829596412556
+2026-12-27 23:43:16.987674,ionosphere,SVC,max_herding_sampling,0,4,2,0.8430493273542601

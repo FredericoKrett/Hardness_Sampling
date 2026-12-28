@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:14.911810,thyroid-ann,SVC,max_herding_sampling,0,0,0,0.15442601766099506
+2026-12-27 22:08:34.933146,thyroid-ann,SVC,max_herding_sampling,0,0,1,0.0
+2026-12-27 22:08:51.104090,thyroid-ann,SVC,max_herding_sampling,0,0,2,0.2100527329036579
+2026-12-27 22:09:05.435303,thyroid-ann,SVC,max_herding_sampling,0,0,3,0.33620538069280814
+2026-12-27 22:09:19.881065,thyroid-ann,SVC,max_herding_sampling,0,0,4,0.33620538069280814
+2026-12-27 22:09:19.979015,thyroid-ann,SVC,max_herding_sampling,0,1,0,0.12128637059724379
+2026-12-27 22:09:35.337061,thyroid-ann,SVC,max_herding_sampling,0,1,1,0.0
+2026-12-27 22:09:48.421744,thyroid-ann,SVC,max_herding_sampling,0,1,2,0.15442601766099506
+2026-12-27 22:10:02.431387,thyroid-ann,SVC,max_herding_sampling,0,1,3,0.2878073256397391
+2026-12-27 22:10:17.188931,thyroid-ann,SVC,max_herding_sampling,0,1,4,0.2878073256397391
+2026-12-27 22:10:17.215859,thyroid-ann,SVC,max_herding_sampling,0,2,0,0.0
+2026-12-27 22:10:29.191324,thyroid-ann,SVC,max_herding_sampling,0,2,1,0.0
+2026-12-27 22:10:39.994175,thyroid-ann,SVC,max_herding_sampling,0,2,2,0.1975991827004937
+2026-12-27 22:10:48.787050,thyroid-ann,SVC,max_herding_sampling,0,2,3,0.2771295691906006
+2026-12-27 22:10:59.599349,thyroid-ann,SVC,max_herding_sampling,0,2,4,0.2771295691906006
+2026-12-27 22:10:59.659864,thyroid-ann,SVC,max_herding_sampling,0,3,0,0.006923150948843326
+2026-12-27 22:11:12.576470,thyroid-ann,SVC,max_herding_sampling,0,3,1,0.0
+2026-12-27 22:11:26.249371,thyroid-ann,SVC,max_herding_sampling,0,3,2,0.20565998760586657
+2026-12-27 22:11:36.772598,thyroid-ann,SVC,max_herding_sampling,0,3,3,0.20565998760586657
+2026-12-27 22:11:46.210913,thyroid-ann,SVC,max_herding_sampling,0,3,4,0.2825737903145875
+2026-12-27 22:11:46.275665,thyroid-ann,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:11:57.817706,thyroid-ann,SVC,max_herding_sampling,0,4,1,0.0
+2026-12-27 22:12:07.580925,thyroid-ann,SVC,max_herding_sampling,0,4,2,0.18262976661140162
+2026-12-27 22:12:13.322465,thyroid-ann,SVC,max_herding_sampling,0,4,3,0.23668443452749888
+2026-12-27 22:12:24.329613,thyroid-ann,SVC,max_herding_sampling,0,4,4,0.2625916870415649

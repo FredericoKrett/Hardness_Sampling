@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:07:58.344560,lymphography,SVC,max_herding_sampling,0,0,0,0.15662650602409645
+2026-12-27 22:07:58.639939,lymphography,SVC,max_herding_sampling,0,0,1,0.6445497630331753
+2026-12-27 22:07:59.610774,lymphography,SVC,max_herding_sampling,0,0,2,0.6511627906976745
+2026-12-27 22:08:00.475787,lymphography,SVC,max_herding_sampling,0,0,3,0.7235023041474654
+2026-12-27 22:08:01.371607,lymphography,SVC,max_herding_sampling,0,0,4,0.9327354260089686
+2026-12-27 22:08:01.752453,lymphography,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:08:02.309688,lymphography,SVC,max_herding_sampling,0,1,1,0.6788008565310493
+2026-12-27 22:08:02.641610,lymphography,SVC,max_herding_sampling,0,1,2,0.7515527950310559
+2026-12-27 22:08:03.126102,lymphography,SVC,max_herding_sampling,0,1,3,0.7473684210526316
+2026-12-27 22:08:03.455919,lymphography,SVC,max_herding_sampling,0,1,4,0.6788008565310493
+2026-12-27 22:08:03.649819,lymphography,SVC,max_herding_sampling,0,2,0,0.0
+2026-12-27 22:08:03.890885,lymphography,SVC,max_herding_sampling,0,2,1,0.4915254237288136
+2026-12-27 22:08:04.102261,lymphography,SVC,max_herding_sampling,0,2,2,0.5512820512820513
+2026-12-27 22:08:04.375727,lymphography,SVC,max_herding_sampling,0,2,3,0.6848739495798319
+2026-12-27 22:08:04.560743,lymphography,SVC,max_herding_sampling,0,2,4,0.6186440677966102
+2026-12-27 22:08:04.708549,lymphography,SVC,max_herding_sampling,0,3,0,0.0
+2026-12-27 22:08:04.866329,lymphography,SVC,max_herding_sampling,0,3,1,0.645476772616137
+2026-12-27 22:08:05.069247,lymphography,SVC,max_herding_sampling,0,3,2,0.7264150943396226
+2026-12-27 22:08:05.350037,lymphography,SVC,max_herding_sampling,0,3,3,0.7264150943396226
+2026-12-27 22:08:05.608144,lymphography,SVC,max_herding_sampling,0,3,4,0.6547619047619048
+2026-12-27 22:08:05.956786,lymphography,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:08:06.229070,lymphography,SVC,max_herding_sampling,0,4,1,0.6612149532710281
+2026-12-27 22:08:06.566627,lymphography,SVC,max_herding_sampling,0,4,2,0.6612149532710281
+2026-12-27 22:08:06.998003,lymphography,SVC,max_herding_sampling,0,4,3,0.6674311926605505
+2026-12-27 22:08:07.407792,lymphography,SVC,max_herding_sampling,0,4,4,0.7363636363636363

@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:16.664663,tic-tac-toe,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 22:08:18.211951,tic-tac-toe,SVC,max_herding_sampling,0,0,1,0.0
+2026-12-27 22:08:19.177236,tic-tac-toe,SVC,max_herding_sampling,0,0,2,0.19713261648745517
+2026-12-27 22:08:20.705389,tic-tac-toe,SVC,max_herding_sampling,0,0,3,0.26530612244897955
+2026-12-27 22:08:22.057242,tic-tac-toe,SVC,max_herding_sampling,0,0,4,0.38911454102355814
+2026-12-27 22:08:22.286441,tic-tac-toe,SVC,max_herding_sampling,0,1,0,0.0
+2026-12-27 22:08:23.711531,tic-tac-toe,SVC,max_herding_sampling,0,1,1,0.008936825885978328
+2026-12-27 22:08:24.582013,tic-tac-toe,SVC,max_herding_sampling,0,1,2,0.2104567484212072
+2026-12-27 22:08:26.081337,tic-tac-toe,SVC,max_herding_sampling,0,1,3,0.2092032381763954
+2026-12-27 22:08:26.373095,tic-tac-toe,SVC,max_herding_sampling,0,1,4,0.2976256212037548
+2026-12-27 22:08:26.679747,tic-tac-toe,SVC,max_herding_sampling,0,2,0,0.005596859076100524
+2026-12-27 22:08:27.144155,tic-tac-toe,SVC,max_herding_sampling,0,2,1,0.019346850332765952
+2026-12-27 22:08:28.257469,tic-tac-toe,SVC,max_herding_sampling,0,2,2,0.0
+2026-12-27 22:08:29.229439,tic-tac-toe,SVC,max_herding_sampling,0,2,3,0.13028472821397752
+2026-12-27 22:08:30.878431,tic-tac-toe,SVC,max_herding_sampling,0,2,4,0.26523796270526023
+2026-12-27 22:08:31.105070,tic-tac-toe,SVC,max_herding_sampling,0,3,0,0.0345529988683515
+2026-12-27 22:08:32.094434,tic-tac-toe,SVC,max_herding_sampling,0,3,1,0.019739439399920844
+2026-12-27 22:08:32.904117,tic-tac-toe,SVC,max_herding_sampling,0,3,2,0.20746887966804972
+2026-12-27 22:08:34.069425,tic-tac-toe,SVC,max_herding_sampling,0,3,3,0.4771420750068437
+2026-12-27 22:08:35.597552,tic-tac-toe,SVC,max_herding_sampling,0,3,4,0.5694775921506232
+2026-12-27 22:08:35.666232,tic-tac-toe,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:08:37.120707,tic-tac-toe,SVC,max_herding_sampling,0,4,1,0.10507719486903755
+2026-12-27 22:08:38.375809,tic-tac-toe,SVC,max_herding_sampling,0,4,2,0.19301756726706698
+2026-12-27 22:08:39.751648,tic-tac-toe,SVC,max_herding_sampling,0,4,3,0.19663512092534174
+2026-12-27 22:08:41.125455,tic-tac-toe,SVC,max_herding_sampling,0,4,4,0.47288533186145987

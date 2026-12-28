@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:11.024570,connectionist-vowel,SVC,max_herding_sampling,0,0,0,0.3666666666666667
+2026-12-27 23:43:12.787724,connectionist-vowel,SVC,max_herding_sampling,0,0,1,0.46111111111111125
+2026-12-27 23:43:14.097478,connectionist-vowel,SVC,max_herding_sampling,0,0,2,0.5833333333333333
+2026-12-27 23:43:14.764533,connectionist-vowel,SVC,max_herding_sampling,0,1,0,0.40555555555555556
+2026-12-27 23:43:16.169436,connectionist-vowel,SVC,max_herding_sampling,0,1,1,0.49444444444444435
+2026-12-27 23:43:17.537700,connectionist-vowel,SVC,max_herding_sampling,0,1,2,0.6111111111111112
+2026-12-27 23:43:18.050058,connectionist-vowel,SVC,max_herding_sampling,0,2,0,0.4833333333333333
+2026-12-27 23:43:18.694324,connectionist-vowel,SVC,max_herding_sampling,0,2,1,0.5222222222222221
+2026-12-27 23:43:19.961756,connectionist-vowel,SVC,max_herding_sampling,0,2,2,0.611111111111111
+2026-12-27 23:43:20.202854,connectionist-vowel,SVC,max_herding_sampling,0,3,0,0.4388888888888889
+2026-12-27 23:43:23.191939,connectionist-vowel,SVC,max_herding_sampling,0,3,1,0.5333333333333333
+2026-12-27 23:43:25.147374,connectionist-vowel,SVC,max_herding_sampling,0,3,2,0.5944444444444446
+2026-12-27 23:43:25.782428,connectionist-vowel,SVC,max_herding_sampling,0,4,0,0.3944444444444445
+2026-12-27 23:43:27.238438,connectionist-vowel,SVC,max_herding_sampling,0,4,1,0.44999999999999996
+2026-12-27 23:43:30.111097,connectionist-vowel,SVC,max_herding_sampling,0,4,2,0.5777777777777777

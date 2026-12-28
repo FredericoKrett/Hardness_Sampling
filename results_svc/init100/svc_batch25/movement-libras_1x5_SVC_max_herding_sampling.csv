@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:43:10.992151,movement-libras,SVC,max_herding_sampling,0,0,0,0.5682382133995038
+2026-12-27 23:43:11.895870,movement-libras,SVC,max_herding_sampling,0,0,1,0.6573556797020483
+2026-12-27 23:43:12.975617,movement-libras,SVC,max_herding_sampling,0,0,2,0.6422360248447205
+2026-12-27 23:43:13.590367,movement-libras,SVC,max_herding_sampling,0,1,0,0.43389199255121036
+2026-12-27 23:43:13.992135,movement-libras,SVC,max_herding_sampling,0,1,1,0.5233760860570955
+2026-12-27 23:43:14.344414,movement-libras,SVC,max_herding_sampling,0,1,2,0.598014888337469
+2026-12-27 23:43:15.010256,movement-libras,SVC,max_herding_sampling,0,2,0,0.61282316442606
+2026-12-27 23:43:15.352268,movement-libras,SVC,max_herding_sampling,0,2,1,0.61282316442606
+2026-12-27 23:43:15.696451,movement-libras,SVC,max_herding_sampling,0,2,2,0.6725242919164772
+2026-12-27 23:43:16.065486,movement-libras,SVC,max_herding_sampling,0,3,0,0.5239669421487604
+2026-12-27 23:43:16.667885,movement-libras,SVC,max_herding_sampling,0,3,1,0.6724565756823822
+2026-12-27 23:43:17.376639,movement-libras,SVC,max_herding_sampling,0,3,2,0.6280223186608804
+2026-12-27 23:43:17.839533,movement-libras,SVC,max_herding_sampling,0,4,0,0.5826086956521739
+2026-12-27 23:43:18.688957,movement-libras,SVC,max_herding_sampling,0,4,1,0.7321207110376189
+2026-12-27 23:43:19.666470,movement-libras,SVC,max_herding_sampling,0,4,2,0.8064516129032258

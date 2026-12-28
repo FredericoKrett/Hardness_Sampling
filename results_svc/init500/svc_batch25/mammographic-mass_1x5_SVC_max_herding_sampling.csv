@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 01:46:48.173930,mammographic-mass,SVC,max_herding_sampling,0,0,0,0.5592648977816441
+2026-12-28 01:46:49.323002,mammographic-mass,SVC,max_herding_sampling,0,0,1,0.5599826294647704
+2026-12-28 01:46:51.185400,mammographic-mass,SVC,max_herding_sampling,0,0,2,0.6126810218582199
+2026-12-28 01:46:51.677776,mammographic-mass,SVC,max_herding_sampling,0,1,0,0.6891527253103076
+2026-12-28 01:46:52.712715,mammographic-mass,SVC,max_herding_sampling,0,1,1,0.6992871030460143
+2026-12-28 01:46:53.516407,mammographic-mass,SVC,max_herding_sampling,0,1,2,0.6992871030460143
+2026-12-28 01:46:53.861601,mammographic-mass,SVC,max_herding_sampling,0,2,0,0.6038657834726897
+2026-12-28 01:46:54.867224,mammographic-mass,SVC,max_herding_sampling,0,2,1,0.6241435562805873
+2026-12-28 01:46:55.763047,mammographic-mass,SVC,max_herding_sampling,0,2,2,0.6026576625639909
+2026-12-28 01:46:56.022431,mammographic-mass,SVC,max_herding_sampling,0,3,0,0.687262460636334
+2026-12-28 01:46:56.778168,mammographic-mass,SVC,max_herding_sampling,0,3,1,0.6974570745490112
+2026-12-28 01:46:58.018760,mammographic-mass,SVC,max_herding_sampling,0,3,2,0.6974570745490112
+2026-12-28 01:46:58.734598,mammographic-mass,SVC,max_herding_sampling,0,4,0,0.5507183282542447
+2026-12-28 01:47:00.376220,mammographic-mass,SVC,max_herding_sampling,0,4,1,0.5811061415948511
+2026-12-28 01:47:02.053242,mammographic-mass,SVC,max_herding_sampling,0,4,2,0.5709614126880314

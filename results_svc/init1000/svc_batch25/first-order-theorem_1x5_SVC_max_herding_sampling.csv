@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:51.565303,first-order-theorem,SVC,max_herding_sampling,0,0,0,0.21006696222453813
+2026-12-28 03:55:49.149247,first-order-theorem,SVC,max_herding_sampling,0,0,1,0.15710873226917832
+2026-12-28 03:56:38.538455,first-order-theorem,SVC,max_herding_sampling,0,0,2,0.14439397107178842
+2026-12-28 03:56:41.327746,first-order-theorem,SVC,max_herding_sampling,0,1,0,0.22313439850098982
+2026-12-28 03:57:31.665884,first-order-theorem,SVC,max_herding_sampling,0,1,1,0.19245442984315386
+2026-12-28 03:58:13.980347,first-order-theorem,SVC,max_herding_sampling,0,1,2,0.2001423500875641
+2026-12-28 03:58:17.952380,first-order-theorem,SVC,max_herding_sampling,0,2,0,0.29871928989427665
+2026-12-28 03:58:55.285537,first-order-theorem,SVC,max_herding_sampling,0,2,1,0.2854231341422515
+2026-12-28 03:59:25.774694,first-order-theorem,SVC,max_herding_sampling,0,2,2,0.19685621228225791
+2026-12-28 03:59:29.436641,first-order-theorem,SVC,max_herding_sampling,0,3,0,0.20547587251126054
+2026-12-28 04:00:04.947186,first-order-theorem,SVC,max_herding_sampling,0,3,1,0.18610871177005983
+2026-12-28 04:00:28.782865,first-order-theorem,SVC,max_herding_sampling,0,3,2,0.16173135807108718
+2026-12-28 04:00:30.407152,first-order-theorem,SVC,max_herding_sampling,0,4,0,0.1840128633086966
+2026-12-28 04:00:56.293360,first-order-theorem,SVC,max_herding_sampling,0,4,1,0.11491607356061018
+2026-12-28 04:01:20.205724,first-order-theorem,SVC,max_herding_sampling,0,4,2,0.08858326696352392

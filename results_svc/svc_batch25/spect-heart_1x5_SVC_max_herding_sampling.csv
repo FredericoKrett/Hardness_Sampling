@@ -1,0 +1,26 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 22:08:09.322223,spect-heart,SVC,max_herding_sampling,0,0,0,0.0
+2026-12-27 22:08:09.807168,spect-heart,SVC,max_herding_sampling,0,0,1,0.2997118155619596
+2026-12-27 22:08:10.477991,spect-heart,SVC,max_herding_sampling,0,0,2,0.23295454545454541
+2026-12-27 22:08:11.045464,spect-heart,SVC,max_herding_sampling,0,0,3,0.2764456981664316
+2026-12-27 22:08:11.534998,spect-heart,SVC,max_herding_sampling,0,0,4,0.39495798319327724
+2026-12-27 22:08:11.654636,spect-heart,SVC,max_herding_sampling,0,1,0,0.15967523680649542
+2026-12-27 22:08:11.955997,spect-heart,SVC,max_herding_sampling,0,1,1,0.15246636771300448
+2026-12-27 22:08:12.667791,spect-heart,SVC,max_herding_sampling,0,1,2,0.19881305637982194
+2026-12-27 22:08:13.334367,spect-heart,SVC,max_herding_sampling,0,1,3,0.19881305637982194
+2026-12-27 22:08:14.003964,spect-heart,SVC,max_herding_sampling,0,1,4,0.17431192660550454
+2026-12-27 22:08:14.600565,spect-heart,SVC,max_herding_sampling,0,2,0,0.0
+2026-12-27 22:08:14.946243,spect-heart,SVC,max_herding_sampling,0,2,1,0.37154150197628455
+2026-12-27 22:08:15.579161,spect-heart,SVC,max_herding_sampling,0,2,2,0.27746591820368893
+2026-12-27 22:08:15.828747,spect-heart,SVC,max_herding_sampling,0,2,3,0.35313262815296986
+2026-12-27 22:08:16.085523,spect-heart,SVC,max_herding_sampling,0,2,4,0.5007849293563579
+2026-12-27 22:08:16.162090,spect-heart,SVC,max_herding_sampling,0,3,0,-0.12620734063103667
+2026-12-27 22:08:16.547204,spect-heart,SVC,max_herding_sampling,0,3,1,0.14378029079159937
+2026-12-27 22:08:16.972812,spect-heart,SVC,max_herding_sampling,0,3,2,0.40538519072550483
+2026-12-27 22:08:17.446660,spect-heart,SVC,max_herding_sampling,0,3,3,0.4209759650400583
+2026-12-27 22:08:17.974850,spect-heart,SVC,max_herding_sampling,0,3,4,0.4209759650400583
+2026-12-27 22:08:18.112997,spect-heart,SVC,max_herding_sampling,0,4,0,0.0
+2026-12-27 22:08:18.412609,spect-heart,SVC,max_herding_sampling,0,4,1,0.2877470355731224
+2026-12-27 22:08:18.657318,spect-heart,SVC,max_herding_sampling,0,4,2,0.21803278688524586
+2026-12-27 22:08:19.119553,spect-heart,SVC,max_herding_sampling,0,4,3,0.3889315910837816
+2026-12-27 22:08:19.441004,spect-heart,SVC,max_herding_sampling,0,4,4,0.5397973950795948

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-28 03:54:45.524370,texture,SVC,max_herding_sampling,0,0,0,0.962
+2026-12-28 03:55:33.313304,texture,SVC,max_herding_sampling,0,0,1,0.97
+2026-12-28 03:56:05.904889,texture,SVC,max_herding_sampling,0,0,2,0.97
+2026-12-28 03:56:07.431613,texture,SVC,max_herding_sampling,0,1,0,0.958
+2026-12-28 03:56:46.127193,texture,SVC,max_herding_sampling,0,1,1,0.968
+2026-12-28 03:57:17.992342,texture,SVC,max_herding_sampling,0,1,2,0.967
+2026-12-28 03:57:19.343410,texture,SVC,max_herding_sampling,0,2,0,0.961
+2026-12-28 03:57:53.598464,texture,SVC,max_herding_sampling,0,2,1,0.971
+2026-12-28 03:58:24.208386,texture,SVC,max_herding_sampling,0,2,2,0.971
+2026-12-28 03:58:25.121782,texture,SVC,max_herding_sampling,0,3,0,0.968
+2026-12-28 03:58:53.792945,texture,SVC,max_herding_sampling,0,3,1,0.974
+2026-12-28 03:59:20.336990,texture,SVC,max_herding_sampling,0,3,2,0.972
+2026-12-28 03:59:21.326100,texture,SVC,max_herding_sampling,0,4,0,0.971
+2026-12-28 03:59:50.158548,texture,SVC,max_herding_sampling,0,4,1,0.973
+2026-12-28 04:00:14.799796,texture,SVC,max_herding_sampling,0,4,2,0.972
