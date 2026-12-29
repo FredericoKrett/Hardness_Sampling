@@ -1,11 +1,25 @@
+"""MaxHerding generalized max-kernel coverage active learning query strategy (MH).
+
+References
+----------
+- Bae, W., Noh, J., & Sutherland, D. J. (2024). Generalized coverage for more
+  robust low-budget active learning. In *ECCV 2024* (LNCS, Vol. 15141,
+  pp. 318-334). Springer.
+"""
+
 import numpy as np
 from modAL import ActiveLearner
 from pyhard import get_seed
 from sklearn.metrics.pairwise import rbf_kernel
 
 
-def _resolve_gamma(X_arr: np.ndarray, gamma):
-    """Resolve o parâmetro gamma do kernel RBF ('scale', 'auto'/None ou float)."""
+def _resolve_gamma(X_arr: np.ndarray, gamma) -> float:
+    """Resolve the RBF kernel bandwidth parameter ``gamma``.
+
+    When ``gamma='scale'`` (Table 3 in the manuscript), returns
+    ``1 / (m * sigma^2)``, where ``m`` is the number of features and ``sigma^2``
+    is the overall variance across all entries of ``L U U``.
+    """
     if gamma == "scale":
         d = X_arr.shape[1]
         var = float(X_arr.var())
@@ -16,9 +30,11 @@ def _resolve_gamma(X_arr: np.ndarray, gamma):
 
 
 class _MaxHerdingSampler:
-    """
-    Implementação eficiente com programação dinâmica e cache de kernel por fold
-    do algoritmo MaxHerding (Bae, Noh & Sutherland, ECCV 2024 - Algorithm 1).
+    """Fold-cached dynamic-programming implementation of MaxHerding (Algorithm 1 in Bae et al., 2024).
+
+    Precomputes the full ``N x N`` Gaussian (RBF) kernel matrix over ``L_0 U U_0``
+    once per cross-validation fold and maintains the coverage vector
+    ``s_j = max_{x_i in L} sim(x_j, x_i)`` incrementally in ``O(N)`` per selected query.
     """
 
     def __init__(
@@ -32,10 +48,6 @@ class _MaxHerdingSampler:
         self.chunk_size = chunk_size
         self.rng = np.random.default_rng(random_state)
 
-        # Matriz de kernel Gaussiano (RBF) pré-computada uma única vez por fold.
-        # Por padrão ("scale"), usa gamma = 1 / (d * Var(X)), idêntico ao kernel RBF
-        # do classificador base SVC (Eq. gamma do artigo), adaptando-se tanto a
-        # atributos numéricos padronizados quanto a colunas one-hot em alta dimensão.
         X_arr = np.asarray(X_full, dtype=float)
         eff_gamma = _resolve_gamma(X_arr, gamma)
         self.K = rbf_kernel(X_arr, gamma=eff_gamma)
@@ -46,7 +58,7 @@ class _MaxHerdingSampler:
         available_indices: np.ndarray,
         batch_size: int,
     ) -> list:
-        # Linha 1 (Algorithm 1): k_i = max_{x' in L} k(x_i, x') para todo x_i em L U U
+        """Greedily select ``batch_size`` global indices maximizing generalized coverage gain."""
         if len(labeled_indices) > 0:
             k_cov = self.K[:, labeled_indices].max(axis=1).copy()
         else:
@@ -55,12 +67,11 @@ class _MaxHerdingSampler:
         avail = list(map(int, available_indices))
         chosen = []
 
-        # Linhas 4-6 (Algorithm 1): seleção gulosa com atualização O(N) de k_cov
+        # Equation 5: phi_MH(x) = (1 / |L U U|) * sum_{x_j in L U U} max(0, sim(x_j, x) - s_j)
         for _ in range(min(batch_size, len(avail))):
             cand = np.asarray(avail, dtype=int)
             gains = np.empty(len(cand), dtype=float)
 
-            # Cálculo em blocos para evitar pico de memória em datasets grandes com multiprocessing
             for start in range(0, len(cand), self.chunk_size):
                 end = min(start + self.chunk_size, len(cand))
                 sub_K = self.K[:, cand[start:end]]
@@ -74,6 +85,7 @@ class _MaxHerdingSampler:
             best_global = int(cand[pos])
 
             chosen.append(best_global)
+            # Treat newly chosen instance as labeled within the same batch to prevent redundancy
             k_cov = np.maximum(k_cov, self.K[:, best_global])
             avail.pop(pos)
 
@@ -87,7 +99,7 @@ def _query_via_skactiveml(
     gamma="scale",
     random_state: int = None,
 ) -> np.ndarray:
-    """Wrapper direto para skactiveml.pool.MaxHerding (caso scikit-activeml esteja instalado)."""
+    """Optional reference wrapper around ``skactiveml.pool.MaxHerding``."""
     from skactiveml.pool import MaxHerding
 
     n_l = len(X_labeled)
@@ -113,9 +125,30 @@ def max_herding_sampling(
     gamma="scale",
     use_skactiveml: bool = False,
 ) -> np.ndarray:
-    """
-    Estratégia MaxHerding (Bae, Noh & Sutherland, ECCV 2024) compatível com modAL.
-    Maximiza de forma gulosa a cobertura generalizada via max-kernel Gaussiano (RBF).
+    """Select ``n_instances`` candidates via MaxHerding (MH, Equation 5).
+
+    Purely exploration-driven strategy requiring neither class labels nor model
+    predictions. Caches the RBF kernel over ``L_0 U U_0`` on the ``ActiveLearner``
+    instance across iterations of a fold and synchronizes global-to-pool index
+    mappings after each ``learner.teach(...)`` step.
+
+    Parameters
+    ----------
+    learner : ActiveLearner
+        Current ``modAL`` active learner holding ``X_training``.
+    X : np.ndarray of shape (n_unlabeled, n_features)
+        Current unlabeled candidate pool ``U``.
+    n_instances : int, default=1
+        Query batch size ``B``.
+    gamma : {'scale', 'auto'} or float, default='scale'
+        RBF kernel bandwidth (``'scale'`` uses ``1 / (m * var(L U U))``).
+    use_skactiveml : bool, default=False
+        If ``True``, delegates directly to ``skactiveml.pool.MaxHerding``.
+
+    Returns
+    -------
+    local_indices : np.ndarray of shape (n_instances,)
+        Selected candidate indices relative to ``X``.
     """
     n_u = len(X)
     if n_u <= n_instances:
@@ -133,7 +166,6 @@ def max_herding_sampling(
 
     n_l = len(learner.X_training)
 
-    # Inicializa a matriz de kernel RBF completa (treino inicial + pool) uma vez no fold
     if not hasattr(learner, "_mh_sampler") or learner._mh_sampler.n != (n_l + n_u):
         X_full = np.vstack([learner.X_training, X])
         learner._mh_sampler = _MaxHerdingSampler(
@@ -144,7 +176,6 @@ def max_herding_sampling(
         learner._mh_pending_global = []
         learner._mh_pending_local = np.array([], dtype=int)
 
-    # Sincroniza índices após o passo learner.teach(...) da iteração anterior
     if len(learner._mh_labeled_idx) < n_l and len(learner._mh_pending_global) > 0:
         learner._mh_labeled_idx.extend(learner._mh_pending_global)
         learner._mh_pool_idx = np.delete(

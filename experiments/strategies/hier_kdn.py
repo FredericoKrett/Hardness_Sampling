@@ -1,3 +1,17 @@
+"""Proposed HierKDN hybrid active learning query strategy.
+
+Integrates exploration via adaptive cluster-tree sampling (Dasgupta & Hsu, 2008)
+with intra-cluster exploitation via proxy-label k-Disagreeing Neighbors (kDN;
+Smith, Martinez & Giraud-Carrier, 2014).
+
+References
+----------
+- Dasgupta, S., & Hsu, D. (2008). Hierarchical sampling for active learning.
+  In *ICML 2008* (pp. 208-215).
+- Smith, M. R., Martinez, T., & Giraud-Carrier, C. (2014). An instance level
+  analysis of data complexity. *Machine Learning*, 95(2), 225-256.
+"""
+
 import numpy as np
 import pandas as pd
 from modAL import ActiveLearner
@@ -8,12 +22,19 @@ from .hierarchical import _HierTreeSampler
 
 
 def _compute_kdn_scores_cached(
-    learner: ActiveLearner, X_pool: np.ndarray, pool_leaves: np.ndarray, k: int = 10
+    learner: ActiveLearner,
+    X_pool: np.ndarray,
+    pool_leaves: np.ndarray,
+    k: int = 10,
 ) -> dict:
-    """
-    Calcula a medida de dificuldade k-Disagreeing Neighbors (kDN) para cada instância
-    disponível no pool de busca, utilizando as predições atuais do classificador.
-    Mantém a matriz de distâncias de Gower completa em cache por fold para eficiência.
+    """Compute proxy-label k-Disagreeing Neighbors (kDN) scores across ``U``.
+
+    Precomputes the pairwise Gower distance matrix over ``L_0 U U_0`` once on the
+    first query of each fold (cached as ``learner._gower_full_matrix``) and slices
+    the active unlabeled pool ``U`` on subsequent iterations. Using the current
+    base classifier predictions ``y_hat = M(U)`` as proxy labels, each candidate
+    receives the fraction of its ``k_eff = min(k, |U| - 1)`` nearest unlabeled
+    neighbors assigned to an opposing predicted class (Equation 6 in the manuscript).
     """
     n_pool = len(X_pool)
     if n_pool <= 1:
@@ -22,7 +43,7 @@ def _compute_kdn_scores_cached(
     k_eff = min(k, n_pool - 1)
     y_pred = learner.predict(X_pool)
 
-    # Calcula a matriz de distância de Gower na 1ª query do fold e reutiliza por fatiamento
+    # Precompute full Gower distance matrix once per fold and slice active pool indices
     if not hasattr(learner, "_gower_full_matrix"):
         X_full = learner._hier_X_full
         learner._gower_full_matrix = gower_distance(pd.DataFrame(X_full))
@@ -31,7 +52,6 @@ def _compute_kdn_scores_cached(
     np.fill_diagonal(dist_sub, -1.0)
     indices_gower = np.argsort(dist_sub, axis=1)[:, 1 : k_eff + 1]
 
-    # Proporção dos k vizinhos mais próximos cuja classe predita diverge da instância avaliada
     neighbor_preds = y_pred[indices_gower]
     kdn_scores = np.mean(neighbor_preds != y_pred[:, None], axis=1)
 
@@ -39,10 +59,7 @@ def _compute_kdn_scores_cached(
 
 
 class _HierKDNTreeSampler(_HierTreeSampler):
-    """
-    Árvore de agrupamento hierárquico com poda adaptativa (Dasgupta & Hsu, 2008)
-    combinada com seleção intra-cluster guiada por dificuldade de instância (kDN).
-    """
+    """Hierarchical cluster sampler selecting maximum-kDN candidates per drawn cluster."""
 
     def select_leaves_kdn(
         self,
@@ -52,6 +69,15 @@ class _HierKDNTreeSampler(_HierTreeSampler):
         batch_size: int,
         leaf_kdn_scores: dict,
     ) -> list:
+        """Update active pruning ``P`` once per batch and query ``batch_size`` leaves.
+
+        For each slot in the batch:
+        1. Samples an active cluster ``v* in P`` (restricted to clusters with
+           remaining unlabeled leaves) with probability proportional to
+           ``w_{v*} * (1 - p^{LB}_{v*, y_hat_{v*}})``.
+        2. Selects an unlabeled, unqueried leaf ``x* in v*_U`` maximizing
+           ``phi_kDN(x)``, breaking ties uniformly at random.
+        """
         p_lb, best_label = self._update_tree(labeled_leaves, y_labeled)
         avail_set = set(map(int, available_leaves))
         chosen_leaves = []
@@ -68,7 +94,6 @@ class _HierKDNTreeSampler(_HierTreeSampler):
             if not valid_clusters:
                 break
 
-            # Probabilidade de amostragem do cluster v proporcional a w_v * (1 - p_lb(v, y_hat_v))
             probs = np.array(
                 [self.weights[v] * (1.0 - p_lb[v, best_label[v]]) for v in valid_clusters],
                 dtype=float,
@@ -78,11 +103,11 @@ class _HierKDNTreeSampler(_HierTreeSampler):
                 probs = np.array([self.weights[v] for v in valid_clusters], dtype=float)
             probs /= probs.sum()
 
-            # Passo 1 (Exploração - Hier): Sorteia o cluster ativo na poda atual da árvore
+            # Stage 1 (Exploration): impurity-weighted cluster draw from active pruning P
             c_idx = self.rng.choice(len(valid_clusters), p=probs)
             candidates = cluster_leaves[c_idx]
 
-            # Passo 2 (Explotação - kDN): Seleciona no cluster a folha não rotulada de maior kDN
+            # Stage 2 (Exploitation): highest proxy-label kDN instance inside drawn cluster
             cand_scores = np.array([leaf_kdn_scores.get(leaf, 0.0) for leaf in candidates])
             max_score = cand_scores.max()
             best_candidates = [
@@ -99,12 +124,34 @@ class _HierKDNTreeSampler(_HierTreeSampler):
 
 
 def hier_kdn_sampling(
-    learner: ActiveLearner, X: np.ndarray, n_instances: int = 1, k: int = 10
+    learner: ActiveLearner,
+    X: np.ndarray,
+    n_instances: int = 1,
+    k: int = 10,
 ) -> np.ndarray:
-    """
-    Estratégia híbrida de Aprendizado Ativo Hier+kDN compatível com modAL.
-    Combina a amostragem hierárquica guiada por poda (Dasgupta & Hsu, 2008) para seleção
-    de sub-regiões com a medida k-Disagreeing Neighbors (kDN) para escolha da instância.
+    """Select ``n_instances`` candidates via the proposed HierKDN strategy (Section 3).
+
+    Constructs a Ward dendrogram over ``L_0 U U_0`` (Euclidean distance,
+    ``beta = 2.0``) once per fold, evaluates proxy-label ``kDN`` scores (``k = 10``,
+    Gower's distance) over ``U`` once per query iteration, and draws ``n_instances``
+    queries by pairing hierarchical cluster sampling with intra-cluster ``kDN``
+    maximization.
+
+    Parameters
+    ----------
+    learner : ActiveLearner
+        Current ``modAL`` active learner holding ``(X_training, y_training)``.
+    X : np.ndarray of shape (n_unlabeled, n_features)
+        Current unlabeled candidate pool ``U``.
+    n_instances : int, default=1
+        Query batch size ``B``.
+    k : int, default=10
+        Number of nearest neighbors used in ``kDN`` (Table 3 in the manuscript).
+
+    Returns
+    -------
+    local_indices : np.ndarray of shape (n_instances,)
+        Selected candidate indices relative to ``X``.
     """
     if len(X) <= n_instances:
         return np.arange(len(X), dtype=int)
@@ -113,7 +160,6 @@ def hier_kdn_sampling(
     n_l = len(y_tr)
     n_u = len(X)
 
-    # Inicializa a árvore hierárquica sobre o conjunto completo (treino inicial + pool) no fold
     if not hasattr(learner, "_hier_kdn_sampler") or learner._hier_kdn_sampler.n != (n_l + n_u):
         X_full = np.vstack([learner.X_training, X])
         learner._hier_X_full = X_full
@@ -125,7 +171,6 @@ def hier_kdn_sampling(
         if hasattr(learner, "_gower_full_matrix"):
             delattr(learner, "_gower_full_matrix")
 
-    # Sincroniza as folhas rotuladas após o passo de ensino (teach) da iteração anterior
     if len(learner._hier_kdn_labeled_leaves) < n_l and len(learner._hier_kdn_pending_leaves) > 0:
         learner._hier_kdn_labeled_leaves.extend(learner._hier_kdn_pending_leaves)
         learner._hier_kdn_pool_leaves = np.delete(
@@ -140,7 +185,6 @@ def hier_kdn_sampling(
     ):
         return learner._hier_kdn_pending_local
 
-    # Estima o score kDN para todas as folhas disponíveis no pool atual
     leaf_kdn_scores = _compute_kdn_scores_cached(
         learner=learner,
         X_pool=X,
