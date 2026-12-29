@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,0,0,0.43422196464792817
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,0,1,0.43974859124403987
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,0,2,0.5409379968203498
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,1,0,0.5764813364656748
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,1,1,0.5930858218993812
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,1,2,0.4984447900466563
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,2,0,0.0
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,2,1,0.34157431270104177
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,2,2,0.6273475786911666
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,3,0,0.5329119629136798
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,3,1,0.560600692700209
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,3,2,0.6062643036407258
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,4,0,0.37418154903114387
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,4,1,0.6624155262828297
+2026-12-27 11:40:52.145541,musk,SVC,training_utility_sampling,0,4,2,0.574062590197384

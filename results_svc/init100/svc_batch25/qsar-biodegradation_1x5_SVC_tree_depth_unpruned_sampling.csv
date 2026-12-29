@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,0,0,0.5950516105607138
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,0,1,0.5569342368998759
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,0,2,0.6205035971223022
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,1,0,0.5821782178217823
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,1,1,0.5857256566728575
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,1,2,0.5826695889239322
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,2,0,0.5040179303558738
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,2,1,0.520972972972973
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,2,2,0.591705454735631
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,3,0,0.46789044630813437
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,3,1,0.5633373270885524
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,3,2,0.687638786084382
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,4,0,0.5994604855629933
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,4,1,0.5633192076475806
+2026-12-27 17:57:05.931370,qsar-biodegradation,SVC,tree_depth_unpruned_sampling,0,4,2,0.617907444668008

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,0,0,0.40956969395395126
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,0,1,0.5783717134442748
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,0,2,0.8342150672973467
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,1,0,0.38204939267127314
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,1,1,0.6900551977150324
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,1,2,0.6281485283307744
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,2,0,0.049406036607539616
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,2,1,0.5135254949595255
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,2,2,0.7652636728140848
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,3,0,0.20880243161094225
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,3,1,0.5548319572043261
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,3,2,0.7752573350209104
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,4,0,0.3527253939550504
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,4,1,0.8018147633450503
+2026-12-27 14:58:25.753279,molecular-splice-junction,SVC,expected_error_reduction,0,4,2,0.75565934843603

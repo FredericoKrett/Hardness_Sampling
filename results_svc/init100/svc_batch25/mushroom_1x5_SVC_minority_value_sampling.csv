@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,0,0,0.975335101110907
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,0,1,0.9630346329471748
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,0,2,0.9655019728322349
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,1,0,0.8739574398189549
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,1,1,0.9124098951196273
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,1,2,0.9236257563513807
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,2,0,0.9617427242825669
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,2,1,0.9728751985990703
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,2,2,0.9691805009866032
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,3,0,0.8438941453633321
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,3,1,0.8576824805705647
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,3,2,0.8653135030199431
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,4,0,0.9518815545959285
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,4,1,0.9383612908906793
+2026-12-27 17:43:41.072539,mushroom,SVC,minority_value_sampling,0,4,2,0.9383612908906793

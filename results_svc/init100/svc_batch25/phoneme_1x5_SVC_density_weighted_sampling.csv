@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,0,0,0.4120495033614495
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,0,1,0.510257962467535
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,0,2,0.47856159491548234
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,1,0,0.5341180470986415
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,1,1,0.5230707804717367
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,1,2,0.5335214648568039
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,2,0,0.28374053969157675
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,2,1,0.4603620487610892
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,2,2,0.47711010711855695
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,3,0,0.3368795106226462
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,3,1,0.36958777252894204
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,3,2,0.40360754657747067
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,4,0,0.5048152882424397
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,4,1,0.4941025045892853
+2026-12-27 11:53:03.645053,phoneme,SVC,density_weighted_sampling,0,4,2,0.5239422990183616

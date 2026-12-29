@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,0,0,0.17450404114621598
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,0,1,0.20368633982256779
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,0,2,0.2166726530612244
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,1,0,0.1585602676425536
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,1,1,0.17465295663343483
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,1,2,0.1681312320766134
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,2,0,0.1388043652552844
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,2,1,0.14218515267546195
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,2,2,0.18705858100392958
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,3,0,0.013944106136857481
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,3,1,0.02915488220296869
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,3,2,0.024434507726025623
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,4,0,0.11271449332486838
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,4,1,0.06034882054456214
+2026-12-27 12:59:15.040118,eeg-eye-state,SVC,expected_error_reduction,0,4,2,0.14930557648475062

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,0,0,0.975335101110907
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,0,1,0.9950704321486697
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,0,2,0.9839851351730401
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,1,0,0.8739574398189549
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,1,1,0.9334209420159001
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,1,2,0.9432946599120935
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,2,0,0.9617427242825669
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,2,1,0.9630248761048925
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,2,2,0.9728751985990703
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,3,0,0.8438941453633321
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,3,1,0.8850014496095185
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,3,2,0.8862328854688575
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,4,0,0.9518815545959285
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,4,1,0.9371312846702474
+2026-12-27 11:44:41.145401,mushroom,SVC,density_weighted_sampling,0,4,2,0.9691575608036659

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,0,0,0.6487424111014743
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,0,1,0.7421477079796265
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,0,2,0.7443181818181819
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,1,0,0.7000653452406884
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,1,1,0.6824912891986064
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,1,2,0.700456819664999
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,2,0,0.7541729893778453
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,2,1,0.7719298245614035
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,2,2,0.7547047371836471
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,3,0,0.684487291849255
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,3,1,0.8457913900192761
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,3,2,0.7943004071137776
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,4,0,0.7706219673577415
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,4,1,0.7697077059344553
+2026-12-27 23:46:16.430765,user-knowledge,SVC,class_likelihood_sampling,0,4,2,0.8946906537955244

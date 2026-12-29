@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,0,0,0.45789814215731584
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,0,1,0.521193092621664
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,0,2,0.43390990657663486
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,1,0,0.2979041217383187
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,1,1,0.4319327731092437
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,1,2,0.5186758801008498
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,2,0,0.614263089249115
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,2,1,0.5821710127349908
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,2,2,0.6054351886440045
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,3,0,0.5490590768654621
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,3,1,0.5890961799223827
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,3,2,0.6050663675453356
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,4,0,0.5353464746726315
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,4,1,0.5196626595843816
+2026-12-27 18:00:58.202713,statlog-vehicle-silhouettes,SVC,class_balance_sampling,0,4,2,0.45565306694052843

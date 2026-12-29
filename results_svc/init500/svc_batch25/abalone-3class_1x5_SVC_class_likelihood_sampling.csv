@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,0,0,0.48181558859927376
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,0,1,0.49455864570737607
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,0,2,0.4747797895242424
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,1,0,0.5019181064967018
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,1,1,0.4917389163616124
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,1,2,0.495588172365099
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,2,0,0.44604435866893843
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,2,1,0.45881960294560953
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,2,2,0.4605373952031976
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,3,0,0.4645124373812404
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,3,1,0.4558065358461575
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,3,2,0.46142628789365936
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,4,0,0.4453556611277114
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,4,1,0.43417718251321924
+2026-12-27 17:59:03.299251,abalone-3class,SVC,class_likelihood_sampling,0,4,2,0.44012481786649127

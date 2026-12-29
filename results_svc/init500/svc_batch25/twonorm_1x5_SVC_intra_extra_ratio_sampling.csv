@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,0,0,0.95
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,0,1,0.9486486486486486
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,0,2,0.9486486486486486
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,1,0,0.941891891891892
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,1,1,0.9472972972972972
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,1,2,0.9445945945945946
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,2,0,0.9581079551057528
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,2,1,0.9486479922131948
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,2,2,0.9527028754460356
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,3,0,0.954053802340042
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,3,1,0.9486481797678942
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,3,2,0.9486485548731828
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,4,0,0.9391891891891893
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,4,1,0.93918941128776
+2026-12-25 18:29:32.463221,twonorm,SVC,intra_extra_ratio_sampling,0,4,2,0.936486718456105

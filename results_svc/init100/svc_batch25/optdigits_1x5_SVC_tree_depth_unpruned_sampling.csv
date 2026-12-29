@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,0,0,0.8200804399659806
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,0,1,0.8289557479777492
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,0,2,0.8497175518935722
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,1,0,0.8151548276629293
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,1,1,0.852712544269521
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,1,2,0.8428424071186807
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,2,0,0.8635691969940049
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,2,1,0.8616048420715652
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,2,2,0.8586371180026332
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,3,0,0.8902720244848421
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,3,1,0.8843370187855158
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,3,2,0.8744595749770463
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,4,0,0.8517263850523311
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,4,1,0.8438146129620363
+2026-12-27 17:39:22.949893,optdigits,SVC,tree_depth_unpruned_sampling,0,4,2,0.8378752525283619

@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,0,0,0.975335101110907
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,0,1,0.9445015767244356
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,0,2,0.9518597152222049
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,1,0,0.8739574398189549
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,1,1,0.917477615684824
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,1,2,0.9273180335424906
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,2,0,0.9617427242825669
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,2,1,0.9679491556024876
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,2,2,0.9802675717273768
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,3,0,0.8438941453633321
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,3,1,0.9531186890542958
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,3,2,0.9605103880461907
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,4,0,0.9518815545959285
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,4,1,0.9493871792610881
+2026-12-27 17:41:11.462967,mushroom,SVC,disjunct_class_percentage_sampling,0,4,2,0.9555771010532811

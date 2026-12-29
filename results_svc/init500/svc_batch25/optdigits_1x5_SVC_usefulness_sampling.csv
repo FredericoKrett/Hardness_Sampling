@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,0,0,0.9485925124565177
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,0,1,0.9604569961037477
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,0,2,0.9683659863993442
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,1,0,0.9456294216771679
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,1,1,0.9495841333024926
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,1,2,0.956504417190324
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,2,0,0.9426625434921037
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,2,1,0.9495830247722511
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,2,2,0.9545260654545327
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,3,0,0.942665064843919
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,3,1,0.9545277851555698
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,3,2,0.9644128301667753
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,4,0,0.9505725492955269
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,4,1,0.9584809048925303
+2026-12-27 11:44:43.393557,optdigits,SVC,usefulness_sampling,0,4,2,0.9604584567540755

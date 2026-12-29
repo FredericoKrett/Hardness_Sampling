@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,0,0,0.6031746031746033
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,0,1,0.6954314720812182
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,0,2,0.6538461538461539
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,1,0,0.7014925373134329
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,1,1,0.6674876847290641
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,1,2,0.7361809045226131
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,2,0,0.4346733668341709
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,2,1,0.4670050761421319
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,2,2,0.455958549222798
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,3,0,0.5238095238095238
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,3,1,0.5238095238095238
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,3,2,0.4786096256684491
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,4,0,0.7701149425287357
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,4,1,0.7701149425287357
+2026-12-25 18:52:08.391301,horse-colic-surgical,SVC,intra_extra_ratio_sampling,0,4,2,0.7701149425287357

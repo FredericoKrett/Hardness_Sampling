@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,0,0,0.4375804375804375
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,0,1,0.5014874628134297
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,0,2,0.4051724137931034
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,1,0,0.11747986736144012
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,1,1,0.17506404782237417
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,1,2,0.22672413793103452
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,2,0,0.21555252387448842
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,2,1,0.32067510548523204
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,2,2,0.2919776119402986
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,3,0,0.19455252918287935
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,3,1,0.23545706371191133
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,3,2,0.17174515235457066
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,4,0,0.06471359860078707
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,4,1,0.2007722007722007
+2026-12-27 23:42:30.332220,bupa,SVC,disjunct_class_percentage_sampling,0,4,2,0.20493827160493827

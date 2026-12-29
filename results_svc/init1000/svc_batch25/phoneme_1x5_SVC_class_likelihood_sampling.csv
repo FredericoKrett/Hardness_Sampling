@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,0,0,0.5801097455897692
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,0,1,0.5900805759183906
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,0,2,0.5858327062387885
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,1,0,0.5553739229479324
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,1,1,0.5570444836230755
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,1,2,0.5671826729773128
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,2,0,0.546539470488707
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,2,1,0.5540793409444629
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,2,2,0.5693064891147711
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,3,0,0.5878308832971475
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,3,1,0.5835597007406412
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,3,2,0.5825251518172754
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,4,0,0.5769361992494029
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,4,1,0.5637402681339054
+2026-12-27 23:10:34.084827,phoneme,SVC,class_likelihood_sampling,0,4,2,0.5597739311148846

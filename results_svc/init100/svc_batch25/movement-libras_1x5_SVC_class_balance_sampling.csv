@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,0,0,0.5682382133995038
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,0,1,0.5233760860570956
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,0,2,0.5975988408197062
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,1,0,0.43389199255121036
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,1,1,0.4191146048820852
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,1,2,0.5083798882681565
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,2,0,0.61282316442606
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,2,1,0.5979317476732161
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,2,2,0.6723888314374353
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,3,0,0.5239669421487604
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,3,1,0.6574974146845916
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,3,2,0.6724565756823822
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,4,0,0.5826086956521739
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,4,1,0.6573556797020483
+2026-12-27 17:57:51.693033,movement-libras,SVC,class_balance_sampling,0,4,2,0.7022332506203474

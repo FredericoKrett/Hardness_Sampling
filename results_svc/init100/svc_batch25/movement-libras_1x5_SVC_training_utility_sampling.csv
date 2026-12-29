@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,0,0,0.5682382133995038
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,0,1,0.508176361001863
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,0,2,0.612342099813626
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,1,0,0.43389199255121036
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,1,1,0.4934823091247672
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,1,2,0.5682382133995036
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,2,0,0.61282316442606
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,2,1,0.5979317476732161
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,2,2,0.5979317476732162
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,3,0,0.5239669421487604
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,3,1,0.7468982630272952
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,3,2,0.7617866004962779
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,4,0,0.5826086956521739
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,4,1,0.6572138273649348
+2026-12-27 12:03:21.920702,movement-libras,SVC,training_utility_sampling,0,4,2,0.657921916959306

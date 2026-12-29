@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,0,0,0.9486296052042668
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,0,1,0.9486309189987048
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,0,2,0.9526869777756669
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,1,0,0.9418666257431096
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,1,1,0.9499820973175205
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,1,2,0.9513357994245787
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,2,0,0.9459259002150177
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,2,1,0.9526881877566529
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,2,2,0.9486296052042668
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,3,0,0.9513320654824866
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,3,1,0.963502316269418
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,3,2,0.967558858934009
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,4,0,0.9405040346158344
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,4,1,0.935091515116075
+2026-12-27 15:30:16.483987,ringnorm,SVC,expected_error_reduction,0,4,2,0.9418587654032247

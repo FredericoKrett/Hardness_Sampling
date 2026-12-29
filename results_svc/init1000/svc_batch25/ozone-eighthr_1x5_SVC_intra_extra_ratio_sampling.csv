@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,0,0,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,0,1,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,0,2,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,1,0,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,1,1,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,1,2,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,2,0,0.1110461718293395
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,2,1,0.1476218883887411
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,2,2,0.1476218883887411
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,3,0,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,3,1,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,3,2,0.0
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,4,0,0.1110330288123683
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,4,1,0.1110330288123683
+2026-12-25 18:41:45.628862,ozone-eighthr,SVC,intra_extra_ratio_sampling,0,4,2,0.0569917037393291

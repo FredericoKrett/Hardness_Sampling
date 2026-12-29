@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,0,0,0.975335101110907
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,0,1,0.9839726689432431
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,0,2,0.9790629128206216
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,1,0,0.8739574398189549
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,1,1,0.9285403426727504
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,1,2,0.9160920936731161
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,2,0,0.9617427242825669
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,2,1,0.9654867954755085
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,2,2,0.9765645932941719
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,3,0,0.8438941453633321
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,3,1,0.8689087269876785
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,3,2,0.8799366873113359
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,4,0,0.9518815545959285
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,4,1,0.9518985111443926
+2026-12-27 17:42:37.832464,mushroom,SVC,tree_depth_unpruned_sampling,0,4,2,0.9642164639520536

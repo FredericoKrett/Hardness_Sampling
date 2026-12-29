@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,0,0,0.33570075757575746
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,0,1,0.3534562211981569
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,0,2,0.35226223453370276
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,1,0,0.32472324723247226
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,1,1,0.31614349775784745
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,1,2,0.257439134355275
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,2,0,0.21717670286278368
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,2,1,0.1965853658536585
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,2,2,0.25204359673024523
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,3,0,0.20432220039292726
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,3,1,0.25358851674641136
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,3,2,0.27042801556420226
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,4,0,0.30055752660922463
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,4,1,0.27309439676930836
+2026-12-27 23:40:05.153862,heart-disease-processed-cleveland,SVC,tree_depth_unpruned_sampling,0,4,2,0.3106893106893107

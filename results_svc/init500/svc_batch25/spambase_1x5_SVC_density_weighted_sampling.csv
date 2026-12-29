@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,0,0,0.7863152160755357
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,0,1,0.8062305576845048
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,0,2,0.8038279670127273
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,1,0,0.8094208353753732
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,1,1,0.8269618513577225
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,1,2,0.8277996286461557
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,2,0,0.8059139973981224
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,2,1,0.8267933167322676
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,2,2,0.8245693267295928
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,3,0,0.7897409852717115
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,3,1,0.7952287489124057
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,3,2,0.8121691788072793
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,4,0,0.8088113050706567
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,4,1,0.8168069768614206
+2026-12-27 11:40:46.937509,spambase,SVC,density_weighted_sampling,0,4,2,0.8086211795267281

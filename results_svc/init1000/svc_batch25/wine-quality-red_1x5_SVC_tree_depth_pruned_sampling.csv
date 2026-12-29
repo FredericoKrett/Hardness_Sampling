@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,0,0,0.33400539819843245
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,0,1,0.33910102127105957
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,0,2,0.33422190435941623
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,1,0,0.3072014585232452
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,1,1,0.313572542901716
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,1,2,0.3185955786736021
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,2,0,0.4029089053329933
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,2,1,0.4026040336992597
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,2,2,0.4033656297807241
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,3,0,0.3725792713305369
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,3,1,0.3715996523194798
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,3,2,0.3869731800766284
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,4,0,0.37374868175549614
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,4,1,0.3730468115518305
+2026-12-27 23:14:30.667601,wine-quality-red,SVC,tree_depth_pruned_sampling,0,4,2,0.38331952499309585

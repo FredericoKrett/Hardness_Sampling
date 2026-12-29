@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,0,0,0.6416806160026782
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,0,1,0.6410557381447448
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,0,2,0.6502558081019878
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,1,0,0.6567385827034423
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,1,1,0.6609416246199085
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,1,2,0.6562567881430983
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,2,0,0.6420640759815397
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,2,1,0.6419862521115218
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,2,2,0.6418904224173987
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,3,0,0.6635219604397062
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,3,1,0.6635219604397062
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,3,2,0.668675097662716
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,4,0,0.6738490521606029
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,4,1,0.6737777179582086
+2026-12-27 18:01:24.302859,flare,SVC,minority_value_sampling,0,4,2,0.6786218724778048

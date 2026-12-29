@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,0,0,0.25397988148652006
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,0,1,0.23300958334409627
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,0,2,0.21448604774398683
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,1,0,0.03709717367972032
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,1,1,0.09732808897328094
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,1,2,0.09471832634416155
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,2,0,-0.00027165588139932417
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,2,1,0.02606497721244505
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,2,2,0.02904531877216321
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,3,0,0.23133211297633294
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,3,1,0.23866471175316484
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,3,2,0.19711039906787065
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,4,0,0.2971291414847961
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,4,1,0.2919220128027057
+2026-12-27 17:45:37.413388,eeg-eye-state,SVC,class_balance_sampling,0,4,2,0.3032385791914286

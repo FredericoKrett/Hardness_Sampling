@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,0,0,0.5682382133995038
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,0,1,0.5980979946247674
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,0,2,0.6127430699213902
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,1,0,0.43389199255121036
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,1,1,0.6130632492765605
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,1,2,0.6280223186608803
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,2,0,0.61282316442606
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,2,1,0.6874095513748191
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,2,2,0.732065329749845
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,3,0,0.5239669421487604
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,3,1,0.6579925650557621
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,3,2,0.7174137574881223
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,4,0,0.5826086956521739
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,4,1,0.6124223602484471
+2026-12-27 17:57:43.388434,movement-libras,SVC,class_likelihood_sampling,0,4,2,0.6868916960033133

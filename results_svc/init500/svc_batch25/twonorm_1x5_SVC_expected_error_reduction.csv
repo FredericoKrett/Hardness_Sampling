@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,0,0,0.95
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,0,1,0.9567567567567568
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,0,2,0.9608108108108108
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,1,0,0.9418918918918919
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,1,1,0.9459459459459459
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,1,2,0.9432432432432433
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,2,0,0.9581079551057528
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,2,1,0.9527020117167526
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,2,2,0.9554045910261327
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,3,0,0.954053802340042
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,3,1,0.9472971048104631
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,3,2,0.955404916781411
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,4,0,0.9391891891891891
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,4,1,0.9418918918918919
+2026-12-27 15:18:09.537109,twonorm,SVC,expected_error_reduction,0,4,2,0.951351440190942

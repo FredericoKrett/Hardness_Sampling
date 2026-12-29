@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,0,0.33570075757575746
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,1,0.40251865671641796
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,0,2,0.4712591240875913
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,0,0.32472324723247226
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,1,0.38213627992633525
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,1,2,0.3178005591798695
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,0,0.21717670286278368
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,1,0.22331047992164543
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,2,2,0.2689357622243529
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,0,0.20432220039292726
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,1,0.24471299093655596
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,3,2,0.2760617760617762
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,0,0.30055752660922463
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,1,0.20255183413078148
+2026-12-27 15:33:40.715564,heart-disease-processed-cleveland,SVC,expected_error_reduction,0,4,2,0.20297555791710942

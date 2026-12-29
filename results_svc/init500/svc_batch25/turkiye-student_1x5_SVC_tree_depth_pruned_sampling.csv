@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,0,0,0.23097342082944228
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,0,1,0.23445081771741982
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,0,2,0.2437861362296665
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,1,0,0.22325064230731406
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,1,1,0.2200023089626233
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,1,2,0.22664149655082377
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,2,0,0.24159816363710795
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,2,1,0.23853684701258715
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,2,2,0.23311770241597363
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,3,0,0.24061490118863593
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,3,1,0.23838710898241877
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,3,2,0.24041525284761034
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,4,0,0.23814475560600712
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,4,1,0.23484008988854244
+2026-12-27 17:46:44.976596,turkiye-student,SVC,tree_depth_pruned_sampling,0,4,2,0.23103682420115002

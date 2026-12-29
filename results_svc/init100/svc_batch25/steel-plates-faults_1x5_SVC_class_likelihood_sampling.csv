@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,0,0,0.9135670799448963
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,0,1,0.9656086994960658
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,0,2,1.0
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,1,0,0.9071659289388683
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,1,1,0.959746265117382
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,1,2,0.9829305490380104
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,2,0,0.9419787055867926
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,2,1,1.0
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,2,2,1.0
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,3,0,0.9084878681564905
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,3,1,0.9545600936905285
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,3,2,0.9548719141635893
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,4,0,0.9311262980385195
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,4,1,0.959753423033608
+2026-12-27 17:54:11.419885,steel-plates-faults,SVC,class_likelihood_sampling,0,4,2,0.959753423033608

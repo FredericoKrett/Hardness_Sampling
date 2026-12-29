@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,0,0,0.8909786420146637
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,0,1,0.9442451907401369
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,0,2,0.9626596790042581
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,1,0,0.8492561983471074
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,1,1,0.8478478478478478
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,1,2,0.8478478478478478
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,2,0,0.8260427263479145
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,2,1,0.8242548818088387
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,2,2,0.9033570701932858
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,3,0,0.8295114656031904
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,3,1,0.8687068114511353
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,3,2,0.9246031746031746
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,4,0,0.9227086183310533
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,4,1,0.9227086183310533
+2026-12-27 19:00:05.145171,wdbc,SVC,expected_error_reduction,0,4,2,0.9423175089331292

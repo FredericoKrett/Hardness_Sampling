@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,0,0,0.9021475916924436
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,0,1,0.9141271782871527
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,0,2,0.90809604759881
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,1,0,0.94990498597412
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,1,1,0.9500198620490412
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,1,2,0.9561366970317112
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,2,0,0.9191864747839523
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,2,1,0.9317737743120911
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,2,2,0.956423957827315
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,3,0,0.906842361073608
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,3,1,0.9257305850061891
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,3,2,0.9196337377031555
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,4,0,0.9243033716082791
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,4,1,0.9370621716287215
+2026-12-27 23:28:56.377398,car-evaluation,SVC,disjunct_class_percentage_sampling,0,4,2,0.9560773329938345

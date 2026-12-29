@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,0,0,0.26136363636363646
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,0,1,0.24285714285714288
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,0,2,0.2403314917127073
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,1,0,0.32795698924731187
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,1,1,0.3586387434554974
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,1,2,0.368421052631579
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,2,0,0.2582417582417582
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,2,1,0.30107526881720437
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,2,2,0.3306010928961749
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,3,0,0.1964285714285715
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,3,1,0.19590643274853803
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,3,2,0.3258426966292135
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,4,0,0.21511627906976738
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,4,1,0.2696629213483146
+2026-12-27 11:55:03.870906,statlog-german-credit,SVC,training_utility_sampling,0,4,2,0.25977653631284914

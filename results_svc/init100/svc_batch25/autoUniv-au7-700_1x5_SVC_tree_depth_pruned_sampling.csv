@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,0,0,0.047042807442141954
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,0,1,0.03772720329922097
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,0,2,0.1204413116763714
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,1,0,0.18598423992043456
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,1,1,0.0882932000605785
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,1,2,0.21168771876426717
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,2,0,0.12045295896998365
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,2,1,0.11282843894899541
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,2,2,0.04481314932547675
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,3,0,0.10745833013288264
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,3,1,0.13620237544346747
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,3,2,0.11827956989247312
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,4,0,0.15388683236382872
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,4,1,0.1547807712625462
+2026-12-27 23:31:39.196429,autoUniv-au7-700,SVC,tree_depth_pruned_sampling,0,4,2,0.1944886062533121

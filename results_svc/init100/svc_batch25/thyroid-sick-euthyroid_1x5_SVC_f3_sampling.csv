@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,0,0,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,0,1,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,0,2,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,1,0,0.03032063810680885
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,1,1,0.6709123992721602
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,1,2,0.6763286568022754
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,2,0,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,2,1,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,2,2,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,3,0,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,3,1,0.3062419285406802
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,3,2,0.6368293163459644
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,4,0,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,4,1,0.0
+2026-12-27 17:55:13.653059,thyroid-sick-euthyroid,SVC,f3_sampling,0,4,2,0.0

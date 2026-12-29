@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,0,0,0.5682382133995038
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,0,1,0.5826950941833989
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,0,2,0.6126629422718808
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,1,0,0.43389199255121036
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,1,1,0.4934823091247672
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,1,2,0.5383660806618407
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,2,0,0.61282316442606
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,2,1,0.6872802481902791
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,2,2,0.6277915632754343
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,3,0,0.5239669421487604
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,3,1,0.6575682382133996
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,3,2,0.702294810833161
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,4,0,0.5826086956521739
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,4,1,0.6424581005586592
+2026-12-27 17:56:46.452230,movement-libras,SVC,disjunct_class_percentage_sampling,0,4,2,0.6869565217391305

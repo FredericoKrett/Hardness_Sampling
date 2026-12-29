@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,0,0,0.9285970398183897
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,0,1,0.9385028793822872
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,0,2,0.944909344643734
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,1,0,0.9085836013017667
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,1,1,0.9185653496722893
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,1,2,0.9204528017326418
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,2,0,0.9109230079874802
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,2,1,0.9191667896523371
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,2,2,0.9221344609346785
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,3,0,0.9200412661807476
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,3,1,0.9253296975161358
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,3,2,0.9352550474081576
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,4,0,0.911463490259243
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,4,1,0.9157274454552384
+2026-12-27 23:37:00.220780,nursery,SVC,class_balance_sampling,0,4,2,0.9226108816592715

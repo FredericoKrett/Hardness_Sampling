@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,0,0,0.057226065995902964
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,0,1,0.08610637130470944
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,0,2,0.11119530214055706
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,1,0,0.02107187934526622
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,1,1,0.017168925193958406
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,1,2,0.07663418398606237
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,2,0,0.0572338777542879
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,2,1,0.10246702606758118
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,2,2,0.09738423228448378
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,3,0,0.06140809616373455
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,3,1,0.062341528489549436
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,3,2,0.06280237194448801
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,4,0,0.07891357564474477
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,4,1,0.13365754845466704
+2026-12-27 11:40:22.268801,first-order-theorem,SVC,density_weighted_sampling,0,4,2,0.14888783844113562

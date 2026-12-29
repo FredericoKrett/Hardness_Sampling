@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,0,0,0.1643097047905251
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,0,1,0.1643097047905251
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,0,2,0.16453123619333743
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,1,0,0.299984119421947
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,1,1,0.2849959448499594
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,1,2,0.2849959448499594
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,2,0,0.3848548525177057
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,2,1,0.36114570361145704
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,2,2,0.39728534390727466
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,3,0,0.23368499673233123
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,3,1,0.15612137455728925
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,3,2,0.15612137455728925
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,4,0,0.26014776184267707
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,4,1,0.2865710560625816
+2026-12-27 15:33:37.576023,volcanoes-a3,SVC,expected_error_reduction,0,4,2,0.26014776184267707

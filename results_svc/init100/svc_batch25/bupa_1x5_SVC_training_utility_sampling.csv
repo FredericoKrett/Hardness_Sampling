@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,0,0,0.4375804375804375
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,0,1,0.532994923857868
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,0,2,0.5195822454308093
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,1,0,0.11747986736144012
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,1,1,0.2724077328646749
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,1,2,0.2668933276668084
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,2,0,0.21555252387448842
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,2,1,0.2635730858468678
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,2,2,0.33440514469453375
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,3,0,0.19455252918287935
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,3,1,0.2114285714285713
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,3,2,0.2559774964838255
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,4,0,0.06471359860078707
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,4,1,0.13339107838891295
+2026-12-27 12:09:25.561995,bupa,SVC,training_utility_sampling,0,4,2,0.21557894736842098

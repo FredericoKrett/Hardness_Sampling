@@ -1,0 +1,16 @@
+time,dataset,classifier,method,run,fold,query,kappa
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,0,0,0.95
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,0,1,0.95
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,0,2,0.9554054054054054
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,1,0,0.9418918918918919
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,1,1,0.9432432432432433
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,1,2,0.9445945945945946
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,2,0,0.9581079551057528
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,2,1,0.9554052425319304
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,2,2,0.9527023572122514
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,3,0,0.954053802340042
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,3,1,0.9554054054054054
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,3,2,0.9527028754460356
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,4,0,0.9391891891891891
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,4,1,0.9418916796628184
+2026-12-27 17:52:28.746894,twonorm,SVC,tree_depth_unpruned_sampling,0,4,2,0.9432427250066199
